@@ -26,7 +26,7 @@
   },
   {
    "slug": "not-like-us-x-paint-the-town-red",
-   "type": "audio",
+   "type": "video",
    "artists": "Kendrick Lamar × Doja Cat",
    "title": "Not Like Us on the Paint The Town Red beat",
    "vocal": {
@@ -39,13 +39,15 @@
     "song": "Paint The Town Red",
     "aid": 5578942
    },
-   "caption": "Kendrick's Not Like Us bars riding Doja Cat's Paint The Town Red beat.",
-   "media": "media/not-like-us-x-paint-the-town-red.mp3",
-   "sha1": "e13818a07b9ee7e1bc523448b1d8976189286952",
-   "bytes": 813970,
-   "dur": 33.6,
+   "caption": "Kendrick's Not Like Us bars riding Doja Cat's Paint The Town Red beat, with both music videos cut to whoever is on the mic.",
+   "media": "media/not-like-us-x-paint-the-town-red.mp4",
+   "sha1": "15716581e47da8f731622a5d3d3b10b31532a2b5",
+   "bytes": 12197141,
+   "dur": 60.0,
    "explicit": true,
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "poster": "media/not-like-us-x-paint-the-town-red.jpg",
+   "poster_sha1": "b3f568602a7ebff9b1d8f9648c1504ede37d3918"
   },
   {
    "slug": "denial-is-a-river-x-starboy",
