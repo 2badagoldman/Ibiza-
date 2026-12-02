@@ -48,6 +48,98 @@
    "added": "2026-12-02"
   },
   {
+   "slug": "denial-is-a-river-x-starboy",
+   "type": "audio",
+   "artists": "Doechii × The Weeknd",
+   "title": "DENIAL IS A RIVER on the Starboy beat",
+   "vocal": {
+    "artist": "Doechii",
+    "song": "DENIAL IS A RIVER",
+    "aid": 51965252
+   },
+   "beat": {
+    "artist": "The Weeknd",
+    "song": "Starboy",
+    "aid": 4050205
+   },
+   "caption": "Doechii's DENIAL IS A RIVER verse locked on The Weeknd's Starboy beat. Two viral hits, one record.",
+   "media": "media/denial-is-a-river-x-starboy.mp3",
+   "sha1": "efc2ca5b6a7d0e9b19273bb1a531c0e9438669c3",
+   "bytes": 1432131,
+   "dur": 59.4,
+   "explicit": true,
+   "added": "2026-12-02"
+  },
+  {
+   "slug": "break-ya-neck-x-up",
+   "type": "audio",
+   "artists": "Busta Rhymes × Cardi B",
+   "title": "Break Ya Neck on the Up beat",
+   "vocal": {
+    "artist": "Busta Rhymes",
+    "song": "Break Ya Neck",
+    "aid": 796
+   },
+   "beat": {
+    "artist": "Cardi B",
+    "song": "Up",
+    "aid": 9064930
+   },
+   "caption": "Busta Rhymes' rapid-fire Break Ya Neck on Cardi B's Up beat. Same tempo, same bounce.",
+   "media": "media/break-ya-neck-x-up.mp3",
+   "sha1": "2681d369676b194ed6688b42c4c454cd3fcf367f",
+   "bytes": 1464732,
+   "dur": 60.8,
+   "explicit": true,
+   "added": "2026-12-02"
+  },
+  {
+   "slug": "say-so-x-greedy",
+   "type": "audio",
+   "artists": "Doja Cat × Tate McRae",
+   "title": "Say So on the greedy beat",
+   "vocal": {
+    "artist": "Doja Cat",
+    "song": "Say So",
+    "aid": 5578942
+   },
+   "beat": {
+    "artist": "Tate McRae",
+    "song": "greedy",
+    "aid": 13817211
+   },
+   "caption": "Doja Cat's Say So floating over Tate McRae's greedy beat. A TikTok dance hit on a TikTok dance hit.",
+   "media": "media/say-so-x-greedy.mp3",
+   "sha1": "46edaf158c7900900b9d22c0672dea0a9e7878c8",
+   "bytes": 1460344,
+   "dur": 60.6,
+   "explicit": false,
+   "added": "2026-12-02"
+  },
+  {
+   "slug": "nissan-altima-x-houdini",
+   "type": "audio",
+   "artists": "Doechii × Dua Lipa",
+   "title": "Nissan Altima on the Houdini beat",
+   "vocal": {
+    "artist": "Doechii",
+    "song": "Nissan Altima",
+    "aid": 51965252
+   },
+   "beat": {
+    "artist": "Dua Lipa",
+    "song": "Houdini",
+    "aid": 8706544
+   },
+   "caption": "Doechii's Nissan Altima bars on Dua Lipa's Houdini beat. Rap verse, pop groove, locked to the beat.",
+   "media": "media/nissan-altima-x-houdini.mp3",
+   "sha1": "f23114ece95c7b3b21d05e9d1511c199bb6d0373",
+   "bytes": 1435266,
+   "dur": 59.5,
+   "explicit": true,
+   "added": "2026-12-02"
+  },
+  {
    "slug": "in-da-club-x-big-dawgs",
    "type": "audio",
    "artists": "50 Cent × Hanumankind",

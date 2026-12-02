@@ -19,7 +19,7 @@ module.exports = async function build(BASE, root) {
   const items = data.items.filter(x => x && x.slug && x.media);
   // static assets
   const asset = {};
-  for (const f of ['viral.css', 'viral.js', 'viralnav.js', 'viralnav.css']) {
+  for (const f of ['viral.css', 'viral.js', 'viralnav.js', 'viralnav.css', 'viralbs.js', 'viralbs.css']) {
     const b = await get(f); fs.writeFileSync(path.join(out, 'a', f), b); asset[f] = sha1(b).slice(0, 8);
   }
   // media (sha-checked against viral.json; a bad file drops only that item)
@@ -94,7 +94,7 @@ ${ok.map(card).join('\n')}
 </div>
 <script src="/viral/a/viral.js?v=${asset['viral.js']}" defer></script></body></html>`;
   };
-  fs.writeFileSync(path.join(out, 'a', 'feed.json'), JSON.stringify({ v: 1, items: ok.map(it => ({ slug: it.slug, type: it.type, artists: it.artists, title: it.title, img: it.poster ? M(it.poster) : pic(it.vocal.aid) })) }));
+  fs.writeFileSync(path.join(out, 'a', 'feed.json'), JSON.stringify({ v: 1, items: ok.map(it => ({ slug: it.slug, type: it.type, artists: it.artists, title: it.title, img: it.poster ? M(it.poster) : pic(it.vocal.aid), img2: it.poster ? undefined : pic(it.beat.aid), src: M(it.media), dur: it.dur, explicit: !!it.explicit })) }));
   fs.writeFileSync(path.join(out, 'index.html'), page(null));
   for (const it of ok) fs.writeFileSync(path.join(out, it.slug + '.html'), page(it));
 
@@ -119,5 +119,12 @@ ${ok.map(card).join('\n')}
     let s = fs.readFileSync(p, 'utf8'); if (s.includes('/viralnav.js') || !s.includes('</body>')) continue;
     s = s.replace(/<\/body>(?![\s\S]*<\/body>)/, tag + '</body>'); fs.writeFileSync(p, s); n++;
   }
-  console.log('[viral] ok', ok.length, 'items, nav in', n, 'pages');
+  // Viral Hits shelf inside Blend Studio (index.html only)
+  let bs = 0;
+  { const p = path.join(pub, 'index.html');
+    if (fs.existsSync(p)) { let s = fs.readFileSync(p, 'utf8');
+      if (!s.includes('/viralbs.js') && s.includes('</body>')) {
+        s = s.replace(/<\/body>(?![\s\S]*<\/body>)/, `<link rel="stylesheet" href="/viral/a/viralbs.css?v=${asset['viralbs.css']}"><script src="/viral/a/viralbs.js?v=${asset['viralbs.js']}" defer></script></body>`);
+        fs.writeFileSync(p, s); bs = 1; } } }
+  console.log('[viral] ok', ok.length, 'items, nav in', n, 'pages, studio shelf', bs);
 };
