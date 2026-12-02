@@ -37,12 +37,12 @@
     if(!home||document.getElementById('vhn-row'))return true;
     var djs=document.querySelector('section[data-view="setup"] .djs');if(!djs)return false;
     var r=document.createElement('a');r.id='vhn-row';r.href='/viral';
-    r.innerHTML='<span class="vhn-k">'+ICON+'Viral Hits</span><b>The AI Blends everyone’s hearing on TikTok</b><span class="vhn-ps"></span><span class="vhn-go">Swipe through them</span>';
+    r.innerHTML='<span class="vhn-k">'+ICON+'Viral Hits</span><b>The blends everyone’s hearing on TikTok</b><span class="vhn-ps"></span><span class="vhn-go">Swipe through them</span>';
     djs.parentNode.insertBefore(r,djs);
     fetch('/viral/a/feed.json').then(function(x){return x.json()}).then(function(d){
       var ps=r.querySelector('.vhn-ps');(d.items||[]).filter(function(i){return i.img}).slice(0,6).forEach(function(i){
         var s=document.createElement('i');s.style.backgroundImage='url("'+i.img+'")';s.title=i.artists;ps.appendChild(s)});
-      r.querySelector('b').textContent=(d.items||[]).slice(0,3).map(function(i){return i.artists.split(' × ')[0]}).join(', ')+' and more: the AI Blends everyone’s hearing';
+      r.querySelector('b').textContent=(d.items||[]).slice(0,3).map(function(i){return i.artists.split(' × ')[0]}).join(', ')+' and more: the blends everyone’s hearing';
     }).catch(function(){});
     return true;
   }

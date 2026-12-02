@@ -17,7 +17,7 @@
     fetch('/viral/a/feed.json').then(function(r){return r.json()}).then(function(d){items=(d.items||[]).filter(function(i){return i&&i.slug&&i.src});cb()}).catch(function(){});
   }
   function html(){
-    return '<div class="vbs-hd"><span class="vbs-k">'+FIRE+'Viral Hits</span><b>The AI Blends going round TikTok &amp; YouTube</b><a class="vbs-all" href="/viral">See all</a></div>'+
+    return '<div class="vbs-hd"><span class="vbs-k">'+FIRE+'Viral Hits</span><b>The blends going round TikTok &amp; YouTube</b><a class="vbs-all" href="/viral">See all</a></div>'+
       '<div class="vbs-stage" hidden></div>'+
       '<div class="vbs-row" role="list">'+items.map(function(it,i){
         return '<button type="button" class="vbs-c" role="listitem" data-i="'+i+'" aria-label="Play '+esc(it.artists+' \u00b7 '+it.title)+'">'+
@@ -35,7 +35,7 @@
     st.innerHTML='<div class="vbs-media'+(vid?' v':' a')+'"><i class="vbs-bg" style="background-image:url(&quot;'+esc(it.img)+'&quot;)"></i>'+
       (vid?'<video playsinline webkit-playsinline preload="auto" poster="'+esc(it.img)+'"></video>'
           :'<div class="vbs-duo"><i style="background-image:url(&quot;'+esc(it.img)+'&quot;)"></i>'+(it.img2?'<i style="background-image:url(&quot;'+esc(it.img2)+'&quot;)"></i>':'')+'</div><div class="vbs-vin"><b>IBIZA</b></div><audio preload="auto"></audio>')+
-      '</div><div class="vbs-info"><div class="vbs-prog"><i></i></div><span class="vbs-k2">AI Blend \u00b7 '+(vid?'Video':'Audio')+'</span><b>'+esc(it.artists)+'</b><span>'+esc(it.title)+'</span>'+
+      '</div><div class="vbs-info"><div class="vbs-prog"><i></i></div><span class="vbs-k2">IBIZA \u00b7 '+(vid?'Video':'Audio')+'</span><b>'+esc(it.artists)+'</b><span>'+esc(it.title)+'</span>'+
       '<div class="vbs-act"><button type="button" class="vbs-b vbs-pp" aria-label="Play">'+ICP+'</button><button type="button" class="vbs-b vbs-nx" aria-label="Next hit">'+ICN+'</button>'+
       '<a class="vbs-b vbs-op" href="/viral/'+encodeURIComponent(it.slug)+'">Open in Viral Hits</a><button type="button" class="vbs-b vbs-x" aria-label="Close player">'+ICX+'</button></div></div>';
     st.hidden=false;box.classList.add('vbs-open');

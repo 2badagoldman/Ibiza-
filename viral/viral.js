@@ -47,7 +47,7 @@
     var sh=c.querySelector('.vh-b.share');if(sh)sh.addEventListener('click',function(){share(c,sh)});
   });
   function share(c,btn){
-    var u='https://ibizadj.app/viral/'+c.dataset.slug,t=c.dataset.title+' (AI Blend) · Ibiza';
+    var u='https://ibizadj.app/viral/'+c.dataset.slug,t=c.dataset.title+' · IBIZA';
     if(navigator.share){navigator.share({title:t,text:t,url:u}).catch(function(){});return}
     var done=function(){var o=btn.innerHTML;btn.textContent='Link copied';setTimeout(function(){btn.innerHTML=o},1600)};
     var fb=function(){var x=document.createElement('textarea');x.value=u;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();try{document.execCommand('copy');done()}catch(_){}x.remove()};
