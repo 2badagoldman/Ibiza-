@@ -1,0 +1,24 @@
+/* Ibiza · Viral Hits menu pill + home row (Dec 2 2026). ?viralnav=0 off. */
+.vhn-top{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 15px;border-radius:999px;border:1px solid rgba(255,255,255,.18);
+  background:linear-gradient(135deg,rgba(255,179,71,.95),rgba(255,79,163,.95));color:#fff!important;font:700 13.5px/1 inherit;font-family:inherit;
+  white-space:nowrap;flex:0 0 auto;text-decoration:none!important;box-shadow:0 4px 18px rgba(255,120,90,.3),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .15s,box-shadow .2s}
+.vhn-top:hover{transform:translateY(-1px);box-shadow:0 6px 24px rgba(255,120,90,.45),inset 0 1px 0 rgba(255,255,255,.4)}
+.vhn-top svg{width:16px;height:16px;flex:0 0 auto;fill:currentColor}
+.vhn-top .vhn-s{display:none}
+@media (max-width:1300px){.vhn-top .vhn-l{display:none}.vhn-top .vhn-s{display:inline}}
+@media (max-width:1220px){.vhn-top{padding:0;width:36px;justify-content:center}.vhn-top .vhn-s{display:none}}
+@media (max-width:760px){.vhn-top{height:32px;width:auto;padding:0 11px;font-size:12.5px}.vhn-top .vhn-s{display:inline}}
+html.vhn-mid .vhn-top .vhn-l{display:none}html.vhn-mid .vhn-top .vhn-s{display:inline}
+html.vhn-tight .vhn-top{padding:0;width:34px;justify-content:center}html.vhn-tight .vhn-top .vhn-l,html.vhn-tight .vhn-top .vhn-s{display:none}
+html.vhn-none header .vhn-top{display:none}
+#vhn-row{display:grid;grid-template-columns:1fr auto;grid-template-areas:"k go" "t t" "p p";gap:6px 12px;align-items:center;margin:18px 0 6px;padding:16px 18px;border-radius:20px;
+  text-decoration:none!important;color:#fff!important;border:1px solid rgba(255,255,255,.12);overflow:hidden;max-width:100%;
+  background:linear-gradient(120deg,rgba(255,179,71,.22),rgba(255,79,163,.2) 45%,rgba(124,77,255,.22)),rgba(18,12,31,.85)}
+#vhn-row .vhn-k{grid-area:k;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#ffb347}
+#vhn-row .vhn-k svg{width:15px;height:15px;fill:currentColor}
+#vhn-row b{grid-area:t;font-size:18px;line-height:1.25;min-width:0}
+#vhn-row .vhn-go{grid-area:go;font-size:13px;font-weight:700;white-space:nowrap;padding:8px 14px;border-radius:999px;background:linear-gradient(135deg,#ff4fa3,#7c4dff)}
+#vhn-row .vhn-ps{grid-area:p;display:flex;gap:8px;min-width:0;overflow:hidden}
+#vhn-row .vhn-ps:empty{display:none}
+#vhn-row .vhn-ps i{flex:0 0 auto;width:62px;height:110px;border-radius:12px;background:#1a1228 center/cover;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+@media (max-width:560px){#vhn-row{padding:14px;margin:14px 0 4px}#vhn-row b{font-size:16px}#vhn-row .vhn-ps i{width:52px;height:92px}#vhn-row .vhn-go{padding:7px 12px;font-size:12px}}
