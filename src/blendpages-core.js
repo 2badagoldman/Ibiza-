@@ -47,15 +47,15 @@ module.exports = (async () => {
   const playIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>';
   const img = (m, n, cls, alt) => `<img class="${cls}" src="${cov(m, n)}" alt="${esc(alt)}" width="${n}" height="${n}" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${prox(cov(m, n))}'}">`;
   const CSS = `<style>.bl-hero{display:grid;gap:28px;align-items:center;padding:20px 0 6px}@media(min-width:760px){.bl-hero{grid-template-columns:1.25fr 1fr}}
-.bl-art{position:relative;width:min(100%,380px);aspect-ratio:1.15;justify-self:center}
-.bl-art img{position:absolute;width:68%;aspect-ratio:1;object-fit:cover;border-radius:24px;background:#1a1426;box-shadow:0 26px 60px -24px rgba(0,0,0,.9)}
+.bl-art{position:relative;display:block;width:min(100%,380px);aspect-ratio:1.15;justify-self:center}
+.bl-art img{position:absolute;width:68%;aspect-ratio:1;height:auto;object-fit:cover;border-radius:24px;background:#1a1426;box-shadow:0 26px 60px -24px rgba(0,0,0,.9)}
 .bl-art .a{left:0;top:0;transform:rotate(-5deg)}.bl-art .b{right:0;bottom:0;transform:rotate(4deg)}
 .bl-x{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font:900 34px/1 system-ui;color:#0b0912;border:4px solid #fff;z-index:2}
 .bl-tag{display:inline-block;padding:6px 14px;border-radius:16px;font-weight:900;font-size:13px;letter-spacing:.06em;color:#0b0912}
 .bl-facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}.bl-facts span{padding:7px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:700}
 .bl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
 .bl-grid a{display:block;text-decoration:none;border-radius:18px;background:var(--card);border:1px solid var(--line);padding:10px;transition:transform .15s}.bl-grid a:hover{transform:translateY(-2px)}
-.bl-grid .p{position:relative;aspect-ratio:1.2}.bl-grid .p img{position:absolute;width:70%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:#1a1426}.bl-grid .p img+img{right:0;bottom:0}
+.bl-grid .p{position:relative;aspect-ratio:1.2}.bl-grid .p img{position:absolute;width:70%;aspect-ratio:1;height:auto;object-fit:cover;border-radius:12px;background:#1a1426}.bl-grid .p img+img{right:0;bottom:0}
 .bl-grid b{display:block;font-size:15px;margin-top:8px;line-height:1.2}.bl-grid span{display:block;color:var(--mute);font-size:13px;margin-top:2px}</style>`;
   const shareRow = (url, text) => { const u = encodeURIComponent(url), t = encodeURIComponent(text);
     return `<div class="share"><button type="button" data-share>Share</button><a href="https://x.com/intent/post?text=${t}&url=${u}" target="_blank" rel="noopener">Post on X</a><a href="https://wa.me/?text=${t}%20${u}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener">Facebook</a><a href="sms:?&body=${t}%20${u}">Text it</a></div>`; };
@@ -92,7 +92,7 @@ ${body}
       const body = `<p class="crumbs"><a href="/">Ibiza</a> › <a href="/blend/">AI Blends</a> › ${esc(t)}</p>
 <div class="bl-hero"><div><span class="bl-tag" style="background:${esc(b.c || '#ffcf3f')}">AI BLEND</span>
 <h1>${esc(b.vn)} <em>×</em> ${esc(b.bn)}</h1>
-<p class="lead">${esc(b.d)}. ${esc(b.va)}'s vocal is time-stretched onto the beat, dropped in on the phrase, and mixed so it sits on top. Tap play and it starts right away.</p>
+<p class="lead">${esc(b.d)}, time-stretched onto the groove, dropped in on the phrase and mixed so the vocal sits on top. Tap play and it starts right away.</p>
 <div class="bl-facts">${facts.map((x) => `<span>${esc(x)}</span>`).join('')}</div>
 <a class="play" href="${go}">${playIcon}Play this blend</a><span class="free">Free · no download · works on iPhone, Android and computer</span>
 ${shareRow(SITE + p, `${b.vn} × ${b.bn} blend 🔥 ${b.va} on ${b.ba}'s beat. Play it free on Ibiza`)}</div>
