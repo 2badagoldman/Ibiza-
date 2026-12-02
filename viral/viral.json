@@ -24,7 +24,15 @@
    "explicit": true,
    "added": "2026-12-02",
    "poster": "media/tgif-x-doja.jpg",
-   "poster_sha1": "95ff1f8d67fd1835e848511af22a13c010aeb42c"
+   "poster_sha1": "95ff1f8d67fd1835e848511af22a13c010aeb42c",
+   "full": {
+    "media": "media/tgif-x-doja-full-v2.mp4",
+    "sha1": "2c6194ef0afead30494c44d7e1938c5adadce7da",
+    "bytes": 54441593,
+    "dur": 233.1,
+    "poster": "media/tgif-x-doja-full-v2.jpg",
+    "poster_sha1": "3913a0716fefc457c7bdd834c3ba24eeac6b68ad"
+   }
   },
   {
    "slug": "not-like-us-x-paint-the-town-red",
@@ -49,7 +57,46 @@
    "explicit": true,
    "added": "2026-12-02",
    "poster": "media/not-like-us-x-paint-the-town-red-v2.jpg",
-   "poster_sha1": "5ae67cc0576cae01f0bfc66939314496ed568cfb"
+   "poster_sha1": "5ae67cc0576cae01f0bfc66939314496ed568cfb",
+   "full": {
+    "media": "media/not-like-us-x-paint-the-town-red-full-v2.mp4",
+    "sha1": "a0ffb392a1ad71087a755931e872af8da0ad59d2",
+    "bytes": 53951723,
+    "dur": 235.2,
+    "poster": "media/not-like-us-x-paint-the-town-red-full-v2.jpg",
+    "poster_sha1": "3b010be648840f7989f5505b3ff5116b08579356"
+   }
+  },
+  {
+   "slug": "go-low",
+   "type": "video",
+   "artists": "L.A.X × Wizkid",
+   "title": "Go Low",
+   "vocal": {
+    "artist": "L.A.X & Wizkid",
+    "song": "Go Low"
+   },
+   "beat": {
+    "artist": "L.A.X",
+    "song": "Go Low"
+   },
+   "caption": "L.A.X and Wizkid's Go Low, recut as a new music video from Wizkid and L.A.X footage, opening on the BIG WIZ fans.",
+   "media": "media/go-low.mp4",
+   "sha1": "0657947d1449ea41685b1c640580a959d97e5e45",
+   "bytes": 23339762,
+   "dur": 62.2,
+   "explicit": false,
+   "added": "2026-12-02",
+   "poster": "media/go-low.jpg",
+   "poster_sha1": "fbfac14573745279015421b1f8f0e3deaa582985",
+   "full": {
+    "media": "media/go-low-full.mp4",
+    "sha1": "a6ef0f0203c4640cc1b9c275fea9a4ed6bbf5b2d",
+    "bytes": 43709891,
+    "dur": 186.6,
+    "poster": "media/go-low-full.jpg",
+    "poster_sha1": "612cdfdc443ca4259fd2a6cc258672c74be29be8"
+   }
   },
   {
    "slug": "denial-is-a-river-x-starboy",
@@ -168,7 +215,7 @@
   },
   {
    "slug": "gangsta-x-wayne-x-2pac",
-   "type": "video",
+   "type": "audio",
    "artists": "Lil Wayne × 2Pac × Additup",
    "title": "Two legends on the Gangsta B*tch beat",
    "vocal": {
@@ -180,18 +227,16 @@
     "song": "Gangsta B*tch"
    },
    "caption": "A Lil Wayne verse and a 2Pac verse on Additup's Gangsta B*tch beat. Who did it better?",
-   "media": "media/gangsta-x-wayne-x-2pac.mp4",
-   "sha1": "50f84f89a807319d560a08a364983469a4d3c158",
-   "bytes": 12829268,
+   "media": "media/gangsta-x-wayne-x-2pac.mp3",
+   "sha1": "65229584d570ee04d5eae9139c187d42efd79bb3",
+   "bytes": 1567444,
    "dur": 65.3,
    "explicit": true,
-   "added": "2026-12-02",
-   "poster": "media/gangsta-x-wayne-x-2pac.jpg",
-   "poster_sha1": "78ab0a5ed20bb3c2737b097eed2cff02a68b5325"
+   "added": "2026-12-02"
   },
   {
    "slug": "fun-x-jerusalema",
-   "type": "video",
+   "type": "audio",
    "artists": "Rema × Master KG",
    "title": "FUN on the Jerusalema beat",
    "vocal": {
@@ -203,14 +248,12 @@
     "song": "Jerusalema"
    },
    "caption": "Rema on the Jerusalema beat. Better than the original?",
-   "media": "media/fun-x-jerusalema.mp4",
-   "sha1": "0f33621caea1d0a4e745a4d120fede4695c8b549",
-   "bytes": 2599662,
+   "media": "media/fun-x-jerusalema.mp3",
+   "sha1": "acc2decb5827ff13ee2c7d70f280e9331406355e",
+   "bytes": 697684,
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "poster": "media/fun-x-jerusalema.jpg",
-   "poster_sha1": "b77415a38a3b528a6ef67b0183d63695a2ffe798",
    "blend": "fun-x-jerusalema"
   },
   {
@@ -238,7 +281,7 @@
   },
   {
    "slug": "elumelu-x-show-you-the-money",
-   "type": "video",
+   "type": "audio",
    "artists": "Young Jonn × Wizkid",
    "title": "Elumelu on the Show You the Money beat",
    "vocal": {
@@ -250,14 +293,12 @@
     "song": "Show You the Money"
    },
    "caption": "Young Jonn and Wizkid in one song. Did this go too hard?",
-   "media": "media/elumelu-x-show-you-the-money.mp4",
-   "sha1": "c4fe3774e25f1429f484888b1c3397bc772bbe2c",
-   "bytes": 1384867,
+   "media": "media/elumelu-x-show-you-the-money.mp3",
+   "sha1": "810a1ad069564b21f3b8bf355658d36d41628fc8",
+   "bytes": 697684,
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "poster": "media/elumelu-x-show-you-the-money.jpg",
-   "poster_sha1": "ad96924f3e253d31c134b4b5bdc1e3ade918a507",
    "blend": "elumelu-x-show-you-the-money"
   },
   {
@@ -285,7 +326,7 @@
   },
   {
    "slug": "go-low-remix",
-   "type": "video",
+   "type": "audio",
    "artists": "L.A.X × Wizkid",
    "title": "Go Low (Remix)",
    "vocal": {
@@ -297,18 +338,16 @@
     "song": "Go Low"
    },
    "caption": "L.A.X and Wizkid's Go Low remix, the one everyone's dancing to.",
-   "media": "media/go-low-remix.mp4",
-   "sha1": "caae892324bc49d999a15898364b5b7dee903db4",
-   "bytes": 2196110,
+   "media": "media/go-low-remix.mp3",
+   "sha1": "33c6ab2ce9f3f4ceddc5f0c1cb92e0b4e0618eee",
+   "bytes": 649876,
    "dur": 27.0,
    "explicit": false,
-   "added": "2026-12-02",
-   "poster": "media/go-low-remix.jpg",
-   "poster_sha1": "f71957adf3698c7bbad62f68dd872a91c1f1532a"
+   "added": "2026-12-02"
   },
   {
    "slug": "come-closer-x-talibans",
-   "type": "video",
+   "type": "audio",
    "artists": "Wizkid & Drake × Byron Messia",
    "title": "Come Closer on the Talibans beat",
    "vocal": {
@@ -320,14 +359,12 @@
     "song": "Talibans"
    },
    "caption": "Wizkid & Drake on a dancehall beat. Rate it 1 to 10.",
-   "media": "media/come-closer-x-talibans.mp4",
-   "sha1": "f6b63bf981ed8d711704ec940bd0e0e549586133",
-   "bytes": 1387815,
+   "media": "media/come-closer-x-talibans.mp3",
+   "sha1": "4d214da10759ebb7b125689d3793f28c1ee866b7",
+   "bytes": 697684,
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "poster": "media/come-closer-x-talibans.jpg",
-   "poster_sha1": "e4045c91cea889210d6d61f98b4e6832adb6f579",
    "blend": "come-closer-x-talibans"
   },
   {
@@ -355,7 +392,7 @@
   },
   {
    "slug": "ku-lo-sa-x-controlla",
-   "type": "video",
+   "type": "audio",
    "artists": "Oxlade × Drake",
    "title": "KU LO SA on the Controlla beat",
    "vocal": {
@@ -367,19 +404,17 @@
     "song": "Controlla"
    },
    "caption": "Oxlade on Drake's Controlla. Who did it better?",
-   "media": "media/ku-lo-sa-x-controlla.mp4",
-   "sha1": "bc3973cb488e96dc0c4998d2a7ffab6cbd213e28",
-   "bytes": 1414700,
+   "media": "media/ku-lo-sa-x-controlla.mp3",
+   "sha1": "0bc5470044b02433f177cede7952da774acd2025",
+   "bytes": 697684,
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "poster": "media/ku-lo-sa-x-controlla.jpg",
-   "poster_sha1": "4bf2a28c2dfb80b8c2d6a6b7d89ffd56a5fed7ec",
    "blend": "ku-lo-sa-x-controlla"
   },
   {
    "slug": "buga-x-mnike",
-   "type": "video",
+   "type": "audio",
    "artists": "Kizz Daniel × Tyler ICU",
    "title": "Buga on the Mnike beat",
    "vocal": {
@@ -391,19 +426,17 @@
     "song": "Mnike"
    },
    "caption": "Kizz Daniel's Buga on the Mnike amapiano beat.",
-   "media": "media/buga-x-mnike.mp4",
-   "sha1": "c4d4921251137ee4ea5ad4033d3d3c8a7dc9cb1a",
-   "bytes": 1632912,
+   "media": "media/buga-x-mnike.mp3",
+   "sha1": "425629ae16e47e48d285a01638cc351799c96536",
+   "bytes": 697684,
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "poster": "media/buga-x-mnike.jpg",
-   "poster_sha1": "92065b8e6b1f51bcb23747832e093ef2e8319333",
    "blend": "buga-x-mnike"
   },
   {
    "slug": "higher-x-asibe-happy",
-   "type": "video",
+   "type": "audio",
    "artists": "Burna Boy × Kabza De Small",
    "title": "Higher on the Asibe Happy beat",
    "vocal": {
@@ -415,19 +448,17 @@
     "song": "Asibe Happy"
    },
    "caption": "Burna Boy's Higher on Kabza De Small's Asibe Happy.",
-   "media": "media/higher-x-asibe-happy.mp4",
-   "sha1": "f90f27d048a6ff139563e20efa982ab7a245986e",
-   "bytes": 1345936,
+   "media": "media/higher-x-asibe-happy.mp3",
+   "sha1": "747d74dc7667fd2defb523c9901b3d5021b87c01",
+   "bytes": 697684,
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "poster": "media/higher-x-asibe-happy.jpg",
-   "poster_sha1": "afcfe1fc089b00c590d884f60fc795e54bc77d92",
    "blend": "higher-x-asibe-happy"
   },
   {
    "slug": "joha-x-jerusalema",
-   "type": "video",
+   "type": "audio",
    "artists": "Asake × Master KG",
    "title": "Joha on the Jerusalema beat",
    "vocal": {
@@ -439,19 +470,17 @@
     "song": "Jerusalema"
    },
    "caption": "Asake's Joha on the Jerusalema beat.",
-   "media": "media/joha-x-jerusalema.mp4",
-   "sha1": "196357972e6cbffdcdffd19cf69b49369d648d23",
-   "bytes": 2376407,
+   "media": "media/joha-x-jerusalema.mp3",
+   "sha1": "98c18bfa13cebac08808a788cdb0fd81e747a542",
+   "bytes": 697684,
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "poster": "media/joha-x-jerusalema.jpg",
-   "poster_sha1": "2b30c6ac02ae60a6819b221e960eb2e0325a12b1",
    "blend": "joha-x-jerusalema"
   },
   {
    "slug": "wandes-bop-x-laho-ii",
-   "type": "video",
+   "type": "audio",
    "artists": "Fireboy DML × Shallipopi",
    "title": "Wande's Bop on the Laho II beat",
    "vocal": {
@@ -463,38 +492,13 @@
     "song": "Laho II"
    },
    "caption": "Fireboy DML's Wande's Bop on Shallipopi's Laho II.",
-   "media": "media/wandes-bop-x-laho-ii.mp4",
-   "sha1": "fe6946d2d4e2993f840d8784bfa638961147d929",
-   "bytes": 1438147,
+   "media": "media/wandes-bop-x-laho-ii.mp3",
+   "sha1": "6d503351c17f4adb7650340f44f10fe18caf6598",
+   "bytes": 697684,
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "poster": "media/wandes-bop-x-laho-ii.jpg",
-   "poster_sha1": "e579edefa72024f2831c4936ec03057ade82e492",
    "blend": "wandes-bop-x-laho-ii"
-  },
-  {
-   "slug": "go-low-alt-mix",
-   "type": "video",
-   "artists": "L.A.X × Wizkid",
-   "title": "Go Low (Alt Mix)",
-   "vocal": {
-    "artist": "L.A.X & Wizkid",
-    "song": "Go Low (Alt Mix)"
-   },
-   "beat": {
-    "artist": "L.A.X",
-    "song": "Go Low"
-   },
-   "caption": "Another take on Go Low by L.A.X and Wizkid.",
-   "media": "media/go-low-alt-mix.mp4",
-   "sha1": "3e18ca5ee3592c0a6b77bf02ca017128658b4794",
-   "bytes": 1230530,
-   "dur": 27.0,
-   "explicit": false,
-   "added": "2026-12-02",
-   "poster": "media/go-low-alt-mix.jpg",
-   "poster_sha1": "ee1f7a1c12434f91e75f3c4687ac4960c71ca0b8"
   }
  ]
 }
