@@ -3,7 +3,7 @@
  "items": [
   {
    "slug": "tgif-x-doja",
-   "type": "audio",
+   "type": "video",
    "artists": "GloRilla × Central Cee",
    "title": "TGIF on the Doja beat",
    "vocal": {
@@ -16,13 +16,15 @@
     "song": "Doja",
     "aid": 12096038
    },
-   "caption": "GloRilla's TGIF verse locked on Central Cee's Doja beat. Two TikTok anthems, one record.",
-   "media": "media/tgif-x-doja.mp3",
-   "sha1": "c4760f30f8732e9ea7ecc63cdfb01bf2a608acaa",
-   "bytes": 1405800,
+   "caption": "GloRilla's TGIF bars on Central Cee's Doja beat, each music video cut to whoever is on the mic.",
+   "media": "media/tgif-x-doja.mp4",
+   "sha1": "56777cc18be11913b3230f11bb7416c9811ab404",
+   "bytes": 17127861,
    "dur": 58.3,
    "explicit": true,
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "poster": "media/tgif-x-doja.jpg",
+   "poster_sha1": "95ff1f8d67fd1835e848511af22a13c010aeb42c"
   },
   {
    "slug": "not-like-us-x-paint-the-town-red",
@@ -40,14 +42,14 @@
     "aid": 5578942
    },
    "caption": "Kendrick's Not Like Us bars riding Doja Cat's Paint The Town Red beat, with both music videos cut to whoever is on the mic.",
-   "media": "media/not-like-us-x-paint-the-town-red.mp4",
-   "sha1": "15716581e47da8f731622a5d3d3b10b31532a2b5",
-   "bytes": 12197141,
+   "media": "media/not-like-us-x-paint-the-town-red-v2.mp4",
+   "sha1": "5ec2d01e96c5f24462d425d88d13e40b51146216",
+   "bytes": 11496032,
    "dur": 60.0,
    "explicit": true,
    "added": "2026-12-02",
-   "poster": "media/not-like-us-x-paint-the-town-red.jpg",
-   "poster_sha1": "b3f568602a7ebff9b1d8f9648c1504ede37d3918"
+   "poster": "media/not-like-us-x-paint-the-town-red-v2.jpg",
+   "poster_sha1": "5ae67cc0576cae01f0bfc66939314496ed568cfb"
   },
   {
    "slug": "denial-is-a-river-x-starboy",
