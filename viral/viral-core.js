@@ -154,7 +154,7 @@ ${vxjs}</body></html>`;
     const url = SITE + '/viral/' + it.slug, vid = it.type === 'video';
     const name = it.artists + ' – ' + it.title;
     const desc = (it.caption || name) + ' Watch the full video free on IBIZA Viral Hits.';
-    const img = SITE + poster(it);
+    const img = /^https?:/.test(poster(it)) ? poster(it) : SITE + poster(it);
     const ogv = it.full ? { src: M(it.full.media), w: 1280, h: 720 } : vid ? { src: M(it.media), w: 720, h: 1280 } : null;
     const extra = '<meta property="og:type" content="' + (ogv ? 'video.other' : 'music.song') + '">' + (ogv ? `<meta property="og:video" content="${SITE + ogv.src}"><meta property="og:video:type" content="video/mp4"><meta property="og:video:width" content="${ogv.w}"><meta property="og:video:height" content="${ogv.h}">` : '');
     const players = [];
