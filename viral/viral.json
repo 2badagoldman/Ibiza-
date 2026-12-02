@@ -81,21 +81,21 @@
     "song": "Go Low"
    },
    "caption": "L.A.X and Wizkid's Go Low, recut as a new music video from Wizkid and L.A.X footage, opening on the BIG WIZ fans.",
-   "media": "media/go-low.mp4",
-   "sha1": "0657947d1449ea41685b1c640580a959d97e5e45",
-   "bytes": 23339762,
+   "media": "media/go-low-v2.mp4",
+   "sha1": "a6dd39bb763e23ce6677d0e43e4ad15e02ea8d4c",
+   "bytes": 23302874,
    "dur": 62.2,
    "explicit": false,
    "added": "2026-12-02",
-   "poster": "media/go-low.jpg",
-   "poster_sha1": "fbfac14573745279015421b1f8f0e3deaa582985",
+   "poster": "media/go-low-v2.jpg",
+   "poster_sha1": "b6f056ea2fe2e9d82330f37f225224079762b333",
    "full": {
-    "media": "media/go-low-full.mp4",
-    "sha1": "a6ef0f0203c4640cc1b9c275fea9a4ed6bbf5b2d",
-    "bytes": 43709891,
+    "media": "media/go-low-full-v2.mp4",
+    "sha1": "928a77cc771e24d934d77da11eb485753086ca9d",
+    "bytes": 43188827,
     "dur": 186.6,
-    "poster": "media/go-low-full.jpg",
-    "poster_sha1": "612cdfdc443ca4259fd2a6cc258672c74be29be8"
+    "poster": "media/go-low-full-v2.jpg",
+    "poster_sha1": "3bb81b0de30ff35b66f6a7456e8a52b781469a04"
    }
   },
   {
