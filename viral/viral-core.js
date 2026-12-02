@@ -19,7 +19,7 @@ module.exports = async function build(BASE, root) {
   const items = data.items.filter(x => x && x.slug && x.media);
   // static assets
   const asset = {};
-  for (const f of ['viral.css', 'viral.js', 'viralnav.js', 'viralnav.css', 'viralbs.js', 'viralbs.css', 'viralx.css', 'viralx.js']) {
+  for (const f of ['viral.css', 'viral.js', 'viralnav.js', 'viralnav.css', 'viralbs.js', 'viralbs.css', 'viralx.css', 'viralx.js', 'viralf.css', 'viralf.js']) {
     const b = await get(f); fs.writeFileSync(path.join(out, 'a', f), b); asset[f] = sha1(b).slice(0, 8);
   }
   // media (sha-checked against viral.json; a bad file drops only that item)
@@ -105,7 +105,10 @@ ${ok.map(card).join('\n')}
   const ISND = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
   const vx = `<link rel="stylesheet" href="/viral/a/viralx.css?v=${asset['viralx.css']}">`;
   const vxjs = `<script src="/viral/a/viralx.js?v=${asset['viralx.js']}" defer></script>`;
-  const top = on => `<header class="vx-top"><a class="vx-logo" href="/" aria-label="Ibiza home">IBIZA</a><nav class="vx-nav"><a href="/viral"${on === 'home' ? ' class="on"' : ''}>Viral Hits</a><a href="/viral/scroll"${on === 'scroll' ? ' class="on"' : ''}>Scroll</a><a href="/blend/">Blends</a></nav><span class="vx-sp"></span><a class="vx-cta" href="/">Open the DJ</a></header>`;
+  const vf = mode => `<div id="vf" class="vf" data-mode="${mode}"${mode === 'home' ? ' hidden' : ''}></div><link rel="stylesheet" href="/viral/a/viralf.css?v=${asset['viralf.css']}"><script src="/viral/a/viralf.js?v=${asset['viralf.js']}" defer></script>`;
+  // phones open /viral straight into the For-you feed (decided before first paint; ?feed=0 or the Browse tab turns it off)
+  const vfflag = `<script>(function(){try{var q=location.search;if(/[?&]feed=0/.test(q)||(!/[?&]feed=1/.test(q)&&sessionStorage.getItem('ibz.vf.browse')))return}catch(_){}if(/[?&]feed=1/.test(location.search)||matchMedia('(max-width:720px)').matches)document.documentElement.classList.add('vf-on')})()</script>`;
+  const top = on => `<header class="vx-top"><a class="vx-logo" href="/" aria-label="Ibiza home">IBIZA</a><nav class="vx-nav"><a href="/viral"${on === 'home' ? ' class="on"' : ''}>Viral Hits</a><a href="/viral/scroll"${on === 'scroll' ? ' class="on"' : ''}>For you</a><a href="/blend/">Blends</a></nav><span class="vx-sp"></span><a class="vx-cta" href="/">Open the DJ</a></header>`;
   const head = (title, desc, url, img, extra) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta name="theme-color" content="#09060f">
 <meta property="og:site_name" content="Ibiza"><meta property="og:title" content="${esc(title.replace(/ \| .*$/, ''))}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${img}">${extra || ''}
@@ -134,19 +137,19 @@ ${ok.map(card).join('\n')}
     const desc = `Watch every viral blend from IBIZA: ${artists.slice(0, 12).join(', ')} and more. Full videos, shorts and audio, free.`;
     return head('Viral Hits: the blends everyone is watching | IBIZA', desc, url, SITE + (f0.poster ? M(f0.poster) : '/card/ibiza-v8.jpg'), '<meta property="og:type" content="website">') +
 `<script type="application/ld+json">${ld({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'IBIZA Viral Hits', numberOfItems: ok.length, itemListElement: ok.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + '/viral/' + x.slug, name: x.artists + ' – ' + x.title })) })}</script></head>
-<body class="vx vx-home">${top('home')}
+${vfflag}<body class="vx vx-home">${vf('home').replace(' hidden', '')}${top('home')}
 <section class="vx-hero" aria-label="Now playing"><div class="vx-hstage">${slides}<i class="vx-hgrad"></i></div>
-<script>(function(){var s=document.querySelector('.vx-hslide'),v=s&&s.querySelector('video');if(!v)return;var m=matchMedia('(max-width:720px)').matches;v.poster=m?s.dataset.pm:s.dataset.pd;v.src=m?s.dataset.m:s.dataset.d;v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})})()</script>
+<script>(function(){if(document.documentElement.classList.contains('vf-on'))return;var s=document.querySelector('.vx-hslide'),v=s&&s.querySelector('video');if(!v)return;var m=matchMedia('(max-width:720px)').matches;v.poster=m?s.dataset.pm:s.dataset.pd;v.src=m?s.dataset.m:s.dataset.d;v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})})()</script>
 <div class="vx-hmeta"><span class="vx-kick">Now playing</span><h1 class="vx-h1">${esc(f0.artists)}</h1><p class="vx-h2">${esc(f0.title)}</p>
 <div class="vx-hact"><a class="vx-b go vx-watchbtn" href="/viral/${esc(f0.slug)}">${ICP}Watch</a><button class="vx-b vx-snd" type="button">${ISND}<span>Sound on</span></button></div>
 <div class="vx-dots">${feat.map((it, i) => `<button type="button" aria-label="${esc(it.artists)}"${i ? '' : ' class="on"'}><i></i></button>`).join('')}</div></div></section>
 <div class="vx-body">
-${row('Trending', 'the cuts going round TikTok, Reels and Shorts', vids, tall, '<a href="/viral/scroll">Scroll mode</a>')}
+${row('Trending', 'the cuts going round TikTok, Reels and Shorts', vids, tall, '<a href="/viral/scroll">Play all</a>')}
 ${row('Full music videos', 'start to finish', fulls, wide)}
 ${row('Audio blends', '', auds, sq)}
 <section class="vx-sec"><div class="vx-sh"><h2>Artists</h2><small>${artists.length} on Viral Hits</small></div><p class="vx-idx">${artists.map((a, i) => `<span><a href="/viral/${esc(firstBy(a).slug)}">${esc(a)}</a>${i < artists.length - 1 ? '<i>/</i>' : ''}</span>`).join(' ')}</p></section>
 </div>
-<footer class="vx-foot"><span class="vx-wm">IBIZA</span><span>Viral Hits. New blends land here first.</span><span><a href="/viral/scroll">Scroll mode</a> · <a href="/">Open the DJ</a> · <a href="/blend/">All blends</a> · <a href="/youtube">YouTube</a></span></footer>
+<footer class="vx-foot"><span class="vx-wm">IBIZA</span><span>Viral Hits. New blends land here first.</span><span><a href="/viral/scroll">Play all</a> · <a href="/">Open the DJ</a> · <a href="/blend/">All blends</a> · <a href="/youtube">YouTube</a></span></footer>
 ${vxjs}</body></html>`;
   };
 
@@ -174,12 +177,19 @@ ${players.length > 1 ? `<div class="vx-tabs">${players.map((p, i) => `<button ty
 <div class="vx-wmeta"><span class="vx-kick">IBIZA Viral Hits${it.explicit ? ' · Explicit' : ''}</span><h1>${esc(it.artists)}</h1><p>${esc(it.title)}</p>${it.caption ? `<p class="cap">${esc(it.caption)}</p>` : ''}
 <div class="vx-wact"><button class="vx-b go vx-share" type="button" data-url="${url}" data-title="${esc(name)}">${ISH}<span>Share</span></button><a class="vx-b" href="/viral">${ICP}More viral hits</a><a class="vx-b" href="/#blend">${IBL}Make your own</a></div></div></main>
 ${same.length ? row('More from these artists', '', same, card) : ''}
-${row('Up next', 'keep it going', rest.filter(x => !same.includes(x)).concat(same).slice(0, 14), card, '<a href="/viral/scroll">Scroll mode</a>')}
-<footer class="vx-foot"><span class="vx-wm">IBIZA</span><span>Viral Hits</span><span><a href="/viral">All viral hits</a> · <a href="/viral/scroll">Scroll mode</a> · <a href="/">Open the DJ</a></span></footer>
+${row('Up next', 'keep it going', rest.filter(x => !same.includes(x)).concat(same).slice(0, 14), card, '<a href="/viral/scroll">Play all</a>')}
+<footer class="vx-foot"><span class="vx-wm">IBIZA</span><span>Viral Hits</span><span><a href="/viral">All viral hits</a> · <a href="/viral/scroll">Play all</a> · <a href="/">Open the DJ</a></span></footer>
 ${vxjs}</body></html>`;
   };
-  fs.writeFileSync(path.join(out, 'a', 'feed.json'), JSON.stringify({ v: 1, items: ok.map(it => ({ slug: it.slug, type: it.type, artists: it.artists, title: it.title, img: it.poster ? M(it.poster) : pic(it.vocal.aid), img2: it.poster ? undefined : pic(it.beat.aid), src: M(it.media), dur: it.dur, explicit: !!it.explicit })) }));
-  fs.writeFileSync(path.join(out, 'scroll.html'), page(null));
+  fs.writeFileSync(path.join(out, 'a', 'feed.json'), JSON.stringify({ v: 1, items: ok.map((it, i) => ({ slug: it.slug, type: it.type, artists: it.artists, title: it.title, va: it.vocal.artist, ba: it.beat.artist, rank: i, img: it.poster ? M(it.poster) : pic(it.vocal.aid), img2: it.poster ? undefined : pic(it.beat.aid), src: M(it.media), dur: it.dur, explicit: !!it.explicit, full: it.full ? 1 : undefined })) }));
+  const scroll = () => {
+    const url = SITE + '/viral/scroll', f0 = vids[0] || ok[0];
+    const desc = `Nonstop viral blends from IBIZA, one after another like TikTok: ${artists.slice(0, 10).join(', ')} and more. Free.`;
+    return head('Viral Hits · For you | IBIZA', desc, url, SITE + (f0.poster ? M(f0.poster) : '/card/ibiza-v8.jpg'), '<meta property="og:type" content="website">') + `</head>
+<body class="vx">${vf('scroll')}
+<noscript><main class="vx-body"><h1>IBIZA Viral Hits</h1><ol>${ok.map(x => `<li><a href="/viral/${esc(x.slug)}">${esc(x.artists)} – ${esc(x.title)}</a></li>`).join('')}</ol></main></noscript></body></html>`;
+  };
+  fs.writeFileSync(path.join(out, 'scroll.html'), scroll());
   fs.writeFileSync(path.join(out, 'index.html'), home());
   for (const it of ok) fs.writeFileSync(path.join(out, it.slug + '.html'), watch(it));
 
