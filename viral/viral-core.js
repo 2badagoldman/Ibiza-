@@ -36,6 +36,16 @@ module.exports = async function build(BASE, root) {
           if (it.full.poster) fs.writeFileSync(path.join(out, 'media', path.basename(it.full.poster)), await get(it.full.poster));
         } catch (e) { console.log('[viral] no full video', it.slug, e.message); delete it.full; }
       }
+      if (it.wide) { // Dec 3: 16:9 textless cut of the same edit, for the clear desktop backdrop (media = 1080p, uhd = 4K for big fast screens)
+        for (const k of ['media', 'uhd']) {
+          if (!it.wide[k]) continue;
+          try {
+            const wb = await get(it.wide[k]); const want = k === 'media' ? it.wide.sha1 : it.wide.uhd_sha1; if (want && sha1(wb) !== want) throw new Error('wide sha');
+            fs.writeFileSync(path.join(out, 'media', path.basename(it.wide[k])), wb);
+          } catch (e) { console.log('[viral] no wide', k, it.slug, e.message); delete it.wide[k]; }
+        }
+        if (!it.wide.media && !it.wide.uhd) delete it.wide;
+      }
       ok.push(it);
     } catch (e) { console.log('[viral] drop', it.slug, e.message); }
   }
@@ -214,7 +224,7 @@ ${row('Up next', 'keep it going', rest.filter(x => !same.includes(x)).concat(sam
 <footer class="vx-foot"><span class="vx-wm">IBIZA</span><span>Viral Hits</span><span><a href="/viral">All viral hits</a> · <a href="/viral/scroll">Play all</a> · <a href="/">Open the DJ</a></span></footer>
 ${vxjs}</body></html>`;
   };
-  fs.writeFileSync(path.join(out, 'a', 'feed.json'), JSON.stringify({ v: 1, items: ok.map((it, i) => ({ slug: it.slug, type: it.type, artists: it.artists, title: it.title, va: it.vocal.artist, ba: it.beat.artist, rank: i, img: it.poster ? M(it.poster) : cv(it), img2: it.poster ? undefined : cb(it), src: M(it.media), dur: it.dur, hk: it.hk, bpm: it.bpm, explicit: !!it.explicit, full: it.full ? 1 : undefined })) }));
+  fs.writeFileSync(path.join(out, 'a', 'feed.json'), JSON.stringify({ v: 1, items: ok.map((it, i) => ({ slug: it.slug, type: it.type, artists: it.artists, title: it.title, va: it.vocal.artist, ba: it.beat.artist, rank: i, img: it.poster ? M(it.poster) : cv(it), img2: it.poster ? undefined : cb(it), src: M(it.media), dur: it.dur, hk: it.hk, bpm: it.bpm, explicit: !!it.explicit, full: it.full ? 1 : undefined, wide: it.wide && it.wide.media ? M(it.wide.media) : undefined, wide2: it.wide && it.wide.uhd ? M(it.wide.uhd) : undefined })) }));
   const scroll = () => {
     const url = SITE + '/viral/scroll', f0 = vids[0] || ok[0];
     const desc = `Nonstop viral blends from IBIZA, one after another like TikTok: ${artists.slice(0, 10).join(', ')} and more. Free.`;
