@@ -129,17 +129,17 @@
     var at=cards[cur+1]||null;feed.insertBefore(c,at);cards.splice(cur+1,0,c);wire(c);if(io)io.observe(c);load(c);setTimeout(function(){go(cur+1)},60)});
   root.querySelectorAll('.vf-nav button').forEach(function(b){b.addEventListener('click',function(){arm();go(cur+(+b.dataset.d))})});
 
-  /* ---------- IBIZA DJ opening megamix (Dec 3): ~20 s of the best part of 8-9 hits, cut on the beat, new every visit ---------- */
+  /* ---------- IBIZA DJ opening megamix (Dec 3): ~25 s: 5 hits x ~5 s at their best part (Dan 07:32), cut on the beat, new every visit ---------- */
   var mx=null,mxEl=root.querySelector('.vf-mx'),decks=[].slice.call(root.querySelectorAll('.vf-mxd')),mxc=root.querySelector('.vf-mxc'),mxbar=root.querySelector('.vf-mxbar');
   var mxT=mxEl.querySelector('.vf-mxt'),mxA=mxT.querySelector('.vf-mxa'),mxS=mxT.querySelector('.vf-mxn'),mxN=mxT.querySelector('em');
-  function segLen(it,k){var b=it.bpm||118,spb=60/b,tg=k<3?1.45:2.3,best=4,bd=9;[2,3,4,6,8].forEach(function(n){var d=Math.abs(n*spb-tg)+(n===4||n===8||n===2?0:.12);if(d<bd){bd=d;best=n}});return best*spb}
+  function segLen(it,k){var b=it.bpm||118,spb=60/b,tg=5,best=8,bd=99;[4,8,12,16].forEach(function(n){var d=Math.abs(n*spb-tg)+(n===8||n===16?0:.3);if(d<bd){bd=d;best=n}});return best*spb} // ~5 s per hit, whole bars (Dan 07:32)
   function mxPick(land){
     var last=st.mx||[],pool=order(items).filter(function(x){return x.hk!=null&&x!==land}).slice(0,16);
     for(var i=pool.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=pool[i];pool[i]=pool[j];pool[j]=t}
     pool.sort(function(a,b){return(last.indexOf(a.slug)>-1&&last.indexOf(a.slug)<3)-(last.indexOf(b.slug)>-1&&last.indexOf(b.slug)<3)}); // last visit's openers go to the back
     var fv=pool.findIndex(function(x){return x.type==='video'});if(fv>0)pool.unshift(pool.splice(fv,1)[0]); // open on pictures that move
     var seq=[],tot=0;
-    while(pool.length&&tot<19&&seq.length<11){var k=0;for(var q=0;q<pool.length;q++){if(!seq.length||!share(pool[q],seq[seq.length-1])){k=q;break}}var it=pool.splice(k,1)[0];seq.push(it);tot+=segLen(it,seq.length-1)}
+    while(pool.length&&seq.length<5){var k=0;for(var q=0;q<pool.length;q++){if(!seq.length||!share(pool[q],seq[seq.length-1])){k=q;break}}var it=pool.splice(k,1)[0];seq.push(it);tot+=segLen(it,seq.length-1)}
     return seq;
   }
   function mxPrep(d,it){d._it=it;d._ok=0;d.muted=true;d.src=it.src;d.preload='auto';
@@ -180,7 +180,7 @@
   function mxStart(){
     var land=cards[0]&&cards[0]._it,seq=mxPick(land);if(seq.length<4)return;
     mx={seq:seq,k:-1,t:0};var c0=cards[cur];if(c0&&c0._m&&!c0._m.paused)c0._m.pause();mxbar.innerHTML=seq.map(function(){return'<i></i>'}).join('');
-    mxEl.hidden=false;root.classList.add('mxon');djl.textContent='Opening megamix · '+seq.length+' hits in 20 seconds';
+    mxEl.hidden=false;root.classList.add('mxon');djl.textContent='Opening megamix · '+seq.length+' hits, '+Math.round(seq.reduce(function(a,x,i){return a+segLen(x,i)},0))+' seconds';
     mxPrep(decks[0],seq[0]);setTimeout(function(){if(mx)mxPrep(decks[1],seq[1])},150);
     var w=0,iv=setInterval(function(){w+=100;if(!mx){clearInterval(iv);return}if(decks[0]._ok||decks[0].readyState>=3||w>=1200){clearInterval(iv);mxStep()}},100);
   }
