@@ -17,14 +17,14 @@
     "aid": 12096038
    },
    "caption": "GloRilla's TGIF bars on Central Cee's Doja beat, each music video cut to whoever is on the mic.",
-   "media": "media/tgif-x-doja-v3.mp4",
-   "sha1": "930c53c193b940fd10066d6cdba7509499aaf5eb",
-   "bytes": 21850639,
+   "media": "media/tgif-x-doja-v4.mp4",
+   "sha1": "ec00fdcd360f0cdc87fd889224c1c9d62e242fc9",
+   "bytes": 21778329,
    "dur": 58.3,
    "explicit": true,
    "added": "2026-12-02",
-   "poster": "media/tgif-x-doja-v3.jpg",
-   "poster_sha1": "97a18ddf6effee5861ee896943a769272ed79d7f",
+   "poster": "media/tgif-x-doja-v4.jpg",
+   "poster_sha1": "a24e55b35c36f68dff6275d62398ac714220b168",
    "full": {
     "media": "media/tgif-x-doja-full-v2.mp4",
     "sha1": "2c6194ef0afead30494c44d7e1938c5adadce7da",
@@ -50,14 +50,14 @@
     "aid": 5578942
    },
    "caption": "Kendrick's Not Like Us bars riding Doja Cat's Paint The Town Red beat, with both music videos cut to whoever is on the mic.",
-   "media": "media/not-like-us-x-paint-the-town-red-v3.mp4",
-   "sha1": "2a9e93fa2c115838c38d0f1f41a5dea4f530b992",
-   "bytes": 19814641,
+   "media": "media/not-like-us-x-paint-the-town-red-v4.mp4",
+   "sha1": "b32fff7049d87969e53527f468e69fdfd35f1279",
+   "bytes": 20282582,
    "dur": 60.0,
    "explicit": true,
    "added": "2026-12-02",
-   "poster": "media/not-like-us-x-paint-the-town-red-v3.jpg",
-   "poster_sha1": "d0e42ca272499f6da7f76340e2d3b1e5180498a5",
+   "poster": "media/not-like-us-x-paint-the-town-red-v4.jpg",
+   "poster_sha1": "0af637c81a6cb569dd573973be035f6c4ddb6919",
    "full": {
     "media": "media/not-like-us-x-paint-the-town-red-full-v2.mp4",
     "sha1": "a0ffb392a1ad71087a755931e872af8da0ad59d2",
@@ -169,7 +169,7 @@
   },
   {
    "slug": "nissan-altima-x-houdini",
-   "type": "audio",
+   "type": "video",
    "artists": "Doechii × Dua Lipa",
    "title": "Nissan Altima on the Houdini beat",
    "vocal": {
@@ -183,12 +183,14 @@
     "aid": 8706544
    },
    "caption": "Doechii's Nissan Altima bars on Dua Lipa's Houdini beat. Rap verse, pop groove, locked to the beat.",
-   "media": "media/nissan-altima-x-houdini.mp3",
-   "sha1": "bd56ab32fdb181b8b4d502100c6b7e6fca7042f0",
-   "bytes": 1911740,
-   "dur": 59.5,
+   "media": "media/nissan-altima-x-houdini-v1.mp4",
+   "sha1": "586a170063b745f9bf71a61e94372924d6944e5e",
+   "bytes": 24694184,
+   "dur": 67.6,
    "explicit": true,
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "poster": "media/nissan-altima-x-houdini-v1.jpg",
+   "poster_sha1": "a1ab16047f9027532adefd78f2ebf0d6026fc845"
   },
   {
    "slug": "in-da-club-x-big-dawgs",
