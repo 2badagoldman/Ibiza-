@@ -196,3 +196,9 @@ html.vf-on body>:not(#vf):not(script){display:none!important}
 .vf-card.is-a .vf-amb{animation:vfdrift 18s ease-in-out infinite alternate}
 @media (max-width:720px){.vf-amb{display:none}}
 @media (prefers-reduced-motion:reduce){.vf-card.is-a .vf-amb{animation:none}}
+
+/* likes + comments (Dec 3): count under each rail button */
+.vf-rb{display:flex;flex-direction:column;align-items:center}
+.vf-rail>:nth-child(4){transition-delay:.36s}
+.vf-cmt svg{fill:#fff}
+html.vc-open .vf-nav{opacity:0;pointer-events:none}

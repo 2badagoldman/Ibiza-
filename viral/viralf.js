@@ -20,6 +20,8 @@
   var ISH='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>';
   var IFV='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 9.5v5l4.5-2.5z"/></svg>';
   var ISND='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+  var ICM='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c5.2 0 9 3.4 9 7.7s-3.8 7.7-9 7.7c-1 0-2-.1-2.9-.4L4.5 20.6l1.2-3.9C4 15.3 3 13.4 3 11.2 3 6.9 6.8 3.5 12 3.5z"/></svg>';
+  var VC=function(){return window.IbizaVCom};
   var ICR='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z"/></svg>';
   var IUP='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 15l6-6 6 6"/></svg>';
   var IDN='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>';
@@ -68,7 +70,7 @@
       m='<div class="vf-aud" style="--h:'+((it.rank*47)%360)+'"><i class="vf-abg" style="'+U(cA)+'"></i><i class="vf-abg b" style="'+U(cB)+'"></i><span class="vf-ac"><span class="vf-rec"><b class="vf-disc"><i style="'+U(cB)+'"></i></b><i class="vf-sleeve" style="'+U(cA)+'"></i></span><span class="vf-type"><b>'+esc(it.va||it.artists)+'</b><i>×</i><b>'+esc(it.ba||'')+'</b></span></span><span class="vf-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div><audio class="vf-v" preload="none"></audio>';
     }
     return '<div class="vf-stage">'+m+'<span class="vf-pp" aria-hidden="true">'+ICP+'</span></div>'+
-      '<div class="vf-rail"><button type="button" class="vf-like" aria-label="Like">'+IHE+'</button><button type="button" class="vf-shr" aria-label="Share">'+ISH+'</button>'+(it.full?'<a class="vf-full" href="/viral/'+esc(it.slug)+'" aria-label="Full video">'+IFV+'</a>':'')+'</div>'+
+      '<div class="vf-rail"><span class="vf-rb"><button type="button" class="vf-like" aria-label="Like" data-vc-like="'+esc(it.slug)+'">'+IHE+'</button><em class="vf-n" data-vc-s="'+esc(it.slug)+'" data-vc-k="l"></em></span><span class="vf-rb"><button type="button" class="vf-cmt" aria-label="Comments">'+ICM+'</button><em class="vf-n" data-vc-s="'+esc(it.slug)+'" data-vc-k="c"></em></span><button type="button" class="vf-shr" aria-label="Share">'+ISH+'</button>'+(it.full?'<a class="vf-full" href="/viral/'+esc(it.slug)+'" aria-label="Full video">'+IFV+'</a>':'')+'</div>'+
       '<div class="vf-meta"><span class="vf-k">IBIZA'+(vid?'':' · Audio')+(it.explicit?' <em>E</em>':'')+'</span><h2>'+esc(it.artists)+'</h2><p>'+esc(it.title)+'</p><a class="vf-more" href="/viral/'+esc(it.slug)+'">'+(it.full?'Watch the full video':'Open')+'</a><span class="vf-next"></span></div>'+
       '<div class="vf-prog"><i></i></div>';
   }
@@ -238,8 +240,10 @@
       var was=armed&&Date.now()-armedAt>500;arm();var i=cards.indexOf(c);if(i!==cur)return go(i);
       if(!was)return;if(m.paused)play(c);else m.pause();
     });
-    var lk=c.querySelector('.vf-like');var g0=st.s[it.slug];if(g0&&g0.l)lk.classList.add('on');
-    lk.addEventListener('click',function(){var g=sig(it.slug);g.l=g.l?0:1;save();cards.forEach(function(x){if(x._it.slug===it.slug)x.querySelector('.vf-like').classList.toggle('on',!!g.l)});lk.classList.remove('pop');void lk.offsetWidth;lk.classList.add('pop')});
+    var lk=c.querySelector('.vf-like');var g0=st.s[it.slug];if((g0&&g0.l)||(VC()&&VC().liked(it.slug)))lk.classList.add('on');
+    lk.addEventListener('click',function(e){e.stopPropagation();var g=sig(it.slug);g.l=lk.classList.contains('on')?0:1;save();cards.forEach(function(x){if(x._it.slug===it.slug)x.querySelector('.vf-like').classList.toggle('on',!!g.l)});lk.classList.remove('pop');void lk.offsetWidth;lk.classList.add('pop');if(VC())VC().like(it.slug,!!g.l)});
+    c.querySelector('.vf-cmt').addEventListener('click',function(e){e.stopPropagation();arm();if(VC())VC().open(it.slug,{host:root})});
+    if(VC())VC().paint(c);
     c.querySelector('.vf-shr').addEventListener('click',function(){
       var u='https://ibizadj.app/viral/'+it.slug,t=it.artists+' – '+it.title+' · IBIZA';
       if(navigator.share)navigator.share({title:t,url:u}).catch(function(){});
@@ -255,7 +259,7 @@
   var lastTap=0;feed.addEventListener('pointerup',function(e){var t=Date.now();if(t-lastTap<300){var c=cards[cur];if(c){var lk=c.querySelector('.vf-like');if(!lk.classList.contains('on'))lk.click();var h=D.createElement('span');h.className='vf-burst';h.innerHTML=IHE;h.style.left=e.clientX+'px';h.style.top=e.clientY+'px';root.appendChild(h);setTimeout(function(){h.remove()},900)}}lastTap=t});
 
   var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>=.6)activate(cards.indexOf(e.target))})},{root:feed,threshold:[.6]}):null;
-  addEventListener('keydown',function(e){if(root.hidden)return;if(mx&&(e.key==='ArrowDown'||e.key==='j'||e.key==='Escape')){e.preventDefault();arm();mxEnd(1);return}if(e.key==='ArrowDown'||e.key==='j'){e.preventDefault();arm();go(cur+1)}else if(e.key==='ArrowUp'||e.key==='k'){e.preventDefault();go(cur-1)}else if(e.key===' '){e.preventDefault();arm();var c=cards[cur];if(c){if(c._m.paused)play(c);else c._m.pause()}}});
+  addEventListener('keydown',function(e){if(root.hidden||H.classList.contains('vc-open')||(e.target&&e.target.closest&&e.target.closest('input,textarea')))return;if(mx&&(e.key==='ArrowDown'||e.key==='j'||e.key==='Escape')){e.preventDefault();arm();mxEnd(1);return}if(e.key==='ArrowDown'||e.key==='j'){e.preventDefault();arm();go(cur+1)}else if(e.key==='ArrowUp'||e.key==='k'){e.preventDefault();go(cur-1)}else if(e.key===' '){e.preventDefault();arm();var c=cards[cur];if(c){if(c._m.paused)play(c);else c._m.pause()}}});
   D.addEventListener('visibilitychange',function(){if(!D.hidden&&ambSrc&&!ambRaf&&ambSrc.tagName==='VIDEO')ambRaf=requestAnimationFrame(ambLoop);if(mx){if(D.hidden)mxEnd(1);return}var c=cards[cur];if(!c||root.hidden)return;if(D.hidden){if(!(armed&&c._m.tagName==='AUDIO'))c._m.pause()}else if(c._m.paused)play(c)});
   addEventListener('pagehide',function(){leave(cards[cur])});
 

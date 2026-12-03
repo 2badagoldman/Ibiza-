@@ -19,7 +19,7 @@ module.exports = async function build(BASE, root) {
   const items = data.items.filter(x => x && x.slug && x.media);
   // static assets
   const asset = {};
-  for (const f of ['viral.css', 'viral.js', 'viralnav.js', 'viralnav.css', 'viralbs.js', 'viralbs.css', 'viralx.css', 'viralx.js', 'viralf.css', 'viralf.js']) {
+  for (const f of ['viral.css', 'viral.js', 'viralnav.js', 'viralnav.css', 'viralbs.js', 'viralbs.css', 'viralx.css', 'viralx.js', 'viralf.css', 'viralf.js', 'vcom.css', 'vcom.js', 'adm-vcom.js']) {
     const b = await get(f); fs.writeFileSync(path.join(out, 'a', f), b); asset[f] = sha1(b).slice(0, 8);
   }
   // media (sha-checked against viral.json; a bad file drops only that item)
@@ -131,7 +131,10 @@ ${ok.map(card).join('\n')}
   // ---------- v2: candy-house home + one watch page per video ----------
   const ISND = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
   const vx = `<link rel="stylesheet" href="/viral/a/viralx.css?v=${asset['viralx.css']}">`;
-  const vxjs = `<script src="/viral/a/viralx.js?v=${asset['viralx.js']}" defer></script>`;
+  const vcom = `<link rel="stylesheet" href="/viral/a/vcom.css?v=${asset['vcom.css']}"><script src="/viral/a/vcom.js?v=${asset['vcom.js']}" defer></script>`; // likes + comments (Dec 3)
+  const vxjs = `<script src="/viral/a/viralx.js?v=${asset['viralx.js']}" defer></script>` + vcom;
+  const IHE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2 0 3.6 1.1 5.1 3 1.5-1.9 3.1-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>';
+  const ICM = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c5.2 0 9 3.4 9 7.7s-3.8 7.7-9 7.7c-1 0-2-.1-2.9-.4L4.5 20.6l1.2-3.9C4 15.3 3 13.4 3 11.2 3 6.9 6.8 3.5 12 3.5z"/></svg>';
   const vf = mode => `<div id="vf" class="vf" data-mode="${mode}"${mode === 'home' ? ' hidden' : ''}></div><link rel="stylesheet" href="/viral/a/viralf.css?v=${asset['viralf.css']}"><script src="/viral/a/viralf.js?v=${asset['viralf.js']}" defer></script>`;
   // every device opens /viral straight into the IBIZA DJ feed (decided before first paint; ?feed=0 or the Browse tab turns it off)
   const vfflag = `<script>(function(){try{var q=location.search;if(/[?&]feed=0/.test(q)||(!/[?&]feed=1/.test(q)&&sessionStorage.getItem('ibz.vf.browse')))return}catch(_){}document.documentElement.classList.add('vf-on')})()</script>`;
@@ -202,7 +205,8 @@ ${vxjs}</body></html>`;
 ${players.length > 1 ? `<div class="vx-tabs">${players.map((p, i) => `<button type="button" data-kind="${p[0]}"${i ? '' : ' class="on"'}>${p[2]}</button>`).join('')}</div>` : ''}
 <button class="vx-b vx-note" type="button">${ISND}<span>Sound on</span></button>
 <div class="vx-wmeta"><span class="vx-kick">IBIZA Viral Hits${it.explicit ? ' · Explicit' : ''}</span><h1>${esc(it.artists)}</h1><p>${esc(it.title)}</p>${it.caption ? `<p class="cap">${esc(it.caption)}</p>` : ''}
-<div class="vx-wact"><button class="vx-b go vx-share" type="button" data-url="${url}" data-title="${esc(name)}">${ISH}<span>Share</span></button><a class="vx-b" href="/viral">${ICP}More viral hits</a><a class="vx-b" href="/#blend">${IBL}Make your own</a></div></div></main>
+<div class="vx-wact"><button class="vx-b vx-like" type="button" data-vc-like="${esc(it.slug)}" aria-label="Like">${IHE}<span>Like</span><em data-vc-s="${esc(it.slug)}" data-vc-k="l"></em></button><a class="vx-b vx-cmb" href="#comments">${ICM}<span>Comments</span><em data-vc-s="${esc(it.slug)}" data-vc-k="c"></em></a><button class="vx-b go vx-share" type="button" data-url="${url}" data-title="${esc(name)}">${ISH}<span>Share</span></button><a class="vx-b" href="/viral">${ICP}More viral hits</a><a class="vx-b" href="/#blend">${IBL}Make your own</a></div></div></main>
+<section class="vx-cm" id="comments" data-vc-s="${esc(it.slug)}" aria-label="Comments"><noscript>Turn on JavaScript to read the comments.</noscript></section>
 ${same.length ? row('More from these artists', '', same, card) : ''}
 ${row('Up next', 'keep it going', rest.filter(x => !same.includes(x)).concat(same).slice(0, 14), card, '<a href="/viral/scroll">Play all</a>')}
 <footer class="vx-foot"><span class="vx-wm">IBIZA</span><span>Viral Hits</span><span><a href="/viral">All viral hits</a> · <a href="/viral/scroll">Play all</a> · <a href="/">Open the DJ</a></span></footer>
@@ -213,7 +217,7 @@ ${vxjs}</body></html>`;
     const url = SITE + '/viral/scroll', f0 = vids[0] || ok[0];
     const desc = `Nonstop viral blends from IBIZA, one after another like TikTok: ${artists.slice(0, 10).join(', ')} and more. Free.`;
     return head('Viral Hits · For you | IBIZA', desc, url, SITE + (f0.poster ? M(f0.poster) : '/card/ibiza-v8.jpg'), '<meta property="og:type" content="website">') + `</head>
-<body class="vx">${vf('scroll')}
+<body class="vx">${vf('scroll')}${vcom}
 <noscript><main class="vx-body"><h1>IBIZA Viral Hits</h1><ol>${ok.map(x => `<li><a href="/viral/${esc(x.slug)}">${esc(x.artists)} – ${esc(x.title)}</a></li>`).join('')}</ol></main></noscript></body></html>`;
   };
   fs.writeFileSync(path.join(out, 'scroll.html'), scroll());
@@ -248,5 +252,10 @@ ${vxjs}</body></html>`;
       if (!s.includes('/viralbs.js') && s.includes('</body>')) {
         s = s.replace(/<\/body>(?![\s\S]*<\/body>)/, `<link rel="stylesheet" href="/viral/a/viralbs.css?v=${asset['viralbs.css']}"><script src="/viral/a/viralbs.js?v=${asset['viralbs.js']}" defer></script></body>`);
         fs.writeFileSync(p, s); bs = 1; } } }
-  console.log('[viral] ok', ok.length, 'items, nav in', n, 'pages, studio shelf', bs);
+  // comment moderation inside the private /admin dashboard
+  let adm = 0;
+  { const p = path.join(pub, 'adm-ui', 'index.html');
+    if (fs.existsSync(p)) { let s = fs.readFileSync(p, 'utf8');
+      if (!s.includes('/viral/a/adm-vcom.js') && s.includes('</body>')) { s = s.replace(/<\/body>(?![\s\S]*<\/body>)/, `<script src="/viral/a/adm-vcom.js?v=${asset['adm-vcom.js']}" defer></script></body>`); fs.writeFileSync(p, s); adm = 1; } } }
+  console.log('[viral] ok', ok.length, 'items, nav in', n, 'pages, studio shelf', bs, 'comment moderation', adm);
 };
