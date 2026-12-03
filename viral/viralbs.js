@@ -14,7 +14,7 @@
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function load(cb){
     if(items)return cb();
-    fetch('/viral/a/feed.json').then(function(r){return r.json()}).then(function(d){items=(d.items||[]).filter(function(i){return i&&i.slug&&i.src});cb()}).catch(function(){});
+    fetch('/viral/a/feed.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){items=(d.items||[]).filter(function(i){return i&&i.slug&&i.src});cb()}).catch(function(){});
   }
   function html(){
     return '<div class="vbs-hd"><span class="vbs-k">'+FIRE+'Viral Hits</span><b>The blends going round TikTok &amp; YouTube</b><a class="vbs-all" href="/viral">See all</a></div>'+

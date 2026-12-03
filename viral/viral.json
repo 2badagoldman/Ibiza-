@@ -24,15 +24,7 @@
    "explicit": true,
    "added": "2026-12-02",
    "poster": "media/tgif-x-doja-v4.jpg",
-   "poster_sha1": "a24e55b35c36f68dff6275d62398ac714220b168",
-   "full": {
-    "media": "media/tgif-x-doja-full-v2.mp4",
-    "sha1": "2c6194ef0afead30494c44d7e1938c5adadce7da",
-    "bytes": 54441593,
-    "dur": 233.1,
-    "poster": "media/tgif-x-doja-full-v2.jpg",
-    "poster_sha1": "3913a0716fefc457c7bdd834c3ba24eeac6b68ad"
-   }
+   "poster_sha1": "a24e55b35c36f68dff6275d62398ac714220b168"
   },
   {
    "slug": "not-like-us-x-paint-the-town-red",
@@ -57,15 +49,7 @@
    "explicit": true,
    "added": "2026-12-02",
    "poster": "media/not-like-us-x-paint-the-town-red-v4.jpg",
-   "poster_sha1": "0af637c81a6cb569dd573973be035f6c4ddb6919",
-   "full": {
-    "media": "media/not-like-us-x-paint-the-town-red-full-v2.mp4",
-    "sha1": "a0ffb392a1ad71087a755931e872af8da0ad59d2",
-    "bytes": 53951723,
-    "dur": 235.2,
-    "poster": "media/not-like-us-x-paint-the-town-red-full-v2.jpg",
-    "poster_sha1": "3b010be648840f7989f5505b3ff5116b08579356"
-   }
+   "poster_sha1": "0af637c81a6cb569dd573973be035f6c4ddb6919"
   },
   {
    "slug": "go-low",
@@ -191,6 +175,31 @@
    "added": "2026-12-02",
    "poster": "media/nissan-altima-x-houdini-v1.jpg",
    "poster_sha1": "a1ab16047f9027532adefd78f2ebf0d6026fc845"
+  },
+  {
+   "slug": "say-so-x-militerian",
+   "type": "video",
+   "artists": "Doja Cat × J Hus",
+   "title": "Say So on the Militerian beat",
+   "vocal": {
+    "artist": "Doja Cat",
+    "song": "Say So",
+    "aid": 5578942
+   },
+   "beat": {
+    "artist": "J Hus",
+    "song": "Militerian",
+    "aid": null
+   },
+   "caption": "Doja Cat's Say So riding J Hus's Militerian beat. Pop vocal, UK drill-afro bounce, locked bar for bar.",
+   "media": "media/say-so-x-militerian-v1.mp4",
+   "sha1": "d7b5aeff75d68c5d7c846400d1fcb25c526ffc1e",
+   "bytes": 18325291,
+   "dur": 56.7,
+   "explicit": false,
+   "added": "2026-12-03",
+   "poster": "media/say-so-x-militerian-v1.jpg",
+   "poster_sha1": "b40d508b6d4191a6ebed8013542392d23213c563"
   },
   {
    "slug": "in-da-club-x-big-dawgs",

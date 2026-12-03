@@ -126,7 +126,7 @@
   D.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-vf-open]');if(!a||MODE!=='home')return;e.preventDefault();
     try{sessionStorage.removeItem('ibz.vf.browse')}catch(_){}H.classList.add('vf-on');root.hidden=false;var c=cards[cur];if(c)play(c)});
 
-  fetch('/viral/a/feed.json').then(function(r){return r.json()}).then(function(d){
+  fetch('/viral/a/feed.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
     items=(d.items||[]).map(function(x,i){if(x.rank==null)x.rank=i;return x});if(!items.length)return;
     var first=order(items),want=(location.search.match(/[?&]v=([\w-]+)/)||[])[1];
     if(want){var w=first.findIndex(function(x){return x.slug===want});if(w>0)first.unshift(first.splice(w,1)[0])}
