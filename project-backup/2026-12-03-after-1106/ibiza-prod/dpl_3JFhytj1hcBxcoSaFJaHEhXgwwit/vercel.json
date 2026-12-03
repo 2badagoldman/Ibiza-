@@ -1,0 +1,319 @@
+{
+  "buildCommand": "node build.js && node logo.js && node fixes.js && node covers.js && node videos.js && node voices.js && node genres.js && node orb.js && node logo-all.js && node master.js && node gestures.js && node blends.js && node spotifydj.js && node bstudio.js && node bios.js && node e2efix.js && node newreleases.js && node photos.js && node newdjs.js && node djpick.js crate && node gospel.js crate && node wdunz.js && node eaunz.js && node worlddjs.js crate && node eastafrica.js crate && node usafix.js && node usa.js crate && node djames.js crate && node djames2.js crate && node afro.js && node xsignin.js && node djskill.js && node authfix.js && node friends.js && node trial.js && node karaoke-build.js && node lyrics-build.js && node wonder.js && node lux-build.js && node pwa.js && node pwafix.js && node naija.js && node wonderfix.js && node picks.js && node fast.js && node djpick.js && node songbanner-build.js && node sara.js && node djglass.js && node push-build.js && node neo-build.js && node love-build.js && node brain-build.js && node taste-build.js && node harden.js && node aiblends-build.js && node mydj-build.js && node remix-build.js && node ytcrate.js && node culture-build.js && node nudge-build.js && node art-build.js && node christmas.js && node gospel.js && node worlddjs.js && node eastafrica.js && node usa.js && node usafix.js post && node bigmichael.js && node buttons.js && node polish-build.js && node songmap-build.js && node icons-build.js && node tricks-build.js && node bsplus-build.js && node match-build.js && node hot-build.js && node brainfix.js && node living-build.js && node openverse-build.js && node ovpro-build.js && node signin-build.js && node trident-build.js && node prodeck-build.js && node curate-build.js && node eastafrica.js gate && node usa.js gate && node car-build.js && node favs-build.js && node search-build.js && node spread-build.js && node plan-build.js && node auditfix-build.js && node themeroll-build.js && node ibzwall-build.js && node admin-build.js && node demodj-build.js && node offline-build.js && node mixmaster-build.js && node reportfix-build.js && node opening-build.js && node learn-build.js && node afrohits-build.js && node afrohits2-build.js && node tidy-build.js && node live-build.js && node lanes-build.js && node ytcache-build.js && node foryou-build.js && node profile-build.js && node ask-build.js && node popblends-build.js && node blendpairs-build.js && node djames.js && node djames2.js && node dilemma-build.js && node intlove-build.js && node prodsheet-build.js && node blendagent-build.js && node navfit-build.js && node perf-build.js && node beat-build.js && node wingsbig-build.js && node whatif4-build.js && node djfirst-build.js && node naija-build.js && node mobile-build.js && node ytsmart-build.js && node askdock-build.js && node ytwd2-build.js && node vault-build.js && node reviewfix-build.js && node feel-build.js && node kidsdemo-build.js && node heart-build.js && node hsm-build.js && node asktake-build.js && node fit-build.js && node hitsmix-build.js && node hitsdedupe-build.js && node contact-build.js && node bsnav-build.js && node golow-build.js && node socialfix-build.js && node afronew-build.js && node nation-build.js && node flow-build.js && node share.js && node ogfix.js && node seo-build.js && node blendpages-build.js && node youtube-build.js && node viral-build.js && node vfriends-build.js && node heartall-build.js",
+  "outputDirectory": "public",
+  "images": {
+    "sizes": [
+      256,
+      640,
+      1024
+    ],
+    "domains": [
+      "d8j0ntlcm91z4.cloudfront.net"
+    ],
+    "formats": [
+      "image/webp"
+    ],
+    "minimumCacheTTL": 2678400
+  },
+  "crons": [
+    {
+      "path": "/api/push?cron=1",
+      "schedule": "0 * * * *"
+    },
+    {
+      "path": "/api/brain?build=1",
+      "schedule": "23 5 * * *"
+    },
+    {
+      "path": "/api/hot?build=1",
+      "schedule": "17 */6 * * *"
+    },
+    {
+      "path": "/api/hot?tune=1",
+      "schedule": "*/30 * * * *"
+    },
+    {
+      "path": "/api/crate?build=next",
+      "schedule": "41 */6 * * *"
+    },
+    {
+      "path": "/api/admin?op=cron&k=health",
+      "schedule": "*/15 * * * *"
+    },
+    {
+      "path": "/api/admin?op=cron&k=daily",
+      "schedule": "10 6 * * *"
+    },
+    {
+      "path": "/api/lanes?run=1",
+      "schedule": "53 */6 * * *"
+    },
+    {
+      "path": "/api/yt?sweep=1",
+      "schedule": "53 4 * * *"
+    },
+    {
+      "path": "/api/yt?index=1",
+      "schedule": "7,27,47 * * * *"
+    },
+    {
+      "path": "/api/yt?wd=1",
+      "schedule": "17,47 * * * *"
+    },
+    {
+      "path": "/api/flow?op=probe",
+      "schedule": "3,13,23,33,43,53 * * * *"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), geolocation=(), payment=(), usb=(), microphone=(self)"
+        }
+      ]
+    },
+    {
+      "source": "/share/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/admin(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/adm-ui(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/seo.css",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/blend/card/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/youtube/card.jpg",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/viral/(media|a)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/golow/(.*).mp3",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, immutable"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/golow",
+      "destination": "/golow/index.html"
+    },
+    {
+      "source": "/golow/remix",
+      "destination": "/golow/index.html"
+    },
+    {
+      "source": "/golow/leak",
+      "destination": "/golow/index.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/adm-ui/index.html"
+    },
+    {
+      "source": "/admin.html",
+      "destination": "/adm-ui/index.html"
+    },
+    {
+      "source": "/admin/oauth/:p",
+      "destination": "/api/admin?op=oauth-cb&p=:p"
+    },
+    {
+      "source": "/__/auth/:path*",
+      "destination": "https://gen-lang-client-0743348256.firebaseapp.com/__/auth/:path*"
+    },
+    {
+      "source": "/__/firebase/:path*",
+      "destination": "https://gen-lang-client-0743348256.firebaseapp.com/__/firebase/:path*"
+    },
+    {
+      "source": "/card/:f*",
+      "destination": "/api/sharecard"
+    },
+    {
+      "source": "/mydj",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/r/:id",
+      "destination": "/api/remix?op=page&id=:id"
+    },
+    {
+      "source": "/v/:id",
+      "destination": "/api/openverse?id=:id"
+    },
+    {
+      "source": "/live-card.jpg",
+      "destination": "/api/live?op=card"
+    },
+    {
+      "source": "/live/:h",
+      "destination": "/api/live?op=page&h=:h"
+    },
+    {
+      "source": "/live",
+      "destination": "/api/live?op=page"
+    },
+    {
+      "source": "/dj",
+      "destination": "/dj/index.html"
+    },
+    {
+      "source": "/dj/:k",
+      "destination": "/dj/:k.html"
+    },
+    {
+      "source": "/artist",
+      "destination": "/artist/index.html"
+    },
+    {
+      "source": "/artist/:s",
+      "destination": "/artist/:s.html"
+    },
+    {
+      "source": "/blend",
+      "destination": "/blend/index.html"
+    },
+    {
+      "source": "/blend/:s",
+      "destination": "/blend/:s.html"
+    },
+    {
+      "source": "/youtube",
+      "destination": "/youtube/index.html"
+    },
+    {
+      "source": "/viral",
+      "destination": "/viral/index.html"
+    },
+    {
+      "source": "/viral/:s",
+      "destination": "/viral/:s.html"
+    }
+  ],
+  "functions": {
+    "api/remix.js": {
+      "maxDuration": 120,
+      "includeFiles": "rx.p*"
+    },
+    "api/crate.js": {
+      "maxDuration": 300
+    },
+    "api/hot.js": {
+      "maxDuration": 300
+    },
+    "api/admin.js": {
+      "maxDuration": 300,
+      "includeFiles": "adm.p*"
+    },
+    "api/ovstudio.js": {
+      "maxDuration": 120
+    },
+    "api/live.js": {
+      "maxDuration": 30
+    },
+    "api/lanes.js": {
+      "maxDuration": 300
+    },
+    "api/yt.js": {
+      "maxDuration": 300
+    },
+    "api/pop.js": {
+      "maxDuration": 60
+    },
+    "api/flow.js": {
+      "maxDuration": 60
+    },
+    "api/vfriends.js": {
+      "maxDuration": 30,
+      "includeFiles": "vfr.p*"
+    }
+  }
+}
