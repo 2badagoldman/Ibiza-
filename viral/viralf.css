@@ -202,3 +202,70 @@ html.vf-on body>:not(#vf):not(script){display:none!important}
 .vf-rail>:nth-child(4){transition-delay:.36s}
 .vf-cmt svg{fill:#fff}
 html.vc-open .vf-nav{opacity:0;pointer-events:none}
+
+/* ---- v18 layout (Dan Dec 3 08:43 "fix this overlaps"): 3 tiers, the IBIZA DJ pill always sits just above the
+   song title (JS measures it into --djb), never on the rail, never on the video's own titles ---- */
+.vf{--cw:100vw}
+.vf-dj{bottom:var(--djb,calc(172px + env(safe-area-inset-bottom)))}
+.vf-dj,.vf-meta,.vf-rail{transition:bottom .35s cubic-bezier(.2,.7,.1,1),background .4s,border-color .4s}
+/* tablets + small laptops: phone column centered, rail and titles inside it like a phone (no falling off the side) */
+@media (min-width:721px) and (max-width:1179px){
+  .vf{--cw:min(100vw,calc(100dvh*9/16))}
+  .vf-card .vf-stage video,.vf-aud,.vf-prog,.vf-mxs{width:var(--cw)}
+  .vf-meta{left:calc(50% - var(--cw)/2 + 16px);right:calc(50% - var(--cw)/2 + 76px);max-width:none;bottom:calc(26px + env(safe-area-inset-bottom))}
+  .vf-rail{left:auto;right:calc(50% - var(--cw)/2 + 10px);bottom:calc(34px + env(safe-area-inset-bottom))}
+  .vf-card:after{display:block;left:calc(50% - var(--cw)/2);right:calc(50% - var(--cw)/2)}
+  .vf-dj{left:calc(50% - var(--cw)/2 + 16px);max-width:calc(var(--cw) - 92px)}
+  .vf-mxt{left:calc(50% - var(--cw)/2 + 18px);right:calc(50% - var(--cw)/2 + 18px);max-width:none;bottom:calc(120px + env(safe-area-inset-bottom))}
+}
+/* big screens: column sized so the rail + titles always fit beside it, clear of the up/down arrows */
+@media (min-width:1180px){
+  .vf{--cw:min(calc(100dvh*9/16),max(380px,calc(100vw - 800px)))}
+  .vf-card .vf-stage video,.vf-aud,.vf-prog,.vf-mxs{width:var(--cw)}
+  .vf-rail{left:calc(50% + var(--cw)/2 + 20px)}
+  .vf-meta{left:calc(50% + var(--cw)/2 + 96px);max-width:min(320px,calc(50% - var(--cw)/2 - 190px))}
+  .vf-dj{left:calc(50% + var(--cw)/2 + 96px);max-width:min(420px,calc(50% - var(--cw)/2 - 190px))}
+  .vf-mxt{left:calc(50% + var(--cw)/2 + 40px);max-width:min(380px,calc(50% - var(--cw)/2 - 140px))}
+}
+
+/* ---- Themes on /viral (Dan Dec 3 08:47): crystal heart in the top bar, every palette + nation theme ---- */
+.vf{--acc2:#ff9a3c}
+.vf-thb{position:relative;display:grid;place-items:center;width:38px;height:38px;margin-left:auto;border:0;border-radius:50%;background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);cursor:pointer;pointer-events:auto;padding:0}
+.vf-thb+.vf-crb{margin-left:0}
+.vf-thb .ibz-gem{width:26px;height:26px;overflow:visible;filter:drop-shadow(0 0 4px rgba(255,90,150,.55));animation:vfgem 4.8s ease-in-out infinite}
+.vf-thb .ibz-gem-sweep{animation:vfsweep 6s ease-in-out infinite}
+.vf-thb .ibz-sp1,.vf-thb .ibz-sp2,.vf-thb .ibz-sp3{transform-box:fill-box;transform-origin:center;animation:vfsp 4.8s ease-in-out infinite}
+.vf-thb .ibz-sp2{animation-delay:-1.6s}.vf-thb .ibz-sp3{animation-delay:-3.2s}
+@keyframes vfgem{0%,100%{filter:drop-shadow(0 0 3px rgba(255,90,150,.45));transform:scale(1)}50%{filter:drop-shadow(0 0 9px rgba(255,120,175,.95)) drop-shadow(0 0 2px #fff);transform:scale(1.06)}}
+@keyframes vfsweep{0%,55%{transform:translateX(0)}85%,100%{transform:translateX(28px)}}
+@keyframes vfsp{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1)}}
+.vf-thb .vf-thf{position:absolute;right:-2px;bottom:-2px;width:15px;height:11px;border-radius:2px;background-size:cover;background-position:center;box-shadow:0 0 0 1.5px #000a}
+.vf-ths{position:absolute;z-index:9;right:12px;top:calc(56px + env(safe-area-inset-top));width:min(360px,calc(100vw - 24px));max-height:min(70dvh,560px);overflow:auto;padding:14px;border-radius:20px;background:rgba(16,14,20,.82);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(22px) saturate(1.3);backdrop-filter:blur(22px) saturate(1.3);box-shadow:0 20px 60px #000a;opacity:0;transform:translateY(-8px) scale(.98);transform-origin:top right;transition:opacity .25s,transform .3s cubic-bezier(.2,.7,.1,1);pointer-events:none}
+.vf-ths.open{opacity:1;transform:none;pointer-events:auto}
+.vf-ths h3{margin:0 0 10px;font-size:13px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;justify-content:space-between}
+.vf-ths h4{margin:14px 0 8px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.vf-thx{border:0;background:rgba(255,255,255,.1);color:#fff;width:28px;height:28px;border-radius:50%;font-size:18px;line-height:1;cursor:pointer}
+.vf-thg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.vf-tho{display:flex;align-items:center;gap:8px;min-width:0;padding:8px 9px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);color:var(--tx);font:600 12px/1.15 inherit;font-family:inherit;text-align:left;cursor:pointer;transition:background .2s,border-color .2s}
+.vf-tho:hover{background:rgba(255,255,255,.1)}
+.vf-tho.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,transparent)}
+.vf-tho i{flex:none;width:20px;height:20px;border-radius:50%;box-shadow:inset 0 0 0 1px #fff3}
+.vf-tho i.fl{width:22px;height:16px;border-radius:3px;background-size:cover;background-position:center}
+.vf-tho span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* what a theme changes: accent, progress bar, DJ pill, rail glow, top glow; on big screens the backdrop around the video */
+.vf-prog i{background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.vf[data-th]:not([data-th=auto]) .vf-dj{border-color:color-mix(in srgb,var(--acc) 55%,transparent)}
+.vf[data-th]:not([data-th=auto]) .vf-rail button,.vf[data-th]:not([data-th=auto]) .vf-rail a{box-shadow:0 0 0 1px color-mix(in srgb,var(--acc) 40%,transparent),0 0 18px color-mix(in srgb,var(--acc) 22%,transparent)}
+.vf-thw{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .8s}
+.vf[data-th]:not([data-th=auto]) .vf-thw{opacity:1}
+.vf-thw:before{content:"";position:absolute;left:0;right:0;top:0;height:calc(120px + env(safe-area-inset-top));background:radial-gradient(120% 100% at 50% 0,color-mix(in srgb,var(--acc) 38%,transparent),transparent 70%)}
+.vf-thw:after{content:"";position:absolute;inset:0;background:var(--thwash,linear-gradient(135deg,var(--acc),var(--acc2)));mix-blend-mode:color;opacity:.42;-webkit-mask:linear-gradient(90deg,#000 calc(50% - var(--cw)/2),transparent calc(50% - var(--cw)/2),transparent calc(50% + var(--cw)/2),#000 calc(50% + var(--cw)/2));mask:linear-gradient(90deg,#000 calc(50% - var(--cw)/2),transparent calc(50% - var(--cw)/2),transparent calc(50% + var(--cw)/2),#000 calc(50% + var(--cw)/2))}
+.vf[data-th=black] .vf-thw:after{background:#808080;mix-blend-mode:saturation;opacity:1}
+.vf[data-th=white] .vf-thw:after{background:#fff;mix-blend-mode:screen;opacity:.28}
+.vf-thw .vf-thfl{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.16;filter:blur(2px) saturate(1.2);-webkit-mask:inherit;mask:inherit}
+.vf-thw .vf-thfl{-webkit-mask:linear-gradient(90deg,#000 calc(50% - var(--cw)/2),transparent calc(50% - var(--cw)/2),transparent calc(50% + var(--cw)/2),#000 calc(50% + var(--cw)/2));mask:linear-gradient(90deg,#000 calc(50% - var(--cw)/2),transparent calc(50% - var(--cw)/2),transparent calc(50% + var(--cw)/2),#000 calc(50% + var(--cw)/2))}
+@media (max-width:720px){.vf-thw:after,.vf-thw .vf-thfl{display:none}}
+.vf-thbl{position:absolute;z-index:8;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,var(--acc),transparent 70%);animation:vfbloom .9s ease-out forwards}
+@keyframes vfbloom{from{transform:scale(.4);opacity:.9}to{transform:scale(28);opacity:0}}
+@media (prefers-reduced-motion:reduce){.vf-thb .ibz-gem,.vf-thb .ibz-gem-sweep,.vf-thb [class^=ibz-sp]{animation:none}.vf-thbl{display:none}}
+html.vc-open .vf-ths{opacity:0;pointer-events:none}

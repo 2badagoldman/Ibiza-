@@ -9,6 +9,8 @@
 //   POST /api/vcomments?op=del    {s, c}          the comment's author, or the owner
 //   GET  /api/vcomments?op=mod                    owner only: every comment, reported first
 //   POST /api/vcomments?op=modset {s, c, act}     owner only: act = hide | show | delete | ban | unban
+//   POST /api/vcomments?op=ev     {e:[[s,f,k,rp,sh,c],...]}  anonymous watch signals for the For-you brain (no ids, no IPs kept; never Kids/u13)
+//   GET  /api/vcomments?op=stats                  public: {slug:[plays, watch%sum, skips, replays, shares, comment opens, finishes]}
 // Person ids follow the shared Viral contract: pid = HMAC(KEY,'pid|'+uid).hex[0..16], KEY = sha256('ibiza-admin-v1|'+BLOB token).
 // Raw uids, emails and IPs are never stored. Data: Vercel Blob vc/s/<slug>.json (one doc per hit) + vc/ban.json. No paid service.
 const crypto = require('crypto');
@@ -135,12 +137,49 @@ const rate = new Map(); // key -> [windowStart, n]
 function limited(key, max, ms) { const now = Date.now(), w = rate.get(key) || [now, 0]; if (now - w[0] > ms) { w[0] = now; w[1] = 0; } w[1]++; rate.set(key, w); if (rate.size > 20000) rate.clear(); return w[1] > max; }
 const newId = () => Date.now().toString(36) + crypto.randomBytes(3).toString('hex');
 
+
+// ---------- For-you brain: global watch stats (Dec 3). Counts only, batched in memory, written at most every 30 min per instance ----------
+const G_PATH = 'vc/g.json', G_EVERY = 30 * 60e3;
+let gDoc = null, gAt = 0, gFlushAt = Date.now(), gPend = {}, gPendN = 0, gBusy = null;
+async function gRead(fresh) { if (!fresh && gDoc && Date.now() - gAt < 60e3) return gDoc; gDoc = await readJson(G_PATH, () => ({ v: 1, s: {} })); gDoc.s = gDoc.s || {}; gAt = Date.now(); return gDoc; }
+function gAdd(dst, s, a) { const r = dst[s] || (dst[s] = [0, 0, 0, 0, 0, 0, 0]); for (let i = 0; i < 7; i++) r[i] += a[i] || 0; }
+function gFlush() {
+  if (gBusy) return gBusy;
+  gBusy = (async () => { const pend = gPend; gPend = {}; gPendN = 0; gFlushAt = Date.now();
+    try { const d = await gRead(true); Object.keys(pend).forEach((s) => gAdd(d.s, s, pend[s])); d.at = Date.now(); await writeJson(G_PATH, d); gDoc = d; gAt = Date.now(); }
+    catch (e) { Object.keys(pend).forEach((s) => gAdd(gPend, s, pend[s])); gPendN++; throw e; } })().finally(() => { gBusy = null; });
+  return gBusy;
+}
+
 module.exports = async (req, res) => {
   const q = new URL(req.url, 'http://x').searchParams, op = q.get('op') || 'get';
   res.setHeader('x-robots-tag', 'noindex');
   if (!process.env.BLOB_READ_WRITE_TOKEN) return res.status(503).json({ error: 'not_configured' });
   const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim() || 'x';
   try {
+    if (req.method === 'GET' && op === 'stats') {
+      const d = await gRead(), out = {};
+      Object.keys(d.s).forEach((k) => { out[k] = d.s[k].slice(); });
+      Object.keys(gPend).forEach((k) => gAdd(out, k, gPend[k]));
+      res.setHeader('cache-control', 'public, max-age=120, s-maxage=300, stale-while-revalidate=900');
+      return res.status(200).json({ stats: out });
+    }
+    if (req.method === 'POST' && op === 'ev') {
+      res.setHeader('cache-control', 'no-store');
+      if (limited('e|' + ip, 90, 3600e3)) return res.status(429).json({ error: 'slow_down' });
+      const b = await body(req); const ev = Array.isArray(b.e) ? b.e.slice(0, 24) : [];
+      let ok = null; try { ok = await slugs(req); } catch { ok = null; }
+      let n = 0;
+      ev.forEach((x) => {
+        if (!Array.isArray(x)) return; const s = String(x[0] || ''); if (!SLUG.test(s) || (ok && !ok.includes(s))) return;
+        if (!gPend[s] && Object.keys(gPend).length > 300) return;
+        const f = Math.max(0, Math.min(1, +x[1] || 0)), b1 = (v) => (v ? 1 : 0);
+        gAdd(gPend, s, [1, Math.round(f * 100), b1(x[2]), Math.min(3, Math.max(0, +x[3] || 0) | 0), b1(x[4]), b1(x[5]), f >= 0.9 ? 1 : 0]); n++;
+      });
+      gPendN += n;
+      if (gPendN >= 3 && Date.now() - gFlushAt > G_EVERY) await gFlush().catch((e) => console.error('[vcomments] g flush', e));
+      return res.status(200).json({ ok: n });
+    }
     if (req.method === 'GET' && op === 'counts') {
       const all = await slugs(req), out = {};
       const docs = await Promise.all(all.map((s) => getDoc(s).catch(() => blank())));
