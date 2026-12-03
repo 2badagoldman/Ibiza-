@@ -5,3 +5,12 @@ da4d2989628870a6563c89429ba2d115a3728010 104972320 ibiza-golow-social-2026-12-02
 4d3e6ed421fda7ccd7c21e698afec8b6ba4c7c7b 158613834 ibiza-golow-social-2026-12-02/4k/GoLow-tiktok-2160x3840.mp4
 9c265268aa0358f933f9c6b090a950cd8bfc249b 106708345 ibiza-golow-social-2026-12-02/4k/GoLow-x-2160x2160.mp4
 2336ae42e93fe11e693ad23cf6fe8a6e51f4a5f1 465950043 ibiza-golow-social-2026-12-02/4k/GoLow-youtube-3840x2160.mp4
+d6a67a66c275b9a684d40895b3722bc9ce0bfcd0 5938 ibiza-mixes-2026-12-02/UPLOAD-SHEET.md
+83b5246cce655637f3b84ada301671a4f431cc84 362315696 ibiza-mixes-2026-12-02/afrobeats-mix.mp4
+3de47869e34984f94908d7e099f6a701e3bb70f9 193742 ibiza-mixes-2026-12-02/afrobeats-thumbnail.jpg
+de2804826aa2aee93e4d0e13e3e147bc7ddce1ce 363978761 ibiza-mixes-2026-12-02/amapiano-mix.mp4
+746716526405cfcfce9e93e0f6188dca82821db7 207531 ibiza-mixes-2026-12-02/amapiano-thumbnail.jpg
+fb974bac9d43561cff79fb4fe0c1553d0ef770de 325095203 ibiza-mixes-2026-12-02/naija-mix.mp4
+f53f540c89fdfbe4133b00ca95e79aa00142850a 199355 ibiza-mixes-2026-12-02/naija-thumbnail.jpg
+8eee752831a5f5752a7cd39b782db6f18fefdcb8 275305271 ibiza-mixes-2026-12-02/rema-wizkid-mix.mp4
+4161482d701e595e4884890fd5ede4e7d49eb799 220371 ibiza-mixes-2026-12-02/rema-wizkid-thumbnail.jpg
