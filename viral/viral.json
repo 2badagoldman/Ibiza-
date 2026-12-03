@@ -24,7 +24,9 @@
    "explicit": true,
    "added": "2026-12-02",
    "poster": "media/tgif-x-doja-v4.jpg",
-   "poster_sha1": "a24e55b35c36f68dff6275d62398ac714220b168"
+   "poster_sha1": "a24e55b35c36f68dff6275d62398ac714220b168",
+   "hk": 41.17,
+   "bpm": 139.7
   },
   {
    "slug": "not-like-us-x-paint-the-town-red",
@@ -49,7 +51,9 @@
    "explicit": true,
    "added": "2026-12-02",
    "poster": "media/not-like-us-x-paint-the-town-red-v4.jpg",
-   "poster_sha1": "0af637c81a6cb569dd573973be035f6c4ddb6919"
+   "poster_sha1": "0af637c81a6cb569dd573973be035f6c4ddb6919",
+   "hk": 16.83,
+   "bpm": 99.4
   },
   {
    "slug": "go-low",
@@ -80,7 +84,9 @@
     "dur": 186.6,
     "poster": "media/go-low-full-v2.jpg",
     "poster_sha1": "3bb81b0de30ff35b66f6a7456e8a52b781469a04"
-   }
+   },
+   "hk": 34.3,
+   "bpm": 112.3
   },
   {
    "slug": "denial-is-a-river-x-starboy",
@@ -103,7 +109,9 @@
    "bytes": 1907560,
    "dur": 59.4,
    "explicit": true,
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "hk": 38.75,
+   "bpm": 92.3
   },
   {
    "slug": "break-ya-neck-x-up",
@@ -126,7 +134,9 @@
    "bytes": 1951028,
    "dur": 60.8,
    "explicit": true,
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "hk": 47.0,
+   "bpm": 83.4
   },
   {
    "slug": "say-so-x-greedy",
@@ -149,7 +159,9 @@
    "bytes": 1945176,
    "dur": 60.6,
    "explicit": false,
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "hk": 8.66,
+   "bpm": 112.3
   },
   {
    "slug": "nissan-altima-x-houdini",
@@ -174,7 +186,9 @@
    "explicit": true,
    "added": "2026-12-02",
    "poster": "media/nissan-altima-x-houdini-v1.jpg",
-   "poster_sha1": "a1ab16047f9027532adefd78f2ebf0d6026fc845"
+   "poster_sha1": "a1ab16047f9027532adefd78f2ebf0d6026fc845",
+   "hk": 5.18,
+   "bpm": 117.5
   },
   {
    "slug": "say-so-x-militerian",
@@ -199,7 +213,9 @@
    "explicit": false,
    "added": "2026-12-03",
    "poster": "media/say-so-x-militerian-v1.jpg",
-   "poster_sha1": "b40d508b6d4191a6ebed8013542392d23213c563"
+   "poster_sha1": "b40d508b6d4191a6ebed8013542392d23213c563",
+   "hk": 14.74,
+   "bpm": 112.3
   },
   {
    "slug": "in-da-club-x-big-dawgs",
@@ -222,7 +238,9 @@
    "bytes": 904249,
    "dur": 37.4,
    "explicit": true,
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "hk": 5.87,
+   "bpm": 117.5
   },
   {
    "slug": "gangsta-x-wayne-x-2pac",
@@ -243,7 +261,9 @@
    "bytes": 1567444,
    "dur": 65.3,
    "explicit": true,
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "hk": 45.74,
+   "bpm": 147.7
   },
   {
    "slug": "fun-x-jerusalema",
@@ -265,7 +285,9 @@
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "blend": "fun-x-jerusalema"
+   "blend": "fun-x-jerusalema",
+   "hk": 14.07,
+   "bpm": 123.0
   },
   {
    "slug": "luther-x-million-dollar-baby",
@@ -288,7 +310,9 @@
    "bytes": 1092957,
    "dur": 45.3,
    "explicit": false,
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "hk": 9.15,
+   "bpm": 136.0
   },
   {
    "slug": "elumelu-x-show-you-the-money",
@@ -310,7 +334,9 @@
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "blend": "elumelu-x-show-you-the-money"
+   "blend": "elumelu-x-show-you-the-money",
+   "hk": 21.99,
+   "bpm": 123.0
   },
   {
    "slug": "skeeyee-x-munch",
@@ -333,7 +359,9 @@
    "bytes": 978855,
    "dur": 40.5,
    "explicit": true,
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "hk": 19.6,
+   "bpm": 112.3
   },
   {
    "slug": "go-low-remix",
@@ -354,7 +382,9 @@
    "bytes": 649876,
    "dur": 27.0,
    "explicit": false,
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "hk": 7.2,
+   "bpm": 112.3
   },
   {
    "slug": "come-closer-x-talibans",
@@ -376,7 +406,9 @@
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "blend": "come-closer-x-talibans"
+   "blend": "come-closer-x-talibans",
+   "hk": 6.36,
+   "bpm": 136.0
   },
   {
    "slug": "bonnie-clyde-x-big-dawgs",
@@ -399,7 +431,9 @@
    "bytes": 903622,
    "dur": 37.4,
    "explicit": true,
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "hk": 7.01,
+   "bpm": 117.5
   },
   {
    "slug": "ku-lo-sa-x-controlla",
@@ -421,7 +455,9 @@
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "blend": "ku-lo-sa-x-controlla"
+   "blend": "ku-lo-sa-x-controlla",
+   "hk": 19.53,
+   "bpm": 123.0
   },
   {
    "slug": "buga-x-mnike",
@@ -443,7 +479,9 @@
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "blend": "buga-x-mnike"
+   "blend": "buga-x-mnike",
+   "hk": 17.02,
+   "bpm": 152.0
   },
   {
    "slug": "higher-x-asibe-happy",
@@ -465,7 +503,9 @@
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "blend": "higher-x-asibe-happy"
+   "blend": "higher-x-asibe-happy",
+   "hk": 11.19,
+   "bpm": 112.3
   },
   {
    "slug": "joha-x-jerusalema",
@@ -487,7 +527,9 @@
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "blend": "joha-x-jerusalema"
+   "blend": "joha-x-jerusalema",
+   "hk": 16.0,
+   "bpm": 123.0
   },
   {
    "slug": "wandes-bop-x-laho-ii",
@@ -509,7 +551,9 @@
    "dur": 29.0,
    "explicit": false,
    "added": "2026-12-02",
-   "blend": "wandes-bop-x-laho-ii"
+   "blend": "wandes-bop-x-laho-ii",
+   "hk": 10.87,
+   "bpm": 143.6
   }
  ]
 }

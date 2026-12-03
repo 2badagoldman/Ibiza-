@@ -48,17 +48,33 @@ html.vf-on body>:not(#vf):not(script){display:none!important}
 .vf-pp{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;display:grid;place-items:center;border-radius:50%;background:rgba(0,0,0,.35);color:#fff;opacity:0;transform:scale(.8);transition:opacity .25s,transform .25s;pointer-events:none;z-index:1}
 .vf-pp svg{width:34px;height:34px;margin-left:4px}
 .vf.armed .vf-card.on:not(.playing) .vf-pp,.vf-card.on.wait .vf-pp{opacity:1;transform:none}
-/* audio blends: artist photos with a slow drift, or big type when there is no photo */
+/* audio blends (Dec 3): real record cover sleeve + vinyl that slides out and spins, cover glow fills the screen */
 .vf-aud{position:absolute;inset:0;overflow:hidden;background:radial-gradient(120% 80% at 30% 20%,hsl(var(--h,330) 70% 22%),#000 70%)}
-.vf-duo{position:absolute;inset:0;display:flex}
-.vf-duo i{flex:1;background-size:cover;background-position:center 20%;filter:saturate(1.1) brightness(.8)}
-.vf-duo i:first-child{-webkit-mask-image:linear-gradient(90deg,#000 65%,#0000);mask-image:linear-gradient(90deg,#000 65%,#0000);margin-right:-14%}
-.vf-card.on.playing .vf-duo{animation:vfdrift 18s ease-in-out infinite alternate}
-@keyframes vfdrift{to{transform:scale(1.12) translate(-2%,-1%)}}
-.vf-type{position:absolute;left:18px;right:18px;top:20%;display:flex;flex-direction:column;gap:2px;font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:.95}
-.vf-type b{font-size:clamp(34px,11vw,72px);text-wrap:balance}
-.vf-type i{font-style:normal;color:var(--acc);font-size:28px;margin:6px 0}
-.vf-aud:not(.nopic) .vf-type{text-shadow:0 2px 24px #000a}.vf-aud:not(.nopic) .vf-duo i{filter:saturate(1.1) brightness(.55)}
+.vf-abg{position:absolute;inset:-12%;background-size:cover;background-position:center;filter:blur(38px) saturate(1.5) brightness(.6);transform:scale(1.05)}
+.vf-abg.b{opacity:0;mix-blend-mode:screen}
+.vf-card.on.playing .vf-abg{animation:vfdrift 16s ease-in-out infinite alternate}
+.vf-card.on.playing .vf-abg.b{animation:vfdrift 16s ease-in-out infinite alternate-reverse,vfglow 7s ease-in-out infinite alternate}
+@keyframes vfdrift{to{transform:scale(1.18) translate(-3%,-2%) rotate(1.5deg)}}
+@keyframes vfglow{to{opacity:.45}}
+.vf-ac{position:absolute;z-index:1;left:0;right:0;top:calc(104px + env(safe-area-inset-top));display:flex;flex-direction:column;align-items:center;gap:22px;padding:0 18px}
+.vf-rec{position:relative;width:min(70%,42dvh,380px);aspect-ratio:1;translate:-14% 0;transition:translate .9s cubic-bezier(.2,.7,.1,1)}
+.vf-sleeve{position:absolute;inset:0;z-index:2;border-radius:6px;background:linear-gradient(135deg,hsl(var(--h,330) 80% 45%),#0a0a0a);background-size:cover;background-position:center;box-shadow:0 30px 70px #000c,0 0 0 1px #fff2 inset;transform:perspective(900px) rotateY(0deg);transition:transform .9s cubic-bezier(.2,.7,.1,1)}
+.vf-disc{position:absolute;inset:3%;z-index:1;border-radius:50%;background:radial-gradient(circle,#0000 0 17%,#111 17.5% 19%,#0000 19.5%),repeating-radial-gradient(circle,#0b0b0b 0 2px,#161616 2px 3px),#0b0b0b;box-shadow:0 18px 50px #000b;translate:0 0;transition:translate 1s cubic-bezier(.2,.7,.1,1)}
+.vf-disc::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,#fff0 0 10%,#ffffff1f 14%,#fff0 20% 60%,#ffffff17 64%,#fff0 70%)}
+.vf-disc i{position:absolute;inset:32%;border-radius:50%;background:hsl(var(--h,330) 70% 45%);background-size:cover;background-position:center;box-shadow:0 0 0 3px #000}
+.vf-disc i::after{content:"";position:absolute;left:50%;top:50%;width:9%;height:9%;margin:-4.5%;border-radius:50%;background:#000}
+.vf-card.on .vf-rec{translate:-22% 0}
+.vf-card.on .vf-disc{translate:44% 0}
+.vf-card.on .vf-sleeve{transform:perspective(900px) rotateY(8deg)}
+.vf-disc{animation:vfspin 1.9s linear infinite;animation-play-state:paused}
+.vf-card.on.playing .vf-disc{animation-play-state:running}
+@keyframes vfspin{to{rotate:360deg}}
+.vf-card.on.playing .vf-sleeve{animation:vfbeat .94s ease-in-out infinite alternate}
+@keyframes vfbeat{to{box-shadow:0 34px 90px #000c,0 0 46px hsl(var(--h,330) 90% 60% / .35),0 0 0 1px #fff3 inset}}
+.vf-type{display:flex;flex-direction:column;align-items:center;text-align:center;gap:0;font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:.95;text-shadow:0 2px 24px #000a;max-width:100%}
+.vf-type b{font-size:clamp(22px,6.5vw,38px);text-wrap:balance;color:#fff}
+.vf-type i{font-style:normal;color:var(--acc);font-size:20px;margin:4px 0}
+@media (prefers-reduced-motion:reduce){.vf-card.on.playing .vf-disc,.vf-card.on.playing .vf-abg,.vf-card.on.playing .vf-sleeve{animation:none}}
 .vf-eq{position:absolute;left:16px;top:calc(70px + env(safe-area-inset-top));display:flex;gap:3px;align-items:flex-end;height:18px}
 .vf-eq i{width:3px;height:30%;background:var(--tx);border-radius:2px}
 .vf-card.playing .vf-eq i{animation:vfeq .9s ease-in-out infinite alternate}
@@ -136,3 +152,40 @@ html.vf-on body>:not(#vf):not(script){display:none!important}
   .vf-dj{top:auto;left:calc(50% + min(50vw,100dvh*9/32) + 20px);bottom:calc(15% + 190px);max-width:420px}
   .vf-snd{top:24px}
 }
+
+/* IBIZA DJ opening megamix (Dec 3): 3-deck beat cuts over the feed, story-style bar, skip any time */
+.vf-mx{position:fixed;inset:0;z-index:6;background:#000;overflow:hidden;transition:opacity .6s}
+.vf-mx.out{opacity:0;pointer-events:none}
+.vf-mxs{position:absolute;inset:0}
+.vf-mxd{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .16s}
+.vf-mxd.live{opacity:1}
+.vf-mx.aud .vf-mxd{opacity:0!important}
+.vf-mxc{position:absolute;inset:0;opacity:0;transition:opacity .16s}
+.vf-mx.aud .vf-mxc{opacity:1}
+.vf-mxc .vf-aud .vf-disc{animation:vfspin 1.9s linear infinite;translate:44% 0}
+.vf-mxc .vf-aud .vf-rec{translate:-22% 0}
+.vf-mx.cut .vf-mxs{animation:vfpunch .38s cubic-bezier(.2,.7,.1,1)}
+@keyframes vfpunch{from{transform:scale(1.07)}to{transform:none}}
+.vf-mx::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#000a,#0000 22%,#0000 58%,#000d)}
+.vf-mxbar{position:absolute;z-index:2;left:12px;right:12px;top:calc(62px + env(safe-area-inset-top));display:flex;gap:4px}
+.vf-mxbar i{flex:1;height:3px;border-radius:2px;background:#fff3;overflow:hidden;position:relative}
+.vf-mxbar i::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+.vf-mxbar i.d::after{transform:none}
+.vf-mxbar i.on::after{animation:vfseg var(--t,2s) linear forwards}
+@keyframes vfseg{to{transform:none}}
+.vf-mxt{position:absolute;z-index:2;left:18px;right:18px;bottom:calc(120px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:4px}
+.vf-mxk{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#fffc}
+.vf-mxk em{font-style:normal;color:var(--acc);letter-spacing:.06em}
+.vf-mxa{color:#fff;font-size:clamp(30px,9vw,60px);font-weight:900;line-height:.95;letter-spacing:-.02em;text-transform:uppercase;text-wrap:balance}
+.vf-mxn{font-size:15px;font-weight:600;color:#fffc}
+.vf-mx.cut .vf-mxa,.vf-mx.cut .vf-mxn{animation:vfin .4s cubic-bezier(.2,.7,.1,1)}
+@keyframes vfin{from{opacity:0;transform:translateY(14px)}}
+.vf-mxskip{position:absolute;z-index:3;right:16px;bottom:calc(64px + env(safe-area-inset-bottom));padding:10px 16px;border-radius:999px;border:1px solid #fff4;background:#0008;color:#fff;font:700 13px/1 inherit;font-family:inherit;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);cursor:pointer}
+.vf.mxon .vf-hint,.vf.mxon .vf-nav{display:none}
+.vf.mxon .vf-top{z-index:7}
+@media (min-width:721px){.vf-mxs{left:50%;width:min(100%,calc(100dvh*9/16));translate:-50% 0}.vf-mxt{left:calc(50% + min(50vw,100dvh*9/32) + 40px);right:auto;max-width:380px;bottom:18%}}
+@media (prefers-reduced-motion:reduce){.vf-mx.cut .vf-mxs{animation:none}}
+.vf.mxon .vf-snd{z-index:7;top:auto;bottom:calc(34% + env(safe-area-inset-bottom))}
+.vf.mxon .vf-dj{opacity:0}
+.vf-mxc .vf-aud{opacity:1;transform:none;left:0;width:100%;translate:none}
+.vf-mxc .vf-abg{animation:vfdrift 16s ease-in-out infinite alternate}

@@ -40,6 +40,33 @@ module.exports = async function build(BASE, root) {
     } catch (e) { console.log('[viral] drop', it.slug, e.message); }
   }
   if (!ok.length) throw new Error('no items');
+  // record covers for audio hits (Dec 3): real album art via Deezer at build time, self-hosted; never a black card
+  const T = ms => (typeof AbortSignal !== 'undefined' && AbortSignal.timeout) ? AbortSignal.timeout(ms) : undefined;
+  const jget = async u => { const r = await fetch(u, { signal: T(7000) }); if (!r.ok) throw new Error(r.status); return r.json(); };
+  const clean = s => String(s || '').split(/\s*(?:\/|\(|\[)\s*/)[0].replace(/\*/g, '').trim();
+  const lead = a => String(a || '').split(/\s*(?:&|,|\bft\.?|\bfeat\.?|×|\band\b)\s*/i)[0].trim();
+  const svgCover = (a, s, h) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><radialGradient id="g" cx="30%" cy="25%" r="95%"><stop offset="0" stop-color="hsl(${h} 85% 58%)"/><stop offset=".55" stop-color="hsl(${(h + 40) % 360} 70% 24%)"/><stop offset="1" stop-color="#050505"/></radialGradient><radialGradient id="v" cx="50%" cy="50%" r="50%"><stop offset=".3" stop-color="#1a1a1a"/><stop offset=".31" stop-color="#0a0a0a"/><stop offset="1" stop-color="#000"/></radialGradient></defs><rect width="1000" height="1000" fill="url(#g)"/><circle cx="720" cy="620" r="330" fill="url(#v)" opacity=".85"/>${[150, 200, 250, 300].map(r => `<circle cx="720" cy="620" r="${r}" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/>`).join('')}<circle cx="720" cy="620" r="70" fill="hsl(${h} 85% 60%)"/><circle cx="720" cy="620" r="9" fill="#000"/><text x="70" y="140" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="34" letter-spacing="10" fill="#fff" fill-opacity=".85">IBIZA</text><text x="70" y="770" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="${a.length > 14 ? 60 : 84}" fill="#fff">${esc(a.toUpperCase().slice(0, 22))}</text><text x="70" y="850" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="44" fill="#fff" fill-opacity=".75">${esc(s.slice(0, 34))}</text></svg>`;
+  const coverOf = async (side, it, key, h) => {
+    const a = lead(side.artist), s = clean(side.song), qs = [`artist:"${a}" track:"${s}"`, `${a} ${s}`];
+    let url = '';
+    for (const q of qs) {
+      try { const j = await jget('https://api.deezer.com/search?limit=5&q=' + encodeURIComponent(q)); const hit = (j.data || []).find(d => d.album && d.album.cover_xl); if (hit) { url = hit.album.cover_xl; break; } } catch (e) {}
+    }
+    if (!url) try { const j = await jget('https://api.deezer.com/search/artist?limit=1&q=' + encodeURIComponent(a)); if (j.data && j.data[0] && j.data[0].picture_xl) url = j.data[0].picture_xl; } catch (e) {}
+    if (url) try {
+      const r = await fetch(url, { signal: T(9000) }); const b = Buffer.from(await r.arrayBuffer());
+      if (r.ok && b.length > 2000) { const f = 'cv-' + it.slug + '-' + key + '-' + sha1(b).slice(0, 6) + '.jpg'; fs.writeFileSync(path.join(out, 'media', f), b); return { f: '/viral/media/' + f, real: 1 }; }
+    } catch (e) {}
+    const f = 'cv-' + it.slug + '-' + key + '.svg'; fs.writeFileSync(path.join(out, 'media', f), svgCover(side.artist, side.song, h));
+    return { f: '/viral/media/' + f, real: 0 };
+  };
+  await Promise.all(ok.filter(it => it.type !== 'video').map(async (it, i) => {
+    const h = (i * 47 + 300) % 360;
+    const [v, b] = await Promise.all([coverOf(it.vocal, it, 'v', h), coverOf(it.beat, it, 'b', (h + 160) % 360)]);
+    it._cv = v.f; it._cb = b.f; it._cvr = v.real;
+    console.log('[viral] cover', it.slug, v.real ? 'real' : 'made', b.real ? 'real' : 'made');
+  }));
+  const cv = it => it._cv || pic(it.vocal.aid), cb = it => it._cb || pic(it.beat.aid);
   const M = f => '/viral/media/' + path.basename(f);
   const full = it => it.artists + ' · ' + it.title;
   const kids = it => (it.vocal.song + ' by ' + it.vocal.artist + ' on the ' + it.beat.song + ' beat by ' + it.beat.artist);
@@ -50,10 +77,10 @@ module.exports = async function build(BASE, root) {
 
   const card = (it, i) => {
     const vid = it.type === 'video';
-    const bg = vid ? M(it.poster) : pic(it.vocal.aid);
+    const bg = vid ? M(it.poster) : cv(it);
     const stage = vid
       ? `<div class="vh-bgi" style="background-image:url('${esc(bg)}')"></div><video data-src="${M(it.media)}" poster="${M(it.poster)}" playsinline webkit-playsinline preload="none" aria-label="${esc(full(it))}"></video>`
-      : `<div class="vh-bgi" style="background-image:url('${esc(bg)}')"></div><div class="vh-duo"><div class="vh-ph" style="background-image:url('${esc(pic(it.vocal.aid))}')"></div><div class="vh-ph" style="background-image:url('${esc(pic(it.beat.aid))}')"></div></div><div class="vh-tint"></div><div class="vh-shade"></div>
+      : `<div class="vh-bgi" style="background-image:url('${esc(bg)}')"></div><div class="vh-duo"><div class="vh-ph" style="background-image:url('${esc(cv(it))}')"></div><div class="vh-ph" style="background-image:url('${esc(cb(it))}')"></div></div><div class="vh-tint"></div><div class="vh-shade"></div>
 <div class="vh-lab l"><small>Verse</small>${esc(it.vocal.artist)}<span>${esc(it.vocal.song)}</span></div><div class="vh-lab r"><small>Beat</small>${esc(it.beat.artist)}<span>${esc(it.beat.song)}</span></div>
 <div class="vh-vin"><b>IBIZA</b></div><div class="vh-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><audio data-src="${M(it.media)}" preload="none"></audio>`;
     const acts = [`<button class="vh-b pp" type="button" aria-label="Play">${ICP}</button>`,
@@ -72,7 +99,7 @@ module.exports = async function build(BASE, root) {
     const title = 'Viral Hits · Scroll mode | IBIZA';
     const desc = it ? `${it.caption} Watch and listen free on Ibiza Viral Hits: ${kids(it)}, AI Blend.`
       : `Swipe through every viral AI Blend you've heard on TikTok and YouTube: ${names} and more. Free, no sign-up, audio and video.`;
-    const img = it && it.poster ? SITE + M(it.poster) : SITE + '/card/ibiza-v8.jpg';
+    const img = it && it.poster ? SITE + M(it.poster) : it && it._cvr ? SITE + it._cv : SITE + '/card/ibiza-v8.jpg';
     const vidmeta = it && it.type === 'video' ? `<meta property="og:video" content="${SITE + M(it.media)}"><meta property="og:video:type" content="video/mp4"><meta property="og:video:width" content="720"><meta property="og:video:height" content="1280">` : '';
     const graph = [{ '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Ibiza', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Viral Hits', item: SITE + '/viral' }].concat(it ? [{ '@type': 'ListItem', position: 3, name: it.artists + ' – ' + it.title, item: url }] : []) },
       { '@type': 'ItemList', name: 'Viral Hits · AI Blends', numberOfItems: ok.length, itemListElement: ok.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + '/viral/' + x.slug, name: x.artists + ' – ' + x.title + ' (AI Blend)' })) }];
@@ -114,12 +141,12 @@ ${ok.map(card).join('\n')}
 <meta property="og:site_name" content="Ibiza"><meta property="og:title" content="${esc(title.replace(/ \| .*$/, ''))}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${img}">${extra || ''}
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title.replace(/ \| .*$/, ''))}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${img}">
 <link rel="icon" href="/favicon.ico">${vx}`;
-  const poster = it => it.full && it.full.poster ? M(it.full.poster) : it.poster ? M(it.poster) : pic(it.vocal.aid);
+  const poster = it => it.full && it.full.poster ? M(it.full.poster) : it.poster ? M(it.poster) : cv(it);
   const cap = it => `<b>${esc(it.artists)}</b><span>${esc(it.title)}</span>`;
   const E = it => it.explicit ? '<em title="Explicit">E</em>' : '';
   const tall = it => `<a class="vx-c tall" href="/viral/${esc(it.slug)}" data-prev="1" data-st="8"><span class="m"><i class="pic" style="background-image:url('${esc(M(it.poster))}')"></i><video data-src="${M(it.media)}" muted playsinline webkit-playsinline loop preload="none"></video>${E(it)}</span>${cap(it)}</a>`;
   const wide = it => `<a class="vx-c wide" href="/viral/${esc(it.slug)}" data-prev="1" data-st="40"><span class="m"><i class="pic" style="background-image:url('${esc(M(it.full.poster || it.poster))}')"></i><video data-src="${M(it.full.media)}" muted playsinline webkit-playsinline loop preload="none"></video>${E(it)}</span>${cap(it)}</a>`;
-  const sq = it => `<a class="vx-c sq" href="/viral/${esc(it.slug)}"><span class="m duo"><i style="background-image:url('${esc(pic(it.vocal.aid))}')"></i><i style="background-image:url('${esc(pic(it.beat.aid))}')"></i><u>${ICP}</u>${E(it)}</span>${cap(it)}</a>`;
+  const sq = it => `<a class="vx-c sq" href="/viral/${esc(it.slug)}"><span class="m duo"><i style="background-image:url('${esc(cv(it))}')"></i><i style="background-image:url('${esc(cb(it))}')"></i><u>${ICP}</u>${E(it)}</span>${cap(it)}</a>`;
   const vids = ok.filter(it => it.type === 'video'), fulls = ok.filter(it => it.full), auds = ok.filter(it => it.type !== 'video');
   const row = (h, sub, list, fn, more) => list.length ? `<section class="vx-sec"><div class="vx-sh"><h2>${h}</h2>${sub ? `<small>${sub}</small>` : ''}${more || ''}</div><div class="vx-row">${list.map(fn).join('')}</div></section>` : '';
   const artists = [...new Set(ok.flatMap(it => [it.vocal.artist, it.beat.artist]))];
@@ -157,13 +184,13 @@ ${vxjs}</body></html>`;
     const url = SITE + '/viral/' + it.slug, vid = it.type === 'video';
     const name = it.artists + ' – ' + it.title;
     const desc = (it.caption || name) + ' Watch the full video free on IBIZA Viral Hits.';
-    const img = /^https?:/.test(poster(it)) ? poster(it) : SITE + poster(it);
+    const pz = (!it.poster && !it.full && !it._cvr) ? '/card/ibiza-v8.jpg' : poster(it), img = /^https?:/.test(pz) ? pz : SITE + pz;
     const ogv = it.full ? { src: M(it.full.media), w: 1280, h: 720 } : vid ? { src: M(it.media), w: 720, h: 1280 } : null;
     const extra = '<meta property="og:type" content="' + (ogv ? 'video.other' : 'music.song') + '">' + (ogv ? `<meta property="og:video" content="${SITE + ogv.src}"><meta property="og:video:type" content="video/mp4"><meta property="og:video:width" content="${ogv.w}"><meta property="og:video:height" content="${ogv.h}">` : '');
     const players = [];
     if (it.full) players.push(['full', `<div class="vx-player wide" data-kind="full"><i class="bg" style="background-image:url('${esc(M(it.full.poster || it.poster))}')"></i><video data-src="${M(it.full.media)}" poster="${M(it.full.poster || it.poster)}" controls playsinline webkit-playsinline preload="metadata"></video></div>`, 'Full video']);
     if (vid) players.push(['short', `<div class="vx-player tall" data-kind="short"${players.length ? ' hidden' : ''}><i class="bg" style="background-image:url('${esc(M(it.poster))}')"></i><video data-src="${M(it.media)}" poster="${M(it.poster)}" controls playsinline webkit-playsinline preload="metadata" loop></video></div>`, 'Short']);
-    if (!vid) players.push(['audio', `<div class="vx-player audio" data-kind="audio"${players.length ? ' hidden' : ''}><span class="duo"><i style="background-image:url('${esc(pic(it.vocal.aid))}')"></i><i style="background-image:url('${esc(pic(it.beat.aid))}')"></i></span><i class="vin" role="button" aria-label="Play">${ICP}</i><audio data-src="${M(it.media)}" controls preload="none"></audio></div>`, 'Audio']);
+    if (!vid) players.push(['audio', `<div class="vx-player audio" data-kind="audio"${players.length ? ' hidden' : ''}><i class="bg" style="background-image:url('${esc(cv(it))}')"></i><span class="rec"><b class="disc"><i style="background-image:url('${esc(cb(it))}')"></i></b><i class="slv" style="background-image:url('${esc(cv(it))}')"></i></span><i class="vin" role="button" aria-label="Play">${ICP}</i><audio data-src="${M(it.media)}" controls preload="none"></audio></div>`, 'Audio']);
     const graph = [{ '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Ibiza', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Viral Hits', item: SITE + '/viral' }, { '@type': 'ListItem', position: 3, name, item: url }] }];
     graph.push(ogv ? { '@type': 'VideoObject', name: name + ' (AI Blend)', description: it.caption, thumbnailUrl: img, contentUrl: SITE + ogv.src, uploadDate: it.added, duration: iso(it.full ? it.full.dur : it.dur), embedUrl: url }
       : { '@type': 'MusicRecording', name: it.title + ' (AI Blend)', byArtist: [it.vocal.artist, it.beat.artist].map(n => ({ '@type': 'MusicGroup', name: n })), duration: iso(it.dur), url, audio: { '@type': 'AudioObject', contentUrl: SITE + M(it.media), encodingFormat: 'audio/mpeg' } });
@@ -181,7 +208,7 @@ ${row('Up next', 'keep it going', rest.filter(x => !same.includes(x)).concat(sam
 <footer class="vx-foot"><span class="vx-wm">IBIZA</span><span>Viral Hits</span><span><a href="/viral">All viral hits</a> · <a href="/viral/scroll">Play all</a> · <a href="/">Open the DJ</a></span></footer>
 ${vxjs}</body></html>`;
   };
-  fs.writeFileSync(path.join(out, 'a', 'feed.json'), JSON.stringify({ v: 1, items: ok.map((it, i) => ({ slug: it.slug, type: it.type, artists: it.artists, title: it.title, va: it.vocal.artist, ba: it.beat.artist, rank: i, img: it.poster ? M(it.poster) : pic(it.vocal.aid), img2: it.poster ? undefined : pic(it.beat.aid), src: M(it.media), dur: it.dur, explicit: !!it.explicit, full: it.full ? 1 : undefined })) }));
+  fs.writeFileSync(path.join(out, 'a', 'feed.json'), JSON.stringify({ v: 1, items: ok.map((it, i) => ({ slug: it.slug, type: it.type, artists: it.artists, title: it.title, va: it.vocal.artist, ba: it.beat.artist, rank: i, img: it.poster ? M(it.poster) : cv(it), img2: it.poster ? undefined : cb(it), src: M(it.media), dur: it.dur, hk: it.hk, bpm: it.bpm, explicit: !!it.explicit, full: it.full ? 1 : undefined })) }));
   const scroll = () => {
     const url = SITE + '/viral/scroll', f0 = vids[0] || ok[0];
     const desc = `Nonstop viral blends from IBIZA, one after another like TikTok: ${artists.slice(0, 10).join(', ')} and more. Free.`;
