@@ -160,7 +160,7 @@
       decks.forEach(function(x){x.classList.toggle('live',x===d)});
       d.muted=!armed;try{d.volume=armed?0:1}catch(_){}var p=d.play();if(p&&p.catch)p.catch(function(){});if(armed)ramp(d,1,140);
       if(o&&!o.paused){ramp(o,0,180,function(){o.pause()})}
-      mxVis(it,k);media(it);
+      mxVis(it,k);media(it);if(it.type==='video')ambSet(mxEl,mxEl.firstChild,d);else{var ci=coverImg(it);if(ci)ambSet(mxEl,mxEl.firstChild,ci)}
       if(nx)setTimeout(function(){if(mx)mxPrep(decks[(k+1)%3],nx)},250);
       mx.t=setTimeout(mxStep,segLen(it,k)*1000);
     };
@@ -172,6 +172,7 @@
     decks.forEach(function(d){if(!d.paused)ramp(d,0,500,function(){d.pause();d.removeAttribute('src');try{d.load()}catch(_){}});else{d.removeAttribute('src')}});
     mxEl.classList.add('out');setTimeout(function(){mxEl.hidden=true;mxEl.classList.remove('out');mxc.innerHTML=''},650);
     root.classList.remove('mxon');
+    ambFor(cards[cur]);
     var c=cards[cur];if(c){try{c._m.currentTime=0}catch(_){}play(c);setTimeout(function(){say(skip?'Straight in: '+c._it.artists+'.':'That\'s the menu. Now the full thing: '+c._it.artists+'.')},300)}
   }
   function mxStart(){
@@ -184,6 +185,26 @@
   mxEl.querySelector('.vf-mxskip').addEventListener('click',function(e){e.stopPropagation();arm();mxEnd(1)});
   (function(){var y0=null;mxEl.addEventListener('pointerdown',function(e){y0=e.clientY});mxEl.addEventListener('pointerup',function(e){if(y0!=null&&y0-e.clientY>60){arm();mxEnd(1)}y0=null});
     mxEl.addEventListener('wheel',function(e){if(e.deltaY>30){arm();mxEnd(1)}},{passive:true})})();
+
+  /* ---------- desktop cinema backdrop (Dec 3): the SAME video fills the whole screen behind the phone column.
+     Drawn from the playing video into a tiny canvas (~12 fps) and blurred by the GPU: no second download, no second decode, in sync by design. ---------- */
+  var WIDE=window.matchMedia?matchMedia('(min-width:721px)'):{matches:false},amb=null,ambX=null,ambSrc=null,ambLast=0,ambRaf=0,ambImg={};
+  function ambDraw(){var s=ambSrc;if(!s||!ambX)return;var w=s.videoWidth||s.naturalWidth,h=s.videoHeight||s.naturalHeight;if(!w||!h)return;
+    var cw=amb.width,ch=amb.height,r=cw/ch,sw=w,sh=w/r;if(sh>h){sh=h;sw=h*r}try{ambX.drawImage(s,(w-sw)/2,(h-sh)/2,sw,sh,0,0,cw,ch);amb.classList.add('on')}catch(_){}}
+  function ambLoop(t){ambRaf=0;if(!ambSrc||D.hidden)return;if((!t||t-ambLast>80)&&!(ambSrc.paused&&ambLast)){ambLast=t||1;ambDraw()}if(ambSrc.tagName==='VIDEO')ambRaf=requestAnimationFrame(ambLoop)}
+  function ambSet(host,before,src){
+    if(!WIDE.matches||saveData||!host)return ambOff();
+    if(!amb){amb=D.createElement('canvas');amb.className='vf-amb';amb.width=64;amb.height=36;amb.setAttribute('aria-hidden','true');ambX=amb.getContext('2d',{alpha:false})}
+    if(amb.parentNode!==host||amb.nextSibling!==before){amb.classList.remove('on');host.insertBefore(amb,before||host.firstChild)}
+    ambSrc=src;cancelAnimationFrame(ambRaf);
+    if(src.tagName==='IMG'){if(src.complete)ambDraw();else src.onload=ambDraw}else{if(src.readyState>=2)ambDraw();ambRaf=requestAnimationFrame(ambLoop)}
+  }
+  function ambOff(){ambSrc=null;cancelAnimationFrame(ambRaf);if(amb)amb.classList.remove('on')}
+  function coverImg(it){var u=it.img;if(!u)return null;if(!ambImg[u]){var im=new Image();im.decoding='async';im.src=u;ambImg[u]=im}return ambImg[u]}
+  function ambFor(c){if(!c)return ambOff();var st0=c.querySelector('.vf-stage');
+    if(c._m.tagName==='VIDEO'){ambSet(st0,c._m,c._m);c._m.addEventListener('playing',function(){if(cards[cur]===c&&!mx){ambSrc=c._m;cancelAnimationFrame(ambRaf);ambRaf=requestAnimationFrame(ambLoop)}},{once:true})}
+    else{var im=coverImg(c._it);if(im)ambSet(st0,st0.firstChild,im);else ambOff()}}
+  if(WIDE.addEventListener)WIDE.addEventListener('change',function(){if(!WIDE.matches)ambOff();else if(!mx)ambFor(cards[cur])});
 
   /* ---------- signals ---------- */
   var watchStart=0;
@@ -200,7 +221,7 @@
     var pc=cur>-1?cards[cur]:null;cur=i;var c=cards[i];c.classList.add('on');c._seen=1;c._maxT=0;c._fading=0;watchStart=Date.now();
     if(pc)played++;host(c,pc);media(c._it);if(i>0)root.classList.add('swiped');
     cards.forEach(function(x,j){if(j>i&&j<=i+1&&!saveData)load(x);else if(Math.abs(j-i)>3)unload(x)});
-    if(mx){try{c._m.currentTime=0}catch(_){}}else if(c._m.tagName==='VIDEO'||armed){try{c._m.currentTime=0}catch(_){}play(c)}else c.classList.add('wait');
+    if(mx){try{c._m.currentTime=0}catch(_){}}else if(c._m.tagName==='VIDEO'||armed){try{c._m.currentTime=0}catch(_){}play(c)}else c.classList.add('wait');if(!mx)ambFor(c);
     var nx=cards[i+1];c.querySelector('.vf-next').textContent=nx?'Next: '+nx._it.artists:'';
     if(MODE==='scroll'){try{history.replaceState(null,'','/viral/scroll?v='+c._it.slug)}catch(_){}}
     if(i>=cards.length-3)add(order(items,cards[cards.length-1]._it)); // nonstop: deal the next round
@@ -235,7 +256,7 @@
 
   var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>=.6)activate(cards.indexOf(e.target))})},{root:feed,threshold:[.6]}):null;
   addEventListener('keydown',function(e){if(root.hidden)return;if(mx&&(e.key==='ArrowDown'||e.key==='j'||e.key==='Escape')){e.preventDefault();arm();mxEnd(1);return}if(e.key==='ArrowDown'||e.key==='j'){e.preventDefault();arm();go(cur+1)}else if(e.key==='ArrowUp'||e.key==='k'){e.preventDefault();go(cur-1)}else if(e.key===' '){e.preventDefault();arm();var c=cards[cur];if(c){if(c._m.paused)play(c);else c._m.pause()}}});
-  D.addEventListener('visibilitychange',function(){if(mx){if(D.hidden)mxEnd(1);return}var c=cards[cur];if(!c||root.hidden)return;if(D.hidden){if(!(armed&&c._m.tagName==='AUDIO'))c._m.pause()}else if(c._m.paused)play(c)});
+  D.addEventListener('visibilitychange',function(){if(!D.hidden&&ambSrc&&!ambRaf&&ambSrc.tagName==='VIDEO')ambRaf=requestAnimationFrame(ambLoop);if(mx){if(D.hidden)mxEnd(1);return}var c=cards[cur];if(!c||root.hidden)return;if(D.hidden){if(!(armed&&c._m.tagName==='AUDIO'))c._m.pause()}else if(c._m.paused)play(c)});
   addEventListener('pagehide',function(){leave(cards[cur])});
 
   /* Browse tab (phone /viral): hand over to the cinema page */

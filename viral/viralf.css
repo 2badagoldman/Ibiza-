@@ -189,3 +189,10 @@ html.vf-on body>:not(#vf):not(script){display:none!important}
 .vf.mxon .vf-dj{opacity:0}
 .vf-mxc .vf-aud{opacity:1;transform:none;left:0;width:100%;translate:none}
 .vf-mxc .vf-abg{animation:vfdrift 16s ease-in-out infinite alternate}
+/* desktop cinema backdrop (Dec 3): the playing video, full screen behind the phone column */
+.vf-amb{position:absolute;left:-6%;top:-6%;width:112%;height:112%;display:block;filter:blur(14px) brightness(.62) saturate(1.35);opacity:0;transition:opacity .6s;pointer-events:none}
+.vf-amb.on{opacity:1}
+.vf-stage .vf-amb.on~.vf-v{box-shadow:0 0 80px #000c}
+.vf-card.is-a .vf-amb{animation:vfdrift 18s ease-in-out infinite alternate}
+@media (max-width:720px){.vf-amb{display:none}}
+@media (prefers-reduced-motion:reduce){.vf-card.is-a .vf-amb{animation:none}}
