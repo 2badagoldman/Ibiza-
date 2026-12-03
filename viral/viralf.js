@@ -1,4 +1,7 @@
-/* Ibiza · Viral Hits "For you" feed (Dec 2 2026, v1).
+/* Ibiza · Viral Hits "For you" feed (Dec 3 2026, v2: IBIZA DJ party mode).
+   v2: every device opens /viral into the feed; the master IBIZA DJ deals the set (fresh order each visit,
+   videos that hold people longest first), talks over the switches, crossfades track to track, never stops.
+   The Crate (grid button) holds every hit; tap one and the DJ plays it next. Lock-screen controls via Media Session.
    Full-screen vertical feed: one hit per screen, autoplays, slides to the next when it ends, nonstop.
    Order = best hits first, shuffled every visit, tuned on this device by what the viewer watches through,
    skips, replays or likes (kept in localStorage only, nothing sent anywhere). Phones: /viral opens here
@@ -17,12 +20,16 @@
   var ISH='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>';
   var IFV='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 9.5v5l4.5-2.5z"/></svg>';
   var ISND='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+  var ICR='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z"/></svg>';
+  var IUP='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 15l6-6 6 6"/></svg>';
+  var IDN='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>';
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return'&#'+c.charCodeAt(0)+';'})}
 
   /* ---------- ranking: best first, fresh shuffle each visit, learns per device ---------- */
   function score(it,n){
     var s=3-it.rank*(2.4/Math.max(n,1));            // curated order in viral.json = best first
-    if(it.type==='video')s+=.8;
+    if(it.type==='video')s+=1.4;                     // videos hold people longest
+    if(it.added&&Date.now()-Date.parse(it.added)<3*864e5)s+=.5; // fresh drops get a spin
     var g=st.s[it.slug];
     if(g&&g.n){s+=1.6*(g.w/g.n-.5);s-=1.1*(g.k/g.n);if(g.l)s+=1.2;if(g.rp)s+=.5*Math.min(g.rp,3)}
     var ri=st.r.indexOf(it.slug);if(ri>-1)s-=1.4*(1-ri/12); // seen lately: let others through
@@ -42,8 +49,14 @@
   function share(a,b){var x=artistsOf(a).split('|'),y=artistsOf(b).split('|');return x.some(function(v){return v&&y.indexOf(v)>-1})}
 
   /* ---------- DOM ---------- */
-  root.innerHTML='<div class="vf-top"><a class="vf-logo" href="/" aria-label="Ibiza home">IBIZA</a><nav class="vf-tabs"><a href="#" class="on" data-t="feed">For you</a>'+(MODE==='home'?'<a href="#" data-t="browse">Browse</a>':'<a href="/viral" data-t="browse">Browse</a>')+'</nav><button class="vf-snd" type="button" aria-label="Sound">'+ISND+'<span>Tap for sound</span></button></div><div class="vf-feed" role="feed" aria-label="Viral Hits"></div>';
-  var feed=root.querySelector('.vf-feed'),sndb=root.querySelector('.vf-snd');
+  root.innerHTML='<div class="vf-top"><a class="vf-logo" href="/" aria-label="Ibiza home">IBIZA</a><nav class="vf-tabs"><a href="#" class="on" data-t="feed">For you</a>'+(MODE==='home'?'<a href="#" data-t="browse">Browse</a>':'<a href="/viral" data-t="browse">Browse</a>')+'</nav><button class="vf-crb" type="button" aria-label="All viral hits">'+ICR+'</button></div>'+
+    '<div class="vf-dj" aria-live="polite"><span class="vf-djeq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>IBIZA DJ</b><span class="vf-djl">Warming up the party…</span></div>'+
+    '<button class="vf-snd" type="button" aria-label="Sound on">'+ISND+'<span>Tap anywhere to start the party</span></button>'+
+    '<div class="vf-crate" hidden><div class="vf-crh"><b>The Crate</b><span>every viral hit, in tonight\'s DJ order. Tap one and it plays next.</span><button type="button" class="vf-crx" aria-label="Close">×</button></div><div class="vf-crg"></div></div>'+
+    '<div class="vf-nav"><button type="button" data-d="-1" aria-label="Previous">'+IUP+'</button><button type="button" data-d="1" aria-label="Next">'+IDN+'</button></div>'+
+    '<div class="vf-hint" aria-hidden="true">'+IUP+'<span>Swipe up for the next hit</span></div><div class="vf-feed" role="feed" aria-label="Viral Hits"></div>';
+  var feed=root.querySelector('.vf-feed'),sndb=root.querySelector('.vf-snd'),djl=root.querySelector('.vf-djl'),djb=root.querySelector('.vf-dj');
+  var crate=root.querySelector('.vf-crate'),crg=root.querySelector('.vf-crg');
   var items=[],cards=[],cur=-1,armed=false,raf=0,saveData=!!(navigator.connection&&navigator.connection.saveData);
 
   function cardHTML(it){
@@ -67,8 +80,51 @@
   function load(c){var m=c._m;if(m&&!m.getAttribute('src')){m.src=c._it.src;m.preload='auto'}}
   function unload(c){var m=c._m;if(m&&m.getAttribute('src')&&m.paused){m.removeAttribute('src');try{m.load()}catch(_){}}}
   function play(c){var m=c._m;if(!m)return;load(c);if(m.tagName==='VIDEO')m.muted=!armed;if(m.tagName==='AUDIO'&&!armed){c.classList.add('wait');return}
-    c.classList.remove('wait');var p=m.play();if(p&&p.catch)p.catch(function(){c.classList.add('wait')})}
-  function arm(){if(armed)return;armed=true;root.classList.add('armed');var c=cards[cur];if(c){if(c._m.tagName==='VIDEO')c._m.muted=false;play(c)}}
+    c.classList.remove('wait');if(armed&&c._fadeIn!==0){try{m.volume=0}catch(_){}ramp(m,1,900)}var p=m.play();if(p&&p.catch)p.catch(function(){c.classList.add('wait')})}
+  var armedAt=0;function arm(){if(armed)return;armed=true;armedAt=Date.now();root.classList.add('armed');var c=cards[cur];if(c){if(c._m.tagName==='VIDEO')c._m.muted=false;play(c)}}
+
+  /* ---------- IBIZA DJ: the host of the 24/7 party (text only, never blocks the video) ---------- */
+  var played=0,djT=0,LINES={
+    open:['The party never stops. Here we go.','IBIZA DJ on the decks. Tonight starts now.','Fresh set, just for you. Let\'s go.'],
+    v2v:['Straight into {a}.','Keep it moving: {a}.','No breaks tonight. {a}.','Watch this switch. {a}.'],
+    a2v:['Eyes up, {a} on screen.','Back to the visuals: {a}.'],
+    v2a:['Close your eyes for this one: {a}.','Pure sound: {a}.'],
+    fresh:['Brand new drop: {a}.','Just landed on IBIZA: {a}.'],
+    fav:['You loved this one. {a} again.','Back by demand: {a}.'],
+    pick:['You picked it. {a}, coming up.','Request in. {a}.'],
+    run:['{n} hits deep and still going.','{n} straight. Who\'s leaving? Nobody.']};
+  function pickL(k,it){var a=LINES[k],t=a[Math.floor(Math.random()*a.length)];return t.replace('{a}',it?it.artists:'').replace('{n}',played)}
+  function say(t){djl.textContent=t;djb.classList.remove('talk');void djb.offsetWidth;djb.classList.add('talk');clearTimeout(djT);djT=setTimeout(function(){djb.classList.remove('talk');djl.textContent=played?'Live · '+played+' played':'Live'},4200)}
+  function host(c,prev){
+    var it=c._it,g=st.s[it.slug];
+    if(!prev)return say(pickL('open'));
+    if(c._req){c._req=0;return say(pickL('pick',it))}
+    if(played&&played%6===0)return say(pickL('run'));
+    if(g&&g.l)return say(pickL('fav',it));
+    if(it.added&&Date.now()-Date.parse(it.added)<2*864e5&&Math.random()<.6)return say(pickL('fresh',it));
+    var pv=prev._it.type==='video',cv=it.type==='video';
+    say(pickL(pv&&cv?'v2v':pv?'v2a':cv?'a2v':'v2v',it));
+  }
+  /* smooth DJ transitions: fade the outgoing track, fade the next one in */
+  function ramp(m,to,ms,done){if(!m)return;var from=m.volume,t0=performance.now();(function f(t){var k=Math.min(1,(t-t0)/ms);try{m.volume=Math.max(0,Math.min(1,from+(to-from)*k))}catch(_){}if(k<1)requestAnimationFrame(f);else if(done)done()})(t0)}
+  /* lock screen / headphone controls */
+  function media(it){var ms=navigator.mediaSession;if(!ms||!it)return;try{ms.metadata=new MediaMetadata({title:it.title,artist:it.artists,album:'IBIZA Viral Hits',artwork:it.img&&it.img.charAt(0)==='/'?[{src:it.img,sizes:'720x1280',type:'image/jpeg'}]:[]})}catch(_){}}
+  if(navigator.mediaSession)try{navigator.mediaSession.setActionHandler('nexttrack',function(){go(cur+1)});navigator.mediaSession.setActionHandler('previoustrack',function(){go(cur-1)})}catch(_){}
+  /* the Crate: every hit, in the DJ's order */
+  function crateOpen(){
+    var seen={},list=[];cards.slice(cur).concat(items).forEach(function(c){var it=c._it||c;if(!seen[it.slug]){seen[it.slug]=1;list.push(it)}});
+    crg.innerHTML=list.map(function(it,i){var pic=it.img?'<i style="background-image:url(\''+esc(it.img)+'\')"></i>':'<i class="np" style="--h:'+((it.rank*47)%360)+'">'+esc(it.va||it.artists)+'</i>';
+      return '<button type="button" class="vf-cri'+(it.type==='video'?' v':'')+'" data-s="'+esc(it.slug)+'">'+pic+(i===0?'<em>Now</em>':i<4?'<em class="nx">Up next</em>':'')+'<b>'+esc(it.artists)+'</b><span>'+esc(it.title)+'</span></button>'}).join('');
+    crate.hidden=false;requestAnimationFrame(function(){crate.classList.add('open')});
+  }
+  function crateClose(){crate.classList.remove('open');setTimeout(function(){crate.hidden=true},300)}
+  root.querySelector('.vf-crb').addEventListener('click',function(e){e.stopPropagation();arm();if(crate.hidden)crateOpen();else crateClose()});
+  root.querySelector('.vf-crx').addEventListener('click',crateClose);
+  crg.addEventListener('click',function(e){var b=e.target.closest('.vf-cri');if(!b)return;arm();var it=items.find(function(x){return x.slug===b.dataset.s});crateClose();if(!it)return;
+    if(cards[cur]&&cards[cur]._it.slug===it.slug)return;
+    var c=D.createElement('article');c.className='vf-card '+(it.type==='video'?'is-v':'is-a');c.dataset.slug=it.slug;c.innerHTML=cardHTML(it);c._it=it;c._m=c.querySelector('.vf-v');c._req=1;
+    var at=cards[cur+1]||null;feed.insertBefore(c,at);cards.splice(cur+1,0,c);wire(c);if(io)io.observe(c);load(c);setTimeout(function(){go(cur+1)},60)});
+  root.querySelectorAll('.vf-nav button').forEach(function(b){b.addEventListener('click',function(){arm();go(cur+(+b.dataset.d))})});
 
   /* ---------- signals ---------- */
   var watchStart=0;
@@ -81,8 +137,9 @@
   }
   function activate(i){
     if(i===cur||i<0||i>=cards.length)return;
-    var prev=cards[cur];if(prev){prev.classList.remove('on');leave(prev);if(prev._m&&!prev._m.paused)prev._m.pause()}
-    cur=i;var c=cards[i];c.classList.add('on');c._seen=1;c._maxT=0;watchStart=Date.now();
+    var prev=cards[cur];if(prev){prev.classList.remove('on');leave(prev);if(prev._m&&!prev._m.paused){var pm=prev._m;ramp(pm,0,450,function(){pm.pause();try{pm.volume=1}catch(_){}})}}
+    var pc=cur>-1?cards[cur]:null;cur=i;var c=cards[i];c.classList.add('on');c._seen=1;c._maxT=0;c._fading=0;watchStart=Date.now();
+    if(pc)played++;host(c,pc);media(c._it);if(i>0)root.classList.add('swiped');
     cards.forEach(function(x,j){if(j>i&&j<=i+1&&!saveData)load(x);else if(Math.abs(j-i)>3)unload(x)});
     if(c._m.tagName==='VIDEO'||armed){try{c._m.currentTime=0}catch(_){}play(c)}else c.classList.add('wait');
     var nx=cards[i+1];c.querySelector('.vf-next').textContent=nx?'Next: '+nx._it.artists:'';
@@ -94,10 +151,11 @@
     var m=c._m,it=c._it;
     m.addEventListener('playing',function(){c.classList.add('playing');c.classList.remove('wait');tick()});
     m.addEventListener('pause',function(){c.classList.remove('playing')});
-    m.addEventListener('timeupdate',function(){if(m.currentTime>(c._maxT||0))c._maxT=m.currentTime;var d=m.duration||it.dur;c.classList.toggle('ending',d&&d-m.currentTime<4)});
+    m.addEventListener('timeupdate',function(){if(m.currentTime>(c._maxT||0))c._maxT=m.currentTime;var d=m.duration||it.dur;c.classList.toggle('ending',d&&d-m.currentTime<4);
+      if(armed&&d&&!c._fading&&cards[cur]===c&&d-m.currentTime<1.3&&m.currentTime>3){c._fading=1;c._maxT=d;ramp(m,0,1100);go(cur+1)}});
     m.addEventListener('ended',function(){c._maxT=m.duration;if(cards[cur]===c)go(cur+1)});
     c.querySelector('.vf-stage').addEventListener('click',function(){
-      var was=armed;arm();var i=cards.indexOf(c);if(i!==cur)return go(i);
+      var was=armed&&Date.now()-armedAt>500;arm();var i=cards.indexOf(c);if(i!==cur)return go(i);
       if(!was)return;if(m.paused)play(c);else m.pause();
     });
     var lk=c.querySelector('.vf-like');var g0=st.s[it.slug];if(g0&&g0.l)lk.classList.add('on');
@@ -108,14 +166,17 @@
       else if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){toast('Link copied')},function(){});
     });
   }
-  var tt;function toast(s){sndb.querySelector('span').textContent=s;root.classList.add('note');clearTimeout(tt);tt=setTimeout(function(){root.classList.remove('note');sndb.querySelector('span').textContent='Tap for sound'},1500)}
+  var tt;function toast(s){sndb.querySelector('span').textContent=s;root.classList.add('note');clearTimeout(tt);tt=setTimeout(function(){root.classList.remove('note');sndb.querySelector('span').textContent='Tap anywhere to start the party'},1500)}
   function tick(){cancelAnimationFrame(raf);(function f(){var c=cards[cur];if(!c)return;var m=c._m,b=c.querySelector('.vf-prog i');
     if(b&&m.duration)b.style.transform='scaleX('+(m.currentTime/m.duration).toFixed(4)+')';if(!m.paused)raf=requestAnimationFrame(f)})()}
   sndb.addEventListener('click',arm);
+  root.addEventListener('pointerup',function(e){if(!armed&&!e.target.closest('a,.vf-crate'))arm()},true);
+  /* double-tap = like, with a heart burst (TikTok habit) */
+  var lastTap=0;feed.addEventListener('pointerup',function(e){var t=Date.now();if(t-lastTap<300){var c=cards[cur];if(c){var lk=c.querySelector('.vf-like');if(!lk.classList.contains('on'))lk.click();var h=D.createElement('span');h.className='vf-burst';h.innerHTML=IHE;h.style.left=e.clientX+'px';h.style.top=e.clientY+'px';root.appendChild(h);setTimeout(function(){h.remove()},900)}}lastTap=t});
 
   var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>=.6)activate(cards.indexOf(e.target))})},{root:feed,threshold:[.6]}):null;
   addEventListener('keydown',function(e){if(root.hidden)return;if(e.key==='ArrowDown'||e.key==='j'){e.preventDefault();arm();go(cur+1)}else if(e.key==='ArrowUp'||e.key==='k'){e.preventDefault();go(cur-1)}else if(e.key===' '){e.preventDefault();arm();var c=cards[cur];if(c){if(c._m.paused)play(c);else c._m.pause()}}});
-  D.addEventListener('visibilitychange',function(){var c=cards[cur];if(!c||root.hidden)return;if(D.hidden)c._m.pause();else play(c)});
+  D.addEventListener('visibilitychange',function(){var c=cards[cur];if(!c||root.hidden)return;if(D.hidden){if(!(armed&&c._m.tagName==='AUDIO'))c._m.pause()}else if(c._m.paused)play(c)});
   addEventListener('pagehide',function(){leave(cards[cur])});
 
   /* Browse tab (phone /viral): hand over to the cinema page */

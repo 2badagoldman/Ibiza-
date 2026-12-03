@@ -106,8 +106,8 @@ ${ok.map(card).join('\n')}
   const vx = `<link rel="stylesheet" href="/viral/a/viralx.css?v=${asset['viralx.css']}">`;
   const vxjs = `<script src="/viral/a/viralx.js?v=${asset['viralx.js']}" defer></script>`;
   const vf = mode => `<div id="vf" class="vf" data-mode="${mode}"${mode === 'home' ? ' hidden' : ''}></div><link rel="stylesheet" href="/viral/a/viralf.css?v=${asset['viralf.css']}"><script src="/viral/a/viralf.js?v=${asset['viralf.js']}" defer></script>`;
-  // phones open /viral straight into the For-you feed (decided before first paint; ?feed=0 or the Browse tab turns it off)
-  const vfflag = `<script>(function(){try{var q=location.search;if(/[?&]feed=0/.test(q)||(!/[?&]feed=1/.test(q)&&sessionStorage.getItem('ibz.vf.browse')))return}catch(_){}if(/[?&]feed=1/.test(location.search)||matchMedia('(max-width:720px)').matches)document.documentElement.classList.add('vf-on')})()</script>`;
+  // every device opens /viral straight into the IBIZA DJ feed (decided before first paint; ?feed=0 or the Browse tab turns it off)
+  const vfflag = `<script>(function(){try{var q=location.search;if(/[?&]feed=0/.test(q)||(!/[?&]feed=1/.test(q)&&sessionStorage.getItem('ibz.vf.browse')))return}catch(_){}document.documentElement.classList.add('vf-on')})()</script>`;
   const top = on => `<header class="vx-top"><a class="vx-logo" href="/" aria-label="Ibiza home">IBIZA</a><nav class="vx-nav"><a href="/viral"${on === 'home' ? ' class="on"' : ''}>Viral Hits</a><a href="/viral/scroll"${on === 'scroll' ? ' class="on"' : ''}>For you</a><a href="/blend/">Blends</a></nav><span class="vx-sp"></span><a class="vx-cta" href="/">Open the DJ</a></header>`;
   const head = (title, desc, url, img, extra) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta name="theme-color" content="#09060f">
