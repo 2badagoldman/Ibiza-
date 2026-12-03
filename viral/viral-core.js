@@ -68,6 +68,7 @@ module.exports = async function build(BASE, root) {
   }));
   const cv = it => it._cv || pic(it.vocal.aid), cb = it => it._cb || pic(it.beat.aid);
   const M = f => '/viral/media/' + path.basename(f);
+  const TAG = it => it && it.official ? ' (Official teaser)' : ' (AI Blend)';
   const full = it => it.artists + ' · ' + it.title;
   const kids = it => (it.vocal.song + ' by ' + it.vocal.artist + ' on the ' + it.beat.song + ' beat by ' + it.beat.artist);
 
@@ -102,14 +103,14 @@ module.exports = async function build(BASE, root) {
     const img = it && it.poster ? SITE + M(it.poster) : it && it._cvr ? SITE + it._cv : SITE + '/card/ibiza-v8.jpg';
     const vidmeta = it && it.type === 'video' ? `<meta property="og:video" content="${SITE + M(it.media)}"><meta property="og:video:type" content="video/mp4"><meta property="og:video:width" content="720"><meta property="og:video:height" content="1280">` : '';
     const graph = [{ '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Ibiza', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Viral Hits', item: SITE + '/viral' }].concat(it ? [{ '@type': 'ListItem', position: 3, name: it.artists + ' – ' + it.title, item: url }] : []) },
-      { '@type': 'ItemList', name: 'Viral Hits · AI Blends', numberOfItems: ok.length, itemListElement: ok.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + '/viral/' + x.slug, name: x.artists + ' – ' + x.title + ' (AI Blend)' })) }];
+      { '@type': 'ItemList', name: 'Viral Hits · AI Blends', numberOfItems: ok.length, itemListElement: ok.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + '/viral/' + x.slug, name: x.artists + ' – ' + x.title + TAG(it) })) }];
     if (it) graph.push(it.type === 'video'
-      ? { '@type': 'VideoObject', name: it.artists + ' – ' + it.title + ' (AI Blend)', description: it.caption, thumbnailUrl: SITE + M(it.poster), contentUrl: SITE + M(it.media), uploadDate: it.added, duration: iso(it.dur), embedUrl: url }
-      : { '@type': 'MusicRecording', name: it.title + ' (AI Blend)', byArtist: [it.vocal.artist, it.beat.artist].map(n => ({ '@type': 'MusicGroup', name: n })), duration: iso(it.dur), url, audio: { '@type': 'AudioObject', contentUrl: SITE + M(it.media), encodingFormat: 'audio/mpeg' } });
+      ? { '@type': 'VideoObject', name: it.artists + ' – ' + it.title + TAG(it), description: it.caption, thumbnailUrl: SITE + M(it.poster), contentUrl: SITE + M(it.media), uploadDate: it.added, duration: iso(it.dur), embedUrl: url }
+      : { '@type': 'MusicRecording', name: it.title + TAG(it), byArtist: [it.vocal.artist, it.beat.artist].map(n => ({ '@type': 'MusicGroup', name: n })), duration: iso(it.dur), url, audio: { '@type': 'AudioObject', contentUrl: SITE + M(it.media), encodingFormat: 'audio/mpeg' } });
     return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta name="theme-color" content="#0b0714">
-<meta property="og:type" content="${it && it.type === 'video' ? 'video.other' : 'website'}"><meta property="og:site_name" content="Ibiza"><meta property="og:title" content="${esc(it ? it.artists + ' – ' + it.title + ' (AI Blend)' : 'Viral Hits · AI Blends from TikTok & YouTube')}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${img}">${vidmeta}
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(it ? it.artists + ' – ' + it.title + ' (AI Blend)' : 'Viral Hits · Ibiza')}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${img}">
+<meta property="og:type" content="${it && it.type === 'video' ? 'video.other' : 'website'}"><meta property="og:site_name" content="Ibiza"><meta property="og:title" content="${esc(it ? it.artists + ' – ' + it.title + TAG(it) : 'Viral Hits · AI Blends from TikTok & YouTube')}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${img}">${vidmeta}
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(it ? it.artists + ' – ' + it.title + TAG(it) : 'Viral Hits · Ibiza')}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${img}">
 <link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/viral/a/viral.css?v=${asset['viral.css']}">
 <script type="application/ld+json">${ld({ '@context': 'https://schema.org', '@graph': graph })}</script></head>
 <body data-start="${it ? esc(it.slug) : ''}">
@@ -196,8 +197,8 @@ ${vxjs}</body></html>`;
     if (vid) players.push(['short', `<div class="vx-player tall" data-kind="short"${players.length ? ' hidden' : ''}><i class="bg" style="background-image:url('${esc(M(it.poster))}')"></i><video data-src="${M(it.media)}" poster="${M(it.poster)}" controls playsinline webkit-playsinline preload="metadata" loop></video></div>`, 'Short']);
     if (!vid) players.push(['audio', `<div class="vx-player audio" data-kind="audio"${players.length ? ' hidden' : ''}><i class="bg" style="background-image:url('${esc(cv(it))}')"></i><span class="rec"><b class="disc"><i style="background-image:url('${esc(cb(it))}')"></i></b><i class="slv" style="background-image:url('${esc(cv(it))}')"></i></span><i class="vin" role="button" aria-label="Play">${ICP}</i><audio data-src="${M(it.media)}" controls preload="none"></audio></div>`, 'Audio']);
     const graph = [{ '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Ibiza', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Viral Hits', item: SITE + '/viral' }, { '@type': 'ListItem', position: 3, name, item: url }] }];
-    graph.push(ogv ? { '@type': 'VideoObject', name: name + ' (AI Blend)', description: it.caption, thumbnailUrl: img, contentUrl: SITE + ogv.src, uploadDate: it.added, duration: iso(it.full ? it.full.dur : it.dur), embedUrl: url }
-      : { '@type': 'MusicRecording', name: it.title + ' (AI Blend)', byArtist: [it.vocal.artist, it.beat.artist].map(n => ({ '@type': 'MusicGroup', name: n })), duration: iso(it.dur), url, audio: { '@type': 'AudioObject', contentUrl: SITE + M(it.media), encodingFormat: 'audio/mpeg' } });
+    graph.push(ogv ? { '@type': 'VideoObject', name: name + TAG(it), description: it.caption, thumbnailUrl: img, contentUrl: SITE + ogv.src, uploadDate: it.added, duration: iso(it.full ? it.full.dur : it.dur), embedUrl: url }
+      : { '@type': 'MusicRecording', name: it.title + TAG(it), byArtist: [it.vocal.artist, it.beat.artist].map(n => ({ '@type': 'MusicGroup', name: n })), duration: iso(it.dur), url, audio: { '@type': 'AudioObject', contentUrl: SITE + M(it.media), encodingFormat: 'audio/mpeg' } });
     const rest = ok.filter(x => x !== it), same = rest.filter(x => [x.vocal.artist, x.beat.artist].some(a => a === it.vocal.artist || a === it.beat.artist));
     const card = x => x.type === 'video' ? tall(x) : sq(x);
     return head(name + ' | IBIZA Viral Hits', desc, url, img, extra) + `<script type="application/ld+json">${ld({ '@context': 'https://schema.org', '@graph': graph })}</script></head>
@@ -233,7 +234,7 @@ ${vxjs}</body></html>`;
       if (!/xmlns:video=/.test(s)) s = s.replace(/<urlset\b/, '<urlset xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"');
       const x = e => esc(e);
       const urls = [`<url><loc>${SITE}/viral</loc><changefreq>daily</changefreq><priority>0.9</priority></url>`, `<url><loc>${SITE}/viral/scroll</loc><changefreq>daily</changefreq></url>`].concat(ok.map(it => `<url><loc>${SITE}/viral/${it.slug}</loc>` + (it.type === 'video'
-        ? `<video:video><video:thumbnail_loc>${SITE + M(it.poster)}</video:thumbnail_loc><video:title>${x(it.artists + ' – ' + it.title + ' (AI Blend)')}</video:title><video:description>${x(it.caption)}</video:description><video:content_loc>${SITE + M(it.media)}</video:content_loc><video:duration>${Math.round(it.dur)}</video:duration><video:family_friendly>${it.explicit ? 'no' : 'yes'}</video:family_friendly></video:video>` : '') + '</url>'));
+        ? `<video:video><video:thumbnail_loc>${SITE + M(it.poster)}</video:thumbnail_loc><video:title>${x(it.artists + ' – ' + it.title + TAG(it))}</video:title><video:description>${x(it.caption)}</video:description><video:content_loc>${SITE + M(it.media)}</video:content_loc><video:duration>${Math.round(it.dur)}</video:duration><video:family_friendly>${it.explicit ? 'no' : 'yes'}</video:family_friendly></video:video>` : '') + '</url>'));
       s = s.replace(/<\/urlset>\s*$/, urls.join('') + '</urlset>');
       fs.writeFileSync(sm, s);
     }

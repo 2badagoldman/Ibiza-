@@ -2,6 +2,30 @@
  "v": 1,
  "items": [
   {
+   "slug": "rema-x-wizkid-feel-alright",
+   "type": "video",
+   "official": true,
+   "artists": "Rema × Wizkid",
+   "title": "Feel Alright",
+   "vocal": {
+    "artist": "Rema",
+    "song": "Feel Alright"
+   },
+   "beat": {
+    "artist": "Wizkid",
+    "song": "Feel Alright"
+   },
+   "caption": "Rema and Wizkid's official Feel Alright teaser, opened by the BIG WIZ crowd. Lambo, studio, party.",
+   "media": "media/rema-wizkid-feel-alright-v1.mp4",
+   "sha1": "62f4e139ff5ca096a2435b6af0e9fa0c2670542b",
+   "bytes": 22777265,
+   "dur": 50.8,
+   "explicit": true,
+   "added": "2026-12-03",
+   "poster": "media/rema-wizkid-feel-alright-v1.jpg",
+   "poster_sha1": "85b90bfb7ab557d40b5202b2cca0f6b3b279a043"
+  },
+  {
    "slug": "tgif-x-doja",
    "type": "video",
    "artists": "GloRilla × Central Cee",
