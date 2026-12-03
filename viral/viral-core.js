@@ -130,6 +130,7 @@ ${ok.map(card).join('\n')}
   };
   // ---------- v2: candy-house home + one watch page per video ----------
   const ISND = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+  const flowTag = fs.existsSync(path.join(pub, 'flow.js')) ? '<script src="/flow.js?v=1" defer></script>' : ''; // crackle/smoothness governor (Dec 3)
   const vx = `<link rel="stylesheet" href="/viral/a/viralx.css?v=${asset['viralx.css']}">`;
   const vcom = `<link rel="stylesheet" href="/viral/a/vcom.css?v=${asset['vcom.css']}"><script src="/viral/a/vcom.js?v=${asset['vcom.js']}" defer></script>`; // likes + comments (Dec 3)
   const vxjs = `<script src="/viral/a/viralx.js?v=${asset['viralx.js']}" defer></script>` + vcom;
@@ -143,7 +144,7 @@ ${ok.map(card).join('\n')}
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta name="theme-color" content="#09060f">
 <meta property="og:site_name" content="Ibiza"><meta property="og:title" content="${esc(title.replace(/ \| .*$/, ''))}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${img}">${extra || ''}
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title.replace(/ \| .*$/, ''))}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${img}">
-<link rel="icon" href="/favicon.ico">${vx}`;
+<link rel="icon" href="/favicon.ico">${flowTag}${vx}`;
   const poster = it => it.full && it.full.poster ? M(it.full.poster) : it.poster ? M(it.poster) : cv(it);
   const cap = it => `<b>${esc(it.artists)}</b><span>${esc(it.title)}</span>`;
   const E = it => it.explicit ? '<em title="Explicit">E</em>' : '';
