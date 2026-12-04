@@ -1531,6 +1531,31 @@
    "added": "2026-12-04",
    "hk": 5.9,
    "bpm": 118.0
+  },
+  {
+   "slug": "christmas-party-mix",
+   "type": "video",
+   "artists": "Wham! × Mariah Carey",
+   "title": "Last Christmas × All I Want For Christmas Is You",
+   "vocal": {
+    "artist": "Wham!",
+    "song": "Last Christmas"
+   },
+   "beat": {
+    "artist": "Mariah Carey",
+    "song": "All I Want For Christmas Is You"
+   },
+   "caption": "The Christmas Party Mix. Last Christmas hands the night to All I Want For Christmas Is You, with a Feliz Navidad cameo.",
+   "media": "media/christmas-party-mix-v1.mp4",
+   "sha1": "79ea0d5467baadcaa317e544edaf71afecc5644a",
+   "bytes": 36594399,
+   "dur": 67.7,
+   "poster": "media/christmas-party-mix-v1.jpg",
+   "poster_sha1": "a0011ed6cc600552d69917969cd806dcfda44620",
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 21.7,
+   "bpm": 150.2
   }
  ]
 }
