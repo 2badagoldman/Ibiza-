@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""IBIZA weekly hit list ("Pulse") per DJ.  Branch `pulse`, file pulse/pulse.json.
+"""IBIZA daily hit list ("Pulse") per DJ, refreshed every day by the research agent.  Branch `pulse`, file pulse/pulse.json.
 
-The app reads this live through /api/pulse (no deploy needed). Refresh = edit LANES below, bump WEEK,
+The app reads this live through /api/pulse (no deploy needed). Refresh (daily) = edit LANES below, set WEEK to today's date,
 run `python3 pulse/data.py`, commit, push to branch `pulse` ONLY (never main: main auto-deploys prod).
 
 Status per song:
-  new  = broke out this week (charts debut / TikTok / fresh release)  -> slotted early in every set
+  new  = broke out in the last ~7 days (charts debut / TikTok / fresh release)  -> slotted early in every set
   hot  = big right now and still climbing or holding                    -> played often
   core = proven fan favourite this season                               -> steady rotation
   cool = fading (fans moving on, season over)                           -> rests, plays rarely
@@ -151,7 +151,7 @@ def main():
     n = sum(len(v) for v in lanes.values())
     assert n >= 150, n
     wk = datetime.date.fromisoformat(WEEK)
-    doc = {"v": 1, "week": WEEK, "next": str(wk + datetime.timedelta(days=7)), "sources": SOURCES,
+    doc = {"v": 1, "week": WEEK, "next": str(wk + datetime.timedelta(days=1)), "sources": SOURCES,
            "rules": "new=slot early each set, hot=play often, core=steady, cool=rest. Must-plays live in other build steps.",
            "lanes": lanes}
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pulse.json")
