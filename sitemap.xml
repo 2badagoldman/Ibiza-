@@ -21,6 +21,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibizadj.app/trends.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ibizadj.app/privacy.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.2</priority>

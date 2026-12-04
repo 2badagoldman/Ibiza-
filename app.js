@@ -2113,7 +2113,12 @@ body[data-king="1"] .booth:before{background:radial-gradient(600px 160px at 50% 
     // taste imported from Spotify by older versions is removed: Spotify data only powers the Spotify DJ
     { let n = 0; for (const [id, a] of Object.entries(S.taste.artists)) if (a && a.from === 'spotify') { delete S.taste.artists[id]; n++; } if (n) { saveTaste(); renderSeeds(); } }
     for (const f of ['/studio.js?v=1', '/spotify.js?v=1', '/controls.js?v=1', '/artists.js?v=1']) { const st = document.createElement('script'); st.src = f; st.defer = true; document.head.appendChild(st); }
-    await detectRegion(); if (FIRST_VISIT) S.genre = REGION_DJ[S.region] || 'all'; pickGenre(S.genre); loadPopular();
+    await detectRegion(); if (FIRST_VISIT) S.genre = REGION_DJ[S.region] || 'all';
+    const dj = new URLSearchParams(location.search).get('dj');
+    const djValid = dj && GENRES.some((x) => x.id === dj);
+    if (djValid) S.genre = dj;
+    pickGenre(S.genre); loadPopular();
+    if (djValid) startSet().catch(() => {});
     if (came && SP.connected()) toast('Spotify connected. Your Spotify DJ is getting ready.');
     try { window.dispatchEvent(new CustomEvent('sel:spotify', { detail: { came: !!came } })); } catch {}
   }
