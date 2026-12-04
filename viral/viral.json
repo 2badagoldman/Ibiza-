@@ -23,7 +23,13 @@
    "explicit": true,
    "added": "2026-12-03",
    "poster": "media/rema-wizkid-feel-alright-v1.jpg",
-   "poster_sha1": "85b90bfb7ab557d40b5202b2cca0f6b3b279a043"
+   "poster_sha1": "85b90bfb7ab557d40b5202b2cca0f6b3b279a043",
+   "wide": {
+    "media": "media/rema-wizkid-feel-alright-v1-wide-v1.mp4",
+    "sha1": "871e5cb539b062faca859d64b29da0efff63e8e6",
+    "uhd": "media/rema-wizkid-feel-alright-v1-wide4k-v1.mp4",
+    "uhd_sha1": "cd2ab365b41b01c32c83799f31b43f271d5b67a0"
+   }
   },
   {
    "slug": "nissan-altima-x-houdini",
@@ -50,7 +56,13 @@
    "poster": "media/nissan-altima-x-houdini-v2.jpg",
    "poster_sha1": "5488cb4519422b27d4ae21ac8bfdf0e972378b86",
    "hk": 5.18,
-   "bpm": 117.5
+   "bpm": 117.5,
+   "wide": {
+    "media": "media/nissan-altima-x-houdini-v2-wide-v1.mp4",
+    "sha1": "a8f35253a2422504eb4ba94a76083fbbe2f67ddb",
+    "uhd": "media/nissan-altima-x-houdini-v2-wide4k-v1.mp4",
+    "uhd_sha1": "a254490c0fb9ba2d556d9aaffeca9401f15db08c"
+   }
   },
   {
    "slug": "mariah-x-feliz-navidad",
@@ -102,7 +114,13 @@
    "poster": "media/tgif-x-doja-v4.jpg",
    "poster_sha1": "a24e55b35c36f68dff6275d62398ac714220b168",
    "hk": 41.17,
-   "bpm": 139.7
+   "bpm": 139.7,
+   "wide": {
+    "media": "media/tgif-x-doja-v4-wide-v1.mp4",
+    "sha1": "467ecc8719528fa6187531ee2430e976da210704",
+    "uhd": "media/tgif-x-doja-v4-wide4k-v1.mp4",
+    "uhd_sha1": "59fedc17e5bd279a4c3fca637fac7b2ffebcb5e7"
+   }
   },
   {
    "slug": "not-like-us-x-paint-the-town-red",
@@ -129,7 +147,13 @@
    "poster": "media/not-like-us-x-paint-the-town-red-v4.jpg",
    "poster_sha1": "0af637c81a6cb569dd573973be035f6c4ddb6919",
    "hk": 16.83,
-   "bpm": 99.4
+   "bpm": 99.4,
+   "wide": {
+    "media": "media/not-like-us-x-paint-the-town-red-v4-wide-v1.mp4",
+    "sha1": "2b4d03e9047f6f766f4f659ce6ff472c2498740c",
+    "uhd": "media/not-like-us-x-paint-the-town-red-v4-wide4k-v1.mp4",
+    "uhd_sha1": "bf69087465138390b05b7af7a1dd8ab8e76029f9"
+   }
   },
   {
    "slug": "energy-x-not-like-us",
@@ -187,6 +211,37 @@
     "poster_sha1": "3bb81b0de30ff35b66f6a7456e8a52b781469a04"
    },
    "hk": 34.3,
+   "bpm": 112.3,
+   "wide": {
+    "media": "media/go-low-v2-wide-v1.mp4",
+    "sha1": "a87ac60d86aa171ce085cfb1d0c8af4852f90f44",
+    "uhd": "media/go-low-v2-wide4k-v1.mp4",
+    "uhd_sha1": "8c600c2fbaaf29edd7aef70c972e6409dd57a793"
+   }
+  },
+  {
+   "slug": "go-low-wizkid-v3",
+   "type": "video",
+   "artists": "L.A.X × Wizkid",
+   "title": "Go Low: Wizkid's verse on repeat",
+   "vocal": {
+    "artist": "Wizkid",
+    "song": "Go Low"
+   },
+   "beat": {
+    "artist": "L.A.X",
+    "song": "Go Low"
+   },
+   "caption": "Wizkid's Go Low verse on repeat, with the L.A.X hook in the middle and the remix verse to close.",
+   "media": "media/go-low-wizkid-v3.mp4",
+   "sha1": "52eb08274c940fca923141bc50b90bbb3011cfb3",
+   "bytes": 35985902,
+   "dur": 126.4,
+   "explicit": false,
+   "added": "2026-12-04",
+   "poster": "media/go-low-wizkid-v3.jpg",
+   "poster_sha1": "103d09c33f6fbabe2c438df8c2a643d2a594b906",
+   "hk": 2.0,
    "bpm": 112.3
   },
   {
@@ -391,7 +446,13 @@
    "poster": "media/say-so-x-militerian-v2.jpg",
    "poster_sha1": "2c493c6aad9ae3056ea00d48f0d0c3dc5c935e56",
    "hk": 14.74,
-   "bpm": 112.3
+   "bpm": 112.3,
+   "wide": {
+    "media": "media/say-so-x-militerian-v2-wide-v1.mp4",
+    "sha1": "7a9a29bfdb223d5ff731acd55448241797374861",
+    "uhd": "media/say-so-x-militerian-v2-wide4k-v1.mp4",
+    "uhd_sha1": "e47250621538fe7bac65fca0da753253e008755d"
+   }
   },
   {
    "slug": "watch-her-turn-into-gta-vi",
