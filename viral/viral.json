@@ -1,1 +1,1475 @@
-{"v": 1, "items": [{"slug": "rema-x-wizkid-feel-alright", "type": "video", "official": true, "artists": "Rema × Wizkid", "title": "Feel Alright", "vocal": {"artist": "Rema", "song": "Feel Alright"}, "beat": {"artist": "Wizkid", "song": "Feel Alright"}, "caption": "Rema and Wizkid's official Feel Alright teaser, opened by the BIG WIZ crowd. Lambo, studio, party.", "media": "media/rema-wizkid-feel-alright-v1.mp4", "sha1": "62f4e139ff5ca096a2435b6af0e9fa0c2670542b", "bytes": 22777265, "dur": 50.8, "explicit": true, "added": "2026-12-03", "poster": "media/rema-wizkid-feel-alright-v1.jpg", "poster_sha1": "85b90bfb7ab557d40b5202b2cca0f6b3b279a043"}, {"slug": "nissan-altima-x-houdini", "type": "video", "artists": "Doechii × Dua Lipa", "title": "Nissan Altima on the Houdini beat", "vocal": {"artist": "Doechii", "song": "Nissan Altima", "aid": 51965252}, "beat": {"artist": "Dua Lipa", "song": "Houdini", "aid": 8706544}, "caption": "Doechii's Nissan Altima bars on Dua Lipa's Houdini beat. Rap verse, pop groove, locked to the beat.", "media": "media/nissan-altima-x-houdini-v2.mp4", "sha1": "6868bb7515d327121c963a0bd04891a8feddbe63", "bytes": 23514597, "dur": 67.6, "explicit": true, "added": "2026-12-02", "poster": "media/nissan-altima-x-houdini-v2.jpg", "poster_sha1": "5488cb4519422b27d4ae21ac8bfdf0e972378b86", "hk": 5.18, "bpm": 117.5}, {"slug": "tgif-x-doja", "type": "video", "artists": "GloRilla × Central Cee", "title": "TGIF on the Doja beat", "vocal": {"artist": "GloRilla", "song": "TGIF", "aid": 59691632}, "beat": {"artist": "Central Cee", "song": "Doja", "aid": 12096038}, "caption": "GloRilla's TGIF bars on Central Cee's Doja beat, each music video cut to whoever is on the mic.", "media": "media/tgif-x-doja-v4.mp4", "sha1": "ec00fdcd360f0cdc87fd889224c1c9d62e242fc9", "bytes": 21778329, "dur": 58.3, "explicit": true, "added": "2026-12-02", "poster": "media/tgif-x-doja-v4.jpg", "poster_sha1": "a24e55b35c36f68dff6275d62398ac714220b168", "hk": 41.17, "bpm": 139.7}, {"slug": "not-like-us-x-paint-the-town-red", "type": "video", "artists": "Kendrick Lamar × Doja Cat", "title": "Not Like Us on the Paint The Town Red beat", "vocal": {"artist": "Kendrick Lamar", "song": "Not Like Us", "aid": 525046}, "beat": {"artist": "Doja Cat", "song": "Paint The Town Red", "aid": 5578942}, "caption": "Kendrick's Not Like Us bars riding Doja Cat's Paint The Town Red beat, with both music videos cut to whoever is on the mic.", "media": "media/not-like-us-x-paint-the-town-red-v4.mp4", "sha1": "b32fff7049d87969e53527f468e69fdfd35f1279", "bytes": 20282582, "dur": 60.0, "explicit": true, "added": "2026-12-02", "poster": "media/not-like-us-x-paint-the-town-red-v4.jpg", "poster_sha1": "0af637c81a6cb569dd573973be035f6c4ddb6919", "hk": 16.83, "bpm": 99.4}, {"slug": "go-low", "type": "video", "artists": "L.A.X × Wizkid", "title": "Go Low", "vocal": {"artist": "L.A.X & Wizkid", "song": "Go Low"}, "beat": {"artist": "L.A.X", "song": "Go Low"}, "caption": "L.A.X and Wizkid's Go Low, recut as a new music video from Wizkid and L.A.X footage, opening on the BIG WIZ fans.", "media": "media/go-low-v2.mp4", "sha1": "a6dd39bb763e23ce6677d0e43e4ad15e02ea8d4c", "bytes": 23302874, "dur": 62.2, "explicit": false, "added": "2026-12-02", "poster": "media/go-low-v2.jpg", "poster_sha1": "b6f056ea2fe2e9d82330f37f225224079762b333", "full": {"media": "media/go-low-full-v2.mp4", "sha1": "928a77cc771e24d934d77da11eb485753086ca9d", "bytes": 43188827, "dur": 186.6, "poster": "media/go-low-full-v2.jpg", "poster_sha1": "3bb81b0de30ff35b66f6a7456e8a52b781469a04"}, "hk": 34.3, "bpm": 112.3}, {"slug": "denial-is-a-river-x-starboy", "type": "audio", "artists": "Doechii × The Weeknd", "title": "DENIAL IS A RIVER on the Starboy beat", "vocal": {"artist": "Doechii", "song": "DENIAL IS A RIVER", "aid": 51965252}, "beat": {"artist": "The Weeknd", "song": "Starboy", "aid": 4050205}, "caption": "Doechii's DENIAL IS A RIVER verse locked on The Weeknd's Starboy beat. Two viral hits, one record.", "media": "media/denial-is-a-river-x-starboy.mp3", "sha1": "327bea65c11622d9213c3763d418dd134135b5d9", "bytes": 1907560, "dur": 59.4, "explicit": true, "added": "2026-12-02", "hk": 38.75, "bpm": 92.3}, {"slug": "break-ya-neck-x-up", "type": "audio", "artists": "Busta Rhymes × Cardi B", "title": "Break Ya Neck on the Up beat", "vocal": {"artist": "Busta Rhymes", "song": "Break Ya Neck", "aid": 796}, "beat": {"artist": "Cardi B", "song": "Up", "aid": 9064930}, "caption": "Busta Rhymes' rapid-fire Break Ya Neck on Cardi B's Up beat. Same tempo, same bounce.", "media": "media/break-ya-neck-x-up.mp3", "sha1": "1c3952b98745780e2c84995459d01b98ff5adc16", "bytes": 1951028, "dur": 60.8, "explicit": true, "added": "2026-12-02", "hk": 47.0, "bpm": 83.4}, {"slug": "say-so-x-greedy", "type": "audio", "artists": "Doja Cat × Tate McRae", "title": "Say So on the greedy beat", "vocal": {"artist": "Doja Cat", "song": "Say So", "aid": 5578942}, "beat": {"artist": "Tate McRae", "song": "greedy", "aid": 13817211}, "caption": "Doja Cat's Say So floating over Tate McRae's greedy beat. A TikTok dance hit on a TikTok dance hit.", "media": "media/say-so-x-greedy.mp3", "sha1": "19f8f4d50e8215178634921fcc7fed338f856f11", "bytes": 1945176, "dur": 60.6, "explicit": false, "added": "2026-12-02", "hk": 8.66, "bpm": 112.3}, {"slug": "say-so-x-militerian", "type": "video", "artists": "Doja Cat × J Hus", "title": "Say So on the Militerian beat", "vocal": {"artist": "Doja Cat", "song": "Say So", "aid": 5578942}, "beat": {"artist": "J Hus", "song": "Militerian", "aid": null}, "caption": "Doja Cat's Say So riding J Hus's Militerian beat. Pop vocal, UK drill-afro bounce, locked bar for bar.", "media": "media/say-so-x-militerian-v2.mp4", "sha1": "bc8a47bcf251b53d999b2d5f6a01e1ee71eec6e7", "bytes": 19071480, "dur": 56.7, "explicit": false, "added": "2026-12-03", "poster": "media/say-so-x-militerian-v2.jpg", "poster_sha1": "2c493c6aad9ae3056ea00d48f0d0c3dc5c935e56", "hk": 14.74, "bpm": 112.3}, {"slug": "in-da-club-x-big-dawgs", "type": "audio", "artists": "50 Cent × Hanumankind", "title": "In Da Club on the Big Dawgs beat", "vocal": {"artist": "50 Cent", "song": "In Da Club", "aid": 66}, "beat": {"artist": "Hanumankind", "song": "Big Dawgs", "aid": 63097132}, "caption": "50 Cent's In Da Club verse on Hanumankind's Big Dawgs beat, both at 90 BPM.", "media": "media/in-da-club-x-big-dawgs.mp3", "sha1": "7c82fddc3751cc007caa4c45c1b09cf59e62f07b", "bytes": 904249, "dur": 37.4, "explicit": true, "added": "2026-12-02", "hk": 5.87, "bpm": 117.5}, {"slug": "gangsta-x-wayne-x-2pac", "type": "audio", "artists": "Lil Wayne × 2Pac × Additup", "title": "Two legends on the Gangsta B*tch beat", "vocal": {"artist": "Lil Wayne & 2Pac", "song": "She Will / I Get Around"}, "beat": {"artist": "Additup", "song": "Gangsta B*tch"}, "caption": "A Lil Wayne verse and a 2Pac verse on Additup's Gangsta B*tch beat. Who did it better?", "media": "media/gangsta-x-wayne-x-2pac.mp3", "sha1": "65229584d570ee04d5eae9139c187d42efd79bb3", "bytes": 1567444, "dur": 65.3, "explicit": true, "added": "2026-12-02", "hk": 45.74, "bpm": 147.7}, {"slug": "fun-x-jerusalema", "type": "audio", "artists": "Rema × Master KG", "title": "FUN on the Jerusalema beat", "vocal": {"artist": "Rema", "song": "FUN"}, "beat": {"artist": "Master KG & Nomcebo", "song": "Jerusalema"}, "caption": "Rema on the Jerusalema beat. Better than the original?", "media": "media/fun-x-jerusalema.mp3", "sha1": "acc2decb5827ff13ee2c7d70f280e9331406355e", "bytes": 697684, "dur": 29.0, "explicit": false, "added": "2026-12-02", "blend": "fun-x-jerusalema", "hk": 14.07, "bpm": 123.0}, {"slug": "luther-x-million-dollar-baby", "type": "audio", "artists": "Kendrick Lamar & SZA × Tommy Richman", "title": "luther on the Million Dollar Baby beat", "vocal": {"artist": "Kendrick Lamar & SZA", "song": "luther", "aid": 525046}, "beat": {"artist": "Tommy Richman", "song": "Million Dollar Baby", "aid": 56444382}, "caption": "luther's smooth hook floating on Tommy Richman's Million Dollar Baby groove.", "media": "media/luther-x-million-dollar-baby.mp3", "sha1": "73a4a49dc33d3348c0f8c837517b73572478721b", "bytes": 1092957, "dur": 45.3, "explicit": false, "added": "2026-12-02", "hk": 9.15, "bpm": 136.0}, {"slug": "elumelu-x-show-you-the-money", "type": "audio", "artists": "Young Jonn × Wizkid", "title": "Elumelu on the Show You the Money beat", "vocal": {"artist": "Young Jonn", "song": "Elumelu"}, "beat": {"artist": "Wizkid", "song": "Show You the Money"}, "caption": "Young Jonn and Wizkid in one song. Did this go too hard?", "media": "media/elumelu-x-show-you-the-money.mp3", "sha1": "810a1ad069564b21f3b8bf355658d36d41628fc8", "bytes": 697684, "dur": 29.0, "explicit": false, "added": "2026-12-02", "blend": "elumelu-x-show-you-the-money", "hk": 21.99, "bpm": 123.0}, {"slug": "skeeyee-x-munch", "type": "audio", "artists": "Sexyy Red × Ice Spice", "title": "SkeeYee on the Munch beat", "vocal": {"artist": "Sexyy Red", "song": "SkeeYee", "aid": 15299377}, "beat": {"artist": "Ice Spice", "song": "Munch (Feelin' U)", "aid": 102426952}, "caption": "Sexyy Red's SkeeYee on Ice Spice's Munch beat. Pure TikTok energy.", "media": "media/skeeyee-x-munch.mp3", "sha1": "ea6206c82d99362cd01aaa57450d3b88246f4099", "bytes": 978855, "dur": 40.5, "explicit": true, "added": "2026-12-02", "hk": 19.6, "bpm": 112.3}, {"slug": "go-low-remix", "type": "audio", "artists": "L.A.X × Wizkid", "title": "Go Low (Remix)", "vocal": {"artist": "L.A.X ft. Wizkid", "song": "Go Low (Remix)"}, "beat": {"artist": "L.A.X", "song": "Go Low"}, "caption": "L.A.X and Wizkid's Go Low remix, the one everyone's dancing to.", "media": "media/go-low-remix.mp3", "sha1": "33c6ab2ce9f3f4ceddc5f0c1cb92e0b4e0618eee", "bytes": 649876, "dur": 27.0, "explicit": false, "added": "2026-12-02", "hk": 7.2, "bpm": 112.3}, {"slug": "come-closer-x-talibans", "type": "audio", "artists": "Wizkid & Drake × Byron Messia", "title": "Come Closer on the Talibans beat", "vocal": {"artist": "Wizkid & Drake", "song": "Come Closer"}, "beat": {"artist": "Byron Messia", "song": "Talibans"}, "caption": "Wizkid & Drake on a dancehall beat. Rate it 1 to 10.", "media": "media/come-closer-x-talibans.mp3", "sha1": "4d214da10759ebb7b125689d3793f28c1ee866b7", "bytes": 697684, "dur": 29.0, "explicit": false, "added": "2026-12-02", "blend": "come-closer-x-talibans", "hk": 6.36, "bpm": 136.0}, {"slug": "bonnie-clyde-x-big-dawgs", "type": "audio", "artists": "JAY-Z × Hanumankind", "title": "'03 Bonnie & Clyde on the Big Dawgs beat", "vocal": {"artist": "JAY-Z & Beyoncé", "song": "'03 Bonnie & Clyde", "aid": 1309}, "beat": {"artist": "Hanumankind", "song": "Big Dawgs", "aid": 63097132}, "caption": "JAY-Z and Beyoncé's '03 Bonnie & Clyde on the Big Dawgs beat.", "media": "media/bonnie-clyde-x-big-dawgs.mp3", "sha1": "b85142b25680df0eecce19fac64e2c9c61af21b8", "bytes": 903622, "dur": 37.4, "explicit": true, "added": "2026-12-02", "hk": 7.01, "bpm": 117.5}, {"slug": "ku-lo-sa-x-controlla", "type": "audio", "artists": "Oxlade × Drake", "title": "KU LO SA on the Controlla beat", "vocal": {"artist": "Oxlade", "song": "KU LO SA"}, "beat": {"artist": "Drake", "song": "Controlla"}, "caption": "Oxlade on Drake's Controlla. Who did it better?", "media": "media/ku-lo-sa-x-controlla.mp3", "sha1": "0bc5470044b02433f177cede7952da774acd2025", "bytes": 697684, "dur": 29.0, "explicit": false, "added": "2026-12-02", "blend": "ku-lo-sa-x-controlla", "hk": 19.53, "bpm": 123.0}, {"slug": "buga-x-mnike", "type": "audio", "artists": "Kizz Daniel × Tyler ICU", "title": "Buga on the Mnike beat", "vocal": {"artist": "Kizz Daniel", "song": "Buga"}, "beat": {"artist": "Tyler ICU", "song": "Mnike"}, "caption": "Kizz Daniel's Buga on the Mnike amapiano beat.", "media": "media/buga-x-mnike.mp3", "sha1": "425629ae16e47e48d285a01638cc351799c96536", "bytes": 697684, "dur": 29.0, "explicit": false, "added": "2026-12-02", "blend": "buga-x-mnike", "hk": 17.02, "bpm": 152.0}, {"slug": "higher-x-asibe-happy", "type": "audio", "artists": "Burna Boy × Kabza De Small", "title": "Higher on the Asibe Happy beat", "vocal": {"artist": "Burna Boy", "song": "Higher"}, "beat": {"artist": "Kabza De Small", "song": "Asibe Happy"}, "caption": "Burna Boy's Higher on Kabza De Small's Asibe Happy.", "media": "media/higher-x-asibe-happy.mp3", "sha1": "747d74dc7667fd2defb523c9901b3d5021b87c01", "bytes": 697684, "dur": 29.0, "explicit": false, "added": "2026-12-02", "blend": "higher-x-asibe-happy", "hk": 11.19, "bpm": 112.3}, {"slug": "joha-x-jerusalema", "type": "audio", "artists": "Asake × Master KG", "title": "Joha on the Jerusalema beat", "vocal": {"artist": "Asake", "song": "Joha"}, "beat": {"artist": "Master KG", "song": "Jerusalema"}, "caption": "Asake's Joha on the Jerusalema beat.", "media": "media/joha-x-jerusalema.mp3", "sha1": "98c18bfa13cebac08808a788cdb0fd81e747a542", "bytes": 697684, "dur": 29.0, "explicit": false, "added": "2026-12-02", "blend": "joha-x-jerusalema", "hk": 16.0, "bpm": 123.0}, {"slug": "wandes-bop-x-laho-ii", "type": "audio", "artists": "Fireboy DML × Shallipopi", "title": "Wande's Bop on the Laho II beat", "vocal": {"artist": "Fireboy DML", "song": "Wande's Bop"}, "beat": {"artist": "Shallipopi", "song": "Laho II"}, "caption": "Fireboy DML's Wande's Bop on Shallipopi's Laho II.", "media": "media/wandes-bop-x-laho-ii.mp3", "sha1": "6d503351c17f4adb7650340f44f10fe18caf6598", "bytes": 697684, "dur": 29.0, "explicit": false, "added": "2026-12-02", "blend": "wandes-bop-x-laho-ii", "hk": 10.87, "bpm": 143.6}]}
+{
+ "v": 1,
+ "items": [
+  {
+   "slug": "rema-x-wizkid-feel-alright",
+   "type": "video",
+   "official": true,
+   "artists": "Rema × Wizkid",
+   "title": "Feel Alright",
+   "vocal": {
+    "artist": "Rema",
+    "song": "Feel Alright"
+   },
+   "beat": {
+    "artist": "Wizkid",
+    "song": "Feel Alright"
+   },
+   "caption": "Rema and Wizkid's official Feel Alright teaser, opened by the BIG WIZ crowd. Lambo, studio, party.",
+   "media": "media/rema-wizkid-feel-alright-v1.mp4",
+   "sha1": "62f4e139ff5ca096a2435b6af0e9fa0c2670542b",
+   "bytes": 22777265,
+   "dur": 50.8,
+   "explicit": true,
+   "added": "2026-12-03",
+   "poster": "media/rema-wizkid-feel-alright-v1.jpg",
+   "poster_sha1": "85b90bfb7ab557d40b5202b2cca0f6b3b279a043"
+  },
+  {
+   "slug": "nissan-altima-x-houdini",
+   "type": "video",
+   "artists": "Doechii × Dua Lipa",
+   "title": "Nissan Altima on the Houdini beat",
+   "vocal": {
+    "artist": "Doechii",
+    "song": "Nissan Altima",
+    "aid": 51965252
+   },
+   "beat": {
+    "artist": "Dua Lipa",
+    "song": "Houdini",
+    "aid": 8706544
+   },
+   "caption": "Doechii's Nissan Altima bars on Dua Lipa's Houdini beat. Rap verse, pop groove, locked to the beat.",
+   "media": "media/nissan-altima-x-houdini-v2.mp4",
+   "sha1": "6868bb7515d327121c963a0bd04891a8feddbe63",
+   "bytes": 23514597,
+   "dur": 67.6,
+   "explicit": true,
+   "added": "2026-12-02",
+   "poster": "media/nissan-altima-x-houdini-v2.jpg",
+   "poster_sha1": "5488cb4519422b27d4ae21ac8bfdf0e972378b86",
+   "hk": 5.18,
+   "bpm": 117.5
+  },
+  {
+   "slug": "mariah-x-feliz-navidad",
+   "type": "video",
+   "artists": "Mariah Carey × José Feliciano",
+   "title": "All I Want For Christmas Is You × Feliz Navidad",
+   "vocal": {
+    "artist": "José Feliciano",
+    "song": "Feliz Navidad"
+   },
+   "beat": {
+    "artist": "Mariah Carey",
+    "song": "All I Want For Christmas Is You"
+   },
+   "caption": "Two Christmas classics on one beat. Feliz Navidad's chorus rides Mariah's All I Want For Christmas Is You.",
+   "media": "media/mariah-x-feliz-navidad-v1.mp4",
+   "sha1": "a0281fa97125a09c356c11779ae245437660a1f8",
+   "bytes": 10955669,
+   "dur": 38.4,
+   "poster": "media/mariah-x-feliz-navidad-v1.jpg",
+   "poster_sha1": "446b09644b9639ffb4da0f871c5f54c497a5dcff",
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 16.42,
+   "bpm": 150.2
+  },
+  {
+   "slug": "tgif-x-doja",
+   "type": "video",
+   "artists": "GloRilla × Central Cee",
+   "title": "TGIF on the Doja beat",
+   "vocal": {
+    "artist": "GloRilla",
+    "song": "TGIF",
+    "aid": 59691632
+   },
+   "beat": {
+    "artist": "Central Cee",
+    "song": "Doja",
+    "aid": 12096038
+   },
+   "caption": "GloRilla's TGIF bars on Central Cee's Doja beat, each music video cut to whoever is on the mic.",
+   "media": "media/tgif-x-doja-v4.mp4",
+   "sha1": "ec00fdcd360f0cdc87fd889224c1c9d62e242fc9",
+   "bytes": 21778329,
+   "dur": 58.3,
+   "explicit": true,
+   "added": "2026-12-02",
+   "poster": "media/tgif-x-doja-v4.jpg",
+   "poster_sha1": "a24e55b35c36f68dff6275d62398ac714220b168",
+   "hk": 41.17,
+   "bpm": 139.7
+  },
+  {
+   "slug": "not-like-us-x-paint-the-town-red",
+   "type": "video",
+   "artists": "Kendrick Lamar × Doja Cat",
+   "title": "Not Like Us on the Paint The Town Red beat",
+   "vocal": {
+    "artist": "Kendrick Lamar",
+    "song": "Not Like Us",
+    "aid": 525046
+   },
+   "beat": {
+    "artist": "Doja Cat",
+    "song": "Paint The Town Red",
+    "aid": 5578942
+   },
+   "caption": "Kendrick's Not Like Us bars riding Doja Cat's Paint The Town Red beat, with both music videos cut to whoever is on the mic.",
+   "media": "media/not-like-us-x-paint-the-town-red-v4.mp4",
+   "sha1": "b32fff7049d87969e53527f468e69fdfd35f1279",
+   "bytes": 20282582,
+   "dur": 60.0,
+   "explicit": true,
+   "added": "2026-12-02",
+   "poster": "media/not-like-us-x-paint-the-town-red-v4.jpg",
+   "poster_sha1": "0af637c81a6cb569dd573973be035f6c4ddb6919",
+   "hk": 16.83,
+   "bpm": 99.4
+  },
+  {
+   "slug": "energy-x-not-like-us",
+   "type": "video",
+   "artists": "Kendrick Lamar × Skepta & Wizkid",
+   "title": "Not Like Us on the Energy beat",
+   "vocal": {
+    "artist": "Kendrick Lamar",
+    "song": "Not Like Us"
+   },
+   "beat": {
+    "artist": "Skepta & Wizkid",
+    "song": "Energy (Stay Far Away)"
+   },
+   "caption": "Kendrick's Not Like Us verse and the chant on Skepta and Wizkid's Energy beat, opened by the BIG WIZ crowd.",
+   "media": "media/energy-x-not-like-us-v1.mp4",
+   "sha1": "328bdb1b398c3102312bb6f7d1e0d2e7ff35585a",
+   "bytes": 15720231,
+   "dur": 44.7,
+   "poster": "media/energy-x-not-like-us-v1.jpg",
+   "poster_sha1": "80e2bfbbbf51bc014e0dc3d0b9d90e87bed78266",
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 8.66,
+   "bpm": 102.0
+  },
+  {
+   "slug": "go-low",
+   "type": "video",
+   "artists": "L.A.X × Wizkid",
+   "title": "Go Low",
+   "vocal": {
+    "artist": "L.A.X & Wizkid",
+    "song": "Go Low"
+   },
+   "beat": {
+    "artist": "L.A.X",
+    "song": "Go Low"
+   },
+   "caption": "L.A.X and Wizkid's Go Low, recut as a new music video from Wizkid and L.A.X footage, opening on the BIG WIZ fans.",
+   "media": "media/go-low-v2.mp4",
+   "sha1": "a6dd39bb763e23ce6677d0e43e4ad15e02ea8d4c",
+   "bytes": 23302874,
+   "dur": 62.2,
+   "explicit": false,
+   "added": "2026-12-02",
+   "poster": "media/go-low-v2.jpg",
+   "poster_sha1": "b6f056ea2fe2e9d82330f37f225224079762b333",
+   "full": {
+    "media": "media/go-low-full-v2.mp4",
+    "sha1": "928a77cc771e24d934d77da11eb485753086ca9d",
+    "bytes": 43188827,
+    "dur": 186.6,
+    "poster": "media/go-low-full-v2.jpg",
+    "poster_sha1": "3bb81b0de30ff35b66f6a7456e8a52b781469a04"
+   },
+   "hk": 34.3,
+   "bpm": 112.3
+  },
+  {
+   "slug": "what-more-can-i-say-x-paint-the-town-red",
+   "type": "video",
+   "artists": "Doja Cat × Teddy Swims",
+   "title": "Paint The Town Red on the What More Can I Say beat",
+   "vocal": {
+    "artist": "Doja Cat",
+    "song": "Paint The Town Red"
+   },
+   "beat": {
+    "artist": "Teddy Swims",
+    "song": "What More Can I Say"
+   },
+   "caption": "Doja's first verse on Teddy Swims' beat, both at 100 BPM. Teddy's chorus brings it home.",
+   "media": "media/what-more-can-i-say-x-paint-the-town-red-v1.mp4",
+   "sha1": "eb99ba2815d897498b3d059594ca3d8c1b12261f",
+   "bytes": 15236585,
+   "dur": 40.8,
+   "poster": "media/what-more-can-i-say-x-paint-the-town-red-v1.jpg",
+   "poster_sha1": "25c774f93d825b803706ba033d8f9c703baa59ad",
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 7.2,
+   "bpm": 100.0
+  },
+  {
+   "slug": "denial-is-a-river-x-starboy",
+   "type": "audio",
+   "artists": "Doechii × The Weeknd",
+   "title": "DENIAL IS A RIVER on the Starboy beat",
+   "vocal": {
+    "artist": "Doechii",
+    "song": "DENIAL IS A RIVER",
+    "aid": 51965252
+   },
+   "beat": {
+    "artist": "The Weeknd",
+    "song": "Starboy",
+    "aid": 4050205
+   },
+   "caption": "Doechii's DENIAL IS A RIVER verse locked on The Weeknd's Starboy beat. Two viral hits, one record.",
+   "media": "media/denial-is-a-river-x-starboy.mp3",
+   "sha1": "327bea65c11622d9213c3763d418dd134135b5d9",
+   "bytes": 1907560,
+   "dur": 59.4,
+   "explicit": true,
+   "added": "2026-12-02",
+   "hk": 38.75,
+   "bpm": 92.3
+  },
+  {
+   "slug": "tgif-x-doja-gta-vi",
+   "type": "video",
+   "artists": "GloRilla × Central Cee",
+   "title": "TGIF on the Doja beat (GTA VI cut)",
+   "vocal": {
+    "artist": "GloRilla",
+    "song": "TGIF"
+   },
+   "beat": {
+    "artist": "Central Cee",
+    "song": "Doja"
+   },
+   "caption": "Welcome to IBIZA: the TGIF x Doja blend cut like a GTA VI trailer.",
+   "media": "media/tgif-x-doja-gta-vi-v1.mp4",
+   "sha1": "6f77ce33b22ff12f19d89b6fd5adab10cfecc723",
+   "bytes": 15532685,
+   "dur": 41.1,
+   "poster": "media/tgif-x-doja-gta-vi-v1.jpg",
+   "poster_sha1": "a6ec11258372d9d6872663214050a2c48058b767",
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 30.79,
+   "bpm": 139.7
+  },
+  {
+   "slug": "break-ya-neck-x-up",
+   "type": "audio",
+   "artists": "Busta Rhymes × Cardi B",
+   "title": "Break Ya Neck on the Up beat",
+   "vocal": {
+    "artist": "Busta Rhymes",
+    "song": "Break Ya Neck",
+    "aid": 796
+   },
+   "beat": {
+    "artist": "Cardi B",
+    "song": "Up",
+    "aid": 9064930
+   },
+   "caption": "Busta Rhymes' rapid-fire Break Ya Neck on Cardi B's Up beat. Same tempo, same bounce.",
+   "media": "media/break-ya-neck-x-up.mp3",
+   "sha1": "1c3952b98745780e2c84995459d01b98ff5adc16",
+   "bytes": 1951028,
+   "dur": 60.8,
+   "explicit": true,
+   "added": "2026-12-02",
+   "hk": 47.0,
+   "bpm": 83.4
+  },
+  {
+   "slug": "rebel-doja-gta-vi",
+   "type": "video",
+   "artists": "Kendrick Lamar × Doja Cat",
+   "title": "What if Doja was in GTA VI?",
+   "vocal": {
+    "artist": "Kendrick Lamar",
+    "song": "Not Like Us"
+   },
+   "beat": {
+    "artist": "Doja Cat",
+    "song": "Paint The Town Red"
+   },
+   "caption": "Not Like Us on the Paint The Town Red beat, cut like a GTA VI trailer.",
+   "media": "media/rebel-doja-gta-vi-v1.mp4",
+   "sha1": "100ac3c474faaef04a0f7f6b7b30137b564567d0",
+   "bytes": 14539718,
+   "dur": 38.4,
+   "poster": "media/rebel-doja-gta-vi-v1.jpg",
+   "poster_sha1": "a438e8457a75085354107e0facc9c2f95a4ec3bd",
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 10.19,
+   "bpm": 99.4
+  },
+  {
+   "slug": "say-so-x-greedy",
+   "type": "video",
+   "artists": "Doja Cat × Tate McRae",
+   "title": "Say So on the greedy beat",
+   "vocal": {
+    "artist": "Doja Cat",
+    "song": "Say So",
+    "aid": 5578942
+   },
+   "beat": {
+    "artist": "Tate McRae",
+    "song": "greedy",
+    "aid": 13817211
+   },
+   "caption": "Doja Cat's Say So floating over Tate McRae's greedy beat. A TikTok dance hit on a TikTok dance hit.",
+   "media": "media/say-so-x-greedy-v1.mp4",
+   "sha1": "3abe58facbd394b39605945d68bc0b3253c5505a",
+   "bytes": 25917502,
+   "dur": 69.2,
+   "explicit": false,
+   "added": "2026-12-02",
+   "hk": 16.79,
+   "bpm": 112.3,
+   "poster": "media/say-so-x-greedy-v1.jpg",
+   "poster_sha1": "220b99c157050391e467ddbff322e43e075f8ec7"
+  },
+  {
+   "slug": "gta-vi-vs-real-life",
+   "type": "video",
+   "artists": "Kendrick Lamar × Doja Cat",
+   "title": "GTA VI vs Real Life",
+   "vocal": {
+    "artist": "Kendrick Lamar",
+    "song": "Not Like Us"
+   },
+   "beat": {
+    "artist": "Doja Cat",
+    "song": "Paint The Town Red"
+   },
+   "caption": "Split screen: the real video on one side, GTA VI on the other. Not Like Us on the Paint The Town Red beat.",
+   "media": "media/gta-vi-vs-real-life-v1.mp4",
+   "sha1": "5dc52e3b67b3d142be961f980af45a35abe83949",
+   "bytes": 11778035,
+   "dur": 31.2,
+   "poster": "media/gta-vi-vs-real-life-v1.jpg",
+   "poster_sha1": "386c7a3af3920065095b3c558cef9606c8f89e21",
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 6.01,
+   "bpm": 99.4
+  },
+  {
+   "slug": "say-so-x-militerian",
+   "type": "video",
+   "artists": "Doja Cat × J Hus",
+   "title": "Say So on the Militerian beat",
+   "vocal": {
+    "artist": "Doja Cat",
+    "song": "Say So",
+    "aid": 5578942
+   },
+   "beat": {
+    "artist": "J Hus",
+    "song": "Militerian",
+    "aid": null
+   },
+   "caption": "Doja Cat's Say So riding J Hus's Militerian beat. Pop vocal, UK drill-afro bounce, locked bar for bar.",
+   "media": "media/say-so-x-militerian-v2.mp4",
+   "sha1": "bc8a47bcf251b53d999b2d5f6a01e1ee71eec6e7",
+   "bytes": 19071480,
+   "dur": 56.7,
+   "explicit": false,
+   "added": "2026-12-03",
+   "poster": "media/say-so-x-militerian-v2.jpg",
+   "poster_sha1": "2c493c6aad9ae3056ea00d48f0d0c3dc5c935e56",
+   "hk": 14.74,
+   "bpm": 112.3
+  },
+  {
+   "slug": "watch-her-turn-into-gta-vi",
+   "type": "video",
+   "artists": "Kendrick Lamar × Doja Cat",
+   "title": "Watch her turn into GTA VI",
+   "vocal": {
+    "artist": "Kendrick Lamar",
+    "song": "Not Like Us"
+   },
+   "beat": {
+    "artist": "Doja Cat",
+    "song": "Paint The Town Red"
+   },
+   "caption": "Doja turns into a GTA VI character mid-song. Not Like Us on the Paint The Town Red beat.",
+   "media": "media/watch-her-turn-into-gta-vi-v1.mp4",
+   "sha1": "e2b26b56b2928eeddba4e1fa6b55508d7704d8ef",
+   "bytes": 10044371,
+   "dur": 26.4,
+   "poster": "media/watch-her-turn-into-gta-vi-v1.jpg",
+   "poster_sha1": "577ed2553bab9bef3960ddd9a9f3ce6d2983e011",
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 3.41,
+   "bpm": 99.4
+  },
+  {
+   "slug": "in-da-club-x-big-dawgs",
+   "type": "audio",
+   "artists": "50 Cent × Hanumankind",
+   "title": "In Da Club on the Big Dawgs beat",
+   "vocal": {
+    "artist": "50 Cent",
+    "song": "In Da Club",
+    "aid": 66
+   },
+   "beat": {
+    "artist": "Hanumankind",
+    "song": "Big Dawgs",
+    "aid": 63097132
+   },
+   "caption": "50 Cent's In Da Club verse on Hanumankind's Big Dawgs beat, both at 90 BPM.",
+   "media": "media/in-da-club-x-big-dawgs.mp3",
+   "sha1": "7c82fddc3751cc007caa4c45c1b09cf59e62f07b",
+   "bytes": 904249,
+   "dur": 37.4,
+   "explicit": true,
+   "added": "2026-12-02",
+   "hk": 5.87,
+   "bpm": 117.5
+  },
+  {
+   "slug": "gangsta-x-wayne-x-2pac",
+   "type": "video",
+   "artists": "Lil Wayne × 2Pac × Additup",
+   "title": "Two legends on the Gangsta B*tch beat",
+   "vocal": {
+    "artist": "Lil Wayne & 2Pac",
+    "song": "She Will / I Get Around"
+   },
+   "beat": {
+    "artist": "Additup",
+    "song": "Gangsta B*tch"
+   },
+   "caption": "A Lil Wayne verse and a 2Pac verse on Additup's Gangsta B*tch beat. Who did it better?",
+   "media": "media/gangsta-x-wayne-x-2pac-v1.mp4",
+   "sha1": "223c5f46d99f07d33efc01d4899c1f22cf533cc5",
+   "bytes": 24489340,
+   "dur": 65.2,
+   "explicit": true,
+   "added": "2026-12-02",
+   "hk": 42.47,
+   "bpm": 147.7,
+   "poster": "media/gangsta-x-wayne-x-2pac-v1.jpg",
+   "poster_sha1": "1bae9b3fe48fe262ed8953d26c56e6759064ec27"
+  },
+  {
+   "slug": "fun-x-jerusalema",
+   "type": "audio",
+   "artists": "Rema × Master KG",
+   "title": "FUN on the Jerusalema beat",
+   "vocal": {
+    "artist": "Rema",
+    "song": "FUN"
+   },
+   "beat": {
+    "artist": "Master KG & Nomcebo",
+    "song": "Jerusalema"
+   },
+   "caption": "Rema on the Jerusalema beat. Better than the original?",
+   "media": "media/fun-x-jerusalema.mp3",
+   "sha1": "acc2decb5827ff13ee2c7d70f280e9331406355e",
+   "bytes": 697684,
+   "dur": 29.0,
+   "explicit": false,
+   "added": "2026-12-02",
+   "blend": "fun-x-jerusalema",
+   "hk": 14.07,
+   "bpm": 123.0
+  },
+  {
+   "slug": "luther-x-million-dollar-baby",
+   "type": "audio",
+   "artists": "Kendrick Lamar & SZA × Tommy Richman",
+   "title": "luther on the Million Dollar Baby beat",
+   "vocal": {
+    "artist": "Kendrick Lamar & SZA",
+    "song": "luther",
+    "aid": 525046
+   },
+   "beat": {
+    "artist": "Tommy Richman",
+    "song": "Million Dollar Baby",
+    "aid": 56444382
+   },
+   "caption": "luther's smooth hook floating on Tommy Richman's Million Dollar Baby groove.",
+   "media": "media/luther-x-million-dollar-baby.mp3",
+   "sha1": "73a4a49dc33d3348c0f8c837517b73572478721b",
+   "bytes": 1092957,
+   "dur": 45.3,
+   "explicit": false,
+   "added": "2026-12-02",
+   "hk": 9.15,
+   "bpm": 136.0
+  },
+  {
+   "slug": "elumelu-x-show-you-the-money",
+   "type": "audio",
+   "artists": "Young Jonn × Wizkid",
+   "title": "Elumelu on the Show You the Money beat",
+   "vocal": {
+    "artist": "Young Jonn",
+    "song": "Elumelu"
+   },
+   "beat": {
+    "artist": "Wizkid",
+    "song": "Show You the Money"
+   },
+   "caption": "Young Jonn and Wizkid in one song. Did this go too hard?",
+   "media": "media/elumelu-x-show-you-the-money.mp3",
+   "sha1": "810a1ad069564b21f3b8bf355658d36d41628fc8",
+   "bytes": 697684,
+   "dur": 29.0,
+   "explicit": false,
+   "added": "2026-12-02",
+   "blend": "elumelu-x-show-you-the-money",
+   "hk": 21.99,
+   "bpm": 123.0
+  },
+  {
+   "slug": "skeeyee-x-munch",
+   "type": "audio",
+   "artists": "Sexyy Red × Ice Spice",
+   "title": "SkeeYee on the Munch beat",
+   "vocal": {
+    "artist": "Sexyy Red",
+    "song": "SkeeYee",
+    "aid": 15299377
+   },
+   "beat": {
+    "artist": "Ice Spice",
+    "song": "Munch (Feelin' U)",
+    "aid": 102426952
+   },
+   "caption": "Sexyy Red's SkeeYee on Ice Spice's Munch beat. Pure TikTok energy.",
+   "media": "media/skeeyee-x-munch.mp3",
+   "sha1": "ea6206c82d99362cd01aaa57450d3b88246f4099",
+   "bytes": 978855,
+   "dur": 40.5,
+   "explicit": true,
+   "added": "2026-12-02",
+   "hk": 19.6,
+   "bpm": 112.3
+  },
+  {
+   "slug": "go-low-remix",
+   "type": "audio",
+   "artists": "L.A.X × Wizkid",
+   "title": "Go Low (Remix)",
+   "vocal": {
+    "artist": "L.A.X ft. Wizkid",
+    "song": "Go Low (Remix)"
+   },
+   "beat": {
+    "artist": "L.A.X",
+    "song": "Go Low"
+   },
+   "caption": "L.A.X and Wizkid's Go Low remix, the one everyone's dancing to.",
+   "media": "media/go-low-remix.mp3",
+   "sha1": "33c6ab2ce9f3f4ceddc5f0c1cb92e0b4e0618eee",
+   "bytes": 649876,
+   "dur": 27.0,
+   "explicit": false,
+   "added": "2026-12-02",
+   "hk": 7.2,
+   "bpm": 112.3
+  },
+  {
+   "slug": "come-closer-x-talibans",
+   "type": "audio",
+   "artists": "Wizkid & Drake × Byron Messia",
+   "title": "Come Closer on the Talibans beat",
+   "vocal": {
+    "artist": "Wizkid & Drake",
+    "song": "Come Closer"
+   },
+   "beat": {
+    "artist": "Byron Messia",
+    "song": "Talibans"
+   },
+   "caption": "Wizkid & Drake on a dancehall beat. Rate it 1 to 10.",
+   "media": "media/come-closer-x-talibans.mp3",
+   "sha1": "4d214da10759ebb7b125689d3793f28c1ee866b7",
+   "bytes": 697684,
+   "dur": 29.0,
+   "explicit": false,
+   "added": "2026-12-02",
+   "blend": "come-closer-x-talibans",
+   "hk": 6.36,
+   "bpm": 136.0
+  },
+  {
+   "slug": "bonnie-clyde-x-big-dawgs",
+   "type": "audio",
+   "artists": "JAY-Z × Hanumankind",
+   "title": "'03 Bonnie & Clyde on the Big Dawgs beat",
+   "vocal": {
+    "artist": "JAY-Z & Beyoncé",
+    "song": "'03 Bonnie & Clyde",
+    "aid": 1309
+   },
+   "beat": {
+    "artist": "Hanumankind",
+    "song": "Big Dawgs",
+    "aid": 63097132
+   },
+   "caption": "JAY-Z and Beyoncé's '03 Bonnie & Clyde on the Big Dawgs beat.",
+   "media": "media/bonnie-clyde-x-big-dawgs.mp3",
+   "sha1": "b85142b25680df0eecce19fac64e2c9c61af21b8",
+   "bytes": 903622,
+   "dur": 37.4,
+   "explicit": true,
+   "added": "2026-12-02",
+   "hk": 7.01,
+   "bpm": 117.5
+  },
+  {
+   "slug": "ku-lo-sa-x-controlla",
+   "type": "audio",
+   "artists": "Oxlade × Drake",
+   "title": "KU LO SA on the Controlla beat",
+   "vocal": {
+    "artist": "Oxlade",
+    "song": "KU LO SA"
+   },
+   "beat": {
+    "artist": "Drake",
+    "song": "Controlla"
+   },
+   "caption": "Oxlade on Drake's Controlla. Who did it better?",
+   "media": "media/ku-lo-sa-x-controlla.mp3",
+   "sha1": "0bc5470044b02433f177cede7952da774acd2025",
+   "bytes": 697684,
+   "dur": 29.0,
+   "explicit": false,
+   "added": "2026-12-02",
+   "blend": "ku-lo-sa-x-controlla",
+   "hk": 19.53,
+   "bpm": 123.0
+  },
+  {
+   "slug": "buga-x-mnike",
+   "type": "audio",
+   "artists": "Kizz Daniel × Tyler ICU",
+   "title": "Buga on the Mnike beat",
+   "vocal": {
+    "artist": "Kizz Daniel",
+    "song": "Buga"
+   },
+   "beat": {
+    "artist": "Tyler ICU",
+    "song": "Mnike"
+   },
+   "caption": "Kizz Daniel's Buga on the Mnike amapiano beat.",
+   "media": "media/buga-x-mnike.mp3",
+   "sha1": "425629ae16e47e48d285a01638cc351799c96536",
+   "bytes": 697684,
+   "dur": 29.0,
+   "explicit": false,
+   "added": "2026-12-02",
+   "blend": "buga-x-mnike",
+   "hk": 17.02,
+   "bpm": 152.0
+  },
+  {
+   "slug": "higher-x-asibe-happy",
+   "type": "audio",
+   "artists": "Burna Boy × Kabza De Small",
+   "title": "Higher on the Asibe Happy beat",
+   "vocal": {
+    "artist": "Burna Boy",
+    "song": "Higher"
+   },
+   "beat": {
+    "artist": "Kabza De Small",
+    "song": "Asibe Happy"
+   },
+   "caption": "Burna Boy's Higher on Kabza De Small's Asibe Happy.",
+   "media": "media/higher-x-asibe-happy.mp3",
+   "sha1": "747d74dc7667fd2defb523c9901b3d5021b87c01",
+   "bytes": 697684,
+   "dur": 29.0,
+   "explicit": false,
+   "added": "2026-12-02",
+   "blend": "higher-x-asibe-happy",
+   "hk": 11.19,
+   "bpm": 112.3
+  },
+  {
+   "slug": "joha-x-jerusalema",
+   "type": "audio",
+   "artists": "Asake × Master KG",
+   "title": "Joha on the Jerusalema beat",
+   "vocal": {
+    "artist": "Asake",
+    "song": "Joha"
+   },
+   "beat": {
+    "artist": "Master KG",
+    "song": "Jerusalema"
+   },
+   "caption": "Asake's Joha on the Jerusalema beat.",
+   "media": "media/joha-x-jerusalema.mp3",
+   "sha1": "98c18bfa13cebac08808a788cdb0fd81e747a542",
+   "bytes": 697684,
+   "dur": 29.0,
+   "explicit": false,
+   "added": "2026-12-02",
+   "blend": "joha-x-jerusalema",
+   "hk": 16.0,
+   "bpm": 123.0
+  },
+  {
+   "slug": "wandes-bop-x-laho-ii",
+   "type": "audio",
+   "artists": "Fireboy DML × Shallipopi",
+   "title": "Wande's Bop on the Laho II beat",
+   "vocal": {
+    "artist": "Fireboy DML",
+    "song": "Wande's Bop"
+   },
+   "beat": {
+    "artist": "Shallipopi",
+    "song": "Laho II"
+   },
+   "caption": "Fireboy DML's Wande's Bop on Shallipopi's Laho II.",
+   "media": "media/wandes-bop-x-laho-ii.mp3",
+   "sha1": "6d503351c17f4adb7650340f44f10fe18caf6598",
+   "bytes": 697684,
+   "dur": 29.0,
+   "explicit": false,
+   "added": "2026-12-02",
+   "blend": "wandes-bop-x-laho-ii",
+   "hk": 10.87,
+   "bpm": 143.6
+  },
+  {
+   "slug": "stronger-x-levitating",
+   "type": "audio",
+   "artists": "Kanye West × Dua Lipa",
+   "title": "Stronger on the Levitating beat",
+   "vocal": {
+    "artist": "Kanye West",
+    "song": "Stronger"
+   },
+   "beat": {
+    "artist": "Dua Lipa",
+    "song": "Levitating"
+   },
+   "caption": "Kanye's Stronger on Dua Lipa's Levitating groove. Same tempo, no stretch.",
+   "media": "media/stronger-x-levitating.mp3",
+   "sha1": "dfccda88a8a44d6aa07c7b65bdfa1f89d639da9a",
+   "bytes": 1947684,
+   "dur": 60.6,
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 50.13,
+   "bpm": 103.0
+  },
+  {
+   "slug": "pound-town-x-kill-bill",
+   "type": "audio",
+   "artists": "Sexyy Red × SZA",
+   "title": "Pound Town on the Kill Bill beat",
+   "vocal": {
+    "artist": "Sexyy Red",
+    "song": "Pound Town"
+   },
+   "beat": {
+    "artist": "SZA",
+    "song": "Kill Bill"
+   },
+   "caption": "Sexyy Red's Pound Town bars over SZA's Kill Bill.",
+   "media": "media/pound-town-x-kill-bill.mp3",
+   "sha1": "81a5e2732cb3cca0edbe670bfc766e267ad16cd9",
+   "bytes": 1907560,
+   "dur": 59.4,
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 39.15,
+   "bpm": 89.0
+  },
+  {
+   "slug": "redrum-x-till-i-collapse",
+   "type": "audio",
+   "artists": "21 Savage × Eminem",
+   "title": "redrum on the Till I Collapse beat",
+   "vocal": {
+    "artist": "21 Savage",
+    "song": "redrum"
+   },
+   "beat": {
+    "artist": "Eminem",
+    "song": "Till I Collapse"
+   },
+   "caption": "21 Savage's redrum on Eminem's Till I Collapse drums.",
+   "media": "media/redrum-x-till-i-collapse.mp3",
+   "sha1": "122c3ec058adf8614e6b66a53a8a971217cc6fc8",
+   "bytes": 1890006,
+   "dur": 58.8,
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 7.04,
+   "bpm": 86.0
+  },
+  {
+   "slug": "squabble-up-x-yeah",
+   "type": "audio",
+   "artists": "Kendrick Lamar × Usher",
+   "title": "squabble up on the Yeah! beat",
+   "vocal": {
+    "artist": "Kendrick Lamar",
+    "song": "squabble up"
+   },
+   "beat": {
+    "artist": "Usher",
+    "song": "Yeah!"
+   },
+   "caption": "Kendrick's squabble up on Usher's Yeah! beat. GNX meets the club classic.",
+   "media": "media/squabble-up-x-yeah.mp3",
+   "sha1": "013144f3044f72d42b74c7f3abe43ade13d3eada",
+   "bytes": 1909232,
+   "dur": 59.4,
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 48.04,
+   "bpm": 105.0
+  },
+  {
+   "slug": "peru-x-calm-down",
+   "type": "audio",
+   "artists": "Fireboy DML × Rema",
+   "title": "Peru on the Calm Down beat",
+   "vocal": {
+    "artist": "Fireboy DML",
+    "song": "Peru"
+   },
+   "beat": {
+    "artist": "Rema",
+    "song": "Calm Down"
+   },
+   "caption": "Fireboy's Peru on Rema's Calm Down. Two Afrobeats anthems, one groove.",
+   "media": "media/peru-x-calm-down.mp3",
+   "sha1": "df0d221375fd4a525d614379541d25b42610f06d",
+   "bytes": 1946012,
+   "dur": 60.6,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 6.2,
+   "bpm": 107.0
+  },
+  {
+   "slug": "water-x-under-the-influence",
+   "type": "audio",
+   "artists": "Tyla × Chris Brown",
+   "title": "Water on the Under The Influence beat",
+   "vocal": {
+    "artist": "Tyla",
+    "song": "Water"
+   },
+   "beat": {
+    "artist": "Chris Brown",
+    "song": "Under The Influence"
+   },
+   "caption": "Tyla's Water on Chris Brown's Under The Influence.",
+   "media": "media/water-x-under-the-influence.mp3",
+   "sha1": "d992ef27e9101156de678ecd4311194a72ca4cd1",
+   "bytes": 1911740,
+   "dur": 59.5,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 32.88,
+   "bpm": 117.0
+  },
+  {
+   "slug": "body-x-nice-for-what",
+   "type": "audio",
+   "artists": "Megan Thee Stallion × Drake",
+   "title": "Body on the Nice For What beat",
+   "vocal": {
+    "artist": "Megan Thee Stallion",
+    "song": "Body"
+   },
+   "beat": {
+    "artist": "Drake",
+    "song": "Nice For What"
+   },
+   "caption": "Megan's Body on Drake's Nice For What bounce.",
+   "media": "media/body-x-nice-for-what.mp3",
+   "sha1": "b36cc7bae434fb89613fc4e6cea7bd9e963b2025",
+   "bytes": 1897529,
+   "dur": 59.0,
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 37.57,
+   "bpm": 93.0
+  },
+  {
+   "slug": "mamushi-x-like-that",
+   "type": "audio",
+   "artists": "Megan Thee Stallion × Future",
+   "title": "Mamushi on the Like That beat",
+   "vocal": {
+    "artist": "Megan Thee Stallion",
+    "song": "Mamushi"
+   },
+   "beat": {
+    "artist": "Future & Metro Boomin",
+    "song": "Like That"
+   },
+   "caption": "Megan's Mamushi on the Like That beat.",
+   "media": "media/mamushi-x-like-that.mp3",
+   "sha1": "23dc11651c5640b0e0de3bc02cca12d6bdebc816",
+   "bytes": 1904216,
+   "dur": 59.3,
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 5.94,
+   "bpm": 80.7
+  },
+  {
+   "slug": "kiss-me-more-x-without-me",
+   "type": "audio",
+   "artists": "Doja Cat × Eminem",
+   "title": "Kiss Me More on the Without Me beat",
+   "vocal": {
+    "artist": "Doja Cat",
+    "song": "Kiss Me More"
+   },
+   "beat": {
+    "artist": "Eminem",
+    "song": "Without Me"
+   },
+   "caption": "Doja's Kiss Me More on Eminem's Without Me.",
+   "media": "media/kiss-me-more-x-without-me.mp3",
+   "sha1": "ff2c9c9cf0fd5939613ce9f1096a2fb6b63cea82",
+   "bytes": 1923442,
+   "dur": 59.9,
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 6.43,
+   "bpm": 112.0
+  },
+  {
+   "slug": "mi-gente-x-soso",
+   "type": "audio",
+   "artists": "J Balvin × Omah Lay",
+   "title": "Mi Gente on the soso beat",
+   "vocal": {
+    "artist": "J Balvin",
+    "song": "Mi Gente"
+   },
+   "beat": {
+    "artist": "Omah Lay",
+    "song": "soso"
+   },
+   "caption": "Reggaeton meets Afrobeats: Mi Gente on Omah Lay's soso.",
+   "media": "media/mi-gente-x-soso.mp3",
+   "sha1": "97e610db7d8ecf4a9398974d5d5d567e72877600",
+   "bytes": 1909232,
+   "dur": 59.4,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 48.32,
+   "bpm": 105.5
+  },
+  {
+   "slug": "gasolina-x-charm",
+   "type": "audio",
+   "artists": "Daddy Yankee × Rema",
+   "title": "Gasolina on the Charm beat",
+   "vocal": {
+    "artist": "Daddy Yankee",
+    "song": "Gasolina"
+   },
+   "beat": {
+    "artist": "Rema",
+    "song": "Charm"
+   },
+   "caption": "Gasolina on Rema's Charm. Old-school reggaeton, new-school Afro.",
+   "media": "media/gasolina-x-charm.mp3",
+   "sha1": "df9b2d30c960cf57a2e2c85008444b94c7ebb450",
+   "bytes": 1927622,
+   "dur": 60.0,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 5.97,
+   "bpm": 97.5
+  },
+  {
+   "slug": "hips-dont-lie-x-commas",
+   "type": "audio",
+   "artists": "Shakira × Ayra Starr",
+   "title": "Hips Don't Lie on the Commas beat",
+   "vocal": {
+    "artist": "Shakira",
+    "song": "Hips Don't Lie"
+   },
+   "beat": {
+    "artist": "Ayra Starr",
+    "song": "Commas"
+   },
+   "caption": "Shakira's Hips Don't Lie on Ayra Starr's Commas.",
+   "media": "media/hips-dont-lie-x-commas.mp3",
+   "sha1": "80079fab83e809c7189d9e329b9998e7f8ce3929",
+   "bytes": 1928458,
+   "dur": 60.0,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 48.51,
+   "bpm": 136.0
+  },
+  {
+   "slug": "too-sweet-x-houdini",
+   "type": "audio",
+   "artists": "Hozier × Dua Lipa",
+   "title": "Too Sweet on the Houdini beat",
+   "vocal": {
+    "artist": "Hozier",
+    "song": "Too Sweet"
+   },
+   "beat": {
+    "artist": "Dua Lipa",
+    "song": "Houdini"
+   },
+   "caption": "Hozier's Too Sweet on Dua Lipa's Houdini.",
+   "media": "media/too-sweet-x-houdini.mp3",
+   "sha1": "8a789cc329f8485daa5b1680961385103a0fddfd",
+   "bytes": 1911740,
+   "dur": 59.5,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 42.07,
+   "bpm": 117.0
+  },
+  {
+   "slug": "flowers-x-houdini",
+   "type": "audio",
+   "artists": "Miley Cyrus × Dua Lipa",
+   "title": "Flowers on the Houdini beat",
+   "vocal": {
+    "artist": "Miley Cyrus",
+    "song": "Flowers"
+   },
+   "beat": {
+    "artist": "Dua Lipa",
+    "song": "Houdini"
+   },
+   "caption": "Miley's Flowers on Dua Lipa's Houdini.",
+   "media": "media/flowers-x-houdini.mp3",
+   "sha1": "62b3c06510761a71898fa7f2e2a7ee4f64fe15d6",
+   "bytes": 1911740,
+   "dur": 59.5,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 42.07,
+   "bpm": 117.0
+  },
+  {
+   "slug": "circles-x-forever",
+   "type": "audio",
+   "artists": "Post Malone × Chris Brown",
+   "title": "Circles on the Forever beat",
+   "vocal": {
+    "artist": "Post Malone",
+    "song": "Circles"
+   },
+   "beat": {
+    "artist": "Chris Brown",
+    "song": "Forever"
+   },
+   "caption": "Post Malone's Circles on Chris Brown's Forever.",
+   "media": "media/circles-x-forever.mp3",
+   "sha1": "2816a173e2d9448235925057777dfe7cfbfb9e92",
+   "bytes": 1928458,
+   "dur": 60.0,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 42.54,
+   "bpm": 120.0
+  },
+  {
+   "slug": "suga-x-say-so",
+   "type": "audio",
+   "artists": "Rema × Doja Cat",
+   "title": "SUGA on the Say So beat",
+   "vocal": {
+    "artist": "Rema",
+    "song": "SUGA"
+   },
+   "beat": {
+    "artist": "Doja Cat",
+    "song": "Say So"
+   },
+   "caption": "Rema's SUGA on Doja's Say So disco groove.",
+   "media": "media/suga-x-say-so.mp3",
+   "sha1": "4a7b1939545c0e81fc132a747b41a238ebd93d63",
+   "bytes": 1945176,
+   "dur": 60.5,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 43.82,
+   "bpm": 111.0
+  },
+  {
+   "slug": "taste-x-strangers",
+   "type": "audio",
+   "artists": "Sabrina Carpenter × Kenya Grace",
+   "title": "Taste on the Strangers beat",
+   "vocal": {
+    "artist": "Sabrina Carpenter",
+    "song": "Taste"
+   },
+   "beat": {
+    "artist": "Kenya Grace",
+    "song": "Strangers"
+   },
+   "caption": "Sabrina's Taste on Kenya Grace's Strangers.",
+   "media": "media/taste-x-strangers.mp3",
+   "sha1": "2fbd2c8e82f7a122b58d669384f8b524ea6420bc",
+   "bytes": 1905888,
+   "dur": 59.3,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 40.45,
+   "bpm": 86.0
+  },
+  {
+   "slug": "shake-it-off-x-end-of-beginning",
+   "type": "audio",
+   "artists": "Taylor Swift × Djo",
+   "title": "Shake It Off on the End of Beginning beat",
+   "vocal": {
+    "artist": "Taylor Swift",
+    "song": "Shake It Off"
+   },
+   "beat": {
+    "artist": "Djo",
+    "song": "End of Beginning"
+   },
+   "caption": "Taylor's Shake It Off on Djo's End of Beginning.",
+   "media": "media/shake-it-off-x-end-of-beginning.mp3",
+   "sha1": "bbf1c57f3f0d9756995ddb05b8fc7a910ffaa70a",
+   "bytes": 1927622,
+   "dur": 60.0,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 48.0,
+   "bpm": 159.0
+  },
+  {
+   "slug": "up-x-militerian",
+   "type": "audio",
+   "artists": "Cardi B × J Hus",
+   "title": "Up on the Militerian beat",
+   "vocal": {
+    "artist": "Cardi B",
+    "song": "Up"
+   },
+   "beat": {
+    "artist": "J Hus",
+    "song": "Militerian"
+   },
+   "caption": "Cardi's Up on J Hus and Naira Marley's Militerian.",
+   "media": "media/up-x-militerian.mp3",
+   "sha1": "18bb4458b5565c35c14eabad24b6c84914edf6ff",
+   "bytes": 2451952,
+   "dur": 61.1,
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 6.55,
+   "bpm": 110.0
+  },
+  {
+   "slug": "break-ya-neck-x-militerian",
+   "type": "audio",
+   "artists": "Busta Rhymes × J Hus",
+   "title": "Break Ya Neck on the Militerian beat",
+   "vocal": {
+    "artist": "Busta Rhymes",
+    "song": "Break Ya Neck"
+   },
+   "beat": {
+    "artist": "J Hus",
+    "song": "Militerian"
+   },
+   "caption": "Busta's Break Ya Neck on Militerian.",
+   "media": "media/break-ya-neck-x-militerian.mp3",
+   "sha1": "ab9f09b56397f12bf86fb3408d1d9c794e6aeca2",
+   "bytes": 2451952,
+   "dur": 61.1,
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 49.62,
+   "bpm": 110.0
+  },
+  {
+   "slug": "dumebi-x-militerian",
+   "type": "audio",
+   "artists": "Rema × J Hus",
+   "title": "Dumebi on the Militerian beat",
+   "vocal": {
+    "artist": "Rema",
+    "song": "Dumebi"
+   },
+   "beat": {
+    "artist": "J Hus",
+    "song": "Militerian"
+   },
+   "caption": "Rema's Dumebi on Militerian. Lagos meets London.",
+   "media": "media/dumebi-x-militerian.mp3",
+   "sha1": "95db5d9360be7376cd5bc7a05f1fccdaafe2534b",
+   "bytes": 2451952,
+   "dur": 61.1,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 6.55,
+   "bpm": 110.0
+  },
+  {
+   "slug": "laho-ii-x-militerian",
+   "type": "audio",
+   "artists": "Shallipopi × J Hus",
+   "title": "Laho II on the Militerian beat",
+   "vocal": {
+    "artist": "Shallipopi",
+    "song": "Laho II"
+   },
+   "beat": {
+    "artist": "J Hus",
+    "song": "Militerian"
+   },
+   "caption": "Shallipopi's Laho II on Militerian.",
+   "media": "media/laho-ii-x-militerian.mp3",
+   "sha1": "78b45a0bbd017bcee7bb90808747b54e3255c96b",
+   "bytes": 2451952,
+   "dur": 61.1,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 49.62,
+   "bpm": 110.0
+  },
+  {
+   "slug": "skeeyee-x-militerian",
+   "type": "audio",
+   "artists": "Sexyy Red × J Hus",
+   "title": "SkeeYee on the Militerian beat",
+   "vocal": {
+    "artist": "Sexyy Red",
+    "song": "SkeeYee"
+   },
+   "beat": {
+    "artist": "J Hus",
+    "song": "Militerian"
+   },
+   "caption": "Sexyy Red's SkeeYee on Militerian.",
+   "media": "media/skeeyee-x-militerian.mp3",
+   "sha1": "f942c74e13455e98df5f78c0db2c64f642865487",
+   "bytes": 2451952,
+   "dur": 61.1,
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 6.55,
+   "bpm": 110.0
+  },
+  {
+   "slug": "houdini-x-doechii-x-michael-jackson",
+   "type": "audio",
+   "artists": "Dua Lipa × Doechii × Michael Jackson",
+   "title": "Houdini × Nissan Altima × Bad (3-min mix)",
+   "vocal": {
+    "artist": "Doechii & Michael Jackson",
+    "song": "Nissan Altima & Bad"
+   },
+   "beat": {
+    "artist": "Dua Lipa",
+    "song": "Houdini"
+   },
+   "caption": "Three minutes: Doechii and Michael Jackson ride Dua Lipa's Houdini.",
+   "media": "media/houdini-x-doechii-x-michael-jackson.mp3",
+   "sha1": "fd69336e5ff5828f3b8b6b77a1e9ebe6e54922ab",
+   "bytes": 5783713,
+   "dur": 180.5,
+   "explicit": true,
+   "added": "2026-12-04",
+   "hk": 140.53,
+   "bpm": 117.0
+  },
+  {
+   "slug": "alte-megamix",
+   "type": "audio",
+   "artists": "Suono Sai × Zaylevelten × DaveTheOracle",
+   "title": "Alte megamix",
+   "vocal": {
+    "artist": "Suono Sai",
+    "song": "Para Boy"
+   },
+   "beat": {
+    "artist": "Zaylevelten",
+    "song": "Lowzy"
+   },
+   "caption": "Every new alte blend back to back: Para Boy, 4:44 Freestyle, Gidigba, Lowzy, Escaladizzy, Fly, Wuse Tu.",
+   "media": "media/alte-megamix.mp3",
+   "sha1": "441802343bf5f07842603b3ee8e67affbbb23cd6",
+   "bytes": 4492887,
+   "dur": 186.9,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 57.75,
+   "bpm": 115.0
+  },
+  {
+   "slug": "444-x-para-boy",
+   "type": "audio",
+   "artists": "DaveTheOracle × Suono Sai",
+   "title": "4:44 Freestyle on the Para Boy beat",
+   "vocal": {
+    "artist": "DaveTheOracle, Monochrome & Zen Univrse",
+    "song": "4:44 FREESTYLE"
+   },
+   "beat": {
+    "artist": "Suono Sai",
+    "song": "Para Boy"
+   },
+   "caption": "4:44 Freestyle on the Para Boy beat. Same 114 BPM, same key.",
+   "media": "media/444-x-para-boy.mp3",
+   "sha1": "22b56b9c1d74b3b2f12d7342082ca45dc38d4f43",
+   "bytes": 517847,
+   "dur": 25.5,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 0.58,
+   "bpm": 114.0
+  },
+  {
+   "slug": "para-boy-x-444",
+   "type": "audio",
+   "artists": "Suono Sai × DaveTheOracle",
+   "title": "Para Boy on the 4:44 Freestyle beat",
+   "vocal": {
+    "artist": "Suono Sai",
+    "song": "Para Boy"
+   },
+   "beat": {
+    "artist": "DaveTheOracle, Monochrome & Zen Univrse",
+    "song": "4:44 FREESTYLE"
+   },
+   "caption": "Suono Sai's Para Boy on the 4:44 Freestyle beat.",
+   "media": "media/para-boy-x-444.mp3",
+   "sha1": "24a9eadcbabca68e6d4b5dba40e057c357b0c5a5",
+   "bytes": 677194,
+   "dur": 33.5,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 15.19,
+   "bpm": 114.0
+  },
+  {
+   "slug": "para-boy-x-gidigba",
+   "type": "audio",
+   "artists": "Suono Sai × 1Drag",
+   "title": "Para Boy on the Gidigba beat",
+   "vocal": {
+    "artist": "Suono Sai",
+    "song": "Para Boy"
+   },
+   "beat": {
+    "artist": "1Drag & Suono Sai",
+    "song": "Gidigba"
+   },
+   "caption": "Para Boy on the Gidigba beat.",
+   "media": "media/para-boy-x-gidigba.mp3",
+   "sha1": "5a80fa9960d2b65c8a5c7d7af3781e6ecf49dd23",
+   "bytes": 671447,
+   "dur": 33.2,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 19.5,
+   "bpm": 115.0
+  },
+  {
+   "slug": "lowzy-x-escaladizzy",
+   "type": "audio",
+   "artists": "Zaylevelten × MaVo",
+   "title": "Lowzy on the Escaladizzy beat",
+   "vocal": {
+    "artist": "Zaylevelten",
+    "song": "Lowzy"
+   },
+   "beat": {
+    "artist": "MaVo",
+    "song": "Escaladizzy"
+   },
+   "caption": "Lowzy on Escaladizzy, both 118 BPM.",
+   "media": "media/lowzy-x-escaladizzy.mp3",
+   "sha1": "524e5139a89b83875f8ead67cbd3d387497e0942",
+   "bytes": 699136,
+   "dur": 34.6,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 7.69,
+   "bpm": 118.0
+  },
+  {
+   "slug": "fly-x-para-boy",
+   "type": "audio",
+   "artists": "Zaylevelten × Suono Sai",
+   "title": "Fly on the Para Boy beat",
+   "vocal": {
+    "artist": "Zaylevelten",
+    "song": "Fly"
+   },
+   "beat": {
+    "artist": "Suono Sai",
+    "song": "Para Boy"
+   },
+   "caption": "Fly on the Para Boy beat.",
+   "media": "media/fly-x-para-boy.mp3",
+   "sha1": "67b09263e71e888f232b675bf7b84df3a5db7599",
+   "bytes": 691300,
+   "dur": 34.2,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 11.1,
+   "bpm": 114.0
+  },
+  {
+   "slug": "wuse-tu-x-lowzy",
+   "type": "audio",
+   "artists": "Zaylevelten & MaVo × Zaylevelten",
+   "title": "Wuse Tu on the Lowzy beat",
+   "vocal": {
+    "artist": "Zaylevelten & MaVo",
+    "song": "Wuse Tu"
+   },
+   "beat": {
+    "artist": "Zaylevelten",
+    "song": "Lowzy"
+   },
+   "caption": "Wuse Tu on the Lowzy beat.",
+   "media": "media/wuse-tu-x-lowzy.mp3",
+   "sha1": "a1ab11c06749f57219778ed7e4e79411c86f15de",
+   "bytes": 676671,
+   "dur": 33.5,
+   "explicit": false,
+   "added": "2026-12-04",
+   "hk": 5.9,
+   "bpm": 118.0
+  }
+ ]
+}
