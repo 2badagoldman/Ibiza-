@@ -3,61 +3,77 @@
  "week": "2026-12-04",
  "next": "2026-12-05",
  "sources": [
-  "Billboard Hot 100, Hot R&B/Hip-Hop, U.S. Afrobeats, Hot Latin, Country, Dance/Electronic, Gospel, Christian (chart dated Dec 6 2026)",
-  "Spotify weekly charts Nov 26 2026 via kworb: global, US, UK, Nigeria, South Africa",
-  "tokchart TikTok trending Dec 4 2026; IBIZA trend pages (branch trends) Dec 4 2026"
+  "Spotify daily charts via kworb (read Dec 4 2026 evening on Lizzy's Chrome): US Dec 3, Nigeria Dec 2, South Africa Dec 2",
+  "tokchart TikTok trending audios worldwide Dec 4 2026 05:01 UTC (Boom Clap #1)",
+  "IBIZA /api/pulse?op=report Dec 4 21:50 UTC: chart heat per DJ (YouTube/Apple/Deezer tags); no fan tune-outs yet",
+  "Billboard Hot 100 + genre charts dated Dec 6 2026 (morning run)"
  ],
  "rules": "new=slot early each set, hot=play often, core=steady, cool=rest. Must-plays live in other build steps.",
  "lanes": {
   "afrobeats": [
-   {
-    "a": "Rema & Wizkid",
-    "t": "Feel Alright",
-    "st": "new"
-   },
-   {
-    "a": "Burna Boy",
-    "t": "Bigger",
-    "st": "new"
-   },
-   {
-    "a": "Tems",
-    "t": "African Love Story",
-    "st": "new"
-   },
-   {
-    "a": "Rema",
-    "t": "Velvet",
-    "st": "new"
-   },
    {
     "a": "Kidd Carder & BNXN",
     "t": "Oh My",
     "st": "new"
    },
    {
+    "a": "Abefe & Muyeez",
+    "t": "Ire",
+    "st": "new"
+   },
+   {
+    "a": "Shoday",
+    "t": "WHITE LAMBO",
+    "st": "new"
+   },
+   {
+    "a": "Olamide",
+    "t": "Alujon",
+    "st": "new"
+   },
+   {
+    "a": "2Baba",
+    "t": "Permit Me",
+    "st": "new"
+   },
+   {
+    "a": "Terry Apala",
+    "t": "Mushin",
+    "st": "new"
+   },
+   {
+    "a": "Rema & Wizkid",
+    "t": "Feel Alright",
+    "st": "hot"
+   },
+   {
+    "a": "Burna Boy",
+    "t": "Bigger",
+    "st": "hot"
+   },
+   {
+    "a": "Tems",
+    "t": "African Love Story",
+    "st": "hot"
+   },
+   {
+    "a": "Rema",
+    "t": "Velvet",
+    "st": "hot"
+   },
+   {
     "a": "Rema",
     "t": "TANZANIA",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Rema",
     "t": "SUGA",
-    "st": "new"
-   },
-   {
-    "a": "Rema",
-    "t": "Oh No",
     "st": "hot"
    },
    {
     "a": "BNXN",
     "t": "If You Like",
-    "st": "hot"
-   },
-   {
-    "a": "Zlatan, Peruzzi & Shoday",
-    "t": "INFERNO",
     "st": "hot"
    },
    {
@@ -72,17 +88,27 @@
    },
    {
     "a": "Asake",
-    "t": "Forgiveness",
-    "st": "hot"
-   },
-   {
-    "a": "Asake",
     "t": "Gratitude",
     "st": "hot"
    },
    {
-    "a": "Davido, Mayorkun & FOLA",
-    "t": "B4 B4",
+    "a": "FOLA",
+    "t": "miss u ii (nriri)",
+    "st": "hot"
+   },
+   {
+    "a": "FOLA",
+    "t": "waf",
+    "st": "hot"
+   },
+   {
+    "a": "Peruzzi, Zlatan & Shoday",
+    "t": "INFERNO",
+    "st": "hot"
+   },
+   {
+    "a": "Rema",
+    "t": "Oh No",
     "st": "hot"
    },
    {
@@ -91,23 +117,18 @@
     "st": "hot"
    },
    {
-    "a": "Victony, Don Toliver & Summer Walker",
-    "t": "Slick",
+    "a": "Davido, Mayorkun & FOLA",
+    "t": "B4 B4",
     "st": "hot"
    },
    {
-    "a": "DJ Goja, Jason Derulo & Melody",
-    "t": "Mi Chico",
+    "a": "Asake",
+    "t": "Forgiveness",
     "st": "hot"
    },
    {
-    "a": "Tyla",
-    "t": "Chanel",
-    "st": "hot"
-   },
-   {
-    "a": "FOLA",
-    "t": "miss u ii (nriri)",
+    "a": "Seyi Vibez",
+    "t": "GTA",
     "st": "hot"
    },
    {
@@ -122,7 +143,7 @@
    },
    {
     "a": "Seyi Vibez",
-    "t": "GTA",
+    "t": "VOLUME",
     "st": "hot"
    },
    {
@@ -131,17 +152,37 @@
     "st": "hot"
    },
    {
+    "a": "Victony, Don Toliver & Summer Walker",
+    "t": "Slick",
+    "st": "hot"
+   },
+   {
+    "a": "DJ Goja, Jason Derulo & Melody",
+    "t": "Mi Chico",
+    "st": "hot"
+   },
+   {
+    "a": "Dave & Tems",
+    "t": "Raindance",
+    "st": "hot"
+   },
+   {
     "a": "Shakira & Burna Boy",
     "t": "Dai Dai",
     "st": "core"
    },
    {
-    "a": "Asake & Wizkid",
+    "a": "Wizkid & Asake",
     "t": "Jogodo",
     "st": "core"
    },
    {
     "a": "Blaqbonez & Asake",
+    "t": "Chanel",
+    "st": "core"
+   },
+   {
+    "a": "Tyla",
     "t": "Chanel",
     "st": "core"
    },
@@ -164,9 +205,34 @@
     "a": "FOLA",
     "t": "Attention!",
     "st": "core"
+   },
+   {
+    "a": "Rema",
+    "t": "FUN",
+    "st": "core"
+   },
+   {
+    "a": "Asake",
+    "t": "Remember",
+    "st": "core"
    }
   ],
   "yoruba": [
+   {
+    "a": "Abefe & Muyeez",
+    "t": "Ire",
+    "st": "new"
+   },
+   {
+    "a": "Olamide",
+    "t": "Alujon",
+    "st": "new"
+   },
+   {
+    "a": "Terry Apala",
+    "t": "Mushin",
+    "st": "new"
+   },
    {
     "a": "Seyi Vibez",
     "t": "Back 2 U",
@@ -175,6 +241,11 @@
    {
     "a": "Seyi Vibez",
     "t": "GTA",
+    "st": "hot"
+   },
+   {
+    "a": "Seyi Vibez",
+    "t": "VOLUME",
     "st": "hot"
    },
    {
@@ -205,23 +276,38 @@
   ],
   "amapiano": [
    {
-    "a": "W4DE & Royal MusiQ",
-    "t": "TEZE",
+    "a": "Kabza De Small & Msaki",
+    "t": "Vukani",
     "st": "new"
    },
    {
-    "a": "Sam Deep",
-    "t": "Shela",
+    "a": "DJ Maphorisa & Xduppy",
+    "t": "Sorry Batswadi Baka",
     "st": "new"
    },
    {
-    "a": "Tman Xpress",
-    "t": "Remember",
+    "a": "ShakaMan YKTV & Royal MusiQ",
+    "t": "Xigubu",
     "st": "new"
    },
    {
     "a": "DJ Zinhle",
     "t": "Nayvee's Prayer",
+    "st": "hot"
+   },
+   {
+    "a": "Tman Xpress",
+    "t": "Remember",
+    "st": "hot"
+   },
+   {
+    "a": "Thatohatsi, Sjava & Shaunmusiq",
+    "t": "Ama hem hem",
+    "st": "hot"
+   },
+   {
+    "a": "W4DE & Royal MusiQ",
+    "t": "TEZE",
     "st": "hot"
    },
    {
@@ -236,21 +322,31 @@
    },
    {
     "a": "Royal MusiQ",
-    "t": "Hands On The Table",
+    "t": "H's On The Table",
     "st": "hot"
    },
    {
     "a": "Empro",
     "t": "Polo",
     "st": "hot"
+   },
+   {
+    "a": "Focalistic",
+    "t": "Gumba Fire",
+    "st": "hot"
+   },
+   {
+    "a": "Sam Deep",
+    "t": "Shela",
+    "st": "core"
+   },
+   {
+    "a": "DJ Maphorisa",
+    "t": "Abantwana Bakho",
+    "st": "core"
    }
   ],
   "hiphop": [
-   {
-    "a": "Drake",
-    "t": "Janice STFU",
-    "st": "new"
-   },
    {
     "a": "Lil Baby",
     "t": "Dead Fresh",
@@ -267,8 +363,28 @@
     "st": "new"
    },
    {
+    "a": "Drake",
+    "t": "Janice STFU",
+    "st": "hot"
+   },
+   {
     "a": "Travis Scott",
     "t": "Burn This Shit Down",
+    "st": "hot"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "E85",
+    "st": "hot"
+   },
+   {
+    "a": "BigXthaPlug & Ella Langley",
+    "t": "Hell At Night",
+    "st": "hot"
+   },
+   {
+    "a": "Dave & Tems",
+    "t": "Raindance",
     "st": "hot"
    },
    {
@@ -330,6 +446,16 @@
     "a": "Lil Baby",
     "t": "Mr. Do Something",
     "st": "core"
+   },
+   {
+    "a": "Drake",
+    "t": "Headlines",
+    "st": "core"
+   },
+   {
+    "a": "J. Cole",
+    "t": "No Role Modelz",
+    "st": "core"
    }
   ],
   "rnb": [
@@ -344,13 +470,23 @@
     "st": "new"
    },
    {
+    "a": "Olivia Dean",
+    "t": "Man I Need",
+    "st": "hot"
+   },
+   {
+    "a": "Steve Lacy",
+    "t": "nothing",
+    "st": "hot"
+   },
+   {
     "a": "Steve Lacy",
     "t": "The Feeling",
     "st": "hot"
    },
    {
     "a": "Olivia Dean",
-    "t": "Man I Need",
+    "t": "So Easy (To Fall In Love)",
     "st": "hot"
    },
    {
@@ -372,33 +508,33 @@
     "a": "Victony, Don Toliver & Summer Walker",
     "t": "Slick",
     "st": "hot"
+   },
+   {
+    "a": "Kehlani",
+    "t": "Folded",
+    "st": "core"
+   },
+   {
+    "a": "Miguel",
+    "t": "Sure Thing",
+    "st": "core"
    }
   ],
   "pop": [
    {
-    "a": "Tame Impala & JENNIE",
-    "t": "Dracula",
+    "a": "PinkPantheress & Zara Larsson",
+    "t": "Stateside",
     "st": "new"
    },
    {
-    "a": "Taylor Swift",
-    "t": "Patient Zero",
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
     "st": "new"
    },
    {
-    "a": "Ariana Grande",
-    "t": "hate that i made you love me",
+    "a": "Bruno Mars",
+    "t": "Risk It All",
     "st": "new"
-   },
-   {
-    "a": "SIENNA SPIRO",
-    "t": "Great Expectation",
-    "st": "new"
-   },
-   {
-    "a": "Tate McRae",
-    "t": "Housewife",
-    "st": "hot"
    },
    {
     "a": "Justice, Tame Impala & SZA",
@@ -407,27 +543,12 @@
    },
    {
     "a": "Olivia Rodrigo",
-    "t": "stupid song",
-    "st": "hot"
-   },
-   {
-    "a": "Ashe",
-    "t": "Stop The Wedding!",
-    "st": "hot"
-   },
-   {
-    "a": "ADÉLA",
-    "t": "Nicole Kidman",
-    "st": "hot"
-   },
-   {
-    "a": "Jamie Miller",
-    "t": "Babydoll",
+    "t": "the cure",
     "st": "hot"
    },
    {
     "a": "Olivia Rodrigo",
-    "t": "the cure",
+    "t": "stupid song",
     "st": "hot"
    },
    {
@@ -436,8 +557,68 @@
     "st": "hot"
    },
    {
+    "a": "Tate McRae",
+    "t": "Housewife",
+    "st": "hot"
+   },
+   {
+    "a": "Ashe",
+    "t": "Stop The Wedding!",
+    "st": "hot"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "Man I Need",
+    "st": "hot"
+   },
+   {
+    "a": "ADÉLA",
+    "t": "Nicole Kidman",
+    "st": "hot"
+   },
+   {
+    "a": "Ariana Grande",
+    "t": "hate that i made you love me",
+    "st": "hot"
+   },
+   {
+    "a": "Tame Impala & JENNIE",
+    "t": "Dracula",
+    "st": "hot"
+   },
+   {
+    "a": "Taylor Swift",
+    "t": "Patient Zero",
+    "st": "hot"
+   },
+   {
+    "a": "SIENNA SPIRO",
+    "t": "Great Expectation",
+    "st": "hot"
+   },
+   {
+    "a": "Jamie Miller",
+    "t": "Babydoll",
+    "st": "hot"
+   },
+   {
     "a": "sombr",
     "t": "back to friends",
+    "st": "hot"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "drop dead",
+    "st": "hot"
+   },
+   {
+    "a": "Harry Styles",
+    "t": "Coming Up Roses",
+    "st": "hot"
+   },
+   {
+    "a": "Bella Kay",
+    "t": "iloveitiloveitiloveit",
     "st": "hot"
    },
    {
@@ -451,13 +632,13 @@
     "st": "hot"
    },
    {
-    "a": "Olivia Dean",
-    "t": "Man I Need",
+    "a": "ADÉLA",
+    "t": "Ain't In LA",
     "st": "hot"
    },
    {
-    "a": "ADÉLA",
-    "t": "Ain't In LA",
+    "a": "Noah Kahan",
+    "t": "Draw You Out",
     "st": "hot"
    },
    {
@@ -476,6 +657,11 @@
     "st": "core"
    },
    {
+    "a": "Justin Bieber",
+    "t": "DAISIES",
+    "st": "core"
+   },
+   {
     "a": "The Black Eyed Peas",
     "t": "Pump It",
     "st": "core"
@@ -484,22 +670,57 @@
     "a": "Lady Gaga & Bruno Mars",
     "t": "Die With A Smile",
     "st": "core"
+   },
+   {
+    "a": "Alex Warren",
+    "t": "Ordinary",
+    "st": "core"
+   },
+   {
+    "a": "Djo",
+    "t": "End of Beginning",
+    "st": "core"
    }
   ],
   "country": [
    {
-    "a": "Stella Lefty",
-    "t": "Boston",
+    "a": "Ella Langley",
+    "t": "weren't for the wind",
     "st": "new"
    },
    {
-    "a": "Koe Wetzel & Ella Langley",
-    "t": "Jaded",
+    "a": "Ella Langley & Morgan Wallen",
+    "t": "I Can't Love You Anymore",
     "st": "new"
    },
    {
     "a": "Ella Langley",
     "t": "Choosin' Texas",
+    "st": "hot"
+   },
+   {
+    "a": "Stella Lefty",
+    "t": "Boston",
+    "st": "hot"
+   },
+   {
+    "a": "Koe Wetzel & Ella Langley",
+    "t": "Jaded",
+    "st": "hot"
+   },
+   {
+    "a": "Ella Langley",
+    "t": "Be Her",
+    "st": "hot"
+   },
+   {
+    "a": "Whiskey Myers",
+    "t": "Broken Window Serenade",
+    "st": "hot"
+   },
+   {
+    "a": "Morgan Wallen",
+    "t": "I Got Better",
     "st": "hot"
    },
    {
@@ -513,8 +734,8 @@
     "st": "hot"
    },
    {
-    "a": "Ella Langley",
-    "t": "Be Her",
+    "a": "Zach Bryan",
+    "t": "Lies",
     "st": "hot"
    },
    {
@@ -533,12 +754,32 @@
     "st": "hot"
    },
    {
-    "a": "Whiskey Myers",
-    "t": "Broken Window Serenade",
+    "a": "BigXthaPlug & Ella Langley",
+    "t": "Hell At Night",
     "st": "hot"
+   },
+   {
+    "a": "Riley Green",
+    "t": "Worst Way",
+    "st": "core"
+   },
+   {
+    "a": "Brooks & Dunn",
+    "t": "Neon Moon",
+    "st": "core"
    }
   ],
   "latin": [
+   {
+    "a": "Anuel AA, Cosculluela & Chris Jedi",
+    "t": "LOS DIABLOS",
+    "st": "new"
+   },
+   {
+    "a": "Anuel AA & Ovy On The Drums",
+    "t": "NEBLINA",
+    "st": "new"
+   },
    {
     "a": "Myke Towers & Rauw Alejandro",
     "t": "Tremendo Desastre",
@@ -550,13 +791,23 @@
     "st": "hot"
    },
    {
-    "a": "Fuerza Regida",
-    "t": "Suzuki",
+    "a": "Bad Bunny",
+    "t": "DtMF",
     "st": "hot"
    },
    {
     "a": "Bad Bunny",
-    "t": "DtMF",
+    "t": "BAILE INoLVIDABLE",
+    "st": "hot"
+   },
+   {
+    "a": "Bad Bunny",
+    "t": "EoO",
+    "st": "hot"
+   },
+   {
+    "a": "Fuerza Regida",
+    "t": "Suzuki",
     "st": "hot"
    },
    {
@@ -578,9 +829,29 @@
     "a": "Thiago Navarro Music",
     "t": "Bonito, Bonito",
     "st": "hot"
+   },
+   {
+    "a": "Bad Bunny",
+    "t": "NUEVAYoL",
+    "st": "core"
    }
   ],
   "reggaeton": [
+   {
+    "a": "Anuel AA, Cosculluela & Chris Jedi",
+    "t": "LOS DIABLOS",
+    "st": "new"
+   },
+   {
+    "a": "Anuel AA & Ovy On The Drums",
+    "t": "NEBLINA",
+    "st": "new"
+   },
+   {
+    "a": "Anuel AA, Blessd & Wisin",
+    "t": "INSTAGRAM",
+    "st": "new"
+   },
    {
     "a": "Myke Towers & Rauw Alejandro",
     "t": "Tremendo Desastre",
@@ -589,6 +860,11 @@
    {
     "a": "KAROL G",
     "t": "BbY WOW",
+    "st": "hot"
+   },
+   {
+    "a": "Bad Bunny",
+    "t": "BAILE INoLVIDABLE",
     "st": "hot"
    },
    {
@@ -614,6 +890,11 @@
   ],
   "regional": [
    {
+    "a": "Rey Quinto & Peso Pluma",
+    "t": "ATRAVESAO",
+    "st": "new"
+   },
+   {
     "a": "Fuerza Regida",
     "t": "Suzuki",
     "st": "hot"
@@ -624,6 +905,11 @@
     "st": "hot"
    },
    {
+    "a": "Natanael Cano",
+    "t": "Mar Azul",
+    "st": "hot"
+   },
+   {
     "a": "Los Dos de Tamaulipas",
     "t": "Ayudame",
     "st": "hot"
@@ -631,14 +917,19 @@
   ],
   "house": [
    {
-    "a": "Tame Impala & JENNIE",
-    "t": "Dracula",
+    "a": "HUGEL",
+    "t": "Movin' To The Sun",
     "st": "new"
    },
    {
     "a": "Disco Lines & Tinashe",
     "t": "No Broke Boys",
     "st": "new"
+   },
+   {
+    "a": "Tame Impala & JENNIE",
+    "t": "Dracula",
+    "st": "hot"
    },
    {
     "a": "ZXKAI & slxughter",
@@ -648,6 +939,11 @@
    {
     "a": "HUGEL & SOLTO",
     "t": "Jamaican (Bam Bam)",
+    "st": "hot"
+   },
+   {
+    "a": "ANOTR & 54 Ultra",
+    "t": "Talk To You",
     "st": "hot"
    },
    {
@@ -669,22 +965,32 @@
     "a": "Justin Bieber",
     "t": "Beauty And A Beat",
     "st": "hot"
+   },
+   {
+    "a": "Daft Punk",
+    "t": "One More Time",
+    "st": "core"
+   },
+   {
+    "a": "Avicii",
+    "t": "Wake Me Up",
+    "st": "core"
    }
   ],
   "christmas": [
    {
-    "a": "Mariah Carey",
-    "t": "All I Want for Christmas Is You",
-    "st": "hot"
-   },
-   {
-    "a": "Wham!",
-    "t": "Last Christmas",
-    "st": "hot"
+    "a": "Olivia Rodrigo",
+    "t": "take me home (4 christmas)",
+    "st": "new"
    },
    {
     "a": "Brenda Lee",
     "t": "Rockin' Around The Christmas Tree",
+    "st": "hot"
+   },
+   {
+    "a": "Mariah Carey",
+    "t": "All I Want for Christmas Is You",
     "st": "hot"
    },
    {
@@ -693,8 +999,8 @@
     "st": "hot"
    },
    {
-    "a": "Ariana Grande",
-    "t": "Santa Tell Me",
+    "a": "Wham!",
+    "t": "Last Christmas",
     "st": "hot"
    },
    {
@@ -703,13 +1009,33 @@
     "st": "hot"
    },
    {
+    "a": "Ariana Grande",
+    "t": "Santa Tell Me",
+    "st": "hot"
+   },
+   {
     "a": "Kelly Clarkson",
     "t": "Underneath the Tree",
     "st": "hot"
    },
    {
-    "a": "Sia",
-    "t": "Snowman",
+    "a": "Dean Martin",
+    "t": "Let It Snow! Let It Snow! Let It Snow!",
+    "st": "hot"
+   },
+   {
+    "a": "The Ronettes",
+    "t": "Sleigh Ride",
+    "st": "hot"
+   },
+   {
+    "a": "Darlene Love",
+    "t": "Christmas (Baby Please Come Home)",
+    "st": "hot"
+   },
+   {
+    "a": "Nat King Cole",
+    "t": "The Christmas Song",
     "st": "hot"
    },
    {
@@ -718,28 +1044,28 @@
     "st": "hot"
    },
    {
+    "a": "Michael Bublé",
+    "t": "It's Beginning to Look a Lot like Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Sia",
+    "t": "Snowman",
+    "st": "hot"
+   },
+   {
     "a": "Justin Bieber",
     "t": "Mistletoe",
     "st": "hot"
    },
    {
-    "a": "Dean Martin",
-    "t": "Let It Snow! Let It Snow! Let It Snow!",
-    "st": "core"
-   },
-   {
-    "a": "Darlene Love",
-    "t": "Christmas (Baby Please Come Home)",
-    "st": "core"
-   },
-   {
-    "a": "The Ronettes",
-    "t": "Sleigh Ride",
-    "st": "core"
+    "a": "Kelly Clarkson & Ariana Grande",
+    "t": "Santa, Can't You Hear Me",
+    "st": "hot"
    },
    {
     "a": "Michael Bublé",
-    "t": "It's Beginning to Look a Lot like Christmas",
+    "t": "Holly Jolly Christmas",
     "st": "core"
    },
    {
@@ -748,36 +1074,61 @@
     "st": "core"
    },
    {
-    "a": "Nat King Cole",
-    "t": "The Christmas Song",
+    "a": "Chuck Berry",
+    "t": "Run Rudolph Run",
+    "st": "core"
+   },
+   {
+    "a": "Bing Crosby",
+    "t": "White Christmas",
+    "st": "core"
+   },
+   {
+    "a": "Paul McCartney",
+    "t": "Wonderful Christmastime",
+    "st": "core"
+   },
+   {
+    "a": "Elvis Presley",
+    "t": "Blue Christmas",
+    "st": "core"
+   },
+   {
+    "a": "Frank Sinatra",
+    "t": "Jingle Bells",
+    "st": "core"
+   },
+   {
+    "a": "Eartha Kitt",
+    "t": "Santa Baby",
+    "st": "core"
+   },
+   {
+    "a": "The Beach Boys",
+    "t": "Little Saint Nick",
     "st": "core"
    },
    {
     "a": "The Pogues",
     "t": "Fairytale of New York",
     "st": "core"
-   },
-   {
-    "a": "Michael Bublé",
-    "t": "Holly Jolly Christmas",
-    "st": "core"
    }
   ],
   "tiktok": [
    {
+    "a": "2Baba",
+    "t": "Permit Me",
+    "st": "new"
+   },
+   {
+    "a": "Skillibeng & Skippa",
+    "t": "GTA VI",
+    "st": "new"
+   },
+   {
     "a": "Charli xcx",
     "t": "Boom Clap",
-    "st": "new"
-   },
-   {
-    "a": "ZXKAI & slxughter",
-    "t": "No Batidao",
-    "st": "new"
-   },
-   {
-    "a": "Travis Scott",
-    "t": "Burn This Shit Down",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Jamie Miller",
@@ -787,6 +1138,26 @@
    {
     "a": "Tate McRae",
     "t": "Housewife",
+    "st": "hot"
+   },
+   {
+    "a": "Bruno Mars",
+    "t": "Risk It All",
+    "st": "hot"
+   },
+   {
+    "a": "ZXKAI & slxughter",
+    "t": "No Batidao",
+    "st": "hot"
+   },
+   {
+    "a": "Peruzzi, Zlatan & Shoday",
+    "t": "INFERNO",
+    "st": "hot"
+   },
+   {
+    "a": "Travis Scott",
+    "t": "Burn This Shit Down",
     "st": "hot"
    },
    {
@@ -800,11 +1171,6 @@
     "st": "hot"
    },
    {
-    "a": "Shakira & Burna Boy",
-    "t": "Dai Dai",
-    "st": "hot"
-   },
-   {
     "a": "Justice, Tame Impala & SZA",
     "t": "Flower In A Hurricane",
     "st": "hot"
@@ -815,19 +1181,24 @@
     "st": "hot"
    },
    {
+    "a": "Thiago Navarro Music",
+    "t": "Bonito, Bonito",
+    "st": "hot"
+   },
+   {
+    "a": "Shakira & Burna Boy",
+    "t": "Dai Dai",
+    "st": "core"
+   },
+   {
     "a": "Feist",
     "t": "My Moon My Man",
-    "st": "hot"
+    "st": "core"
    },
    {
     "a": "JADE",
     "t": "Angel of My Dreams",
-    "st": "hot"
-   },
-   {
-    "a": "Thiago Navarro Music",
-    "t": "Bonito, Bonito",
-    "st": "hot"
+    "st": "core"
    },
    {
     "a": "Carl Douglas",
@@ -852,6 +1223,11 @@
   ],
   "gospel": [
    {
+    "a": "Brandon Lake",
+    "t": "How Good God Is",
+    "st": "new"
+   },
+   {
     "a": "Kirk Franklin & GloRilla",
     "t": "This Time",
     "st": "hot"
@@ -859,6 +1235,21 @@
    {
     "a": "Chandler Moore",
     "t": "God, I'm Just Grateful",
+    "st": "hot"
+   },
+   {
+    "a": "Leanna Crawford",
+    "t": "Thank God",
+    "st": "hot"
+   },
+   {
+    "a": "Elevation Rhythm & Josiah Queen",
+    "t": "AMAZING!",
+    "st": "hot"
+   },
+   {
+    "a": "Forrest Frank",
+    "t": "NEW SEASON",
     "st": "hot"
    },
    {
@@ -904,6 +1295,11 @@
   ],
   "kpop": [
    {
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
+    "st": "new"
+   },
+   {
     "a": "BTS",
     "t": "SWIM",
     "st": "hot"
@@ -912,6 +1308,21 @@
     "a": "Tame Impala & JENNIE",
     "t": "Dracula",
     "st": "hot"
+   },
+   {
+    "a": "aespa",
+    "t": "KISS N TELL",
+    "st": "hot"
+   },
+   {
+    "a": "Hearts2Hearts",
+    "t": "RUDE!",
+    "st": "hot"
+   },
+   {
+    "a": "ROSÉ & Bruno Mars",
+    "t": "APT.",
+    "st": "core"
    }
   ],
   "soul": [
@@ -933,6 +1344,16 @@
    {
     "a": "Earth, Wind & Fire",
     "t": "September",
+    "st": "core"
+   },
+   {
+    "a": "Whitney Houston",
+    "t": "I Wanna Dance with Somebody (Who Loves Me)",
+    "st": "core"
+   },
+   {
+    "a": "Philip Bailey & Phil Collins",
+    "t": "Easy Lover",
     "st": "core"
    }
   ],
@@ -980,8 +1401,23 @@
     "st": "hot"
    },
    {
+    "a": "Gayla Peevey",
+    "t": "I Want a Hippopotamus for Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "The Beach Boys",
+    "t": "Little Saint Nick",
+    "st": "hot"
+   },
+   {
     "a": "Gene Autry",
     "t": "Frosty the Snowman",
+    "st": "core"
+   },
+   {
+    "a": "Gene Autry",
+    "t": "Here Comes Santa Claus",
     "st": "core"
    },
    {
@@ -992,33 +1428,21 @@
   ],
   "all": [
    {
-    "a": "Tame Impala & JENNIE",
-    "t": "Dracula",
+    "a": "PinkPantheress & Zara Larsson",
+    "t": "Stateside",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "Taylor Swift",
-    "t": "Patient Zero",
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "Ariana Grande",
-    "t": "hate that i made you love me",
+    "a": "Bruno Mars",
+    "t": "Risk It All",
     "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "SIENNA SPIRO",
-    "t": "Great Expectation",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Tate McRae",
-    "t": "Housewife",
-    "st": "hot",
     "via": "pop"
    },
    {
@@ -1029,21 +1453,27 @@
    },
    {
     "a": "Olivia Rodrigo",
+    "t": "the cure",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Rodrigo",
     "t": "stupid song",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Ashe",
-    "t": "Stop The Wedding!",
+    "a": "Malcolm Todd",
+    "t": "Earrings",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Drake",
-    "t": "Janice STFU",
-    "st": "new",
-    "via": "hiphop"
+    "a": "Tate McRae",
+    "t": "Housewife",
+    "st": "hot",
+    "via": "pop"
    },
    {
     "a": "Lil Baby",
@@ -1064,20 +1494,26 @@
     "via": "hiphop"
    },
    {
-    "a": "Mariah Carey",
-    "t": "All I Want for Christmas Is You",
+    "a": "Drake",
+    "t": "Janice STFU",
     "st": "hot",
-    "via": "christmas"
+    "via": "hiphop"
    },
    {
-    "a": "Wham!",
-    "t": "Last Christmas",
-    "st": "hot",
+    "a": "Olivia Rodrigo",
+    "t": "take me home (4 christmas)",
+    "st": "new",
     "via": "christmas"
    },
    {
     "a": "Brenda Lee",
     "t": "Rockin' Around The Christmas Tree",
+    "st": "hot",
+    "via": "christmas"
+   },
+   {
+    "a": "Mariah Carey",
+    "t": "All I Want for Christmas Is You",
     "st": "hot",
     "via": "christmas"
    },
@@ -1088,65 +1524,59 @@
     "via": "christmas"
    },
    {
-    "a": "Stella Lefty",
-    "t": "Boston",
+    "a": "Wham!",
+    "t": "Last Christmas",
+    "st": "hot",
+    "via": "christmas"
+   },
+   {
+    "a": "Ella Langley",
+    "t": "weren't for the wind",
     "st": "new",
     "via": "country"
    },
    {
-    "a": "Koe Wetzel & Ella Langley",
-    "t": "Jaded",
+    "a": "Ella Langley & Morgan Wallen",
+    "t": "I Can't Love You Anymore",
     "st": "new",
     "via": "country"
    },
    {
-    "a": "Rema & Wizkid",
-    "t": "Feel Alright",
+    "a": "Kidd Carder & BNXN",
+    "t": "Oh My",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "Burna Boy",
-    "t": "Bigger",
+    "a": "Abefe & Muyeez",
+    "t": "Ire",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "Tems",
-    "t": "African Love Story",
+    "a": "Shoday",
+    "t": "WHITE LAMBO",
     "st": "new",
     "via": "afrobeats"
    }
   ],
   "ibiza": [
    {
-    "a": "Tame Impala & JENNIE",
-    "t": "Dracula",
+    "a": "PinkPantheress & Zara Larsson",
+    "t": "Stateside",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "Taylor Swift",
-    "t": "Patient Zero",
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "Ariana Grande",
-    "t": "hate that i made you love me",
+    "a": "Bruno Mars",
+    "t": "Risk It All",
     "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "SIENNA SPIRO",
-    "t": "Great Expectation",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Tate McRae",
-    "t": "Housewife",
-    "st": "hot",
     "via": "pop"
    },
    {
@@ -1156,9 +1586,33 @@
     "via": "pop"
    },
    {
+    "a": "Olivia Rodrigo",
+    "t": "the cure",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "stupid song",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "HUGEL",
+    "t": "Movin' To The Sun",
+    "st": "new",
+    "via": "house"
+   },
+   {
     "a": "Disco Lines & Tinashe",
     "t": "No Broke Boys",
     "st": "new",
+    "via": "house"
+   },
+   {
+    "a": "Tame Impala & JENNIE",
+    "t": "Dracula",
+    "st": "hot",
     "via": "house"
    },
    {
@@ -1168,21 +1622,21 @@
     "via": "house"
    },
    {
-    "a": "HUGEL & SOLTO",
-    "t": "Jamaican (Bam Bam)",
-    "st": "hot",
-    "via": "house"
-   },
-   {
-    "a": "Charli xcx",
-    "t": "Boom Clap",
+    "a": "2Baba",
+    "t": "Permit Me",
     "st": "new",
     "via": "tiktok"
    },
    {
-    "a": "Travis Scott",
-    "t": "Burn This Shit Down",
+    "a": "Skillibeng & Skippa",
+    "t": "GTA VI",
     "st": "new",
+    "via": "tiktok"
+   },
+   {
+    "a": "Charli xcx",
+    "t": "Boom Clap",
+    "st": "hot",
     "via": "tiktok"
    },
    {
@@ -1192,53 +1646,41 @@
     "via": "tiktok"
    },
    {
-    "a": "Rema & Wizkid",
-    "t": "Feel Alright",
+    "a": "Kidd Carder & BNXN",
+    "t": "Oh My",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "Burna Boy",
-    "t": "Bigger",
+    "a": "Abefe & Muyeez",
+    "t": "Ire",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "Tems",
-    "t": "African Love Story",
+    "a": "Shoday",
+    "t": "WHITE LAMBO",
     "st": "new",
     "via": "afrobeats"
    }
   ],
   "y2026": [
    {
-    "a": "Tame Impala & JENNIE",
-    "t": "Dracula",
+    "a": "PinkPantheress & Zara Larsson",
+    "t": "Stateside",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "Taylor Swift",
-    "t": "Patient Zero",
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "Ariana Grande",
-    "t": "hate that i made you love me",
+    "a": "Bruno Mars",
+    "t": "Risk It All",
     "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "SIENNA SPIRO",
-    "t": "Great Expectation",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Tate McRae",
-    "t": "Housewife",
-    "st": "hot",
     "via": "pop"
    },
    {
@@ -1249,7 +1691,25 @@
    },
    {
     "a": "Olivia Rodrigo",
+    "t": "the cure",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Rodrigo",
     "t": "stupid song",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Malcolm Todd",
+    "t": "Earrings",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Tate McRae",
+    "t": "Housewife",
     "st": "hot",
     "via": "pop"
    },
@@ -1260,22 +1720,10 @@
     "via": "pop"
    },
    {
-    "a": "ADÉLA",
-    "t": "Nicole Kidman",
+    "a": "Olivia Dean",
+    "t": "Man I Need",
     "st": "hot",
     "via": "pop"
-   },
-   {
-    "a": "Jamie Miller",
-    "t": "Babydoll",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Drake",
-    "t": "Janice STFU",
-    "st": "new",
-    "via": "hiphop"
    },
    {
     "a": "Lil Baby",
@@ -1296,20 +1744,26 @@
     "via": "hiphop"
    },
    {
+    "a": "Drake",
+    "t": "Janice STFU",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
     "a": "Travis Scott",
     "t": "Burn This Shit Down",
     "st": "hot",
     "via": "hiphop"
    },
    {
-    "a": "Stella Lefty",
-    "t": "Boston",
+    "a": "Ella Langley",
+    "t": "weren't for the wind",
     "st": "new",
     "via": "country"
    },
    {
-    "a": "Koe Wetzel & Ella Langley",
-    "t": "Jaded",
+    "a": "Ella Langley & Morgan Wallen",
+    "t": "I Can't Love You Anymore",
     "st": "new",
     "via": "country"
    },
@@ -1320,47 +1774,35 @@
     "via": "country"
    },
    {
-    "a": "Myke Towers & Rauw Alejandro",
-    "t": "Tremendo Desastre",
+    "a": "Anuel AA, Cosculluela & Chris Jedi",
+    "t": "LOS DIABLOS",
     "st": "new",
     "via": "latin"
    },
    {
-    "a": "KAROL G",
-    "t": "BbY WOW",
-    "st": "hot",
+    "a": "Anuel AA & Ovy On The Drums",
+    "t": "NEBLINA",
+    "st": "new",
     "via": "latin"
    }
   ],
   "usa": [
    {
-    "a": "Tame Impala & JENNIE",
-    "t": "Dracula",
+    "a": "PinkPantheress & Zara Larsson",
+    "t": "Stateside",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "Taylor Swift",
-    "t": "Patient Zero",
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "Ariana Grande",
-    "t": "hate that i made you love me",
+    "a": "Bruno Mars",
+    "t": "Risk It All",
     "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "SIENNA SPIRO",
-    "t": "Great Expectation",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Tate McRae",
-    "t": "Housewife",
-    "st": "hot",
     "via": "pop"
    },
    {
@@ -1371,21 +1813,27 @@
    },
    {
     "a": "Olivia Rodrigo",
+    "t": "the cure",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Rodrigo",
     "t": "stupid song",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Ashe",
-    "t": "Stop The Wedding!",
+    "a": "Malcolm Todd",
+    "t": "Earrings",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Drake",
-    "t": "Janice STFU",
-    "st": "new",
-    "via": "hiphop"
+    "a": "Tate McRae",
+    "t": "Housewife",
+    "st": "hot",
+    "via": "pop"
    },
    {
     "a": "Lil Baby",
@@ -1406,26 +1854,32 @@
     "via": "hiphop"
    },
    {
+    "a": "Drake",
+    "t": "Janice STFU",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
     "a": "Travis Scott",
     "t": "Burn This Shit Down",
     "st": "hot",
     "via": "hiphop"
    },
    {
-    "a": "Playboi Carti",
-    "t": "Ahh Yea",
+    "a": "Don Toliver",
+    "t": "E85",
     "st": "hot",
     "via": "hiphop"
    },
    {
-    "a": "Stella Lefty",
-    "t": "Boston",
+    "a": "Ella Langley",
+    "t": "weren't for the wind",
     "st": "new",
     "via": "country"
    },
    {
-    "a": "Koe Wetzel & Ella Langley",
-    "t": "Jaded",
+    "a": "Ella Langley & Morgan Wallen",
+    "t": "I Can't Love You Anymore",
     "st": "new",
     "via": "country"
    },
@@ -1436,14 +1890,14 @@
     "via": "country"
    },
    {
-    "a": "Morgan Wallen",
-    "t": "Last Thing You Need",
+    "a": "Stella Lefty",
+    "t": "Boston",
     "st": "hot",
     "via": "country"
    },
    {
-    "a": "Morgan Wallen",
-    "t": "Been By Now",
+    "a": "Koe Wetzel & Ella Langley",
+    "t": "Jaded",
     "st": "hot",
     "via": "country"
    },
@@ -1460,8 +1914,8 @@
     "via": "rnb"
    },
    {
-    "a": "Steve Lacy",
-    "t": "The Feeling",
+    "a": "Olivia Dean",
+    "t": "Man I Need",
     "st": "hot",
     "via": "rnb"
    }
