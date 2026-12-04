@@ -40,8 +40,12 @@
     r.innerHTML='<span class="vhn-k">'+ICON+'Viral Hits</span><b>The blends everyone’s hearing on TikTok</b><span class="vhn-ps"></span><span class="vhn-go">Swipe through them</span>';
     djs.parentNode.insertBefore(r,djs);
     fetch('/viral/a/feed.json',{cache:'no-cache'}).then(function(x){return x.json()}).then(function(d){
-      var ps=r.querySelector('.vhn-ps');(d.items||[]).filter(function(i){return i.img}).slice(0,6).forEach(function(i){
-        var s=document.createElement('i');s.style.backgroundImage='url("'+i.img+'")';s.title=i.artists;ps.appendChild(s)});
+      /* every hit, not just 6 (Dan Dec 4): a swipeable strip of all covers + the count */
+      var ps=r.querySelector('.vhn-ps'),all=(d.items||[]).filter(function(i){return i.img});all.forEach(function(i,k){
+        var s=document.createElement('i');if(k<10)s.style.backgroundImage='url("'+i.img+'")';else s.dataset.bg=i.img;s.title=i.artists+' · '+i.title;if(i.type==='video')s.className='v';ps.appendChild(s)});
+      var lazy=function(){[].forEach.call(ps.querySelectorAll('i[data-bg]'),function(s){if(s.offsetLeft<ps.scrollLeft+ps.clientWidth+400){s.style.backgroundImage='url("'+s.dataset.bg+'")';s.removeAttribute('data-bg')}})};
+      ps.addEventListener('scroll',lazy,{passive:true});setTimeout(lazy,600);
+      if(all.length)r.querySelector('.vhn-go').textContent='Swipe all '+all.length;
       r.querySelector('b').textContent=(d.items||[]).slice(0,3).map(function(i){return i.artists.split(' × ')[0]}).join(', ')+' and more: the blends everyone’s hearing';
     }).catch(function(){});
     return true;
