@@ -1,8 +1,12 @@
 {
  "v": 1,
- "week": "2026-12-04",
- "next": "2026-12-05",
+ "week": "2026-12-05",
+ "next": "2026-12-06",
  "sources": [
+  "Billboard Hot 100 dated Dec 5 2026 (Ella Langley #1; debuts Travis Scott, Cardi B, Playboi Carti, Lainey Wilson, Dua Lipa 'Go Easy'); read Dec 5 via web search (Lizzy's Chrome offline)",
+  "tokchart TikTok worldwide Dec 5 2026 05:01 UTC (Boom Clap #1, Babydoll, Brenda Lee, Wham! in top 10)",
+  "New Music Friday Dec 4 2026: Don Toliver NITROUS album (VOGUE, $100,000,000, CENTERSTAGE)",
+  "IBIZA /api/pulse?op=report Dec 5 21:49 UTC: chart heat per DJ; no fan tune-outs or hooked songs yet",
   "Spotify daily charts via kworb (read Dec 4 2026 evening on Lizzy's Chrome): US Dec 3, Nigeria Dec 2, South Africa Dec 2",
   "tokchart TikTok trending audios worldwide Dec 4 2026 05:01 UTC (Boom Clap #1)",
   "IBIZA /api/pulse?op=report Dec 4 21:50 UTC: chart heat per DJ (YouTube/Apple/Deezer tags); no fan tune-outs yet",
@@ -11,6 +15,11 @@
  "rules": "new=slot early each set, hot=play often, core=steady, cool=rest. Must-plays live in other build steps.",
  "lanes": {
   "afrobeats": [
+   {
+    "a": "Asake",
+    "t": "WHY LOVE",
+    "st": "new"
+   },
    {
     "a": "Kidd Carder & BNXN",
     "t": "Oh My",
@@ -276,6 +285,16 @@
   ],
   "amapiano": [
    {
+    "a": "DJ Maphorisa",
+    "t": "MONEY CONSTANT",
+    "st": "new"
+   },
+   {
+    "a": "Diamond Platnumz, Xduppy & DJ Maphorisa",
+    "t": "Tse Monate",
+    "st": "new"
+   },
+   {
     "a": "Kabza De Small & Msaki",
     "t": "Vukani",
     "st": "new"
@@ -348,6 +367,21 @@
   ],
   "hiphop": [
    {
+    "a": "Don Toliver, FKA twigs & Tame Impala",
+    "t": "VOGUE",
+    "st": "new"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "$100,000,000",
+    "st": "new"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "CENTERSTAGE",
+    "st": "new"
+   },
+   {
     "a": "Lil Baby",
     "t": "Dead Fresh",
     "st": "new"
@@ -399,7 +433,7 @@
    },
    {
     "a": "Don Toliver",
-    "t": "Party With The Band",
+    "t": "Party With The Boys",
     "st": "hot"
    },
    {
@@ -521,6 +555,11 @@
    }
   ],
   "pop": [
+   {
+    "a": "Dua Lipa",
+    "t": "Go Easy",
+    "st": "new"
+   },
    {
     "a": "PinkPantheress & Zara Larsson",
     "t": "Stateside",
@@ -684,6 +723,11 @@
   ],
   "country": [
    {
+    "a": "Lainey Wilson",
+    "t": "Just A Woman",
+    "st": "new"
+   },
+   {
     "a": "Ella Langley",
     "t": "weren't for the wind",
     "st": "new"
@@ -691,7 +735,7 @@
    {
     "a": "Ella Langley & Morgan Wallen",
     "t": "I Can't Love You Anymore",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Ella Langley",
@@ -834,6 +878,11 @@
     "a": "Bad Bunny",
     "t": "NUEVAYoL",
     "st": "core"
+   },
+   {
+    "a": "KAROL G",
+    "t": "Si Antes Te Hubiera Conocido",
+    "st": "core"
    }
   ],
   "reggaeton": [
@@ -917,14 +966,24 @@
   ],
   "house": [
    {
-    "a": "HUGEL",
-    "t": "Movin' To The Sun",
+    "a": "Imael Angel & Cali Bee",
+    "t": "BAD TIMES",
     "st": "new"
    },
    {
     "a": "Disco Lines & Tinashe",
     "t": "No Broke Boys",
     "st": "new"
+   },
+   {
+    "a": "HUGEL",
+    "t": "Movin' To The Sun",
+    "st": "hot"
+   },
+   {
+    "a": "SIDEPIECE & 95 South",
+    "t": "Can I Ride",
+    "st": "hot"
    },
    {
     "a": "Tame Impala & JENNIE",
@@ -981,6 +1040,11 @@
    {
     "a": "Olivia Rodrigo",
     "t": "take me home (4 christmas)",
+    "st": "new"
+   },
+   {
+    "a": "Jonas Brothers",
+    "t": "Like It's Christmas",
     "st": "new"
    },
    {
@@ -1136,6 +1200,16 @@
     "st": "hot"
    },
    {
+    "a": "Brenda Lee",
+    "t": "Rockin' Around The Christmas Tree",
+    "st": "hot"
+   },
+   {
+    "a": "Wham!",
+    "t": "Last Christmas",
+    "st": "hot"
+   },
+   {
     "a": "Tate McRae",
     "t": "Housewife",
     "st": "hot"
@@ -1161,11 +1235,6 @@
     "st": "hot"
    },
    {
-    "a": "Jason Derulo",
-    "t": "Whatcha Say",
-    "st": "hot"
-   },
-   {
     "a": "Teddy Swims",
     "t": "What More Can I Say",
     "st": "hot"
@@ -1176,14 +1245,19 @@
     "st": "hot"
    },
    {
+    "a": "Jason Derulo",
+    "t": "Whatcha Say",
+    "st": "core"
+   },
+   {
     "a": "Steve Lacy",
     "t": "The Feeling",
-    "st": "hot"
+    "st": "core"
    },
    {
     "a": "Thiago Navarro Music",
     "t": "Bonito, Bonito",
-    "st": "hot"
+    "st": "core"
    },
    {
     "a": "Shakira & Burna Boy",
@@ -1223,9 +1297,19 @@
   ],
   "gospel": [
    {
+    "a": "Jon Reddick",
+    "t": "Holding On (Praise God)",
+    "st": "new"
+   },
+   {
     "a": "Brandon Lake",
     "t": "How Good God Is",
-    "st": "new"
+    "st": "hot"
+   },
+   {
+    "a": "Forrest Frank",
+    "t": "WHAT A LIFE",
+    "st": "hot"
    },
    {
     "a": "Kirk Franklin & GloRilla",
@@ -1428,6 +1512,12 @@
   ],
   "all": [
    {
+    "a": "Dua Lipa",
+    "t": "Go Easy",
+    "st": "new",
+    "via": "pop"
+   },
+   {
     "a": "PinkPantheress & Zara Larsson",
     "t": "Stateside",
     "st": "new",
@@ -1470,10 +1560,22 @@
     "via": "pop"
    },
    {
-    "a": "Tate McRae",
-    "t": "Housewife",
-    "st": "hot",
-    "via": "pop"
+    "a": "Don Toliver, FKA twigs & Tame Impala",
+    "t": "VOGUE",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "$100,000,000",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "CENTERSTAGE",
+    "st": "new",
+    "via": "hiphop"
    },
    {
     "a": "Lil Baby",
@@ -1482,26 +1584,14 @@
     "via": "hiphop"
    },
    {
-    "a": "Cardi B",
-    "t": "AH HA",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Travis Scott",
-    "t": "RHYNO",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Drake",
-    "t": "Janice STFU",
-    "st": "hot",
-    "via": "hiphop"
-   },
-   {
     "a": "Olivia Rodrigo",
     "t": "take me home (4 christmas)",
+    "st": "new",
+    "via": "christmas"
+   },
+   {
+    "a": "Jonas Brothers",
+    "t": "Like It's Christmas",
     "st": "new",
     "via": "christmas"
    },
@@ -1524,10 +1614,10 @@
     "via": "christmas"
    },
    {
-    "a": "Wham!",
-    "t": "Last Christmas",
-    "st": "hot",
-    "via": "christmas"
+    "a": "Lainey Wilson",
+    "t": "Just A Woman",
+    "st": "new",
+    "via": "country"
    },
    {
     "a": "Ella Langley",
@@ -1536,10 +1626,10 @@
     "via": "country"
    },
    {
-    "a": "Ella Langley & Morgan Wallen",
-    "t": "I Can't Love You Anymore",
+    "a": "Asake",
+    "t": "WHY LOVE",
     "st": "new",
-    "via": "country"
+    "via": "afrobeats"
    },
    {
     "a": "Kidd Carder & BNXN",
@@ -1552,15 +1642,15 @@
     "t": "Ire",
     "st": "new",
     "via": "afrobeats"
-   },
-   {
-    "a": "Shoday",
-    "t": "WHITE LAMBO",
-    "st": "new",
-    "via": "afrobeats"
    }
   ],
   "ibiza": [
+   {
+    "a": "Dua Lipa",
+    "t": "Go Easy",
+    "st": "new",
+    "via": "pop"
+   },
    {
     "a": "PinkPantheress & Zara Larsson",
     "t": "Stateside",
@@ -1592,14 +1682,8 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo",
-    "t": "stupid song",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "HUGEL",
-    "t": "Movin' To The Sun",
+    "a": "Imael Angel & Cali Bee",
+    "t": "BAD TIMES",
     "st": "new",
     "via": "house"
    },
@@ -1610,14 +1694,14 @@
     "via": "house"
    },
    {
-    "a": "Tame Impala & JENNIE",
-    "t": "Dracula",
+    "a": "HUGEL",
+    "t": "Movin' To The Sun",
     "st": "hot",
     "via": "house"
    },
    {
-    "a": "ZXKAI & slxughter",
-    "t": "No Batidao",
+    "a": "SIDEPIECE & 95 South",
+    "t": "Can I Ride",
     "st": "hot",
     "via": "house"
    },
@@ -1646,6 +1730,12 @@
     "via": "tiktok"
    },
    {
+    "a": "Asake",
+    "t": "WHY LOVE",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
     "a": "Kidd Carder & BNXN",
     "t": "Oh My",
     "st": "new",
@@ -1656,15 +1746,15 @@
     "t": "Ire",
     "st": "new",
     "via": "afrobeats"
-   },
-   {
-    "a": "Shoday",
-    "t": "WHITE LAMBO",
-    "st": "new",
-    "via": "afrobeats"
    }
   ],
   "y2026": [
+   {
+    "a": "Dua Lipa",
+    "t": "Go Easy",
+    "st": "new",
+    "via": "pop"
+   },
    {
     "a": "PinkPantheress & Zara Larsson",
     "t": "Stateside",
@@ -1720,10 +1810,22 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Dean",
-    "t": "Man I Need",
-    "st": "hot",
-    "via": "pop"
+    "a": "Don Toliver, FKA twigs & Tame Impala",
+    "t": "VOGUE",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "$100,000,000",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "CENTERSTAGE",
+    "st": "new",
+    "via": "hiphop"
    },
    {
     "a": "Lil Baby",
@@ -1738,22 +1840,10 @@
     "via": "hiphop"
    },
    {
-    "a": "Travis Scott",
-    "t": "RHYNO",
+    "a": "Lainey Wilson",
+    "t": "Just A Woman",
     "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Drake",
-    "t": "Janice STFU",
-    "st": "hot",
-    "via": "hiphop"
-   },
-   {
-    "a": "Travis Scott",
-    "t": "Burn This Shit Down",
-    "st": "hot",
-    "via": "hiphop"
+    "via": "country"
    },
    {
     "a": "Ella Langley",
@@ -1764,12 +1854,6 @@
    {
     "a": "Ella Langley & Morgan Wallen",
     "t": "I Can't Love You Anymore",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Ella Langley",
-    "t": "Choosin' Texas",
     "st": "hot",
     "via": "country"
    },
@@ -1787,6 +1871,12 @@
    }
   ],
   "usa": [
+   {
+    "a": "Dua Lipa",
+    "t": "Go Easy",
+    "st": "new",
+    "via": "pop"
+   },
    {
     "a": "PinkPantheress & Zara Larsson",
     "t": "Stateside",
@@ -1830,10 +1920,22 @@
     "via": "pop"
    },
    {
-    "a": "Tate McRae",
-    "t": "Housewife",
-    "st": "hot",
-    "via": "pop"
+    "a": "Don Toliver, FKA twigs & Tame Impala",
+    "t": "VOGUE",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "$100,000,000",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "CENTERSTAGE",
+    "st": "new",
+    "via": "hiphop"
    },
    {
     "a": "Lil Baby",
@@ -1854,22 +1956,10 @@
     "via": "hiphop"
    },
    {
-    "a": "Drake",
-    "t": "Janice STFU",
-    "st": "hot",
-    "via": "hiphop"
-   },
-   {
-    "a": "Travis Scott",
-    "t": "Burn This Shit Down",
-    "st": "hot",
-    "via": "hiphop"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "E85",
-    "st": "hot",
-    "via": "hiphop"
+    "a": "Lainey Wilson",
+    "t": "Just A Woman",
+    "st": "new",
+    "via": "country"
    },
    {
     "a": "Ella Langley",
@@ -1880,7 +1970,7 @@
    {
     "a": "Ella Langley & Morgan Wallen",
     "t": "I Can't Love You Anymore",
-    "st": "new",
+    "st": "hot",
     "via": "country"
    },
    {
@@ -1892,12 +1982,6 @@
    {
     "a": "Stella Lefty",
     "t": "Boston",
-    "st": "hot",
-    "via": "country"
-   },
-   {
-    "a": "Koe Wetzel & Ella Langley",
-    "t": "Jaded",
     "st": "hot",
     "via": "country"
    },
