@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>IBIZA DJ</title>
+<style>
+:root{color-scheme:dark}
+html,body{margin:0;height:100%;background:#0b0912;color:#efe9ff;font:17px/1.5 -apple-system,system-ui,sans-serif}
+body{display:flex;align-items:center;justify-content:center;text-align:center;padding:env(safe-area-inset-top) 24px env(safe-area-inset-bottom)}
+.rec{width:148px;height:148px;margin:0 auto 26px;border-radius:50%;background:repeating-radial-gradient(circle,#15121f 0 3px,#0d0b14 3px 6px);box-shadow:0 0 60px #ff4fa355,inset 0 0 0 2px #ffffff10;position:relative;animation:s 2.4s linear infinite}
+.rec:after{content:"";position:absolute;inset:50px;border-radius:50%;background:linear-gradient(135deg,#ff4fa3,#7c5cff)}
+@keyframes s{to{transform:rotate(360deg)}}
+h1{font-size:26px;margin:0 0 6px;letter-spacing:.08em}
+p{margin:0 0 22px;color:#bdb3dc}
+button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:14px 30px;color:#fff;background:linear-gradient(135deg,#ff4fa3,#7c5cff);box-shadow:0 8px 30px #ff4fa355}
+</style></head><body><main>
+<div class="rec" aria-hidden="true"></div>
+<h1>IBIZA</h1>
+<p>You're offline. The DJ is waiting for a connection.</p>
+<button id="r" type="button">Try again</button>
+</main>
+<script>
+var go=function(){location.href='https://ibizadj.app/?source=ios-app';};
+document.getElementById('r').onclick=go;
+addEventListener('online',go);
+setInterval(function(){if(navigator.onLine){fetch('https://ibizadj.app/manifest.webmanifest',{cache:'no-store',mode:'no-cors'}).then(go).catch(function(){});}},5000);
+</script></body></html>

@@ -1,0 +1,51 @@
+{
+  "appId": "app.ibizadj.dj",
+  "appName": "IBIZA DJ",
+  "webDir": "www",
+  "server": {
+    "url": "https://ibizadj.app/?source=ios-app",
+    "errorPath": "offline.html",
+    "allowNavigation": [
+      "ibizadj.app",
+      "*.ibizadj.app",
+      "ibiza-dj.vercel.app",
+      "*.firebaseapp.com",
+      "*.googleapis.com",
+      "*.gstatic.com",
+      "*.youtube.com",
+      "*.youtube-nocookie.com",
+      "*.ytimg.com",
+      "*.deezer.com",
+      "*.dzcdn.net",
+      "*.vercel-storage.com"
+    ]
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0b0912",
+    "appendUserAgent": "IBIZAApp/1.0 (iOS)",
+    "allowsLinkPreview": false,
+    "scrollEnabled": true,
+    "limitsNavigationsToAppBoundDomains": false,
+    "preferredContentMode": "mobile"
+  },
+  "android": {
+    "backgroundColor": "#0b0912",
+    "appendUserAgent": "IBIZAApp/1.0 (Android)"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 900,
+      "launchAutoHide": true,
+      "backgroundColor": "#0b0912",
+      "showSpinner": false,
+      "iosSpinnerStyle": "large",
+      "spinnerColor": "#ff4fa3"
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#0b0912",
+      "overlaysWebView": true
+    }
+  }
+}
