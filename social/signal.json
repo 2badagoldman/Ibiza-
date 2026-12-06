@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-06T12:59:19Z",
+ "updated": "2026-12-06T18:58:52Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 6 2026, via linked TikTok account)",
   "NewEngen TikTok trends, December 2026 (newengen.com/insights/tiktok-trends)",
@@ -417,7 +417,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-06T12:59:19Z",
+  "updated": "2026-12-06T18:58:52Z",
   "daily": [
    [
     "2026-12-05",
@@ -453,7 +453,7 @@
   }
  },
  "autopost": {
-  "checked": "2026-12-06T12:59:19Z",
+  "checked": "2026-12-06T18:58:52Z",
   "brands": [
    {
     "id": "8616056",
@@ -474,40 +474,40 @@
     "id": "7750692",
     "name": "Daniel Cognitive Ai",
     "ibiza": false,
-    "published": 45,
-    "failed": 53,
-    "pending": 221,
+    "published": 49,
+    "failed": 55,
+    "pending": 215,
     "drafts": 0,
     "nets": {
      "instagram": {
-      "published": 11,
+      "published": 12,
       "failed": 14,
-      "pending": 36
+      "pending": 35
      },
      "youtube": {
-      "published": 10,
+      "published": 11,
       "failed": 7,
-      "pending": 36
+      "pending": 35
      },
      "facebook": {
-      "published": 10,
+      "published": 11,
       "failed": 12,
-      "pending": 36
+      "pending": 35
      },
      "threads": {
-      "published": 11,
+      "published": 12,
       "failed": 6,
-      "pending": 36
+      "pending": 35
      },
      "tiktok": {
       "published": 3,
-      "failed": 6,
-      "pending": 36
+      "failed": 7,
+      "pending": 35
      },
      "bluesky": {
       "published": 0,
-      "failed": 8,
-      "pending": 36
+      "failed": 9,
+      "pending": 35
      },
      "linkedin": {
       "published": 0,
@@ -517,16 +517,22 @@
     },
     "reasons": [
      {
+      "why": "Account email not confirmed",
+      "fix": "Confirm the email on that social account",
+      "n": 3,
+      "last": "2026-12-06T08:00:00"
+     },
+     {
+      "why": "The post has high spamming risk.",
+      "fix": "",
+      "n": 1,
+      "last": "2026-12-06T08:00:00"
+     },
+     {
       "why": "Metricool plan limit reached",
       "fix": "Upgrade Metricool (Starter has unlimited posts), or wait for the monthly reset",
       "n": 37,
       "last": "2026-12-05T18:00:00"
-     },
-     {
-      "why": "Account email not confirmed",
-      "fix": "Confirm the email on that social account",
-      "n": 2,
-      "last": "2026-12-04T05:08:00"
      },
      {
       "why": "Account disconnected",
@@ -541,101 +547,110 @@
       "last": "2026-12-04T02:59:00"
      }
     ],
-    "lastOk": "2026-12-04T05:08:00",
-    "lastFail": "2026-12-05T18:00:00",
-    "status": "fail",
-    "blocking": {
-     "why": "Metricool plan limit reached",
-     "fix": "Upgrade Metricool (Starter has unlimited posts), or wait for the monthly reset",
-     "n": 37,
-     "last": "2026-12-05T18:00:00"
-    }
+    "lastOk": "2026-12-06T08:00:00",
+    "lastFail": "2026-12-06T08:00:00",
+    "status": "ok",
+    "blocking": null
    }
   ],
   "failures": [
    {
+    "at": "2026-12-06T08:00:00",
+    "brand": "Daniel Cognitive Ai",
+    "net": "tiktok",
+    "why": "The post has high spamming risk.",
+    "text": "Mike plows 40 driveways a night. Every booking came in by text. ❄️"
+   },
+   {
+    "at": "2026-12-06T08:00:00",
+    "brand": "Daniel Cognitive Ai",
+    "net": "bluesky",
+    "why": "Account email not confirmed",
+    "text": "Mike plows 40 driveways a night and took every booking by text. ❄️"
+   },
+   {
     "at": "2026-12-05T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "instagram",
     "why": "Metricool plan limit reached",
-    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸…"
+    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
    },
    {
     "at": "2026-12-05T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "tiktok",
     "why": "Metricool plan limit reached",
-    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸…"
+    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
    },
    {
     "at": "2026-12-05T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "youtube",
     "why": "Metricool plan limit reached",
-    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸…"
+    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
    },
    {
     "at": "2026-12-05T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "threads",
     "why": "Metricool plan limit reached",
-    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸…"
+    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
    },
    {
     "at": "2026-12-05T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "facebook",
     "why": "Metricool plan limit reached",
-    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸…"
+    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
    },
    {
     "at": "2026-12-05T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "bluesky",
     "why": "Metricool plan limit reached",
-    "text": "Jade saved $0 in 2026. Promised in January, gone by February. 💸 One s…"
+    "text": "Jade saved $0 in 2026. Promised in January, gone by February. 💸"
    },
    {
     "at": "2026-12-05T09:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "facebook",
     "why": "Metricool plan limit reached",
-    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄 Comments, DMs,…"
+    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
    },
    {
     "at": "2026-12-05T09:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "instagram",
     "why": "Metricool plan limit reached",
-    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄 Comments, DMs,…"
+    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
    },
    {
     "at": "2026-12-05T09:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "tiktok",
     "why": "Metricool plan limit reached",
-    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄 Comments, DMs,…"
+    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
    },
    {
     "at": "2026-12-05T09:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "youtube",
     "why": "Metricool plan limit reached",
-    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄 Comments, DMs,…"
+    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
    },
    {
     "at": "2026-12-05T09:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "threads",
     "why": "Metricool plan limit reached",
-    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄 Comments, DMs,…"
+    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
    },
    {
     "at": "2026-12-05T09:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "bluesky",
     "why": "Metricool plan limit reached",
-    "text": "Ava sold out of ornament kits and still lost 60 orders. 🎄 One sentenc…"
+    "text": "Ava sold out of ornament kits and still lost 60 orders. 🎄"
    },
    {
     "at": "2026-12-04T07:30:00",
@@ -748,43 +763,9 @@
     "net": "threads",
     "why": "Metricool plan limit reached",
     "text": "POV: Sam quit every resolution by Jan 9. New year. Same story. 📅 One…"
-   },
-   {
-    "at": "2026-12-04T05:44:00",
-    "brand": "Daniel Cognitive Ai",
-    "net": "facebook",
-    "why": "Metricool plan limit reached",
-    "text": "POV: Sam quit every resolution by Jan 9. New year. Same story. 📅 One…"
-   },
-   {
-    "at": "2026-12-04T05:44:00",
-    "brand": "Daniel Cognitive Ai",
-    "net": "bluesky",
-    "why": "Metricool plan limit reached",
-    "text": "Sam quit every resolution by Jan 9. New year, same story. 📅 One sente…"
    }
   ],
   "next": [
-   {
-    "at": "2026-12-06T08:00:00",
-    "brand": "Daniel Cognitive Ai",
-    "text": "Mike plows 40 driveways a night. Every booking came in by text. ❄️ Mi…",
-    "nets": [
-     "facebook",
-     "instagram",
-     "tiktok",
-     "youtube",
-     "threads"
-    ]
-   },
-   {
-    "at": "2026-12-06T08:00:00",
-    "brand": "Daniel Cognitive Ai",
-    "text": "Mike plows 40 driveways a night and took every booking by text. ❄️ On…",
-    "nets": [
-     "bluesky"
-    ]
-   },
    {
     "at": "2026-12-06T18:00:00",
     "brand": "Daniel Cognitive Ai",
@@ -800,7 +781,7 @@
    {
     "at": "2026-12-06T18:00:00",
     "brand": "Daniel Cognitive Ai",
-    "text": "Mia sold 11 candles last December. Orders by DM, half got lost. 🕯️ On…",
+    "text": "Mia sold 11 candles last December. Orders by DM, half got lost. 🕯️",
     "nets": [
      "bluesky"
     ]
@@ -808,7 +789,7 @@
    {
     "at": "2026-12-07T07:00:00",
     "brand": "Daniel Cognitive Ai",
-    "text": "Chris sent 83 job applications. No system. 📄 Who replied? Who needs a…",
+    "text": "Chris sent 83 job applications. No system. 📄",
     "nets": [
      "facebook",
      "instagram",
@@ -820,7 +801,7 @@
    {
     "at": "2026-12-07T07:00:00",
     "brand": "Daniel Cognitive Ai",
-    "text": "Chris sent 83 job applications with no system. 📄 One sentence to Anna",
+    "text": "Chris sent 83 job applications with no system. 📄",
     "nets": [
      "bluesky"
     ]
@@ -954,8 +935,28 @@
     "nets": [
      "bluesky"
     ]
+   },
+   {
+    "at": "2026-12-09T08:00:00",
+    "brand": "Daniel Cognitive Ai",
+    "text": "Maria copied 300 orders by hand. Copy. Paste. Typo. Again. 😩 So she s…",
+    "nets": [
+     "facebook",
+     "instagram",
+     "tiktok",
+     "youtube",
+     "threads"
+    ]
+   },
+   {
+    "at": "2026-12-09T08:00:00",
+    "brand": "Daniel Cognitive Ai",
+    "text": "Maria copied 300 orders by hand. Copy, paste, typo, again. 😩 One sent…",
+    "nets": [
+     "bluesky"
+    ]
    }
   ],
-  "pendingTotal": 221
+  "pendingTotal": 215
  }
 }
