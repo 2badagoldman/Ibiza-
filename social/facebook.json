@@ -5,16 +5,31 @@
   "url": "https://www.facebook.com/1468989209635840"
  },
  "via": "Metricool · IBIZA brand",
- "updated": "2026-12-06T07:54:46Z",
- "daily": [],
+ "updated": "2026-12-06T07:54:59Z",
+ "daily": [
+  [
+   "2026-12-05",
+   0,
+   null,
+   null,
+   null
+  ],
+  [
+   "2026-12-06",
+   null,
+   0,
+   0,
+   0
+  ]
+ ],
  "videos": [],
  "personal": {
   "name": "Bada Badda",
   "note": "Personal profiles can't be connected (Facebook only shares Page data). Share profile videos to the Ibizadj page and they count here."
  },
  "totals": {
-  "days": 0,
-  "followers": null,
+  "days": 2,
+  "followers": 0,
   "gained": 0,
   "lost": 0,
   "views": 0,
