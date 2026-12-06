@@ -1,8 +1,11 @@
 {
  "v": 1,
- "week": "2026-12-05",
- "next": "2026-12-06",
+ "week": "2026-12-06",
+ "next": "2026-12-07",
  "sources": [
+  "tokchart TikTok worldwide Dec 5-6 2026 (Mariah #1, Wham!, Conan Gray Heather, Nico Salas Cochita Consentida, Dilruba Dilnasheen, Bonito Bonito, Babydoll, BbY WOW, Prince Royce Rechazame); read Dec 6 via web (Lizzy's Chrome offline)",
+  "Billboard Hot 100 dated Dec 5 2026 still current (Ella Langley Choosin' Texas #1 30th week; 6 Christmas songs in top 10); Dec 12 chart publishes Dec 8",
+  "IBIZA /api/pulse?op=report Dec 6 21:47 UTC: chart heat per lane (YouTube/Apple/Deezer); crowd plays afrobeats 190, china 55, hsm 42; no tune-outs or hooked songs yet",
   "Billboard Hot 100 dated Dec 5 2026 (Ella Langley #1; debuts Travis Scott, Cardi B, Playboi Carti, Lainey Wilson, Dua Lipa 'Go Easy'); read Dec 5 via web search (Lizzy's Chrome offline)",
   "tokchart TikTok worldwide Dec 5 2026 05:01 UTC (Boom Clap #1, Babydoll, Brenda Lee, Wham! in top 10)",
   "New Music Friday Dec 4 2026: Don Toliver NITROUS album (VOGUE, $100,000,000, CENTERSTAGE)",
@@ -15,11 +18,6 @@
  "rules": "new=slot early each set, hot=play often, core=steady, cool=rest. Must-plays live in other build steps.",
  "lanes": {
   "afrobeats": [
-   {
-    "a": "Asake",
-    "t": "WHY LOVE",
-    "st": "new"
-   },
    {
     "a": "Kidd Carder & BNXN",
     "t": "Oh My",
@@ -49,6 +47,11 @@
     "a": "Terry Apala",
     "t": "Mushin",
     "st": "new"
+   },
+   {
+    "a": "Asake",
+    "t": "WHY LOVE",
+    "st": "hot"
    },
    {
     "a": "Rema & Wizkid",
@@ -285,8 +288,18 @@
   ],
   "amapiano": [
    {
-    "a": "DJ Maphorisa",
-    "t": "MONEY CONSTANT",
+    "a": "TxC",
+    "t": "Nakupenda",
+    "st": "new"
+   },
+   {
+    "a": "Dj Smallz",
+    "t": "ZEP",
+    "st": "new"
+   },
+   {
+    "a": "House Of ESAMA",
+    "t": "Askies I'm Sorry",
     "st": "new"
    },
    {
@@ -308,6 +321,16 @@
     "a": "ShakaMan YKTV & Royal MusiQ",
     "t": "Xigubu",
     "st": "new"
+   },
+   {
+    "a": "DJ Maphorisa",
+    "t": "MONEY CONSTANT",
+    "st": "hot"
+   },
+   {
+    "a": "Asake",
+    "t": "WHY LOVE",
+    "st": "hot"
    },
    {
     "a": "DJ Zinhle",
@@ -367,18 +390,8 @@
   ],
   "hiphop": [
    {
-    "a": "Don Toliver, FKA twigs & Tame Impala",
-    "t": "VOGUE",
-    "st": "new"
-   },
-   {
     "a": "Don Toliver",
-    "t": "$100,000,000",
-    "st": "new"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "CENTERSTAGE",
+    "t": "MSG",
     "st": "new"
    },
    {
@@ -395,6 +408,21 @@
     "a": "Travis Scott",
     "t": "RHYNO",
     "st": "new"
+   },
+   {
+    "a": "Don Toliver, FKA twigs & Tame Impala",
+    "t": "VOGUE",
+    "st": "hot"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "CENTERSTAGE",
+    "st": "hot"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "$100,000,000",
+    "st": "hot"
    },
    {
     "a": "Drake",
@@ -459,12 +487,12 @@
    {
     "a": "Cardi B",
     "t": "Don't Chart",
-    "st": "hot"
+    "st": "core"
    },
    {
     "a": "Zeddy Will",
     "t": "Bow Bow Bow",
-    "st": "hot"
+    "st": "core"
    },
    {
     "a": "Kanye West",
@@ -529,6 +557,11 @@
     "st": "hot"
    },
    {
+    "a": "Daniel Caesar",
+    "t": "Who Knows",
+    "st": "hot"
+   },
+   {
     "a": "Rod Wave",
     "t": "Dope Girl",
     "st": "hot"
@@ -552,9 +585,34 @@
     "a": "Miguel",
     "t": "Sure Thing",
     "st": "core"
+   },
+   {
+    "a": "SZA",
+    "t": "Snooze",
+    "st": "core"
+   },
+   {
+    "a": "The Weeknd",
+    "t": "Blinding Lights",
+    "st": "core"
+   },
+   {
+    "a": "TLC",
+    "t": "No Scrubs",
+    "st": "core"
    }
   ],
   "pop": [
+   {
+    "a": "Conan Gray",
+    "t": "Heather",
+    "st": "new"
+   },
+   {
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "new"
+   },
    {
     "a": "Dua Lipa",
     "t": "Go Easy",
@@ -656,11 +714,6 @@
     "st": "hot"
    },
    {
-    "a": "Bella Kay",
-    "t": "iloveitiloveitiloveit",
-    "st": "hot"
-   },
-   {
     "a": "Teddy Swims",
     "t": "What More Can I Say",
     "st": "hot"
@@ -679,6 +732,11 @@
     "a": "Noah Kahan",
     "t": "Draw You Out",
     "st": "hot"
+   },
+   {
+    "a": "Bella Kay",
+    "t": "iloveitiloveitiloveit",
+    "st": "core"
    },
    {
     "a": "Taylor Swift",
@@ -722,6 +780,11 @@
    }
   ],
   "country": [
+   {
+    "a": "Ella Langley",
+    "t": "Loving Life Again",
+    "st": "new"
+   },
    {
     "a": "Lainey Wilson",
     "t": "Just A Woman",
@@ -815,19 +878,34 @@
   ],
   "latin": [
    {
-    "a": "Anuel AA, Cosculluela & Chris Jedi",
-    "t": "LOS DIABLOS",
+    "a": "Anuel AA",
+    "t": "Vuelve",
     "st": "new"
    },
    {
-    "a": "Anuel AA & Ovy On The Drums",
-    "t": "NEBLINA",
+    "a": "Prince Royce",
+    "t": "Rechazame",
+    "st": "new"
+   },
+   {
+    "a": "Nico Salas",
+    "t": "Cochita Consentida",
     "st": "new"
    },
    {
     "a": "Myke Towers & Rauw Alejandro",
     "t": "Tremendo Desastre",
     "st": "new"
+   },
+   {
+    "a": "Anuel AA, Cosculluela & Chris Jedi",
+    "t": "LOS DIABLOS",
+    "st": "hot"
+   },
+   {
+    "a": "Anuel AA & Ovy On The Drums",
+    "t": "NEBLINA",
+    "st": "hot"
    },
    {
     "a": "KAROL G",
@@ -887,24 +965,29 @@
   ],
   "reggaeton": [
    {
-    "a": "Anuel AA, Cosculluela & Chris Jedi",
-    "t": "LOS DIABLOS",
-    "st": "new"
-   },
-   {
-    "a": "Anuel AA & Ovy On The Drums",
-    "t": "NEBLINA",
-    "st": "new"
-   },
-   {
-    "a": "Anuel AA, Blessd & Wisin",
-    "t": "INSTAGRAM",
+    "a": "Anuel AA",
+    "t": "Vuelve",
     "st": "new"
    },
    {
     "a": "Myke Towers & Rauw Alejandro",
     "t": "Tremendo Desastre",
     "st": "new"
+   },
+   {
+    "a": "Anuel AA, Cosculluela & Chris Jedi",
+    "t": "LOS DIABLOS",
+    "st": "hot"
+   },
+   {
+    "a": "Anuel AA & Ovy On The Drums",
+    "t": "NEBLINA",
+    "st": "hot"
+   },
+   {
+    "a": "Anuel AA, Blessd & Wisin",
+    "t": "INSTAGRAM",
+    "st": "hot"
    },
    {
     "a": "KAROL G",
@@ -939,9 +1022,34 @@
   ],
   "regional": [
    {
+    "a": "Fuerza Regida & Neton Vega",
+    "t": "La Noche Perfecta",
+    "st": "new"
+   },
+   {
+    "a": "Fuerza Regida",
+    "t": "Sentimental",
+    "st": "new"
+   },
+   {
+    "a": "Fuerza Regida",
+    "t": "Es De Tejas",
+    "st": "new"
+   },
+   {
+    "a": "Fuerza Regida",
+    "t": "El Próximo Viernes",
+    "st": "new"
+   },
+   {
     "a": "Rey Quinto & Peso Pluma",
     "t": "ATRAVESAO",
-    "st": "new"
+    "st": "hot"
+   },
+   {
+    "a": "Luis Miguel",
+    "t": "Mi Gran Amor",
+    "st": "hot"
    },
    {
     "a": "Fuerza Regida",
@@ -966,14 +1074,29 @@
   ],
   "house": [
    {
-    "a": "Imael Angel & Cali Bee",
-    "t": "BAD TIMES",
+    "a": "Prospa",
+    "t": "Free Your Mind",
+    "st": "new"
+   },
+   {
+    "a": "Bebe Rexha & Faithless",
+    "t": "New Religion",
     "st": "new"
    },
    {
     "a": "Disco Lines & Tinashe",
     "t": "No Broke Boys",
     "st": "new"
+   },
+   {
+    "a": "Imael Angel & Cali Bee",
+    "t": "BAD TIMES",
+    "st": "hot"
+   },
+   {
+    "a": "Cloonee",
+    "t": "Good Girl",
+    "st": "hot"
    },
    {
     "a": "HUGEL",
@@ -1045,7 +1168,7 @@
    {
     "a": "Jonas Brothers",
     "t": "Like It's Christmas",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Brenda Lee",
@@ -1180,14 +1303,49 @@
   ],
   "tiktok": [
    {
-    "a": "2Baba",
-    "t": "Permit Me",
+    "a": "Conan Gray",
+    "t": "Heather",
+    "st": "new"
+   },
+   {
+    "a": "Nico Salas",
+    "t": "Cochita Consentida",
+    "st": "new"
+   },
+   {
+    "a": "Prince Royce",
+    "t": "Rechazame",
+    "st": "new"
+   },
+   {
+    "a": "Masicka",
+    "t": "Peppa Pot",
     "st": "new"
    },
    {
     "a": "Skillibeng & Skippa",
     "t": "GTA VI",
     "st": "new"
+   },
+   {
+    "a": "Mariah Carey",
+    "t": "All I Want for Christmas Is You",
+    "st": "hot"
+   },
+   {
+    "a": "Siddhant Kaushal & Rito Riba",
+    "t": "Dilruba Dilnasheen",
+    "st": "hot"
+   },
+   {
+    "a": "KAROL G",
+    "t": "BbY WOW",
+    "st": "hot"
+   },
+   {
+    "a": "2Baba",
+    "t": "Permit Me",
+    "st": "hot"
    },
    {
     "a": "Charli xcx",
@@ -1297,6 +1455,21 @@
   ],
   "gospel": [
    {
+    "a": "Forrest Frank, LOST & FOUND & ZVC",
+    "t": "2 STEP THE ENEMY",
+    "st": "new"
+   },
+   {
+    "a": "Jeremy Camp",
+    "t": "Revival",
+    "st": "new"
+   },
+   {
+    "a": "George Paul",
+    "t": "Jesus Is Coming",
+    "st": "new"
+   },
+   {
     "a": "Jon Reddick",
     "t": "Holding On (Praise God)",
     "st": "new"
@@ -1379,9 +1552,29 @@
   ],
   "kpop": [
    {
+    "a": "Hearts2Hearts",
+    "t": "Lemon Tang",
+    "st": "new"
+   },
+   {
+    "a": "IVE",
+    "t": "Looks Can Kill",
+    "st": "new"
+   },
+   {
     "a": "CODE KUNST & Jung Kook",
     "t": "Love is Blind",
     "st": "new"
+   },
+   {
+    "a": "HWASA",
+    "t": "Good Goodbye",
+    "st": "hot"
+   },
+   {
+    "a": "ILLIT",
+    "t": "It's Me",
+    "st": "hot"
    },
    {
     "a": "BTS",
@@ -1402,6 +1595,11 @@
     "a": "Hearts2Hearts",
     "t": "RUDE!",
     "st": "hot"
+   },
+   {
+    "a": "HUNTR/X",
+    "t": "Golden",
+    "st": "core"
    },
    {
     "a": "ROSÉ & Bruno Mars",
@@ -1439,12 +1637,37 @@
     "a": "Philip Bailey & Phil Collins",
     "t": "Easy Lover",
     "st": "core"
+   },
+   {
+    "a": "Marvin Gaye & Tammi Terrell",
+    "t": "Ain't No Mountain High Enough",
+    "st": "core"
+   },
+   {
+    "a": "Bobby Caldwell",
+    "t": "What You Won't Do for Love",
+    "st": "core"
+   },
+   {
+    "a": "The Gap Band",
+    "t": "You Dropped a Bomb on Me",
+    "st": "core"
    }
   ],
   "bollywood": [
    {
+    "a": "Shashwat Sachdev",
+    "t": "Gehra Hua",
+    "st": "new"
+   },
+   {
     "a": "Siddhant Kaushal & Rito Riba",
     "t": "Dilruba Dilnasheen",
+    "st": "hot"
+   },
+   {
+    "a": "Anirudh Ravichander",
+    "t": "One Name",
     "st": "hot"
    }
   ],
@@ -1495,6 +1718,16 @@
     "st": "hot"
    },
    {
+    "a": "Mariah Carey",
+    "t": "All I Want for Christmas Is You",
+    "st": "hot"
+   },
+   {
+    "a": "Sia",
+    "t": "Snowman",
+    "st": "hot"
+   },
+   {
     "a": "Gene Autry",
     "t": "Frosty the Snowman",
     "st": "core"
@@ -1512,139 +1745,17 @@
   ],
   "all": [
    {
-    "a": "Dua Lipa",
-    "t": "Go Easy",
+    "a": "Conan Gray",
+    "t": "Heather",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "PinkPantheress & Zara Larsson",
-    "t": "Stateside",
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
     "st": "new",
     "via": "pop"
    },
-   {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Bruno Mars",
-    "t": "Risk It All",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Justice, Tame Impala & SZA",
-    "t": "Flower In A Hurricane",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "stupid song",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Malcolm Todd",
-    "t": "Earrings",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Don Toliver, FKA twigs & Tame Impala",
-    "t": "VOGUE",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "$100,000,000",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "CENTERSTAGE",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Lil Baby",
-    "t": "Dead Fresh",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "take me home (4 christmas)",
-    "st": "new",
-    "via": "christmas"
-   },
-   {
-    "a": "Jonas Brothers",
-    "t": "Like It's Christmas",
-    "st": "new",
-    "via": "christmas"
-   },
-   {
-    "a": "Brenda Lee",
-    "t": "Rockin' Around The Christmas Tree",
-    "st": "hot",
-    "via": "christmas"
-   },
-   {
-    "a": "Mariah Carey",
-    "t": "All I Want for Christmas Is You",
-    "st": "hot",
-    "via": "christmas"
-   },
-   {
-    "a": "Bobby Helms",
-    "t": "Jingle Bell Rock",
-    "st": "hot",
-    "via": "christmas"
-   },
-   {
-    "a": "Lainey Wilson",
-    "t": "Just A Woman",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Ella Langley",
-    "t": "weren't for the wind",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Asake",
-    "t": "WHY LOVE",
-    "st": "new",
-    "via": "afrobeats"
-   },
-   {
-    "a": "Kidd Carder & BNXN",
-    "t": "Oh My",
-    "st": "new",
-    "via": "afrobeats"
-   },
-   {
-    "a": "Abefe & Muyeez",
-    "t": "Ire",
-    "st": "new",
-    "via": "afrobeats"
-   }
-  ],
-  "ibiza": [
    {
     "a": "Dua Lipa",
     "t": "Go Easy",
@@ -1682,258 +1793,8 @@
     "via": "pop"
    },
    {
-    "a": "Imael Angel & Cali Bee",
-    "t": "BAD TIMES",
-    "st": "new",
-    "via": "house"
-   },
-   {
-    "a": "Disco Lines & Tinashe",
-    "t": "No Broke Boys",
-    "st": "new",
-    "via": "house"
-   },
-   {
-    "a": "HUGEL",
-    "t": "Movin' To The Sun",
-    "st": "hot",
-    "via": "house"
-   },
-   {
-    "a": "SIDEPIECE & 95 South",
-    "t": "Can I Ride",
-    "st": "hot",
-    "via": "house"
-   },
-   {
-    "a": "2Baba",
-    "t": "Permit Me",
-    "st": "new",
-    "via": "tiktok"
-   },
-   {
-    "a": "Skillibeng & Skippa",
-    "t": "GTA VI",
-    "st": "new",
-    "via": "tiktok"
-   },
-   {
-    "a": "Charli xcx",
-    "t": "Boom Clap",
-    "st": "hot",
-    "via": "tiktok"
-   },
-   {
-    "a": "Jamie Miller",
-    "t": "Babydoll",
-    "st": "hot",
-    "via": "tiktok"
-   },
-   {
-    "a": "Asake",
-    "t": "WHY LOVE",
-    "st": "new",
-    "via": "afrobeats"
-   },
-   {
-    "a": "Kidd Carder & BNXN",
-    "t": "Oh My",
-    "st": "new",
-    "via": "afrobeats"
-   },
-   {
-    "a": "Abefe & Muyeez",
-    "t": "Ire",
-    "st": "new",
-    "via": "afrobeats"
-   }
-  ],
-  "y2026": [
-   {
-    "a": "Dua Lipa",
-    "t": "Go Easy",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "PinkPantheress & Zara Larsson",
-    "t": "Stateside",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Bruno Mars",
-    "t": "Risk It All",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Justice, Tame Impala & SZA",
-    "t": "Flower In A Hurricane",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "stupid song",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Malcolm Todd",
-    "t": "Earrings",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Tate McRae",
-    "t": "Housewife",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Ashe",
-    "t": "Stop The Wedding!",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Don Toliver, FKA twigs & Tame Impala",
-    "t": "VOGUE",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
     "a": "Don Toliver",
-    "t": "$100,000,000",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "CENTERSTAGE",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Lil Baby",
-    "t": "Dead Fresh",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Cardi B",
-    "t": "AH HA",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Lainey Wilson",
-    "t": "Just A Woman",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Ella Langley",
-    "t": "weren't for the wind",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Ella Langley & Morgan Wallen",
-    "t": "I Can't Love You Anymore",
-    "st": "hot",
-    "via": "country"
-   },
-   {
-    "a": "Anuel AA, Cosculluela & Chris Jedi",
-    "t": "LOS DIABLOS",
-    "st": "new",
-    "via": "latin"
-   },
-   {
-    "a": "Anuel AA & Ovy On The Drums",
-    "t": "NEBLINA",
-    "st": "new",
-    "via": "latin"
-   }
-  ],
-  "usa": [
-   {
-    "a": "Dua Lipa",
-    "t": "Go Easy",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "PinkPantheress & Zara Larsson",
-    "t": "Stateside",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Bruno Mars",
-    "t": "Risk It All",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Justice, Tame Impala & SZA",
-    "t": "Flower In A Hurricane",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "stupid song",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Malcolm Todd",
-    "t": "Earrings",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Don Toliver, FKA twigs & Tame Impala",
-    "t": "VOGUE",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "$100,000,000",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "CENTERSTAGE",
+    "t": "MSG",
     "st": "new",
     "via": "hiphop"
    },
@@ -1956,6 +1817,378 @@
     "via": "hiphop"
    },
    {
+    "a": "Olivia Rodrigo",
+    "t": "take me home (4 christmas)",
+    "st": "new",
+    "via": "christmas"
+   },
+   {
+    "a": "Jonas Brothers",
+    "t": "Like It's Christmas",
+    "st": "hot",
+    "via": "christmas"
+   },
+   {
+    "a": "Brenda Lee",
+    "t": "Rockin' Around The Christmas Tree",
+    "st": "hot",
+    "via": "christmas"
+   },
+   {
+    "a": "Mariah Carey",
+    "t": "All I Want for Christmas Is You",
+    "st": "hot",
+    "via": "christmas"
+   },
+   {
+    "a": "Bobby Helms",
+    "t": "Jingle Bell Rock",
+    "st": "hot",
+    "via": "christmas"
+   },
+   {
+    "a": "Ella Langley",
+    "t": "Loving Life Again",
+    "st": "new",
+    "via": "country"
+   },
+   {
+    "a": "Lainey Wilson",
+    "t": "Just A Woman",
+    "st": "new",
+    "via": "country"
+   },
+   {
+    "a": "Kidd Carder & BNXN",
+    "t": "Oh My",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Abefe & Muyeez",
+    "t": "Ire",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Shoday",
+    "t": "WHITE LAMBO",
+    "st": "new",
+    "via": "afrobeats"
+   }
+  ],
+  "ibiza": [
+   {
+    "a": "Conan Gray",
+    "t": "Heather",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Dua Lipa",
+    "t": "Go Easy",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "PinkPantheress & Zara Larsson",
+    "t": "Stateside",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Bruno Mars",
+    "t": "Risk It All",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Prospa",
+    "t": "Free Your Mind",
+    "st": "new",
+    "via": "house"
+   },
+   {
+    "a": "Bebe Rexha & Faithless",
+    "t": "New Religion",
+    "st": "new",
+    "via": "house"
+   },
+   {
+    "a": "Disco Lines & Tinashe",
+    "t": "No Broke Boys",
+    "st": "new",
+    "via": "house"
+   },
+   {
+    "a": "Imael Angel & Cali Bee",
+    "t": "BAD TIMES",
+    "st": "hot",
+    "via": "house"
+   },
+   {
+    "a": "Nico Salas",
+    "t": "Cochita Consentida",
+    "st": "new",
+    "via": "tiktok"
+   },
+   {
+    "a": "Prince Royce",
+    "t": "Rechazame",
+    "st": "new",
+    "via": "tiktok"
+   },
+   {
+    "a": "Masicka",
+    "t": "Peppa Pot",
+    "st": "new",
+    "via": "tiktok"
+   },
+   {
+    "a": "Kidd Carder & BNXN",
+    "t": "Oh My",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Abefe & Muyeez",
+    "t": "Ire",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Shoday",
+    "t": "WHITE LAMBO",
+    "st": "new",
+    "via": "afrobeats"
+   }
+  ],
+  "y2026": [
+   {
+    "a": "Conan Gray",
+    "t": "Heather",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Dua Lipa",
+    "t": "Go Easy",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "PinkPantheress & Zara Larsson",
+    "t": "Stateside",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Bruno Mars",
+    "t": "Risk It All",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Justice, Tame Impala & SZA",
+    "t": "Flower In A Hurricane",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "the cure",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "stupid song",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Malcolm Todd",
+    "t": "Earrings",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "MSG",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Lil Baby",
+    "t": "Dead Fresh",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Cardi B",
+    "t": "AH HA",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Travis Scott",
+    "t": "RHYNO",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Don Toliver, FKA twigs & Tame Impala",
+    "t": "VOGUE",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
+    "a": "Ella Langley",
+    "t": "Loving Life Again",
+    "st": "new",
+    "via": "country"
+   },
+   {
+    "a": "Lainey Wilson",
+    "t": "Just A Woman",
+    "st": "new",
+    "via": "country"
+   },
+   {
+    "a": "Ella Langley",
+    "t": "weren't for the wind",
+    "st": "new",
+    "via": "country"
+   },
+   {
+    "a": "Anuel AA",
+    "t": "Vuelve",
+    "st": "new",
+    "via": "latin"
+   },
+   {
+    "a": "Prince Royce",
+    "t": "Rechazame",
+    "st": "new",
+    "via": "latin"
+   }
+  ],
+  "usa": [
+   {
+    "a": "Conan Gray",
+    "t": "Heather",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Dua Lipa",
+    "t": "Go Easy",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "PinkPantheress & Zara Larsson",
+    "t": "Stateside",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Bruno Mars",
+    "t": "Risk It All",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Justice, Tame Impala & SZA",
+    "t": "Flower In A Hurricane",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "the cure",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "MSG",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Lil Baby",
+    "t": "Dead Fresh",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Cardi B",
+    "t": "AH HA",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Travis Scott",
+    "t": "RHYNO",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Don Toliver, FKA twigs & Tame Impala",
+    "t": "VOGUE",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "CENTERSTAGE",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
+    "a": "Ella Langley",
+    "t": "Loving Life Again",
+    "st": "new",
+    "via": "country"
+   },
+   {
     "a": "Lainey Wilson",
     "t": "Just A Woman",
     "st": "new",
@@ -1976,12 +2209,6 @@
    {
     "a": "Ella Langley",
     "t": "Choosin' Texas",
-    "st": "hot",
-    "via": "country"
-   },
-   {
-    "a": "Stella Lefty",
-    "t": "Boston",
     "st": "hot",
     "via": "country"
    },
