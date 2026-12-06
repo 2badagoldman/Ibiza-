@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T07:54:59Z",
+ "checked": "2026-12-06T12:59:19Z",
  "brands": [
   {
    "id": "8616056",
@@ -22,38 +22,43 @@
    "ibiza": false,
    "published": 45,
    "failed": 53,
-   "pending": 96,
+   "pending": 221,
    "drafts": 0,
    "nets": {
     "instagram": {
      "published": 11,
      "failed": 14,
-     "pending": 16
+     "pending": 36
     },
     "youtube": {
      "published": 10,
      "failed": 7,
-     "pending": 16
+     "pending": 36
     },
     "facebook": {
      "published": 10,
      "failed": 12,
-     "pending": 16
+     "pending": 36
     },
     "threads": {
      "published": 11,
      "failed": 6,
-     "pending": 16
+     "pending": 36
     },
     "tiktok": {
      "published": 3,
      "failed": 6,
-     "pending": 16
+     "pending": 36
     },
     "bluesky": {
      "published": 0,
      "failed": 8,
-     "pending": 16
+     "pending": 36
+    },
+    "linkedin": {
+     "published": 0,
+     "failed": 0,
+     "pending": 5
     }
    },
    "reasons": [
@@ -361,7 +366,42 @@
   {
    "at": "2026-12-07T07:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Chris sent 83 job applications with no system. 📄 One sentence to Anna…",
+   "text": "Chris sent 83 job applications with no system. 📄 One sentence to Anna",
+   "nets": [
+    "bluesky"
+   ]
+  },
+  {
+   "at": "2026-12-07T10:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "One sentence. A real coffee roastery website — built live, start to f…",
+   "nets": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "threads"
+   ]
+  },
+  {
+   "at": "2026-12-07T10:15:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "Ever wonder how fast a business could get online? Watch a real coffee…",
+   "nets": [
+    "facebook"
+   ]
+  },
+  {
+   "at": "2026-12-07T10:30:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "One sentence in. A working coffee roastery website out. Built live by…",
+   "nets": [
+    "linkedin"
+   ]
+  },
+  {
+   "at": "2026-12-07T10:45:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "One sentence. A real coffee roastery website — built live, start to f…",
    "nets": [
     "bluesky"
    ]
@@ -407,6 +447,41 @@
    ]
   },
   {
+   "at": "2026-12-08T10:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "One sentence. A budget tracker with a live pie chart — built live, st…",
+   "nets": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "threads"
+   ]
+  },
+  {
+   "at": "2026-12-08T10:15:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "Managing money shouldn't need a developer. Watch a budget tracker wit…",
+   "nets": [
+    "facebook"
+   ]
+  },
+  {
+   "at": "2026-12-08T10:30:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "One sentence in. A working budget tracker with a live pie chart out.…",
+   "nets": [
+    "linkedin"
+   ]
+  },
+  {
+   "at": "2026-12-08T10:45:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "One sentence. A budget tracker with a live pie chart — built live, st…",
+   "nets": [
+    "bluesky"
+   ]
+  },
+  {
    "at": "2026-12-08T18:00:00",
    "brand": "Daniel Cognitive Ai",
    "text": "Best pizza in town. Google says 4.1 ⭐ Happy people don't review. Angr…",
@@ -425,87 +500,7 @@
    "nets": [
     "bluesky"
    ]
-  },
-  {
-   "at": "2026-12-09T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Maria copied 300 orders by hand. Copy. Paste. Typo. Again. 😩 So she s…",
-   "nets": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "youtube",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-09T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Maria copied 300 orders by hand. Copy, paste, typo, again. 😩 One sent…",
-   "nets": [
-    "bluesky"
-   ]
-  },
-  {
-   "at": "2026-12-09T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Engaged in December. Then 18 open tabs. Venues. Budgets. 40 opinions.…",
-   "nets": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "youtube",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-09T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Engaged in December. Then 18 open tabs. 💍 One sentence to Anna built…",
-   "nets": [
-    "bluesky"
-   ]
-  },
-  {
-   "at": "2026-12-10T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "She asked ChatGPT for the best med spa in town. Hers wasn't there. 😳…",
-   "nets": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "youtube",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-10T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "She asked ChatGPT for the best med spa. Hers wasn't there. 😳 One sent…",
-   "nets": [
-    "bluesky"
-   ]
-  },
-  {
-   "at": "2026-12-10T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Best December ever. No idea why. 🎁📈 Which product actually sold? So s…",
-   "nets": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "youtube",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-10T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Best December ever. No idea why. 🎁 One sentence to Eve built a holida…",
-   "nets": [
-    "bluesky"
-   ]
   }
  ],
- "pendingTotal": 96
+ "pendingTotal": 221
 }
