@@ -5,6 +5,7 @@ V = '/viral/media/'
 posts = [
 {
  "slug": "rema-wizkid-feel-alright-ai-blend",
+ "artists": ["Rema", "Wizkid"],
  "date": "2026-12-06T09:00:00Z",
  "kicker": "New mix",
  "title": "Rema × Wizkid \"Feel Alright\": the AI blend topping IBIZA Viral",
@@ -25,6 +26,7 @@ posts = [
 },
 {
  "slug": "wizkid-blends-on-ibiza",
+ "artists": ["Wizkid", "L.A.X", "Skepta", "Kendrick Lamar", "Young Jonn", "Drake", "Rema"],
  "date": "2026-12-06T08:30:00Z",
  "kicker": "Artist feature",
  "title": "Starboy season: 5 Wizkid blends you can only hear on IBIZA",
@@ -50,6 +52,7 @@ posts = [
 },
 {
  "slug": "afrobeats-dj-songs-you-know",
+ "artists": ["Wizkid", "Burna Boy", "Asake", "Rema", "Tems", "Davido"],
  "date": "2026-12-06T08:00:00Z",
  "kicker": "DJ feature",
  "title": "Meet the Afrobeats DJ: Naija classics, new hits and the songs you know",
@@ -69,6 +72,7 @@ posts = [
 },
 {
  "slug": "how-ibiza-makes-ai-blends",
+ "artists": ["GloRilla", "Central Cee"],
  "date": "2026-12-06T07:30:00Z",
  "kicker": "Behind the mix",
  "title": "How IBIZA makes an AI blend that sounds like a producer made it",
@@ -88,6 +92,7 @@ posts = [
 },
 {
  "slug": "christmas-party-mix-2026",
+ "artists": ["Mariah Carey", "Wham!"],
  "date": "2026-12-06T07:00:00Z",
  "kicker": "Trending",
  "title": "The Christmas Party Mix: Last Christmas × All I Want For Christmas Is You",
