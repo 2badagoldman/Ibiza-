@@ -1,0 +1,171 @@
+{
+ "v": 1,
+ "updated": "2026-12-06T07:00:18Z",
+ "sources": [
+  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 6 2026)",
+  "SocialPilot TikTok trends, December 2026 (socialpilot.co/blog/tiktok-trends)",
+  "IBIZA Pulse hit list week of Dec 4 2026 (Billboard, Spotify via kworb, tokchart)"
+ ],
+ "accounts": {},
+ "posts": [],
+ "songs": [
+  {
+   "t": "Housewife",
+   "a": "Tate McRae",
+   "on": [
+    "tiktok",
+    "instagram"
+   ],
+   "note": "Hook-timed outfit and hair reveals",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Housewife%20Tate%20McRae"
+  },
+  {
+   "t": "What More Can I Say",
+   "a": "Teddy Swims",
+   "on": [
+    "tiktok"
+   ],
+   "note": "In TikTok's top-100 trending music chart this week",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=What%20More%20Can%20I%20Say%20Teddy%20Swims"
+  },
+  {
+   "t": "Feel Alright",
+   "a": "Rema & Wizkid",
+   "on": [
+    "tiktok",
+    "youtube"
+   ],
+   "note": "New Afrobeats single; IBIZA's teaser tops /viral",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Feel%20Alright%20Rema%20&%20Wizkid"
+  },
+  {
+   "t": "All I Want for Christmas Is You",
+   "a": "Mariah Carey",
+   "on": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "note": "Christmas season #1 every December",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey"
+  },
+  {
+   "t": "Last Christmas",
+   "a": "Wham!",
+   "on": [
+    "tiktok",
+    "youtube"
+   ],
+   "note": "Christmas season staple",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Last%20Christmas%20Wham!"
+  },
+  {
+   "t": "Can I Ride",
+   "a": "SIDEPIECE & 95 South",
+   "on": [
+    "tiktok"
+   ],
+   "note": "Upbeat weekend kick-off videos",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=Can%20I%20Ride%20SIDEPIECE%20&%2095%20South"
+  },
+  {
+   "t": "Coming Up Roses",
+   "a": "Harry Styles",
+   "on": [
+    "tiktok"
+   ],
+   "note": "Slow, warm winter reveals",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=Coming%20Up%20Roses%20Harry%20Styles"
+  },
+  {
+   "t": "Numbers",
+   "a": "TEMPOREX",
+   "on": [
+    "tiktok"
+   ],
+   "note": "Eerie 'In This Town' location reveals",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=Numbers%20TEMPOREX"
+  },
+  {
+   "t": "Huss Huss Huss (original sound)",
+   "a": "Zay",
+   "on": [
+    "tiktok"
+   ],
+   "note": "Breathing chant behind 'locked in' workout clips",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=huss%20huss%20huss"
+  }
+ ],
+ "sounds": [
+  {
+   "rank": 1,
+   "t": "Sunset in Girona",
+   "a": "Noah Preminger & Max Light"
+  },
+  {
+   "rank": 3,
+   "t": "Ok I Like It",
+   "a": "Milky Chance"
+  },
+  {
+   "rank": 5,
+   "t": "Take Me (To The Moon)",
+   "a": "Ian Asher & D A N N Y"
+  },
+  {
+   "rank": 14,
+   "t": "Christmas",
+   "a": "Axby"
+  },
+  {
+   "rank": 18,
+   "t": "Bon Bon",
+   "a": "Fcukers"
+  },
+  {
+   "rank": 21,
+   "t": "AKON'S BEAUTIFUL DAY",
+   "a": "Akon"
+  },
+  {
+   "rank": 23,
+   "t": "Red Room",
+   "a": "Hiatus Kaiyote"
+  },
+  {
+   "rank": 38,
+   "t": "Sunset Lover",
+   "a": "Petit Biscuit"
+  },
+  {
+   "rank": 41,
+   "t": "TURAJE (RWANDA SHIMA IMANA)",
+   "a": "Ben & Chance"
+  },
+  {
+   "rank": 57,
+   "t": "Deep Wave (Mremz Mender ZA)",
+   "a": "uLazi"
+  },
+  {
+   "rank": 59,
+   "t": "FREAKED OUT",
+   "a": "Fat Papi & prodshushy"
+  },
+  {
+   "rank": 72,
+   "t": "What More Can I Say",
+   "a": "Teddy Swims",
+   "inApp": true
+  }
+ ]
+}
