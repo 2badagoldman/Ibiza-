@@ -8,6 +8,8 @@ Fields:
   posts     [{net, title, slug, views, likes, shares, url, img}]  per-post stats of IBIZA's own posts (same source)
   songs     [{t, a, on:[platforms], note, inApp, url}]  songs blowing up on social right now
   sounds    [{rank, t, a, inApp}]  TikTok trending sounds (TikTok Commercial Music Library chart via the linked TikTok account)
+  facebook  Ibizadj Facebook PAGE stats + top videos (social/facebook.json from mc_build.py, Metricool brand IBIZA 8616056)
+  autopost  Metricool publishing health per brand: published / failed / queued, why it fails, what's next (social/autopost.json)
 """
 import json, datetime
 NOW = datetime.datetime.utcnow().replace(microsecond=0).isoformat() + "Z"
@@ -45,7 +47,21 @@ SOUNDS = [
   {"rank": 59, "t": "FREAKED OUT", "a": "Fat Papi & prodshushy"},
   {"rank": 72, "t": "What More Can I Say", "a": "Teddy Swims", "inApp": True},
 ]
-doc = {"v": 1, "updated": NOW, "sources": SOURCES, "accounts": ACCOUNTS, "posts": POSTS, "songs": SONGS, "sounds": SOUNDS}
+# Facebook page (Ibizadj) + auto-post health from Metricool: social/mc_build.py writes facebook.json + autopost.json
+import os
+_D = os.path.dirname(os.path.abspath(__file__))
+def _j(n):
+  try: return json.load(open(os.path.join(_D, n)))
+  except Exception: return None
+FACEBOOK, AUTOPOST = _j("facebook.json"), _j("autopost.json")
+if FACEBOOK:
+  T = FACEBOOK.get("totals") or {}
+  ACCOUNTS["facebook"] = {"views": T.get("views"), "views7": T.get("views7"), "followers": T.get("followers"), "via": "Metricool IBIZA brand"}
+  for v in FACEBOOK.get("videos") or []:
+    POSTS.append({"net": "facebook", "title": v.get("title") or "Facebook video", "views": v.get("views") or 0, "likes": v.get("likes") or 0,
+                  "shares": v.get("shares") or 0, "url": v.get("url"), "img": v.get("img")})
+doc = {"v": 1, "updated": NOW, "sources": SOURCES, "accounts": ACCOUNTS, "posts": POSTS, "songs": SONGS, "sounds": SOUNDS,
+       "facebook": FACEBOOK, "autopost": AUTOPOST}
 assert all(k in ("tiktok", "instagram", "facebook", "x", "youtube", "threads", "snapchat") for k in ACCOUNTS)
 assert all(s["t"] and s["on"] for s in SONGS)
 json.dump(doc, open(__file__.rsplit("/", 1)[0] + "/signal.json", "w"), ensure_ascii=False, indent=1)
