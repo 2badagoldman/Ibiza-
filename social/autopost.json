@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T18:58:52Z",
+ "checked": "2026-12-07T00:59:00Z",
  "brands": [
   {
    "id": "8616056",
@@ -20,40 +20,40 @@
    "id": "7750692",
    "name": "Daniel Cognitive Ai",
    "ibiza": false,
-   "published": 49,
-   "failed": 55,
-   "pending": 215,
+   "published": 53,
+   "failed": 57,
+   "pending": 209,
    "drafts": 0,
    "nets": {
     "instagram": {
-     "published": 12,
+     "published": 13,
      "failed": 14,
-     "pending": 35
+     "pending": 34
     },
     "youtube": {
-     "published": 11,
+     "published": 12,
      "failed": 7,
-     "pending": 35
+     "pending": 34
     },
     "facebook": {
-     "published": 11,
+     "published": 12,
      "failed": 12,
-     "pending": 35
+     "pending": 34
     },
     "threads": {
-     "published": 12,
+     "published": 13,
      "failed": 6,
-     "pending": 35
+     "pending": 34
     },
     "tiktok": {
      "published": 3,
-     "failed": 7,
-     "pending": 35
+     "failed": 8,
+     "pending": 34
     },
     "bluesky": {
      "published": 0,
-     "failed": 9,
-     "pending": 35
+     "failed": 10,
+     "pending": 34
     },
     "linkedin": {
      "published": 0,
@@ -65,14 +65,14 @@
     {
      "why": "Account email not confirmed",
      "fix": "Confirm the email on that social account",
-     "n": 3,
-     "last": "2026-12-06T08:00:00"
+     "n": 4,
+     "last": "2026-12-06T18:00:00"
     },
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 1,
-     "last": "2026-12-06T08:00:00"
+     "n": 2,
+     "last": "2026-12-06T18:00:00"
     },
     {
      "why": "Metricool plan limit reached",
@@ -93,13 +93,27 @@
      "last": "2026-12-04T02:59:00"
     }
    ],
-   "lastOk": "2026-12-06T08:00:00",
-   "lastFail": "2026-12-06T08:00:00",
+   "lastOk": "2026-12-06T18:00:00",
+   "lastFail": "2026-12-06T18:00:00",
    "status": "ok",
    "blocking": null
   }
  ],
  "failures": [
+  {
+   "at": "2026-12-06T18:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "POV: Mia sold 11 candles last December. Orders by DM. Half got lost.…"
+  },
+  {
+   "at": "2026-12-06T18:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "bluesky",
+   "why": "Account email not confirmed",
+   "text": "Mia sold 11 candles last December. Orders by DM, half got lost. 🕯️"
+  },
   {
    "at": "2026-12-06T08:00:00",
    "brand": "Daniel Cognitive Ai",
@@ -295,43 +309,9 @@
    "net": "tiktok",
    "why": "Metricool plan limit reached",
    "text": "POV: Sam quit every resolution by Jan 9. New year. Same story. 📅 One…"
-  },
-  {
-   "at": "2026-12-04T05:44:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Sam quit every resolution by Jan 9. New year. Same story. 📅 One…"
-  },
-  {
-   "at": "2026-12-04T05:44:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "threads",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Sam quit every resolution by Jan 9. New year. Same story. 📅 One…"
   }
  ],
  "next": [
-  {
-   "at": "2026-12-06T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "POV: Mia sold 11 candles last December. Orders by DM. Half got lost.…",
-   "nets": [
-    "instagram",
-    "tiktok",
-    "youtube",
-    "threads",
-    "facebook"
-   ]
-  },
-  {
-   "at": "2026-12-06T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Mia sold 11 candles last December. Orders by DM, half got lost. 🕯️",
-   "nets": [
-    "bluesky"
-   ]
-  },
   {
    "at": "2026-12-07T07:00:00",
    "brand": "Daniel Cognitive Ai",
@@ -366,7 +346,7 @@
   {
    "at": "2026-12-07T10:15:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Ever wonder how fast a business could get online? Watch a real coffee…",
+   "text": "Ever wonder how fast a business could get online?",
    "nets": [
     "facebook"
    ]
@@ -374,7 +354,7 @@
   {
    "at": "2026-12-07T10:30:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "One sentence in. A working coffee roastery website out. Built live by…",
+   "text": "One sentence in. A working coffee roastery website out.",
    "nets": [
     "linkedin"
    ]
@@ -501,7 +481,26 @@
    "nets": [
     "bluesky"
    ]
+  },
+  {
+   "at": "2026-12-09T10:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "One sentence. A habit tracker app — built live, start to finish. Real…",
+   "nets": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "threads"
+   ]
+  },
+  {
+   "at": "2026-12-09T10:15:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "Building better habits shouldn't need a dev team. Watch a habit track…",
+   "nets": [
+    "facebook"
+   ]
   }
  ],
- "pendingTotal": 215
+ "pendingTotal": 209
 }
