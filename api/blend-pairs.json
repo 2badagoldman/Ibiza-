@@ -1,6 +1,6 @@
 {
  "meta": {
-  "v": 1,
+  "v": 2,
   "made": "2026-12-07",
   "count": 100,
   "status": "draft - waiting for Dan's approval; nothing published",
@@ -14,175 +14,173 @@
    "peer rule: same or neighbouring scene and stature within one tier; never R&B/soul on rap",
    "key shift <= 2 semitones",
    "vocal enters on a bar line after a breath; lag8 = 0 always",
-   "no pairing already in aiblends.js or prodsheet.js"
+   "no pairing already in aiblends.js or prodsheet.js",
+   "the named artist leads the song (Deezer main artist, no featured voices) so video face = voice (v2, Dec 7)"
   ],
   "excluded_existing_pairs": 83
  },
  "blends": [
   {
    "n": 1,
-   "id": "nb-pongo-x-kante",
-   "slug": "pongo-x-kante",
-   "viral": "/viral/pongo-x-kante",
-   "name": "Wizkid × Davido — Pongo × KANTE",
-   "t": "Pongo × KANTE",
-   "d": "Wizkid's vocal on Davido's beat",
-   "v": 3879862701,
-   "b": 2182407377,
-   "vn": "Pongo",
-   "va": "Rvssian",
-   "bn": "KANTE",
-   "ba": "Davido",
-   "k": -2,
-   "vt": 131.98,
-   "bt": 131.98,
+   "id": "nb-cucumber-x-49-99",
+   "slug": "cucumber-x-49-99",
+   "viral": "/viral/cucumber-x-49-99",
+   "name": "J Hus × Tiwa Savage — Cucumber × 49-99",
+   "t": "Cucumber × 49-99",
+   "d": "J Hus's vocal on Tiwa Savage's beat",
+   "v": 865546232,
+   "b": 743621072,
+   "vn": "Cucumber",
+   "va": "J Hus",
+   "bn": "49-99",
+   "ba": "Tiwa Savage",
+   "k": 0,
+   "vt": 103.01,
+   "bt": 102.99,
    "preview": {
-    "vocal": "/api/dz?p=/track/3879862701",
-    "beat": "/api/dz?p=/track/2182407377"
+    "vocal": "/api/dz?p=/track/865546232",
+    "beat": "/api/dz?p=/track/743621072"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/a3c375742fde996cc7328543e51b42f4/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/89d5885fe38a406504224ed98c1ab605/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/fd4f0303fd35a1ecdfaa76ea1a4e29a4/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/e813037a444769908c06e6b1d8e12c4b/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 16.997,
-    "beat_bar1_s": 1.533,
+    "vocal_in_s": 7.442,
+    "beat_bar1_s": 0.244,
     "lag8": 0,
-    "rate": 1.0,
+    "rate": 0.9998,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "vocal pitched -2 semitones",
-     "key read on a 30-sec preview is low-confidence; check by ear"
-    ],
+    "verdict": "PASS",
+    "notes": [],
     "tempo": {
-     "vocal_bpm": 131.982,
-     "beat_bpm": 131.982,
-     "stretch_pct": 0.0,
+     "vocal_bpm": 103.008,
+     "beat_bpm": 102.987,
+     "stretch_pct": 0.02,
      "feel": "same"
     },
     "groove_sim": 0.95,
-    "density_ratio": 1.01,
-    "energy_dist": 0.231,
+    "density_ratio": 1.04,
+    "energy_dist": 0.302,
     "beat_grid": {
      "vocal": {
-      "conf": 2.58,
-      "lock": 2.25,
-      "stab": 0.026,
-      "backbeat": 1.43
+      "conf": 3.79,
+      "lock": 3.5,
+      "stab": 0.02,
+      "backbeat": 0.82
      },
      "beat": {
-      "conf": 2.51,
-      "lock": 3.11,
-      "stab": 0.026,
-      "backbeat": 0.86
+      "conf": 3.12,
+      "lock": 0.18,
+      "stab": 0.02,
+      "backbeat": 0.83
      }
     },
     "key": {
-     "vocal": "E",
-     "beat": "D",
-     "shift": -2,
+     "vocal": "F#m",
+     "beat": "F#m",
+     "shift": 0,
      "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Wizkid",
-      "style": "afro",
-      "tier": 1
+      "artist": "J Hus",
+      "style": "ukrap",
+      "tier": 2
      },
      "beat": {
-      "artist": "Davido",
+      "artist": "Tiwa Savage",
       "style": "afro",
-      "tier": 1
+      "tier": 2
      }
     },
-    "fit_score": 6.37,
-    "excitement": 13.337
-   }
+    "fit_score": 6.704,
+    "excitement": 13.254
+   },
+   "replaced": true
   },
   {
    "n": 2,
-   "id": "nb-pongo-x-oh-no",
-   "slug": "pongo-x-oh-no",
-   "viral": "/viral/pongo-x-oh-no",
-   "name": "Wizkid × Rema — Pongo × Oh No",
-   "t": "Pongo × Oh No",
-   "d": "Wizkid's vocal on Rema's beat",
-   "v": 3879862701,
-   "b": 4250678831,
-   "vn": "Pongo",
-   "va": "Rvssian",
-   "bn": "Oh No",
-   "ba": "Rema",
-   "k": -2,
-   "vt": 131.98,
-   "bt": 132.03,
+   "id": "nb-top-uh-it-x-can-t-be-broken",
+   "slug": "top-uh-it-x-can-t-be-broken",
+   "viral": "/viral/top-uh-it-x-can-t-be-broken",
+   "name": "Lil Baby × Lil Wayne — Top Uh It × Can't Be Broken",
+   "t": "Top Uh It × Can't Be Broken",
+   "d": "Lil Baby's vocal on Lil Wayne's beat",
+   "v": 4380423761,
+   "b": 560951872,
+   "vn": "Top Uh It",
+   "va": "Lil Baby",
+   "bn": "Can't Be Broken",
+   "ba": "Lil Wayne",
+   "k": 0,
+   "vt": 102.7,
+   "bt": 102.68,
    "preview": {
-    "vocal": "/api/dz?p=/track/3879862701",
-    "beat": "/api/dz?p=/track/4250678831"
+    "vocal": "/api/dz?p=/track/4380423761",
+    "beat": "/api/dz?p=/track/560951872"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/a3c375742fde996cc7328543e51b42f4/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/8821e6038847169d736c739d8616cb2c/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/af89059a41b7fcf640552c8a757de6ff/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/31b52d923da9434d4b9bde58b896fd97/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 16.997,
-    "beat_bar1_s": 1.405,
+    "vocal_in_s": 9.555,
+    "beat_bar1_s": 1.44,
     "lag8": 0,
-    "rate": 1.0004,
+    "rate": 0.9998,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "vocal pitched -2 semitones"
-    ],
+    "verdict": "PASS",
+    "notes": [],
     "tempo": {
-     "vocal_bpm": 131.982,
-     "beat_bpm": 132.035,
-     "stretch_pct": 0.04,
+     "vocal_bpm": 102.698,
+     "beat_bpm": 102.677,
+     "stretch_pct": 0.02,
      "feel": "same"
     },
-    "groove_sim": 0.93,
-    "density_ratio": 1.07,
-    "energy_dist": 0.205,
+    "groove_sim": 0.98,
+    "density_ratio": 1.06,
+    "energy_dist": 0.268,
     "beat_grid": {
      "vocal": {
-      "conf": 2.58,
-      "lock": 2.25,
-      "stab": 0.026,
-      "backbeat": 1.43
+      "conf": 2.54,
+      "lock": 3.28,
+      "stab": 0.02,
+      "backbeat": 0.17
      },
      "beat": {
-      "conf": 2.26,
-      "lock": 3.65,
-      "stab": 0.026,
-      "backbeat": 1.64
+      "conf": 2.92,
+      "lock": 2.23,
+      "stab": 0.02,
+      "backbeat": 0.51
      }
     },
     "key": {
-     "vocal": "E",
-     "beat": "D",
-     "shift": -2,
+     "vocal": "Dm",
+     "beat": "Dm",
+     "shift": 0,
      "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Wizkid",
-      "style": "afro",
-      "tier": 1
+      "artist": "Lil Baby",
+      "style": "usrap",
+      "tier": 2
      },
      "beat": {
-      "artist": "Rema",
-      "style": "afro",
+      "artist": "Lil Wayne",
+      "style": "usrap",
       "tier": 1
      }
     },
-    "fit_score": 6.298,
-    "excitement": 13.3
-   }
+    "fit_score": 6.526,
+    "excitement": 13.304
+   },
+   "replaced": true
   },
   {
    "n": 3,
@@ -759,86 +757,84 @@
   },
   {
    "n": 10,
-   "id": "nb-family-ties-x-aloe-vera",
-   "slug": "family-ties-x-aloe-vera",
-   "viral": "/viral/family-ties-x-aloe-vera",
-   "name": "Kendrick Lamar × Skepta — family ties × Aloe Vera",
-   "t": "family ties × Aloe Vera",
-   "d": "Kendrick Lamar's vocal on Skepta's beat",
-   "v": 1476644212,
-   "b": 4367856151,
-   "vn": "family ties",
-   "va": "Baby Keem",
-   "bn": "Aloe Vera",
-   "ba": "Skepta",
-   "k": -1,
-   "vt": 116.04,
-   "bt": 115.95,
+   "id": "nb-gas-me-up-x-mr-skeng",
+   "slug": "gas-me-up-x-mr-skeng",
+   "viral": "/viral/gas-me-up-x-mr-skeng",
+   "name": "Skepta × Stormzy — Gas Me Up × Mr Skeng",
+   "t": "Gas Me Up × Mr Skeng",
+   "d": "Skepta's vocal on Stormzy's beat",
+   "v": 4367856131,
+   "b": 2161338907,
+   "vn": "Gas Me Up",
+   "va": "Skepta",
+   "bn": "Mr Skeng",
+   "ba": "Stormzy",
+   "k": 0,
+   "vt": 139.98,
+   "bt": 139.98,
    "preview": {
-    "vocal": "/api/dz?p=/track/1476644212",
-    "beat": "/api/dz?p=/track/4367856151"
+    "vocal": "/api/dz?p=/track/4367856131",
+    "beat": "/api/dz?p=/track/2161338907"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/0681d0925e8463d1e7ad2377793cea81/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/3074abf102bd38e5ea6f05abf2200fae/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/3074abf102bd38e5ea6f05abf2200fae/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/47cd237569f88ad120774dc1ff40092a/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 5.898,
-    "beat_bar1_s": 1.207,
+    "vocal_in_s": 6.513,
+    "beat_bar1_s": 0.604,
     "lag8": 0,
-    "rate": 0.99921,
+    "rate": 1.0,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "vocal pitched -1 semitone",
-     "key read on a 30-sec preview is low-confidence; check by ear"
-    ],
+    "verdict": "PASS",
+    "notes": [],
     "tempo": {
-     "vocal_bpm": 116.038,
-     "beat_bpm": 115.946,
-     "stretch_pct": 0.08,
+     "vocal_bpm": 139.982,
+     "beat_bpm": 139.982,
+     "stretch_pct": 0.0,
      "feel": "same"
     },
     "groove_sim": 0.95,
-    "density_ratio": 1.09,
-    "energy_dist": 0.433,
+    "density_ratio": 1.12,
+    "energy_dist": 0.36,
     "beat_grid": {
      "vocal": {
-      "conf": 2.79,
-      "lock": 0.29,
-      "stab": 0.045,
-      "backbeat": 1.33
+      "conf": 2.88,
+      "lock": 2.99,
+      "stab": 0.027,
+      "backbeat": 0.93
      },
      "beat": {
-      "conf": 3.17,
-      "lock": 1.62,
-      "stab": 0.011,
-      "backbeat": 0.55
+      "conf": 3.18,
+      "lock": 2.18,
+      "stab": 0.027,
+      "backbeat": 1.49
      }
     },
     "key": {
-     "vocal": "D#m",
-     "beat": "Dm",
-     "shift": -1,
+     "vocal": "Fm",
+     "beat": "Fm",
+     "shift": 0,
      "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Kendrick Lamar",
-      "style": "usrap",
-      "tier": 1
+      "artist": "Skepta",
+      "style": "ukrap",
+      "tier": 2
      },
      "beat": {
-      "artist": "Skepta",
+      "artist": "Stormzy",
       "style": "ukrap",
       "tier": 2
      }
     },
-    "fit_score": 5.689,
-    "excitement": 12.582
-   }
+    "fit_score": 6.506,
+    "excitement": 13.093
+   },
+   "replaced": true
   },
   {
    "n": 11,
@@ -1006,60 +1002,144 @@
   },
   {
    "n": 13,
-   "id": "nb-point-em-out-x-whatchu-kno-about-me",
-   "slug": "point-em-out-x-whatchu-kno-about-me",
-   "viral": "/viral/point-em-out-x-whatchu-kno-about-me",
-   "name": "DaBaby × GloRilla — Point Em Out × WHATCHU KNO ABOUT ME",
-   "t": "Point Em Out × WHATCHU KNO ABOUT ME",
-   "d": "DaBaby's vocal on GloRilla's beat",
-   "v": 2636232382,
-   "b": 3036423051,
-   "vn": "Point Em Out",
-   "va": "That Mexican OT",
-   "bn": "WHATCHU KNO ABOUT ME",
-   "ba": "GloRilla",
-   "k": 0,
-   "vt": 82.99,
-   "bt": 83.42,
+   "id": "nb-whatcha-doing-x-final",
+   "slug": "whatcha-doing-x-final",
+   "viral": "/viral/whatcha-doing-x-final",
+   "name": "Dua Lipa × Wizkid — Whatcha Doing × Final",
+   "t": "Whatcha Doing × Final",
+   "d": "Dua Lipa's vocal on Wizkid's beat",
+   "v": 2773576681,
+   "b": 115084260,
+   "vn": "Whatcha Doing",
+   "va": "Dua Lipa",
+   "bn": "Final",
+   "ba": "Wizkid",
+   "k": 1,
+   "vt": 105.03,
+   "bt": 104.98,
    "preview": {
-    "vocal": "/api/dz?p=/track/2636232382",
-    "beat": "/api/dz?p=/track/3036423051"
+    "vocal": "/api/dz?p=/track/2773576681",
+    "beat": "/api/dz?p=/track/115084260"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/ec01c723aa8813e48a03262683b233b7/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/1156622e4d85848479d1595d0c861f56/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/e77de425a3ba0c69f00e6525daec5738/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/3cda4cca35e5a322d6ad9e71c49dbecf/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 7.384,
-    "beat_bar1_s": 0.917,
+    "vocal_in_s": 8.545,
+    "beat_bar1_s": 0.929,
     "lag8": 0,
-    "rate": 1.00522,
+    "rate": 0.9996,
+    "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
+   },
+   "quality": {
+    "verdict": "PASS-NOTE",
+    "notes": [
+     "vocal pitched +1 semitone",
+     "key read on a 30-sec preview is low-confidence; check by ear"
+    ],
+    "tempo": {
+     "vocal_bpm": 105.026,
+     "beat_bpm": 104.984,
+     "stretch_pct": 0.04,
+     "feel": "same"
+    },
+    "groove_sim": 0.95,
+    "density_ratio": 1.03,
+    "energy_dist": 0.366,
+    "beat_grid": {
+     "vocal": {
+      "conf": 4.13,
+      "lock": 5.02,
+      "stab": 0.0,
+      "backbeat": 0.85
+     },
+     "beat": {
+      "conf": 3.97,
+      "lock": 4.71,
+      "stab": 0.02,
+      "backbeat": 0.28
+     }
+    },
+    "key": {
+     "vocal": "A#",
+     "beat": "G#m",
+     "shift": 1,
+     "match": "relative key"
+    },
+    "peers": {
+     "vocal": {
+      "artist": "Dua Lipa",
+      "style": "pop",
+      "tier": 1
+     },
+     "beat": {
+      "artist": "Wizkid",
+      "style": "afro",
+      "tier": 1
+     }
+    },
+    "fit_score": 6.371,
+    "excitement": 13.223
+   },
+   "replaced": true
+  },
+  {
+   "n": 14,
+   "id": "nb-gas-me-up-x-six-paths",
+   "slug": "gas-me-up-x-six-paths",
+   "viral": "/viral/gas-me-up-x-six-paths",
+   "name": "Skepta × Dave — Gas Me Up × Six Paths",
+   "t": "Gas Me Up × Six Paths",
+   "d": "Skepta's vocal on Dave's beat",
+   "v": 4367856131,
+   "b": 132892286,
+   "vn": "Gas Me Up",
+   "va": "Skepta",
+   "bn": "Six Paths",
+   "ba": "Dave",
+   "k": 0,
+   "vt": 139.98,
+   "bt": 139.98,
+   "preview": {
+    "vocal": "/api/dz?p=/track/4367856131",
+    "beat": "/api/dz?p=/track/132892286"
+   },
+   "cover": {
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/3074abf102bd38e5ea6f05abf2200fae/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/b38d9e2af018d00596334f011387fd5a/250x250-000000-80-0-0.jpg"
+   },
+   "mix": {
+    "vocal_in_s": 6.513,
+    "beat_bar1_s": 0.546,
+    "lag8": 0,
+    "rate": 1.0,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
     "verdict": "PASS",
     "notes": [],
     "tempo": {
-     "vocal_bpm": 82.988,
-     "beat_bpm": 83.421,
-     "stretch_pct": 0.52,
+     "vocal_bpm": 139.982,
+     "beat_bpm": 139.982,
+     "stretch_pct": 0.0,
      "feel": "same"
     },
-    "groove_sim": 0.97,
-    "density_ratio": 1.05,
-    "energy_dist": 0.512,
+    "groove_sim": 0.96,
+    "density_ratio": 1.06,
+    "energy_dist": 0.44,
     "beat_grid": {
      "vocal": {
-      "conf": 2.67,
-      "lock": 1.28,
-      "stab": 0.016,
-      "backbeat": 1.88
+      "conf": 2.88,
+      "lock": 2.99,
+      "stab": 0.027,
+      "backbeat": 0.93
      },
      "beat": {
-      "conf": 2.99,
-      "lock": 0.75,
-      "stab": 0.008,
-      "backbeat": 1.84
+      "conf": 3.41,
+      "lock": 2.82,
+      "stab": 0.027,
+      "backbeat": 1.78
      }
     },
     "key": {
@@ -1070,90 +1150,8 @@
     },
     "peers": {
      "vocal": {
-      "artist": "DaBaby",
-      "style": "usrap",
-      "tier": 2
-     },
-     "beat": {
-      "artist": "GloRilla",
-      "style": "usrap",
-      "tier": 2
-     }
-    },
-    "fit_score": 5.758,
-    "excitement": 12.574
-   }
-  },
-  {
-   "n": 14,
-   "id": "nb-nsv-x-screwface-capital",
-   "slug": "nsv-x-screwface-capital",
-   "viral": "/viral/nsv-x-screwface-capital",
-   "name": "Tiwa Savage × Dave — Nsv × Screwface Capital",
-   "t": "Nsv × Screwface Capital",
-   "d": "Tiwa Savage's vocal on Dave's beat",
-   "v": 2265593937,
-   "b": 3553155341,
-   "vn": "Nsv",
-   "va": "Bella Shmurda",
-   "bn": "Screwface Capital",
-   "ba": "Dave",
-   "k": 0,
-   "vt": 111.99,
-   "bt": 111.99,
-   "preview": {
-    "vocal": "/api/dz?p=/track/2265593937",
-    "beat": "/api/dz?p=/track/3553155341"
-   },
-   "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/f7226f06935bb3669b305af50f8411c1/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/ad058398e5f4643b846532fe27cfd2f1/250x250-000000-80-0-0.jpg"
-   },
-   "mix": {
-    "vocal_in_s": 17.705,
-    "beat_bar1_s": 0.035,
-    "lag8": 0,
-    "rate": 1.0,
-    "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
-   },
-   "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "key read on a 30-sec preview is low-confidence; check by ear"
-    ],
-    "tempo": {
-     "vocal_bpm": 111.988,
-     "beat_bpm": 111.988,
-     "stretch_pct": 0.0,
-     "feel": "same"
-    },
-    "groove_sim": 0.96,
-    "density_ratio": 1.01,
-    "energy_dist": 0.64,
-    "beat_grid": {
-     "vocal": {
-      "conf": 3.23,
-      "lock": 0.69,
-      "stab": 0.011,
-      "backbeat": 1.09
-     },
-     "beat": {
-      "conf": 3.65,
-      "lock": 1.85,
-      "stab": 0.011,
-      "backbeat": 1.58
-     }
-    },
-    "key": {
-     "vocal": "G#m",
-     "beat": "G#m",
-     "shift": 0,
-     "match": "same key"
-    },
-    "peers": {
-     "vocal": {
-      "artist": "Tiwa Savage",
-      "style": "afro",
+      "artist": "Skepta",
+      "style": "ukrap",
       "tier": 2
      },
      "beat": {
@@ -1162,9 +1160,10 @@
       "tier": 2
      }
     },
-    "fit_score": 5.856,
-    "excitement": 12.532
-   }
+    "fit_score": 6.356,
+    "excitement": 13.011
+   },
+   "replaced": true
   },
   {
    "n": 15,
@@ -1250,85 +1249,84 @@
   },
   {
    "n": 16,
-   "id": "nb-extral-x-that-s-not-me",
-   "slug": "extral-x-that-s-not-me",
-   "viral": "/viral/extral-x-that-s-not-me",
-   "name": "Doechii × Skepta — ExtraL × That's Not Me",
-   "t": "ExtraL × That's Not Me",
-   "d": "Doechii's vocal on Skepta's beat",
-   "v": 3241971481,
-   "b": 134774926,
-   "vn": "ExtraL",
-   "va": "JENNIE",
-   "bn": "That's Not Me",
-   "ba": "Skepta",
-   "k": 1,
-   "vt": 140.01,
-   "bt": 139.0,
+   "id": "nb-jaiye-foreign-x-blow-your-mind",
+   "slug": "jaiye-foreign-x-blow-your-mind",
+   "viral": "/viral/jaiye-foreign-x-blow-your-mind",
+   "name": "Tiwa Savage × Dua Lipa — Jaiye Foreign × Blow Your Mind",
+   "t": "Jaiye Foreign × Blow Your Mind",
+   "d": "Tiwa Savage's vocal on Dua Lipa's beat",
+   "v": 1848584277,
+   "b": 366297881,
+   "vn": "Jaiye Foreign",
+   "va": "Tiwa Savage",
+   "bn": "Blow Your Mind",
+   "ba": "Dua Lipa",
+   "k": 0,
+   "vt": 109.01,
+   "bt": 108.97,
    "preview": {
-    "vocal": "/api/dz?p=/track/3241971481",
-    "beat": "/api/dz?p=/track/134774926"
+    "vocal": "/api/dz?p=/track/1848584277",
+    "beat": "/api/dz?p=/track/366297881"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/81865df2933eeeb054a317ab161e637a/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/00d76bb7f6e44cced9df5099c8aa7faa/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/8feb72523177276c2e6d4afb9f1f704b/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/0ce25be244d0f09009da83b66b080bc4/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 1.625,
-    "beat_bar1_s": 0.383,
+    "vocal_in_s": 21.351,
+    "beat_bar1_s": 0.778,
     "lag8": 0,
-    "rate": 0.99281,
+    "rate": 0.9996,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "vocal pitched +1 semitone"
-    ],
+    "verdict": "PASS",
+    "notes": [],
     "tempo": {
-     "vocal_bpm": 140.01,
-     "beat_bpm": 139.004,
-     "stretch_pct": 0.72,
+     "vocal_bpm": 109.011,
+     "beat_bpm": 108.967,
+     "stretch_pct": 0.04,
      "feel": "same"
     },
-    "groove_sim": 0.94,
-    "density_ratio": 1.06,
-    "energy_dist": 0.424,
+    "groove_sim": 0.95,
+    "density_ratio": 1.07,
+    "energy_dist": 0.37,
     "beat_grid": {
      "vocal": {
-      "conf": 3.27,
-      "lock": 2.0,
-      "stab": 0.027,
-      "backbeat": 0.62
+      "conf": 3.44,
+      "lock": 4.27,
+      "stab": 0.0,
+      "backbeat": -0.0
      },
      "beat": {
-      "conf": 3.45,
-      "lock": 1.35,
+      "conf": 4.28,
+      "lock": 4.55,
       "stab": 0.0,
-      "backbeat": 1.79
+      "backbeat": 0.65
      }
     },
     "key": {
-     "vocal": "F#m",
-     "beat": "A#",
-     "shift": 1,
+     "vocal": "A#",
+     "beat": "Gm",
+     "shift": 0,
      "match": "relative key"
     },
     "peers": {
      "vocal": {
-      "artist": "Doechii",
-      "style": "usrap",
+      "artist": "Tiwa Savage",
+      "style": "afro",
       "tier": 2
      },
      "beat": {
-      "artist": "Skepta",
-      "style": "ukrap",
-      "tier": 2
+      "artist": "Dua Lipa",
+      "style": "pop",
+      "tier": 1
      }
     },
-    "fit_score": 5.548,
-    "excitement": 12.494
-   }
+    "fit_score": 6.297,
+    "excitement": 13.034
+   },
+   "replaced": true
   },
   {
    "n": 17,
@@ -1662,85 +1660,84 @@
   },
   {
    "n": 21,
-   "id": "nb-cast-x-party",
-   "slug": "cast-x-party",
-   "viral": "/viral/cast-x-party",
-   "name": "Shallipopi × Davido — Cast × PARTY",
-   "t": "Cast × PARTY",
-   "d": "Shallipopi's vocal on Davido's beat",
-   "v": 2524469861,
-   "b": 4365137841,
-   "vn": "Cast",
-   "va": "Shallipopi",
-   "bn": "PARTY",
-   "ba": "Didi B",
-   "k": 1,
-   "vt": 112.98,
-   "bt": 113.02,
+   "id": "nb-aaahh-men-x-bounce",
+   "slug": "aaahh-men-x-bounce",
+   "viral": "/viral/aaahh-men-x-bounce",
+   "name": "Doja Cat × Rema — Aaahh Men! × Bounce",
+   "t": "Aaahh Men! × Bounce",
+   "d": "Doja Cat's vocal on Rema's beat",
+   "v": 3571747631,
+   "b": 1249315702,
+   "vn": "Aaahh Men!",
+   "va": "Doja Cat",
+   "bn": "Bounce",
+   "ba": "Rema",
+   "k": 0,
+   "vt": 115.0,
+   "bt": 115.0,
    "preview": {
-    "vocal": "/api/dz?p=/track/2524469861",
-    "beat": "/api/dz?p=/track/4365137841"
+    "vocal": "/api/dz?p=/track/3571747631",
+    "beat": "/api/dz?p=/track/1249315702"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/abf4b201091e7c98fb1f08989215f69a/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/ecd43553e330f8709dd0d98790dd0219/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/ac6e4b8c5de5b4881baa1c2958a3c3f0/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/e26def467fccdcadca010b8c0f00fd0f/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 6.803,
-    "beat_bar1_s": 1.463,
+    "vocal_in_s": 3.239,
+    "beat_bar1_s": 1.649,
     "lag8": 0,
-    "rate": 1.0004,
+    "rate": 1.0,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "vocal pitched +1 semitone"
-    ],
+    "verdict": "PASS",
+    "notes": [],
     "tempo": {
-     "vocal_bpm": 112.976,
-     "beat_bpm": 113.021,
-     "stretch_pct": 0.04,
+     "vocal_bpm": 115.005,
+     "beat_bpm": 115.005,
+     "stretch_pct": 0.0,
      "feel": "same"
     },
-    "groove_sim": 0.95,
-    "density_ratio": 1.01,
-    "energy_dist": 0.499,
+    "groove_sim": 0.93,
+    "density_ratio": 1.18,
+    "energy_dist": 0.462,
     "beat_grid": {
      "vocal": {
-      "conf": 3.05,
-      "lock": 0.89,
+      "conf": 4.04,
+      "lock": 4.74,
       "stab": 0.0,
-      "backbeat": 1.06
+      "backbeat": 0.92
      },
      "beat": {
-      "conf": 2.7,
-      "lock": 0.79,
-      "stab": 0.022,
-      "backbeat": 0.83
+      "conf": 3.59,
+      "lock": 4.65,
+      "stab": 0.0,
+      "backbeat": 1.35
      }
     },
     "key": {
      "vocal": "F#m",
-     "beat": "Gm",
-     "shift": 1,
+     "beat": "F#m",
+     "shift": 0,
      "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Shallipopi",
-      "style": "afro",
-      "tier": 2
+      "artist": "Doja Cat",
+      "style": "poprap",
+      "tier": 1
      },
      "beat": {
-      "artist": "Davido",
+      "artist": "Rema",
       "style": "afro",
       "tier": 1
      }
     },
-    "fit_score": 5.512,
-    "excitement": 12.357
-   }
+    "fit_score": 6.256,
+    "excitement": 13.222
+   },
+   "replaced": true
   },
   {
    "n": 22,
@@ -1826,34 +1823,118 @@
   },
   {
    "n": 23,
-   "id": "nb-gold-x-benin-boys",
-   "slug": "gold-x-benin-boys",
-   "viral": "/viral/gold-x-benin-boys",
-   "name": "J Hus × Shallipopi — Gold × BENIN BOYS",
-   "t": "Gold × BENIN BOYS",
-   "d": "J Hus's vocal on Shallipopi's beat",
-   "v": 3434906861,
-   "b": 2846357952,
-   "vn": "Gold",
-   "va": "J Hus",
-   "bn": "BENIN BOYS",
-   "ba": "Rema",
-   "k": -2,
-   "vt": 114.06,
-   "bt": 115.07,
+   "id": "nb-burnt-shit-x-streatham",
+   "slug": "burnt-shit-x-streatham",
+   "viral": "/viral/burnt-shit-x-streatham",
+   "name": "Lil Baby × Dave — Burnt Shit × Streatham",
+   "t": "Burnt Shit × Streatham",
+   "d": "Lil Baby's vocal on Dave's beat",
+   "v": 4380423781,
+   "b": 3553155281,
+   "vn": "Burnt Shit",
+   "va": "Lil Baby",
+   "bn": "Streatham",
+   "ba": "Dave",
+   "k": 1,
+   "vt": 124.01,
+   "bt": 124.01,
    "preview": {
-    "vocal": "/api/dz?p=/track/3434906861",
-    "beat": "/api/dz?p=/track/2846357952"
+    "vocal": "/api/dz?p=/track/4380423781",
+    "beat": "/api/dz?p=/track/3553155281"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/37a1e393eac1f82ef88031629a1eeffb/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/5e376f766f35708db51b9c3295fef2ce/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/af89059a41b7fcf640552c8a757de6ff/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/ad058398e5f4643b846532fe27cfd2f1/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 7.605,
-    "beat_bar1_s": 1.718,
+    "vocal_in_s": 17.856,
+    "beat_bar1_s": 0.488,
     "lag8": 0,
-    "rate": 1.00885,
+    "rate": 1.0,
+    "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
+   },
+   "quality": {
+    "verdict": "PASS-NOTE",
+    "notes": [
+     "vocal pitched +1 semitone",
+     "key read on a 30-sec preview is low-confidence; check by ear"
+    ],
+    "tempo": {
+     "vocal_bpm": 124.007,
+     "beat_bpm": 124.007,
+     "stretch_pct": 0.0,
+     "feel": "same"
+    },
+    "groove_sim": 0.95,
+    "density_ratio": 1.03,
+    "energy_dist": 0.379,
+    "beat_grid": {
+     "vocal": {
+      "conf": 2.91,
+      "lock": 2.09,
+      "stab": 0.06,
+      "backbeat": 0.65
+     },
+     "beat": {
+      "conf": 3.35,
+      "lock": 3.37,
+      "stab": 0.024,
+      "backbeat": 0.03
+     }
+    },
+    "key": {
+     "vocal": "Fm",
+     "beat": "F#m",
+     "shift": 1,
+     "match": "same key"
+    },
+    "peers": {
+     "vocal": {
+      "artist": "Lil Baby",
+      "style": "usrap",
+      "tier": 2
+     },
+     "beat": {
+      "artist": "Dave",
+      "style": "ukrap",
+      "tier": 2
+     }
+    },
+    "fit_score": 6.224,
+    "excitement": 12.994
+   },
+   "replaced": true
+  },
+  {
+   "n": 24,
+   "id": "nb-dangerous-love-x-trouble-maker",
+   "slug": "dangerous-love-x-trouble-maker",
+   "viral": "/viral/dangerous-love-x-trouble-maker",
+   "name": "Tiwa Savage × Rema — Dangerous Love × Trouble Maker",
+   "t": "Dangerous Love × Trouble Maker",
+   "d": "Tiwa Savage's vocal on Rema's beat",
+   "v": 1010585402,
+   "b": 2506587851,
+   "vn": "Dangerous Love",
+   "va": "Tiwa Savage",
+   "bn": "Trouble Maker",
+   "ba": "Rema",
+   "k": -2,
+   "vt": 96.98,
+   "bt": 97.06,
+   "preview": {
+    "vocal": "/api/dz?p=/track/1010585402",
+    "beat": "/api/dz?p=/track/2506587851"
+   },
+   "cover": {
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/37b5cfa018880aae09528f1250ae3067/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/9f343b559a9382c0d35ba0c9eca79159/250x250-000000-80-0-0.jpg"
+   },
+   "mix": {
+    "vocal_in_s": 19.505,
+    "beat_bar1_s": 0.337,
+    "lag8": 0,
+    "rate": 1.0008,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
@@ -1862,131 +1943,50 @@
      "vocal pitched -2 semitones"
     ],
     "tempo": {
-     "vocal_bpm": 114.063,
-     "beat_bpm": 115.073,
-     "stretch_pct": 0.89,
+     "vocal_bpm": 96.982,
+     "beat_bpm": 97.06,
+     "stretch_pct": 0.08,
      "feel": "same"
     },
-    "groove_sim": 0.94,
-    "density_ratio": 1.1,
-    "energy_dist": 0.341,
+    "groove_sim": 0.95,
+    "density_ratio": 1.06,
+    "energy_dist": 0.233,
     "beat_grid": {
      "vocal": {
-      "conf": 3.37,
-      "lock": 1.2,
-      "stab": 0.022,
-      "backbeat": 2.26
+      "conf": 4.35,
+      "lock": 4.75,
+      "stab": 0.019,
+      "backbeat": 0.27
      },
      "beat": {
-      "conf": 3.14,
-      "lock": 1.53,
-      "stab": 0.011,
-      "backbeat": 0.28
+      "conf": 3.53,
+      "lock": 4.27,
+      "stab": 0.019,
+      "backbeat": 0.26
      }
     },
     "key": {
-     "vocal": "Fm",
+     "vocal": "G#",
      "beat": "D#m",
      "shift": -2,
-     "match": "same key"
+     "match": "relative key"
     },
     "peers": {
      "vocal": {
-      "artist": "J Hus",
-      "style": "ukrap",
-      "tier": 2
-     },
-     "beat": {
-      "artist": "Shallipopi",
+      "artist": "Tiwa Savage",
       "style": "afro",
       "tier": 2
-     }
-    },
-    "fit_score": 5.477,
-    "excitement": 12.288
-   }
-  },
-  {
-   "n": 24,
-   "id": "nb-family-ties-x-nissan-altima",
-   "slug": "family-ties-x-nissan-altima",
-   "viral": "/viral/family-ties-x-nissan-altima",
-   "name": "Kendrick Lamar × Doechii — family ties × NISSAN ALTIMA",
-   "t": "family ties × NISSAN ALTIMA",
-   "d": "Kendrick Lamar's vocal on Doechii's beat",
-   "v": 1476644212,
-   "b": 2959869931,
-   "vn": "family ties",
-   "va": "Baby Keem",
-   "bn": "NISSAN ALTIMA",
-   "ba": "Doechii",
-   "k": 0,
-   "vt": 116.04,
-   "bt": 117.03,
-   "preview": {
-    "vocal": "/api/dz?p=/track/1476644212",
-    "beat": "/api/dz?p=/track/2959869931"
-   },
-   "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/0681d0925e8463d1e7ad2377793cea81/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/6859bfeb4c552a6e9de93b5eec59098c/250x250-000000-80-0-0.jpg"
-   },
-   "mix": {
-    "vocal_in_s": 5.898,
-    "beat_bar1_s": 1.312,
-    "lag8": 0,
-    "rate": 1.00856,
-    "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
-   },
-   "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "key read on a 30-sec preview is low-confidence; check by ear"
-    ],
-    "tempo": {
-     "vocal_bpm": 116.038,
-     "beat_bpm": 117.031,
-     "stretch_pct": 0.86,
-     "feel": "same"
-    },
-    "groove_sim": 0.96,
-    "density_ratio": 1.1,
-    "energy_dist": 0.485,
-    "beat_grid": {
-     "vocal": {
-      "conf": 2.79,
-      "lock": 0.29,
-      "stab": 0.045,
-      "backbeat": 1.33
      },
      "beat": {
-      "conf": 3.58,
-      "lock": 1.36,
-      "stab": 0.0,
-      "backbeat": 1.7
-     }
-    },
-    "key": {
-     "vocal": "D#m",
-     "beat": "D#m",
-     "shift": 0,
-     "match": "same key"
-    },
-    "peers": {
-     "vocal": {
-      "artist": "Kendrick Lamar",
-      "style": "usrap",
+      "artist": "Rema",
+      "style": "afro",
       "tier": 1
-     },
-     "beat": {
-      "artist": "Doechii",
-      "style": "usrap",
-      "tier": 2
      }
     },
-    "fit_score": 5.301,
-    "excitement": 12.283
-   }
+    "fit_score": 6.224,
+    "excitement": 12.918
+   },
+   "replaced": true
   },
   {
    "n": 25,
@@ -2072,85 +2072,87 @@
   },
   {
    "n": 26,
-   "id": "nb-extral-x-i-spy",
-   "slug": "extral-x-i-spy",
-   "viral": "/viral/extral-x-i-spy",
-   "name": "Doechii × Skepta — ExtraL × I Spy",
-   "t": "ExtraL × I Spy",
-   "d": "Doechii's vocal on Skepta's beat",
-   "v": 3241971481,
-   "b": 407576252,
-   "vn": "ExtraL",
-   "va": "JENNIE",
-   "bn": "I Spy",
-   "ba": "Skepta",
+   "id": "nb-from-the-back-x-big-for-your-boots",
+   "slug": "from-the-back-x-big-for-your-boots",
+   "viral": "/viral/from-the-back-x-big-for-your-boots",
+   "name": "Lil Baby × Stormzy — From The Back × Big For Your Boots",
+   "t": "From The Back × Big For Your Boots",
+   "d": "Lil Baby's vocal on Stormzy's beat",
+   "v": 4380423811,
+   "b": 2161338887,
+   "vn": "From The Back",
+   "va": "Lil Baby",
+   "bn": "Big For Your Boots",
+   "ba": "Stormzy",
    "k": 2,
-   "vt": 140.01,
-   "bt": 140.01,
+   "vt": 93.34,
+   "bt": 93.32,
    "preview": {
-    "vocal": "/api/dz?p=/track/3241971481",
-    "beat": "/api/dz?p=/track/407576252"
+    "vocal": "/api/dz?p=/track/4380423811",
+    "beat": "/api/dz?p=/track/2161338887"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/81865df2933eeeb054a317ab161e637a/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/91167b492762b14ee9470578dc892cb1/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/af89059a41b7fcf640552c8a757de6ff/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/47cd237569f88ad120774dc1ff40092a/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 1.625,
-    "beat_bar1_s": 1.382,
+    "vocal_in_s": 14.652,
+    "beat_bar1_s": 0.116,
     "lag8": 0,
-    "rate": 1.0,
+    "rate": 0.9998,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
     "verdict": "PASS-NOTE",
     "notes": [
-     "vocal pitched +2 semitones"
+     "vocal pitched +2 semitones",
+     "key read on a 30-sec preview is low-confidence; check by ear"
     ],
     "tempo": {
-     "vocal_bpm": 140.01,
-     "beat_bpm": 140.01,
-     "stretch_pct": 0.0,
+     "vocal_bpm": 93.343,
+     "beat_bpm": 93.324,
+     "stretch_pct": 0.02,
      "feel": "same"
     },
-    "groove_sim": 0.93,
-    "density_ratio": 1.0,
-    "energy_dist": 0.62,
+    "groove_sim": 0.96,
+    "density_ratio": 1.11,
+    "energy_dist": 0.346,
     "beat_grid": {
      "vocal": {
-      "conf": 3.27,
-      "lock": 2.0,
-      "stab": 0.027,
-      "backbeat": 0.62
+      "conf": 2.85,
+      "lock": 2.18,
+      "stab": 0.0,
+      "backbeat": 0.24
      },
      "beat": {
-      "conf": 3.79,
-      "lock": 1.45,
-      "stab": 0.014,
-      "backbeat": 1.74
+      "conf": 3.4,
+      "lock": 2.54,
+      "stab": 0.009,
+      "backbeat": 0.07
      }
     },
     "key": {
-     "vocal": "F#m",
-     "beat": "G#m",
+     "vocal": "Gm",
+     "beat": "Am",
      "shift": 2,
      "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Doechii",
+      "artist": "Lil Baby",
       "style": "usrap",
       "tier": 2
      },
      "beat": {
-      "artist": "Skepta",
+      "artist": "Stormzy",
       "style": "ukrap",
       "tier": 2
      }
     },
-    "fit_score": 5.394,
-    "excitement": 12.276
-   }
+    "fit_score": 6.193,
+    "excitement": 12.932
+   },
+   "replaced": true
   },
   {
    "n": 27,
@@ -2565,168 +2567,167 @@
   },
   {
    "n": 32,
-   "id": "nb-meridian-x-benin-boys",
-   "slug": "meridian-x-benin-boys",
-   "viral": "/viral/meridian-x-benin-boys",
-   "name": "Dave × Shallipopi — Meridian × BENIN BOYS",
-   "t": "Meridian × BENIN BOYS",
-   "d": "Dave's vocal on Shallipopi's beat",
-   "v": 3553677471,
-   "b": 2846357952,
-   "vn": "Meridian",
-   "va": "Dave",
-   "bn": "BENIN BOYS",
-   "ba": "Rema",
-   "k": -1,
-   "vt": 115.03,
-   "bt": 115.07,
+   "id": "nb-letting-go-x-let-me-know",
+   "slug": "letting-go-x-let-me-know",
+   "viral": "/viral/letting-go-x-let-me-know",
+   "name": "Fireboy DML × L.A.X — letting go × Let Me Know",
+   "t": "letting go × Let Me Know",
+   "d": "Fireboy DML's vocal on L.A.X's beat",
+   "v": 2965571371,
+   "b": 2949269081,
+   "vn": "letting go",
+   "va": "Fireboy DML",
+   "bn": "Let Me Know",
+   "ba": "L.A.X",
+   "k": 1,
+   "vt": 106.0,
+   "bt": 106.02,
    "preview": {
-    "vocal": "/api/dz?p=/track/3553677471",
-    "beat": "/api/dz?p=/track/2846357952"
+    "vocal": "/api/dz?p=/track/2965571371",
+    "beat": "/api/dz?p=/track/2949269081"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/5d5ee7935656a144ac38a809c7e482d5/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/5e376f766f35708db51b9c3295fef2ce/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/a687087e03dff683b56b53044b52c551/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/e571fb0653491205eee9f987447f43d4/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 2.067,
-    "beat_bar1_s": 1.718,
+    "vocal_in_s": 14.35,
+    "beat_bar1_s": 1.045,
     "lag8": 0,
-    "rate": 1.0004,
+    "rate": 1.0002,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
     "verdict": "PASS-NOTE",
     "notes": [
-     "vocal pitched -1 semitone"
+     "vocal pitched +1 semitone"
     ],
     "tempo": {
-     "vocal_bpm": 115.027,
-     "beat_bpm": 115.073,
-     "stretch_pct": 0.04,
+     "vocal_bpm": 105.996,
+     "beat_bpm": 106.017,
+     "stretch_pct": 0.02,
      "feel": "same"
     },
-    "groove_sim": 0.96,
-    "density_ratio": 1.1,
-    "energy_dist": 0.804,
+    "groove_sim": 0.91,
+    "density_ratio": 1.07,
+    "energy_dist": 0.308,
     "beat_grid": {
      "vocal": {
-      "conf": 3.62,
-      "lock": 1.99,
-      "stab": 0.022,
-      "backbeat": 0.91
+      "conf": 3.69,
+      "lock": 4.02,
+      "stab": 0.01,
+      "backbeat": 1.6
      },
      "beat": {
-      "conf": 3.14,
-      "lock": 1.53,
-      "stab": 0.011,
-      "backbeat": 0.28
+      "conf": 3.7,
+      "lock": 1.7,
+      "stab": 0.0,
+      "backbeat": 1.79
      }
     },
     "key": {
-     "vocal": "Em",
-     "beat": "D#m",
-     "shift": -1,
+     "vocal": "A#",
+     "beat": "B",
+     "shift": 1,
      "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Dave",
-      "style": "ukrap",
+      "artist": "Fireboy DML",
+      "style": "afro",
       "tier": 2
      },
      "beat": {
-      "artist": "Shallipopi",
+      "artist": "L.A.X",
       "style": "afro",
-      "tier": 2
+      "tier": 3
      }
     },
-    "fit_score": 5.104,
-    "excitement": 12.105
-   }
+    "fit_score": 6.011,
+    "excitement": 12.319
+   },
+   "replaced": true
   },
   {
    "n": 33,
-   "id": "nb-dai-dai-x-end-of-an-era",
-   "slug": "dai-dai-x-end-of-an-era",
-   "viral": "/viral/dai-dai-x-end-of-an-era",
-   "name": "Burna Boy × Dua Lipa — Dai Dai × End Of An Era",
-   "t": "Dai Dai × End Of An Era",
-   "d": "Burna Boy's vocal on Dua Lipa's beat",
-   "v": 4015341011,
-   "b": 2773576641,
-   "vn": "Dai Dai",
-   "va": "Shakira",
-   "bn": "End Of An Era",
-   "ba": "Dua Lipa",
-   "k": -2,
-   "vt": 115.99,
-   "bt": 116.98,
+   "id": "nb-low-down-x-national-treasures",
+   "slug": "low-down-x-national-treasures",
+   "viral": "/viral/low-down-x-national-treasures",
+   "name": "Lil Baby × Drake — Low Down × National Treasures",
+   "t": "Low Down × National Treasures",
+   "d": "Lil Baby's vocal on Drake's beat",
+   "v": 1101539202,
+   "b": 4022917821,
+   "vn": "Low Down",
+   "va": "Lil Baby",
+   "bn": "National Treasures",
+   "ba": "Drake",
+   "k": 0,
+   "vt": 128.04,
+   "bt": 128.99,
    "preview": {
-    "vocal": "/api/dz?p=/track/4015341011",
-    "beat": "/api/dz?p=/track/2773576641"
+    "vocal": "/api/dz?p=/track/1101539202",
+    "beat": "/api/dz?p=/track/4022917821"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/a7f9bae0243c512059298a68d09f45a1/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/e77de425a3ba0c69f00e6525daec5738/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/34d921045a4f85ab3d576839208c0ad9/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/cccf5e9af10b6aae96f5cdd5a27c2aff/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 5.364,
-    "beat_bar1_s": 1.08,
+    "vocal_in_s": 11.575,
+    "beat_bar1_s": 0.778,
     "lag8": 0,
-    "rate": 1.00855,
+    "rate": 1.00747,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "vocal pitched -2 semitones",
-     "key read on a 30-sec preview is low-confidence; check by ear"
-    ],
+    "verdict": "PASS",
+    "notes": [],
     "tempo": {
-     "vocal_bpm": 115.992,
-     "beat_bpm": 116.984,
-     "stretch_pct": 0.86,
+     "vocal_bpm": 128.036,
+     "beat_bpm": 128.992,
+     "stretch_pct": 0.74,
      "feel": "same"
     },
     "groove_sim": 0.96,
-    "density_ratio": 1.12,
-    "energy_dist": 0.561,
+    "density_ratio": 1.06,
+    "energy_dist": 0.26,
     "beat_grid": {
      "vocal": {
-      "conf": 3.67,
-      "lock": 2.4,
+      "conf": 2.95,
+      "lock": 3.51,
       "stab": 0.0,
-      "backbeat": 0.75
+      "backbeat": 0.08
      },
      "beat": {
-      "conf": 3.06,
-      "lock": 0.85,
+      "conf": 3.02,
+      "lock": 1.51,
       "stab": 0.0,
-      "backbeat": 1.02
+      "backbeat": 1.29
      }
     },
     "key": {
-     "vocal": "A",
-     "beat": "Em",
-     "shift": -2,
+     "vocal": "G#",
+     "beat": "Fm",
+     "shift": 0,
      "match": "relative key"
     },
     "peers": {
      "vocal": {
-      "artist": "Burna Boy",
-      "style": "afro",
-      "tier": 1
+      "artist": "Lil Baby",
+      "style": "usrap",
+      "tier": 2
      },
      "beat": {
-      "artist": "Dua Lipa",
-      "style": "pop",
+      "artist": "Drake",
+      "style": "usrap",
       "tier": 1
      }
     },
-    "fit_score": 5.002,
-    "excitement": 12.076
-   }
+    "fit_score": 5.956,
+    "excitement": 12.904
+   },
+   "replaced": true
   },
   {
    "n": 34,
@@ -3059,85 +3060,84 @@
   },
   {
    "n": 38,
-   "id": "nb-ma-lo-x-bandana",
-   "slug": "ma-lo-x-bandana",
-   "viral": "/viral/ma-lo-x-bandana",
-   "name": "Tiwa Savage × Asake — Ma Lo × Bandana",
-   "t": "Ma Lo × Bandana",
-   "d": "Tiwa Savage's vocal on Asake's beat",
-   "v": 3392372161,
-   "b": 1808570517,
-   "vn": "Ma Lo",
-   "va": "Spellz",
-   "bn": "Bandana",
-   "ba": "Fireboy DML",
-   "k": -2,
-   "vt": 104.96,
-   "bt": 105.05,
+   "id": "nb-letter-to-my-yn-x-billion-streams-freestyle",
+   "slug": "letter-to-my-yn-x-billion-streams-freestyle",
+   "viral": "/viral/letter-to-my-yn-x-billion-streams-freestyle",
+   "name": "DaBaby × Central Cee — Letter To My Yn × Billion Streams Freestyle",
+   "t": "Letter To My Yn × Billion Streams Freestyle",
+   "d": "DaBaby's vocal on Central Cee's beat",
+   "v": 3697524232,
+   "b": 2957472201,
+   "vn": "Letter To My Yn",
+   "va": "DaBaby",
+   "bn": "Billion Streams Freestyle",
+   "ba": "Central Cee",
+   "k": 0,
+   "vt": 151.97,
+   "bt": 151.97,
    "preview": {
-    "vocal": "/api/dz?p=/track/3392372161",
-    "beat": "/api/dz?p=/track/1808570517"
+    "vocal": "/api/dz?p=/track/3697524232",
+    "beat": "/api/dz?p=/track/2957472201"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/ab78245a891d3dad863b735b8afc1b89/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/3a0ea8b02098effdf5ecce496d515176/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/c0f49cb7821eb1a0b1cf295f5533e2d3/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/db59c1aecbb74bee54f589a4a7e1d8b3/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 6.072,
-    "beat_bar1_s": 0.848,
+    "vocal_in_s": 27.481,
+    "beat_bar1_s": 0.65,
     "lag8": 0,
-    "rate": 1.00081,
+    "rate": 1.0,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "vocal pitched -2 semitones"
-    ],
+    "verdict": "PASS",
+    "notes": [],
     "tempo": {
-     "vocal_bpm": 104.962,
-     "beat_bpm": 105.047,
-     "stretch_pct": 0.08,
+     "vocal_bpm": 151.969,
+     "beat_bpm": 151.969,
+     "stretch_pct": 0.0,
      "feel": "same"
     },
-    "groove_sim": 0.91,
-    "density_ratio": 1.09,
-    "energy_dist": 0.664,
+    "groove_sim": 0.94,
+    "density_ratio": 1.07,
+    "energy_dist": 0.435,
     "beat_grid": {
      "vocal": {
-      "conf": 3.29,
-      "lock": 0.69,
-      "stab": 0.01,
-      "backbeat": 0.41
+      "conf": 2.55,
+      "lock": 2.91,
+      "stab": 0.0,
+      "backbeat": 0.56
      },
      "beat": {
-      "conf": 3.3,
-      "lock": 1.09,
-      "stab": 0.02,
-      "backbeat": 1.34
+      "conf": 3.34,
+      "lock": 2.87,
+      "stab": 0.029,
+      "backbeat": 1.46
      }
     },
     "key": {
-     "vocal": "C#",
-     "beat": "B",
-     "shift": -2,
-     "match": "same key"
+     "vocal": "Fm",
+     "beat": "G#",
+     "shift": 0,
+     "match": "relative key"
     },
     "peers": {
      "vocal": {
-      "artist": "Tiwa Savage",
-      "style": "afro",
+      "artist": "DaBaby",
+      "style": "usrap",
       "tier": 2
      },
      "beat": {
-      "artist": "Asake",
-      "style": "afro",
-      "tier": 2
+      "artist": "Central Cee",
+      "style": "ukrap",
+      "tier": 1
      }
     },
-    "fit_score": 5.079,
-    "excitement": 11.947
-   }
+    "fit_score": 5.95,
+    "excitement": 12.645
+   },
+   "replaced": true
   },
   {
    "n": 39,
@@ -3305,68 +3305,68 @@
   },
   {
    "n": 41,
-   "id": "nb-gold-x-party",
-   "slug": "gold-x-party",
-   "viral": "/viral/gold-x-party",
-   "name": "J Hus × Davido — Gold × PARTY",
-   "t": "Gold × PARTY",
-   "d": "J Hus's vocal on Davido's beat",
-   "v": 3434906861,
-   "b": 4365137841,
-   "vn": "Gold",
+   "id": "nb-triumph-x-the-weekend",
+   "slug": "triumph-x-the-weekend",
+   "viral": "/viral/triumph-x-the-weekend",
+   "name": "J Hus × Stormzy — Triumph × The Weekend",
+   "t": "Triumph × The Weekend",
+   "d": "J Hus's vocal on Stormzy's beat",
+   "v": 865546212,
+   "b": 2367276935,
+   "vn": "Triumph",
    "va": "J Hus",
-   "bn": "PARTY",
-   "ba": "Didi B",
-   "k": 2,
-   "vt": 114.06,
-   "bt": 113.02,
+   "bn": "The Weekend",
+   "ba": "Stormzy",
+   "k": -1,
+   "vt": 94.02,
+   "bt": 94.49,
    "preview": {
-    "vocal": "/api/dz?p=/track/3434906861",
-    "beat": "/api/dz?p=/track/4365137841"
+    "vocal": "/api/dz?p=/track/865546212",
+    "beat": "/api/dz?p=/track/2367276935"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/37a1e393eac1f82ef88031629a1eeffb/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/ecd43553e330f8709dd0d98790dd0219/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/fd4f0303fd35a1ecdfaa76ea1a4e29a4/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/d769aaa289b901412bac4ec57e7bc24e/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 7.605,
-    "beat_bar1_s": 1.463,
+    "vocal_in_s": 15.929,
+    "beat_bar1_s": 1.324,
     "lag8": 0,
-    "rate": 0.99086,
+    "rate": 1.005,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
     "verdict": "PASS-NOTE",
     "notes": [
-     "vocal pitched +2 semitones"
+     "vocal pitched -1 semitone"
     ],
     "tempo": {
-     "vocal_bpm": 114.063,
-     "beat_bpm": 113.021,
-     "stretch_pct": 0.92,
+     "vocal_bpm": 94.019,
+     "beat_bpm": 94.489,
+     "stretch_pct": 0.5,
      "feel": "same"
     },
     "groove_sim": 0.92,
     "density_ratio": 1.08,
-    "energy_dist": 0.328,
+    "energy_dist": 0.342,
     "beat_grid": {
      "vocal": {
-      "conf": 3.37,
-      "lock": 1.2,
-      "stab": 0.022,
-      "backbeat": 2.26
+      "conf": 3.67,
+      "lock": 4.43,
+      "stab": 0.018,
+      "backbeat": 1.16
      },
      "beat": {
-      "conf": 2.7,
-      "lock": 0.79,
-      "stab": 0.022,
-      "backbeat": 0.83
+      "conf": 4.12,
+      "lock": 2.65,
+      "stab": 0.0,
+      "backbeat": 0.63
      }
     },
     "key": {
-     "vocal": "Fm",
-     "beat": "Gm",
-     "shift": 2,
+     "vocal": "Dm",
+     "beat": "C#m",
+     "shift": -1,
      "match": "same key"
     },
     "peers": {
@@ -3376,14 +3376,15 @@
       "tier": 2
      },
      "beat": {
-      "artist": "Davido",
-      "style": "afro",
-      "tier": 1
+      "artist": "Stormzy",
+      "style": "ukrap",
+      "tier": 2
      }
     },
-    "fit_score": 5.053,
-    "excitement": 11.915
-   }
+    "fit_score": 5.946,
+    "excitement": 12.54
+   },
+   "replaced": true
   },
   {
    "n": 42,
@@ -3879,169 +3880,165 @@
   },
   {
    "n": 48,
-   "id": "nb-mademoiselle-x-body",
-   "slug": "mademoiselle-x-body",
-   "viral": "/viral/mademoiselle-x-body",
-   "name": "Shallipopi × Fireboy DML — Mademoiselle × Body",
-   "t": "Mademoiselle × Body",
-   "d": "Shallipopi's vocal on Fireboy DML's beat",
-   "v": 3560361361,
-   "b": 3519927181,
-   "vn": "Mademoiselle",
-   "va": "Sarz",
-   "bn": "Body",
-   "ba": "Topic",
-   "k": -1,
-   "vt": 119.99,
-   "bt": 119.99,
+   "id": "nb-blow-your-mind-x-woman",
+   "slug": "blow-your-mind-x-woman",
+   "viral": "/viral/blow-your-mind-x-woman",
+   "name": "Dua Lipa × Doja Cat — Blow Your Mind × Woman",
+   "t": "Blow Your Mind × Woman",
+   "d": "Dua Lipa's vocal on Doja Cat's beat",
+   "v": 366297881,
+   "b": 1410738042,
+   "vn": "Blow Your Mind",
+   "va": "Dua Lipa",
+   "bn": "Woman",
+   "ba": "Doja Cat",
+   "k": 0,
+   "vt": 108.97,
+   "bt": 108.01,
    "preview": {
-    "vocal": "/api/dz?p=/track/3560361361",
-    "beat": "/api/dz?p=/track/3519927181"
+    "vocal": "/api/dz?p=/track/366297881",
+    "beat": "/api/dz?p=/track/1410738042"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/77fc9f281aabc0cfb5c17649afe08c8c/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/c98671159d2fdba497f51ba29f0d610d/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/0ce25be244d0f09009da83b66b080bc4/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/1e012b5bba83edac911b09ca1ab29e1e/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 24.253,
-    "beat_bar1_s": 1.567,
+    "vocal_in_s": 18.402,
+    "beat_bar1_s": 1.985,
+    "lag8": 0,
+    "rate": 0.99123,
+    "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
+   },
+   "quality": {
+    "verdict": "PASS",
+    "notes": [],
+    "tempo": {
+     "vocal_bpm": 108.967,
+     "beat_bpm": 108.011,
+     "stretch_pct": 0.89,
+     "feel": "same"
+    },
+    "groove_sim": 0.92,
+    "density_ratio": 1.1,
+    "energy_dist": 0.325,
+    "beat_grid": {
+     "vocal": {
+      "conf": 4.28,
+      "lock": 4.55,
+      "stab": 0.0,
+      "backbeat": 0.65
+     },
+     "beat": {
+      "conf": 3.43,
+      "lock": 0.73,
+      "stab": 0.01,
+      "backbeat": 0.5
+     }
+    },
+    "key": {
+     "vocal": "Gm",
+     "beat": "Gm",
+     "shift": 0,
+     "match": "same key"
+    },
+    "peers": {
+     "vocal": {
+      "artist": "Dua Lipa",
+      "style": "pop",
+      "tier": 1
+     },
+     "beat": {
+      "artist": "Doja Cat",
+      "style": "poprap",
+      "tier": 1
+     }
+    },
+    "fit_score": 5.922,
+    "excitement": 12.99
+   },
+   "replaced": true
+  },
+  {
+   "n": 49,
+   "id": "nb-moi-x-cold-shoulder",
+   "slug": "moi-x-cold-shoulder",
+   "viral": "/viral/moi-x-cold-shoulder",
+   "name": "Central Cee × Drake — Moi × Cold Shoulder",
+   "t": "Moi × Cold Shoulder",
+   "d": "Central Cee's vocal on Drake's beat",
+   "v": 2979922931,
+   "b": 4321519912,
+   "vn": "Moi",
+   "va": "Central Cee",
+   "bn": "Cold Shoulder",
+   "ba": "Drake",
+   "k": 0,
+   "vt": 95.99,
+   "bt": 95.99,
+   "preview": {
+    "vocal": "/api/dz?p=/track/2979922931",
+    "beat": "/api/dz?p=/track/4321519912"
+   },
+   "cover": {
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/391ba93d6843513abca920c116f92306/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/327e5092efa34fbcf4760be0d0056825/250x250-000000-80-0-0.jpg"
+   },
+   "mix": {
+    "vocal_in_s": 8.603,
+    "beat_bar1_s": 1.033,
     "lag8": 0,
     "rate": 1.0,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "vocal pitched -1 semitone",
-     "key read on a 30-sec preview is low-confidence; check by ear"
-    ],
+    "verdict": "PASS",
+    "notes": [],
     "tempo": {
-     "vocal_bpm": 119.993,
-     "beat_bpm": 119.993,
+     "vocal_bpm": 95.99,
+     "beat_bpm": 95.99,
      "stretch_pct": 0.0,
      "feel": "same"
     },
-    "groove_sim": 0.83,
-    "density_ratio": 1.27,
-    "energy_dist": 0.675,
+    "groove_sim": 0.97,
+    "density_ratio": 1.18,
+    "energy_dist": 0.625,
     "beat_grid": {
      "vocal": {
-      "conf": 2.31,
-      "lock": 3.12,
-      "stab": 0.023,
-      "backbeat": 0.8
+      "conf": 2.9,
+      "lock": 2.35,
+      "stab": 0.019,
+      "backbeat": 0.6
      },
      "beat": {
-      "conf": 3.81,
-      "lock": 3.16,
-      "stab": 0.0,
-      "backbeat": 0.42
+      "conf": 3.19,
+      "lock": 2.47,
+      "stab": 0.009,
+      "backbeat": 0.54
      }
     },
     "key": {
-     "vocal": "F#m",
-     "beat": "Fm",
-     "shift": -1,
+     "vocal": "Dm",
+     "beat": "Dm",
+     "shift": 0,
      "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Shallipopi",
-      "style": "afro",
-      "tier": 2
-     },
-     "beat": {
-      "artist": "Fireboy DML",
-      "style": "afro",
-      "tier": 2
-     }
-    },
-    "fit_score": 4.887,
-    "excitement": 11.824
-   }
-  },
-  {
-   "n": 49,
-   "id": "nb-go-crazy-x-big-shot",
-   "slug": "go-crazy-x-big-shot",
-   "viral": "/viral/go-crazy-x-big-shot",
-   "name": "Chris Brown × Rema — Go Crazy × Big Shot",
-   "t": "Go Crazy × Big Shot",
-   "d": "Chris Brown's vocal on Rema's beat",
-   "v": 954203752,
-   "b": 4387278841,
-   "vn": "Go Crazy",
-   "va": "Chris Brown",
-   "bn": "Big Shot",
-   "ba": "Chxrry",
-   "k": -1,
-   "vt": 93.96,
-   "bt": 92.99,
-   "preview": {
-    "vocal": "/api/dz?p=/track/954203752",
-    "beat": "/api/dz?p=/track/4387278841"
-   },
-   "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/73de7f8b65c91c5cc28d5011e1480280/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/6cb58a2bd4f13f83fec62fffd5d027c4/250x250-000000-80-0-0.jpg"
-   },
-   "mix": {
-    "vocal_in_s": 0.592,
-    "beat_bar1_s": 1.115,
-    "lag8": 0,
-    "rate": 0.98961,
-    "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
-   },
-   "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "1.05% stretch (over the 1% clean line, under the 2% cap)",
-     "vocal pitched -1 semitone"
-    ],
-    "tempo": {
-     "vocal_bpm": 93.963,
-     "beat_bpm": 92.987,
-     "stretch_pct": 1.05,
-     "feel": "same"
-    },
-    "groove_sim": 0.95,
-    "density_ratio": 1.15,
-    "energy_dist": 0.605,
-    "beat_grid": {
-     "vocal": {
-      "conf": 4.1,
-      "lock": 1.68,
-      "stab": 0.0,
-      "backbeat": 1.77
-     },
-     "beat": {
-      "conf": 3.24,
-      "lock": 0.65,
-      "stab": 0.0,
-      "backbeat": 1.83
-     }
-    },
-    "key": {
-     "vocal": "Fm",
-     "beat": "Em",
-     "shift": -1,
-     "match": "same key"
-    },
-    "peers": {
-     "vocal": {
-      "artist": "Chris Brown",
-      "style": "rnb",
+      "artist": "Central Cee",
+      "style": "ukrap",
       "tier": 1
      },
      "beat": {
-      "artist": "Rema",
-      "style": "afro",
+      "artist": "Drake",
+      "style": "usrap",
       "tier": 1
      }
     },
-    "fit_score": 4.887,
-    "excitement": 11.81
-   }
+    "fit_score": 5.874,
+    "excitement": 12.846
+   },
+   "replaced": true
   },
   {
    "n": 50,
@@ -4950,69 +4947,152 @@
   },
   {
    "n": 61,
-   "id": "nb-dai-dai-x-aye",
-   "slug": "dai-dai-x-aye",
-   "viral": "/viral/dai-dai-x-aye",
-   "name": "Burna Boy × Davido — Dai Dai × Aye",
-   "t": "Dai Dai × Aye",
-   "d": "Burna Boy's vocal on Davido's beat",
-   "v": 4015341011,
-   "b": 3241768721,
-   "vn": "Dai Dai",
-   "va": "Shakira",
-   "bn": "Aye",
-   "ba": "Davido",
-   "k": 2,
-   "vt": 115.99,
-   "bt": 114.98,
+   "id": "nb-dangerous-love-x-first-things-first",
+   "slug": "dangerous-love-x-first-things-first",
+   "viral": "/viral/dangerous-love-x-first-things-first",
+   "name": "Tiwa Savage × Stormzy — Dangerous Love × First Things First",
+   "t": "Dangerous Love × First Things First",
+   "d": "Tiwa Savage's vocal on Stormzy's beat",
+   "v": 1010585402,
+   "b": 2161338847,
+   "vn": "Dangerous Love",
+   "va": "Tiwa Savage",
+   "bn": "First Things First",
+   "ba": "Stormzy",
+   "k": -2,
+   "vt": 96.98,
+   "bt": 95.99,
    "preview": {
-    "vocal": "/api/dz?p=/track/4015341011",
-    "beat": "/api/dz?p=/track/3241768721"
+    "vocal": "/api/dz?p=/track/1010585402",
+    "beat": "/api/dz?p=/track/2161338847"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/a7f9bae0243c512059298a68d09f45a1/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/9119c622011c2f9e2c0fd2ae9bcaec51/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/37b5cfa018880aae09528f1250ae3067/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/47cd237569f88ad120774dc1ff40092a/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 5.364,
-    "beat_bar1_s": 1.695,
+    "vocal_in_s": 19.505,
+    "beat_bar1_s": 0.267,
     "lag8": 0,
-    "rate": 0.99129,
+    "rate": 0.98977,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
     "verdict": "PASS-NOTE",
     "notes": [
-     "vocal pitched +2 semitones",
-     "key read on a 30-sec preview is low-confidence; check by ear"
+     "1.03% stretch (over the 1% clean line, under the 2% cap)",
+     "vocal pitched -2 semitones"
     ],
     "tempo": {
-     "vocal_bpm": 115.992,
-     "beat_bpm": 114.982,
-     "stretch_pct": 0.87,
+     "vocal_bpm": 96.982,
+     "beat_bpm": 95.99,
+     "stretch_pct": 1.03,
      "feel": "same"
     },
-    "groove_sim": 0.93,
-    "density_ratio": 1.18,
-    "energy_dist": 0.656,
+    "groove_sim": 0.94,
+    "density_ratio": 1.0,
+    "energy_dist": 0.234,
     "beat_grid": {
      "vocal": {
-      "conf": 3.67,
-      "lock": 2.4,
-      "stab": 0.0,
-      "backbeat": 0.75
+      "conf": 4.35,
+      "lock": 4.75,
+      "stab": 0.019,
+      "backbeat": 0.27
      },
      "beat": {
-      "conf": 3.42,
-      "lock": 4.72,
-      "stab": 0.011,
-      "backbeat": 0.75
+      "conf": 4.4,
+      "lock": 3.52,
+      "stab": 0.009,
+      "backbeat": 0.78
      }
     },
     "key": {
-     "vocal": "A",
-     "beat": "B",
-     "shift": 2,
+     "vocal": "G#",
+     "beat": "D#m",
+     "shift": -2,
+     "match": "relative key"
+    },
+    "peers": {
+     "vocal": {
+      "artist": "Tiwa Savage",
+      "style": "afro",
+      "tier": 2
+     },
+     "beat": {
+      "artist": "Stormzy",
+      "style": "ukrap",
+      "tier": 2
+     }
+    },
+    "fit_score": 5.85,
+    "excitement": 12.408
+   },
+   "replaced": true
+  },
+  {
+   "n": 62,
+   "id": "nb-come-gimme-x-get-into-it",
+   "slug": "come-gimme-x-get-into-it",
+   "viral": "/viral/come-gimme-x-get-into-it",
+   "name": "Burna Boy × Doja Cat — Come Gimme × Get Into It",
+   "t": "Come Gimme × Get Into It",
+   "d": "Burna Boy's vocal on Doja Cat's beat",
+   "v": 3450512381,
+   "b": 1410738072,
+   "vn": "Come Gimme",
+   "va": "Burna Boy",
+   "bn": "Get Into It",
+   "ba": "Doja Cat",
+   "k": 0,
+   "vt": 92.08,
+   "bt": 91.99,
+   "preview": {
+    "vocal": "/api/dz?p=/track/3450512381",
+    "beat": "/api/dz?p=/track/1410738072"
+   },
+   "cover": {
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/af66f2a3785c256727e0a2b234a3b90a/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/1e012b5bba83edac911b09ca1ab29e1e/250x250-000000-80-0-0.jpg"
+   },
+   "mix": {
+    "vocal_in_s": 13.827,
+    "beat_bar1_s": 1.718,
+    "lag8": 0,
+    "rate": 0.999,
+    "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
+   },
+   "quality": {
+    "verdict": "PASS-NOTE",
+    "notes": [
+     "key read on a 30-sec preview is low-confidence; check by ear"
+    ],
+    "tempo": {
+     "vocal_bpm": 92.082,
+     "beat_bpm": 91.99,
+     "stretch_pct": 0.1,
+     "feel": "same"
+    },
+    "groove_sim": 0.96,
+    "density_ratio": 1.11,
+    "energy_dist": 0.599,
+    "beat_grid": {
+     "vocal": {
+      "conf": 3.05,
+      "lock": 2.64,
+      "stab": 0.018,
+      "backbeat": 0.91
+     },
+     "beat": {
+      "conf": 3.31,
+      "lock": 0.73,
+      "stab": 0.0,
+      "backbeat": 1.56
+     }
+    },
+    "key": {
+     "vocal": "D#",
+     "beat": "D#",
+     "shift": 0,
      "match": "same key"
     },
     "peers": {
@@ -5022,97 +5102,15 @@
       "tier": 1
      },
      "beat": {
-      "artist": "Davido",
-      "style": "afro",
+      "artist": "Doja Cat",
+      "style": "poprap",
       "tier": 1
      }
     },
-    "fit_score": 4.633,
-    "excitement": 11.653
-   }
-  },
-  {
-   "n": 62,
-   "id": "nb-mademoiselle-x-drug-test",
-   "slug": "mademoiselle-x-drug-test",
-   "viral": "/viral/mademoiselle-x-drug-test",
-   "name": "Shallipopi × Naira Marley — Mademoiselle × Drug Test",
-   "t": "Mademoiselle × Drug Test",
-   "d": "Shallipopi's vocal on Naira Marley's beat",
-   "v": 3560361361,
-   "b": 1451078302,
-   "vn": "Mademoiselle",
-   "va": "Sarz",
-   "bn": "Drug Test",
-   "ba": "Naira Marley",
-   "k": -2,
-   "vt": 119.99,
-   "bt": 119.99,
-   "preview": {
-    "vocal": "/api/dz?p=/track/3560361361",
-    "beat": "/api/dz?p=/track/1451078302"
+    "fit_score": 5.849,
+    "excitement": 12.697
    },
-   "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/77fc9f281aabc0cfb5c17649afe08c8c/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/16e62321b018f73c7bd76ef05fd4c7a6/250x250-000000-80-0-0.jpg"
-   },
-   "mix": {
-    "vocal_in_s": 24.253,
-    "beat_bar1_s": 1.579,
-    "lag8": 0,
-    "rate": 1.0,
-    "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
-   },
-   "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "vocal pitched -2 semitones",
-     "key read on a 30-sec preview is low-confidence; check by ear"
-    ],
-    "tempo": {
-     "vocal_bpm": 119.993,
-     "beat_bpm": 119.993,
-     "stretch_pct": 0.0,
-     "feel": "same"
-    },
-    "groove_sim": 0.8,
-    "density_ratio": 1.19,
-    "energy_dist": 0.52,
-    "beat_grid": {
-     "vocal": {
-      "conf": 2.31,
-      "lock": 3.12,
-      "stab": 0.023,
-      "backbeat": 0.8
-     },
-     "beat": {
-      "conf": 2.51,
-      "lock": 1.98,
-      "stab": 0.0,
-      "backbeat": 1.16
-     }
-    },
-    "key": {
-     "vocal": "F#m",
-     "beat": "Em",
-     "shift": -2,
-     "match": "same key"
-    },
-    "peers": {
-     "vocal": {
-      "artist": "Shallipopi",
-      "style": "afro",
-      "tier": 2
-     },
-     "beat": {
-      "artist": "Naira Marley",
-      "style": "afro",
-      "tier": 2
-     }
-    },
-    "fit_score": 4.897,
-    "excitement": 11.643
-   }
+   "replaced": true
   },
   {
    "n": 63,
@@ -5199,86 +5197,86 @@
   },
   {
    "n": 64,
-   "id": "nb-escaladizzy-ii-x-jaiye",
-   "slug": "escaladizzy-ii-x-jaiye",
-   "viral": "/viral/escaladizzy-ii-x-jaiye",
-   "name": "Shallipopi × Naira Marley — Escaladizzy II × Jaiye",
-   "t": "Escaladizzy II × Jaiye",
-   "d": "Shallipopi's vocal on Naira Marley's beat",
-   "v": 3493772311,
-   "b": 4360551281,
-   "vn": "Escaladizzy II",
-   "va": "MaVo",
-   "bn": "Jaiye",
-   "ba": "Naira Marley",
-   "k": 2,
-   "vt": 118.02,
-   "bt": 115.99,
+   "id": "nb-streatham-x-slide",
+   "slug": "streatham-x-slide",
+   "viral": "/viral/streatham-x-slide",
+   "name": "Dave × Doechii — Streatham × SLIDE",
+   "t": "Streatham × SLIDE",
+   "d": "Dave's vocal on Doechii's beat",
+   "v": 3553155281,
+   "b": 2959869961,
+   "vn": "Streatham",
+   "va": "Dave",
+   "bn": "SLIDE",
+   "ba": "Doechii",
+   "k": -1,
+   "vt": 124.01,
+   "bt": 124.15,
    "preview": {
-    "vocal": "/api/dz?p=/track/3493772311",
-    "beat": "/api/dz?p=/track/4360551281"
+    "vocal": "/api/dz?p=/track/3553155281",
+    "beat": "/api/dz?p=/track/2959869961"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/d47d959a99da468afdd69a8f855be482/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/ee873a65328375d0b79a16ae7f728837/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/ad058398e5f4643b846532fe27cfd2f1/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/6859bfeb4c552a6e9de93b5eec59098c/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 19.702,
-    "beat_bar1_s": 1.115,
+    "vocal_in_s": 2.415,
+    "beat_bar1_s": 0.476,
     "lag8": 0,
-    "rate": 0.98283,
+    "rate": 1.00119,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
     "verdict": "PASS-NOTE",
     "notes": [
-     "1.75% stretch (over the 1% clean line, under the 2% cap)",
-     "vocal pitched +2 semitones"
+     "vocal pitched -1 semitone"
     ],
     "tempo": {
-     "vocal_bpm": 118.018,
-     "beat_bpm": 115.992,
-     "stretch_pct": 1.75,
+     "vocal_bpm": 124.007,
+     "beat_bpm": 124.154,
+     "stretch_pct": 0.12,
      "feel": "same"
     },
-    "groove_sim": 0.94,
+    "groove_sim": 0.95,
     "density_ratio": 1.08,
-    "energy_dist": 0.259,
+    "energy_dist": 0.482,
     "beat_grid": {
      "vocal": {
-      "conf": 2.69,
-      "lock": 0.02,
-      "stab": 0.0,
-      "backbeat": 1.5
+      "conf": 3.35,
+      "lock": 3.37,
+      "stab": 0.024,
+      "backbeat": 0.03
      },
      "beat": {
-      "conf": 2.92,
-      "lock": 0.28,
-      "stab": 0.0,
-      "backbeat": 0.25
+      "conf": 2.96,
+      "lock": 2.73,
+      "stab": 0.012,
+      "backbeat": 3.7
      }
     },
     "key": {
-     "vocal": "B",
-     "beat": "A#m",
-     "shift": 2,
-     "match": "relative key"
+     "vocal": "F#m",
+     "beat": "Fm",
+     "shift": -1,
+     "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Shallipopi",
-      "style": "afro",
+      "artist": "Dave",
+      "style": "ukrap",
       "tier": 2
      },
      "beat": {
-      "artist": "Naira Marley",
-      "style": "afro",
+      "artist": "Doechii",
+      "style": "usrap",
       "tier": 2
      }
     },
-    "fit_score": 4.988,
-    "excitement": 11.586
-   }
+    "fit_score": 5.843,
+    "excitement": 12.627
+   },
+   "replaced": true
   },
   {
    "n": 65,
@@ -5447,83 +5445,86 @@
   },
   {
    "n": 67,
-   "id": "nb-tesumole-x-danger-danger",
-   "slug": "tesumole-x-danger-danger",
-   "viral": "/viral/tesumole-x-danger-danger",
-   "name": "Naira Marley × Skepta — Tesumole × DANGER DANGER",
-   "t": "Tesumole × DANGER DANGER",
-   "d": "Naira Marley's vocal on Skepta's beat",
-   "v": 2061634257,
-   "b": 4316123912,
-   "vn": "Tesumole",
-   "va": "Naira Marley",
-   "bn": "DANGER DANGER",
-   "ba": "Dom Dolla",
+   "id": "nb-ruby-x-rules",
+   "slug": "ruby-x-rules",
+   "viral": "/viral/ruby-x-rules",
+   "name": "Central Cee × Doja Cat — Ruby × Rules",
+   "t": "Ruby × Rules",
+   "d": "Central Cee's vocal on Doja Cat's beat",
+   "v": 1234686062,
+   "b": 797228442,
+   "vn": "Ruby",
+   "va": "Central Cee",
+   "bn": "Rules",
+   "ba": "Doja Cat",
    "k": 0,
-   "vt": 128.99,
-   "bt": 130.03,
+   "vt": 143.07,
+   "bt": 144.04,
    "preview": {
-    "vocal": "/api/dz?p=/track/2061634257",
-    "beat": "/api/dz?p=/track/4316123912"
+    "vocal": "/api/dz?p=/track/1234686062",
+    "beat": "/api/dz?p=/track/797228442"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/87010078b0e0a041293fd5c84685773a/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/0e432570ec3593c4a74cc10e85a79a57/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/4d2f748127feb33e3fb8a397b95bea94/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/1e0d4359a328f8b0ea3563e8623a09aa/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 13.897,
-    "beat_bar1_s": 0.906,
+    "vocal_in_s": 4.899,
+    "beat_bar1_s": 0.0,
     "lag8": 0,
-    "rate": 1.00802,
+    "rate": 1.00682,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS",
-    "notes": [],
+    "verdict": "PASS-NOTE",
+    "notes": [
+     "key read on a 30-sec preview is low-confidence; check by ear"
+    ],
     "tempo": {
-     "vocal_bpm": 128.992,
-     "beat_bpm": 130.026,
-     "stretch_pct": 0.8,
+     "vocal_bpm": 143.067,
+     "beat_bpm": 144.043,
+     "stretch_pct": 0.68,
      "feel": "same"
     },
-    "groove_sim": 0.89,
-    "density_ratio": 1.12,
-    "energy_dist": 0.675,
+    "groove_sim": 0.97,
+    "density_ratio": 1.09,
+    "energy_dist": 0.477,
     "beat_grid": {
      "vocal": {
-      "conf": 2.82,
-      "lock": 1.64,
+      "conf": 3.16,
+      "lock": 2.07,
       "stab": 0.0,
-      "backbeat": 0.0
+      "backbeat": 0.26
      },
      "beat": {
-      "conf": 3.61,
-      "lock": 2.21,
+      "conf": 3.72,
+      "lock": 3.16,
       "stab": 0.0,
-      "backbeat": 0.1
+      "backbeat": 2.18
      }
     },
     "key": {
-     "vocal": "F#m",
-     "beat": "F#m",
+     "vocal": "G",
+     "beat": "G",
      "shift": 0,
      "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Naira Marley",
-      "style": "afro",
-      "tier": 2
+      "artist": "Central Cee",
+      "style": "ukrap",
+      "tier": 1
      },
      "beat": {
-      "artist": "Skepta",
-      "style": "ukrap",
-      "tier": 2
+      "artist": "Doja Cat",
+      "style": "poprap",
+      "tier": 1
      }
     },
-    "fit_score": 4.823,
-    "excitement": 11.554
-   }
+    "fit_score": 5.84,
+    "excitement": 12.727
+   },
+   "replaced": true
   },
   {
    "n": 68,
@@ -5935,32 +5936,32 @@
   },
   {
    "n": 73,
-   "id": "nb-lockdown-x-i-want-more-ft-fireboy-dml-and-ivory-scott",
-   "slug": "lockdown-x-i-want-more-ft-fireboy-dml-and-ivory-scott",
-   "viral": "/viral/lockdown-x-i-want-more-ft-fireboy-dml-and-ivory-scott",
-   "name": "L.A.X × Fireboy DML — Lockdown × I WANT MORE. ft. Fireboy DML & Ivory Scott.",
-   "t": "Lockdown × I WANT MORE. ft. Fireboy DML & Ivory Scott.",
-   "d": "L.A.X's vocal on Fireboy DML's beat",
-   "v": 3201005511,
-   "b": 4413576881,
-   "vn": "Lockdown",
-   "va": "L.A.X",
-   "bn": "I WANT MORE. ft. Fireboy DML & Ivory Scott.",
-   "ba": "YFN Lucci",
+   "id": "nb-somebody-s-son-x-french-exit",
+   "slug": "somebody-s-son-x-french-exit",
+   "viral": "/viral/somebody-s-son-x-french-exit",
+   "name": "Tiwa Savage × Dua Lipa — Somebody’s Son × French Exit",
+   "t": "Somebody’s Son × French Exit",
+   "d": "Tiwa Savage's vocal on Dua Lipa's beat",
+   "v": 1467333852,
+   "b": 2773576691,
+   "vn": "Somebody’s Son",
+   "va": "Tiwa Savage",
+   "bn": "French Exit",
+   "ba": "Dua Lipa",
    "k": -1,
-   "vt": 126.65,
-   "bt": 126.65,
+   "vt": 107.0,
+   "bt": 107.0,
    "preview": {
-    "vocal": "/api/dz?p=/track/3201005511",
-    "beat": "/api/dz?p=/track/4413576881"
+    "vocal": "/api/dz?p=/track/1467333852",
+    "beat": "/api/dz?p=/track/2773576691"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/b9237c33c8086e4dd2012fde4e9c21da/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/e4cb1464b6f69088901dcb96ee8dd3dd/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/4eafcb4aaf8c114be22cb15604860a21/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/e77de425a3ba0c69f00e6525daec5738/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 24.578,
-    "beat_bar1_s": 1.231,
+    "vocal_in_s": 12.643,
+    "beat_bar1_s": 2.218,
     "lag8": 0,
     "rate": 1.0,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
@@ -5971,49 +5972,50 @@
      "vocal pitched -1 semitone"
     ],
     "tempo": {
-     "vocal_bpm": 126.653,
-     "beat_bpm": 126.653,
+     "vocal_bpm": 106.998,
+     "beat_bpm": 106.998,
      "stretch_pct": 0.0,
      "feel": "same"
     },
     "groove_sim": 0.94,
-    "density_ratio": 1.26,
-    "energy_dist": 0.704,
+    "density_ratio": 1.07,
+    "energy_dist": 0.393,
     "beat_grid": {
      "vocal": {
-      "conf": 2.38,
-      "lock": 2.9,
-      "stab": 0.025,
-      "backbeat": 2.11
+      "conf": 2.83,
+      "lock": 2.65,
+      "stab": 0.0,
+      "backbeat": 0.67
      },
      "beat": {
-      "conf": 2.81,
-      "lock": 2.4,
+      "conf": 3.34,
+      "lock": 3.27,
       "stab": 0.0,
-      "backbeat": 1.45
+      "backbeat": 0.52
      }
     },
     "key": {
-     "vocal": "Em",
-     "beat": "F#",
+     "vocal": "F",
+     "beat": "C#m",
      "shift": -1,
      "match": "relative key"
     },
     "peers": {
      "vocal": {
-      "artist": "L.A.X",
-      "style": "afro",
-      "tier": 3
-     },
-     "beat": {
-      "artist": "Fireboy DML",
+      "artist": "Tiwa Savage",
       "style": "afro",
       "tier": 2
+     },
+     "beat": {
+      "artist": "Dua Lipa",
+      "style": "pop",
+      "tier": 1
      }
     },
-    "fit_score": 4.904,
-    "excitement": 11.414
-   }
+    "fit_score": 5.834,
+    "excitement": 12.606
+   },
+   "replaced": true
   },
   {
    "n": 74,
@@ -6182,85 +6184,84 @@
   },
   {
    "n": 76,
-   "id": "nb-bad-for-me-x-pimpin-ain-t-ez",
-   "slug": "bad-for-me-x-pimpin-ain-t-ez",
-   "viral": "/viral/bad-for-me-x-pimpin-ain-t-ez",
-   "name": "Teddy Swims × R. Kelly — Bad For Me × Pimpin Ain't EZ",
-   "t": "Bad For Me × Pimpin Ain't EZ",
-   "d": "Teddy Swims's vocal on R. Kelly's beat",
-   "v": 1798549307,
-   "b": 4968288,
-   "vn": "Bad For Me",
-   "va": "Meghan Trainor",
-   "bn": "Pimpin Ain't EZ",
-   "ba": "Snoop Dogg",
-   "k": -1,
-   "vt": 87.96,
-   "bt": 87.94,
+   "id": "nb-cyber-sex-x-classic",
+   "slug": "cyber-sex-x-classic",
+   "viral": "/viral/cyber-sex-x-classic",
+   "name": "Doja Cat × Drake — Cyber Sex × Classic",
+   "t": "Cyber Sex × Classic",
+   "d": "Doja Cat's vocal on Drake's beat",
+   "v": 797228422,
+   "b": 4022872471,
+   "vn": "Cyber Sex",
+   "va": "Doja Cat",
+   "bn": "Classic",
+   "ba": "Drake",
+   "k": 0,
+   "vt": 131.0,
+   "bt": 129.97,
    "preview": {
-    "vocal": "/api/dz?p=/track/1798549307",
-    "beat": "/api/dz?p=/track/4968288"
+    "vocal": "/api/dz?p=/track/797228422",
+    "beat": "/api/dz?p=/track/4022872471"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/13e4f791dd0402dc5d9a63b18b062514/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/492e42997d300d9d42de8266e0dde312/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/1e0d4359a328f8b0ea3563e8623a09aa/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/a3c0b45062f3987b928b13cd6122f443/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 6.896,
-    "beat_bar1_s": 1.416,
+    "vocal_in_s": 10.681,
+    "beat_bar1_s": 1.463,
     "lag8": 0,
-    "rate": 0.99978,
+    "rate": 0.99216,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "vocal pitched -1 semitone"
-    ],
+    "verdict": "PASS",
+    "notes": [],
     "tempo": {
-     "vocal_bpm": 87.962,
-     "beat_bpm": 87.943,
-     "stretch_pct": 0.02,
+     "vocal_bpm": 131.001,
+     "beat_bpm": 129.974,
+     "stretch_pct": 0.79,
      "feel": "same"
     },
-    "groove_sim": 0.92,
-    "density_ratio": 1.09,
-    "energy_dist": 0.783,
+    "groove_sim": 0.96,
+    "density_ratio": 1.18,
+    "energy_dist": 0.482,
     "beat_grid": {
      "vocal": {
-      "conf": 4.38,
-      "lock": 1.93,
-      "stab": 0.009,
-      "backbeat": 3.83
+      "conf": 4.19,
+      "lock": 4.16,
+      "stab": 0.0,
+      "backbeat": 1.83
      },
      "beat": {
-      "conf": 3.85,
-      "lock": 2.41,
-      "stab": 0.0,
-      "backbeat": 3.79
+      "conf": 4.16,
+      "lock": 4.63,
+      "stab": 0.025,
+      "backbeat": 2.36
      }
     },
     "key": {
-     "vocal": "C",
-     "beat": "G#m",
-     "shift": -1,
+     "vocal": "G#",
+     "beat": "Fm",
+     "shift": 0,
      "match": "relative key"
     },
     "peers": {
      "vocal": {
-      "artist": "Teddy Swims",
-      "style": "soul",
-      "tier": 2
+      "artist": "Doja Cat",
+      "style": "poprap",
+      "tier": 1
      },
      "beat": {
-      "artist": "R. Kelly",
-      "style": "rnb",
+      "artist": "Drake",
+      "style": "usrap",
       "tier": 1
      }
     },
-    "fit_score": 4.819,
-    "excitement": 11.37
-   }
+    "fit_score": 5.811,
+    "excitement": 12.724
+   },
+   "replaced": true
   },
   {
    "n": 77,
@@ -6344,85 +6345,86 @@
   },
   {
    "n": 78,
-   "id": "nb-escaladizzy-ii-x-dem-dey",
-   "slug": "escaladizzy-ii-x-dem-dey",
-   "viral": "/viral/escaladizzy-ii-x-dem-dey",
-   "name": "Shallipopi × Burna Boy — Escaladizzy II × Dem Dey",
-   "t": "Escaladizzy II × Dem Dey",
-   "d": "Shallipopi's vocal on Burna Boy's beat",
-   "v": 3493772311,
-   "b": 3450512391,
-   "vn": "Escaladizzy II",
-   "va": "MaVo",
-   "bn": "Dem Dey",
-   "ba": "Burna Boy",
-   "k": -2,
-   "vt": 118.02,
-   "bt": 116.98,
+   "id": "nb-temptation-x-secrets-of-patriarchy",
+   "slug": "temptation-x-secrets-of-patriarchy",
+   "viral": "/viral/temptation-x-secrets-of-patriarchy",
+   "name": "Tiwa Savage × Skepta — Temptation × Secrets of Patriarchy",
+   "t": "Temptation × Secrets of Patriarchy",
+   "d": "Tiwa Savage's vocal on Skepta's beat",
+   "v": 1055740342,
+   "b": 4367856061,
+   "vn": "Temptation",
+   "va": "Tiwa Savage",
+   "bn": "Secrets of Patriarchy",
+   "ba": "Skepta",
+   "k": 1,
+   "vt": 139.98,
+   "bt": 140.04,
    "preview": {
-    "vocal": "/api/dz?p=/track/3493772311",
-    "beat": "/api/dz?p=/track/3450512391"
+    "vocal": "/api/dz?p=/track/1055740342",
+    "beat": "/api/dz?p=/track/4367856061"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/d47d959a99da468afdd69a8f855be482/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/af66f2a3785c256727e0a2b234a3b90a/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/f47dd0eca6e02bef6ce2ae9c50465859/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/3074abf102bd38e5ea6f05abf2200fae/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 19.702,
-    "beat_bar1_s": 0.58,
+    "vocal_in_s": 9.102,
+    "beat_bar1_s": 1.149,
     "lag8": 0,
-    "rate": 0.99124,
+    "rate": 1.0004,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
     "verdict": "PASS-NOTE",
     "notes": [
-     "vocal pitched -2 semitones"
+     "vocal pitched +1 semitone"
     ],
     "tempo": {
-     "vocal_bpm": 118.018,
-     "beat_bpm": 116.984,
-     "stretch_pct": 0.88,
+     "vocal_bpm": 139.982,
+     "beat_bpm": 140.038,
+     "stretch_pct": 0.04,
      "feel": "same"
     },
-    "groove_sim": 0.91,
-    "density_ratio": 1.11,
-    "energy_dist": 0.526,
+    "groove_sim": 0.81,
+    "density_ratio": 1.14,
+    "energy_dist": 0.318,
     "beat_grid": {
      "vocal": {
-      "conf": 2.69,
-      "lock": 0.02,
+      "conf": 2.62,
+      "lock": 2.51,
       "stab": 0.0,
-      "backbeat": 1.5
+      "backbeat": 0.9
      },
      "beat": {
-      "conf": 3.42,
-      "lock": 0.41,
+      "conf": 3.9,
+      "lock": 3.85,
       "stab": 0.0,
-      "backbeat": 1.08
+      "backbeat": 0.35
      }
     },
     "key": {
-     "vocal": "B",
-     "beat": "F#m",
-     "shift": -2,
+     "vocal": "D",
+     "beat": "Cm",
+     "shift": 1,
      "match": "relative key"
     },
     "peers": {
      "vocal": {
-      "artist": "Shallipopi",
+      "artist": "Tiwa Savage",
       "style": "afro",
       "tier": 2
      },
      "beat": {
-      "artist": "Burna Boy",
-      "style": "afro",
-      "tier": 1
+      "artist": "Skepta",
+      "style": "ukrap",
+      "tier": 2
      }
     },
-    "fit_score": 4.524,
-    "excitement": 11.339
-   }
+    "fit_score": 5.773,
+    "excitement": 12.547
+   },
+   "replaced": true
   },
   {
    "n": 79,
@@ -6588,76 +6590,73 @@
   },
   {
    "n": 81,
-   "id": "nb-top-uh-it-x-she-will",
-   "slug": "top-uh-it-x-she-will",
-   "viral": "/viral/top-uh-it-x-she-will",
-   "name": "Lil Baby × Drake — Top Uh It × She Will",
-   "t": "Top Uh It × She Will",
-   "d": "Lil Baby's vocal on Drake's beat",
-   "v": 4380423761,
-   "b": 1470212372,
-   "vn": "Top Uh It",
-   "va": "Lil Baby",
-   "bn": "She Will",
-   "ba": "Lil Wayne",
-   "k": -2,
-   "vt": 102.7,
-   "bt": 101.33,
+   "id": "nb-tv-off-x-hold-on-we-re-going-home",
+   "slug": "tv-off-x-hold-on-we-re-going-home",
+   "viral": "/viral/tv-off-x-hold-on-we-re-going-home",
+   "name": "Kendrick Lamar × Drake — tv off × Hold On, We're Going Home",
+   "t": "tv off × Hold On, We're Going Home",
+   "d": "Kendrick Lamar's vocal on Drake's beat",
+   "v": 3106586681,
+   "b": 70697364,
+   "vn": "tv off",
+   "va": "Kendrick Lamar",
+   "bn": "Hold On, We're Going Home",
+   "ba": "Drake",
+   "k": 0,
+   "vt": 100.02,
+   "bt": 99.96,
    "preview": {
-    "vocal": "/api/dz?p=/track/4380423761",
-    "beat": "/api/dz?p=/track/1470212372"
+    "vocal": "/api/dz?p=/track/3106586681",
+    "beat": "/api/dz?p=/track/70697364"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/af89059a41b7fcf640552c8a757de6ff/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/9cd3050aedcb4324e6ffc4477929f2db/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/da5256ff8cacfe9ad90521f6e3792259/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/64ec37a4cf512c7810c40ba0d318ff1e/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 9.555,
-    "beat_bar1_s": 0.929,
+    "vocal_in_s": 2.74,
+    "beat_bar1_s": 1.277,
     "lag8": 0,
-    "rate": 0.98671,
+    "rate": 0.9994,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "1.35% stretch (over the 1% clean line, under the 2% cap)",
-     "vocal pitched -2 semitones"
-    ],
+    "verdict": "PASS",
+    "notes": [],
     "tempo": {
-     "vocal_bpm": 102.698,
-     "beat_bpm": 101.333,
-     "stretch_pct": 1.35,
+     "vocal_bpm": 100.02,
+     "beat_bpm": 99.96,
+     "stretch_pct": 0.06,
      "feel": "same"
     },
-    "groove_sim": 0.97,
-    "density_ratio": 1.16,
-    "energy_dist": 0.527,
+    "groove_sim": 0.92,
+    "density_ratio": 1.09,
+    "energy_dist": 0.657,
     "beat_grid": {
      "vocal": {
-      "conf": 2.54,
-      "lock": 3.28,
-      "stab": 0.02,
-      "backbeat": 0.17
+      "conf": 4.43,
+      "lock": 3.31,
+      "stab": 0.0,
+      "backbeat": 2.56
      },
      "beat": {
-      "conf": 2.46,
-      "lock": 2.11,
-      "stab": 0.02,
-      "backbeat": 2.18
+      "conf": 4.59,
+      "lock": 5.51,
+      "stab": 0.0,
+      "backbeat": 2.41
      }
     },
     "key": {
-     "vocal": "Dm",
-     "beat": "D#",
-     "shift": -2,
+     "vocal": "D",
+     "beat": "Bm",
+     "shift": 0,
      "match": "relative key"
     },
     "peers": {
      "vocal": {
-      "artist": "Lil Baby",
+      "artist": "Kendrick Lamar",
       "style": "usrap",
-      "tier": 2
+      "tier": 1
      },
      "beat": {
       "artist": "Drake",
@@ -6665,9 +6664,10 @@
       "tier": 1
      }
     },
-    "fit_score": 4.335,
-    "excitement": 11.267
-   }
+    "fit_score": 5.763,
+    "excitement": 12.848
+   },
+   "replaced": true
   },
   {
    "n": 82,
@@ -6754,85 +6754,86 @@
   },
   {
    "n": 83,
-   "id": "nb-vossi-bop-x-chiltern-firehouse",
-   "slug": "vossi-bop-x-chiltern-firehouse",
-   "viral": "/viral/vossi-bop-x-chiltern-firehouse",
-   "name": "Stormzy × Skepta — Vossi Bop × Chiltern Firehouse .",
-   "t": "Vossi Bop × Chiltern Firehouse .",
-   "d": "Stormzy's vocal on Skepta's beat",
-   "v": 670972422,
-   "b": 4351200402,
-   "vn": "Vossi Bop",
-   "va": "Stormzy",
-   "bn": "Chiltern Firehouse .",
-   "ba": "fakemink",
-   "k": -2,
-   "vt": 93.96,
-   "bt": 93.29,
+   "id": "nb-hold-on-we-re-going-home-x-peekaboo",
+   "slug": "hold-on-we-re-going-home-x-peekaboo",
+   "viral": "/viral/hold-on-we-re-going-home-x-peekaboo",
+   "name": "Drake × Kendrick Lamar — Hold On, We're Going Home × peekaboo",
+   "t": "Hold On, We're Going Home × peekaboo",
+   "d": "Drake's vocal on Kendrick Lamar's beat",
+   "v": 70697364,
+   "b": 3106586701,
+   "vn": "Hold On, We're Going Home",
+   "va": "Drake",
+   "bn": "peekaboo",
+   "ba": "Kendrick Lamar",
+   "k": 1,
+   "vt": 99.96,
+   "bt": 99.98,
    "preview": {
-    "vocal": "/api/dz?p=/track/670972422",
-    "beat": "/api/dz?p=/track/4351200402"
+    "vocal": "/api/dz?p=/track/70697364",
+    "beat": "/api/dz?p=/track/3106586701"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/19888c8a72650011acdaf6c28dfab5f6/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/89ad16b0c78c08c93d8d89d976e3e09e/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/64ec37a4cf512c7810c40ba0d318ff1e/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/da5256ff8cacfe9ad90521f6e3792259/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 21.246,
-    "beat_bar1_s": 0.07,
+    "vocal_in_s": 3.68,
+    "beat_bar1_s": 0.128,
     "lag8": 0,
-    "rate": 0.99281,
+    "rate": 1.0002,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
     "verdict": "PASS-NOTE",
     "notes": [
-     "vocal pitched -2 semitones"
+     "vocal pitched +1 semitone"
     ],
     "tempo": {
-     "vocal_bpm": 93.963,
-     "beat_bpm": 93.287,
-     "stretch_pct": 0.72,
+     "vocal_bpm": 99.96,
+     "beat_bpm": 99.98,
+     "stretch_pct": 0.02,
      "feel": "same"
     },
     "groove_sim": 0.94,
-    "density_ratio": 1.05,
-    "energy_dist": 0.792,
+    "density_ratio": 1.11,
+    "energy_dist": 0.563,
     "beat_grid": {
      "vocal": {
-      "conf": 3.41,
-      "lock": 0.97,
+      "conf": 4.59,
+      "lock": 5.51,
       "stab": 0.0,
-      "backbeat": 2.09
+      "backbeat": 2.41
      },
      "beat": {
-      "conf": 3.2,
-      "lock": 0.86,
-      "stab": 0.0,
-      "backbeat": 2.12
+      "conf": 3.22,
+      "lock": 1.85,
+      "stab": 0.01,
+      "backbeat": 1.17
      }
     },
     "key": {
-     "vocal": "Dm",
+     "vocal": "Bm",
      "beat": "Cm",
-     "shift": -2,
+     "shift": 1,
      "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Stormzy",
-      "style": "ukrap",
-      "tier": 2
+      "artist": "Drake",
+      "style": "usrap",
+      "tier": 1
      },
      "beat": {
-      "artist": "Skepta",
-      "style": "ukrap",
-      "tier": 2
+      "artist": "Kendrick Lamar",
+      "style": "usrap",
+      "tier": 1
      }
     },
-    "fit_score": 4.381,
-    "excitement": 11.25
-   }
+    "fit_score": 5.761,
+    "excitement": 12.795
+   },
+   "replaced": true
   },
   {
    "n": 84,
@@ -7001,85 +7002,86 @@
   },
   {
    "n": 86,
-   "id": "nb-luther-x-this-time",
-   "slug": "luther-x-this-time",
-   "viral": "/viral/luther-x-this-time",
-   "name": "Kendrick Lamar × GloRilla — luther × This Time",
-   "t": "luther × This Time",
-   "d": "Kendrick Lamar's vocal on GloRilla's beat",
-   "v": 3106586641,
-   "b": 4293653142,
-   "vn": "luther",
-   "va": "Kendrick Lamar",
-   "bn": "This Time",
-   "ba": "Kirk Franklin",
-   "k": -2,
-   "vt": 138.0,
-   "bt": 138.01,
+   "id": "nb-tattoo-x-now-we-re-strangers",
+   "slug": "tattoo-x-now-we-re-strangers",
+   "viral": "/viral/tattoo-x-now-we-re-strangers",
+   "name": "Fireboy DML × Central Cee — Tattoo × Now We're Strangers",
+   "t": "Tattoo × Now We're Strangers",
+   "d": "Fireboy DML's vocal on Central Cee's beat",
+   "v": 1006398732,
+   "b": 3196387931,
+   "vn": "Tattoo",
+   "va": "Fireboy DML",
+   "bn": "Now We're Strangers",
+   "ba": "Central Cee",
+   "k": 2,
+   "vt": 95.0,
+   "bt": 95.0,
    "preview": {
-    "vocal": "/api/dz?p=/track/3106586641",
-    "beat": "/api/dz?p=/track/4293653142"
+    "vocal": "/api/dz?p=/track/1006398732",
+    "beat": "/api/dz?p=/track/3196387931"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/da5256ff8cacfe9ad90521f6e3792259/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/5fe158cfee002ea68dd734127252fada/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/e301a0b505cad9a6f28386cda1c9ffa6/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/0102e6cf4b7ed92aaee398dae42c7557/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 5.526,
-    "beat_bar1_s": 0.186,
+    "vocal_in_s": 2.612,
+    "beat_bar1_s": 1.567,
     "lag8": 0,
-    "rate": 1.00009,
+    "rate": 1.0,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
     "verdict": "PASS-NOTE",
     "notes": [
-     "vocal pitched -2 semitones"
+     "vocal pitched +2 semitones"
     ],
     "tempo": {
-     "vocal_bpm": 137.999,
-     "beat_bpm": 138.012,
-     "stretch_pct": 0.01,
+     "vocal_bpm": 94.995,
+     "beat_bpm": 94.995,
+     "stretch_pct": 0.0,
      "feel": "same"
     },
     "groove_sim": 0.93,
-    "density_ratio": 1.14,
-    "energy_dist": 0.943,
+    "density_ratio": 1.03,
+    "energy_dist": 0.466,
     "beat_grid": {
      "vocal": {
-      "conf": 3.52,
-      "lock": 2.44,
-      "stab": 0.0,
-      "backbeat": 1.53
+      "conf": 4.27,
+      "lock": 3.31,
+      "stab": 0.009,
+      "backbeat": 0.7
      },
      "beat": {
-      "conf": 3.84,
-      "lock": 2.08,
-      "stab": 0.0,
-      "backbeat": 0.73
+      "conf": 4.9,
+      "lock": 3.49,
+      "stab": 0.009,
+      "backbeat": 2.53
      }
     },
     "key": {
-     "vocal": "D",
-     "beat": "Am",
-     "shift": -2,
-     "match": "relative key"
+     "vocal": "F",
+     "beat": "G",
+     "shift": 2,
+     "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Kendrick Lamar",
-      "style": "usrap",
-      "tier": 1
+      "artist": "Fireboy DML",
+      "style": "afro",
+      "tier": 2
      },
      "beat": {
-      "artist": "GloRilla",
-      "style": "usrap",
-      "tier": 2
+      "artist": "Central Cee",
+      "style": "ukrap",
+      "tier": 1
      }
     },
-    "fit_score": 4.23,
-    "excitement": 11.146
-   }
+    "fit_score": 5.694,
+    "excitement": 12.455
+   },
+   "replaced": true
   },
   {
    "n": 87,
@@ -7328,83 +7330,86 @@
   },
   {
    "n": 90,
-   "id": "nb-4-kamp-ii-x-soapy",
-   "slug": "4-kamp-ii-x-soapy",
-   "viral": "/viral/4-kamp-ii-x-soapy",
-   "name": "Burna Boy × Naira Marley — 4 Kampé II × Soapy",
-   "t": "4 Kampé II × Soapy",
-   "d": "Burna Boy's vocal on Naira Marley's beat",
-   "v": 3298034041,
-   "b": 2061530907,
-   "vn": "4 Kampé II",
-   "va": "Joé Dwet Filé",
-   "bn": "Soapy",
-   "ba": "Naira Marley",
-   "k": 0,
-   "vt": 122.65,
-   "bt": 122.95,
+   "id": "nb-go-crazy-x-swan-song",
+   "slug": "go-crazy-x-swan-song",
+   "viral": "/viral/go-crazy-x-swan-song",
+   "name": "Chris Brown × Dua Lipa — Go Crazy × Swan Song",
+   "t": "Go Crazy × Swan Song",
+   "d": "Chris Brown's vocal on Dua Lipa's beat",
+   "v": 954203752,
+   "b": 620692342,
+   "vn": "Go Crazy",
+   "va": "Chris Brown",
+   "bn": "Swan Song",
+   "ba": "Dua Lipa",
+   "k": 2,
+   "vt": 93.96,
+   "bt": 94.06,
    "preview": {
-    "vocal": "/api/dz?p=/track/3298034041",
-    "beat": "/api/dz?p=/track/2061530907"
+    "vocal": "/api/dz?p=/track/954203752",
+    "beat": "/api/dz?p=/track/620692342"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/87f4c4d3b8a1259db20aca74c2d1d965/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/f75d99f456d47ee697efc46db8bdb7b3/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/73de7f8b65c91c5cc28d5011e1480280/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/dcec28827c029ef7e85def89683cd7ad/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 5.062,
-    "beat_bar1_s": 0.859,
+    "vocal_in_s": 0.592,
+    "beat_bar1_s": 1.393,
     "lag8": 0,
-    "rate": 1.00241,
+    "rate": 1.001,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS",
-    "notes": [],
+    "verdict": "PASS-NOTE",
+    "notes": [
+     "vocal pitched +2 semitones"
+    ],
     "tempo": {
-     "vocal_bpm": 122.653,
-     "beat_bpm": 122.948,
-     "stretch_pct": 0.24,
+     "vocal_bpm": 93.963,
+     "beat_bpm": 94.057,
+     "stretch_pct": 0.1,
      "feel": "same"
     },
-    "groove_sim": 0.76,
-    "density_ratio": 1.19,
-    "energy_dist": 0.631,
+    "groove_sim": 0.97,
+    "density_ratio": 1.03,
+    "energy_dist": 0.534,
     "beat_grid": {
      "vocal": {
-      "conf": 2.5,
-      "lock": 3.11,
-      "stab": 0.024,
-      "backbeat": 1.69
+      "conf": 4.1,
+      "lock": 1.68,
+      "stab": 0.0,
+      "backbeat": 1.77
      },
      "beat": {
-      "conf": 2.55,
-      "lock": 0.87,
-      "stab": 0.036,
-      "backbeat": 0.24
+      "conf": 2.77,
+      "lock": 3.27,
+      "stab": 0.0,
+      "backbeat": 3.02
      }
     },
     "key": {
-     "vocal": "D#m",
-     "beat": "D#m",
-     "shift": 0,
+     "vocal": "Fm",
+     "beat": "Gm",
+     "shift": 2,
      "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Burna Boy",
-      "style": "afro",
+      "artist": "Chris Brown",
+      "style": "rnb",
       "tier": 1
      },
      "beat": {
-      "artist": "Naira Marley",
-      "style": "afro",
-      "tier": 2
+      "artist": "Dua Lipa",
+      "style": "pop",
+      "tier": 1
      }
     },
-    "fit_score": 4.354,
-    "excitement": 11.07
-   }
+    "fit_score": 5.685,
+    "excitement": 12.631
+   },
+   "replaced": true
   },
   {
    "n": 91,
@@ -7490,87 +7495,84 @@
   },
   {
    "n": 92,
-   "id": "nb-tesumole-x-goals",
-   "slug": "tesumole-x-goals",
-   "viral": "/viral/tesumole-x-goals",
-   "name": "Naira Marley × Rema — Tesumole × Goals",
-   "t": "Tesumole × Goals",
-   "d": "Naira Marley's vocal on Rema's beat",
-   "v": 2061634257,
-   "b": 4022865081,
-   "vn": "Tesumole",
-   "va": "Naira Marley",
-   "bn": "Goals",
-   "ba": "LISA",
-   "k": 1,
-   "vt": 128.99,
-   "bt": 130.97,
+   "id": "nb-omo-ope-x-dem-dey",
+   "slug": "omo-ope-x-dem-dey",
+   "viral": "/viral/omo-ope-x-dem-dey",
+   "name": "Asake × Burna Boy — Omo Ope × Dem Dey",
+   "t": "Omo Ope × Dem Dey",
+   "d": "Asake's vocal on Burna Boy's beat",
+   "v": 1624706462,
+   "b": 3450512391,
+   "vn": "Omo Ope",
+   "va": "Asake",
+   "bn": "Dem Dey",
+   "ba": "Burna Boy",
+   "k": 0,
+   "vt": 117.01,
+   "bt": 116.98,
    "preview": {
-    "vocal": "/api/dz?p=/track/2061634257",
-    "beat": "/api/dz?p=/track/4022865081"
+    "vocal": "/api/dz?p=/track/1624706462",
+    "beat": "/api/dz?p=/track/3450512391"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/87010078b0e0a041293fd5c84685773a/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/8d26b51a325ab59c594708d1c8c71bf2/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/636b24b8b52148a55ce3bf9c263ba19e/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/af66f2a3785c256727e0a2b234a3b90a/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 13.897,
-    "beat_bar1_s": 1.173,
+    "vocal_in_s": 8.231,
+    "beat_bar1_s": 0.58,
     "lag8": 0,
-    "rate": 1.01537,
+    "rate": 0.99979,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "1.51% stretch (over the 1% clean line, under the 2% cap)",
-     "vocal pitched +1 semitone",
-     "key read on a 30-sec preview is low-confidence; check by ear"
-    ],
+    "verdict": "PASS",
+    "notes": [],
     "tempo": {
-     "vocal_bpm": 128.992,
-     "beat_bpm": 130.975,
-     "stretch_pct": 1.51,
+     "vocal_bpm": 117.008,
+     "beat_bpm": 116.984,
+     "stretch_pct": 0.02,
      "feel": "same"
     },
-    "groove_sim": 0.91,
-    "density_ratio": 1.03,
-    "energy_dist": 0.494,
+    "groove_sim": 0.95,
+    "density_ratio": 1.07,
+    "energy_dist": 0.581,
     "beat_grid": {
      "vocal": {
-      "conf": 2.82,
-      "lock": 1.64,
-      "stab": 0.0,
-      "backbeat": 0.0
+      "conf": 3.43,
+      "lock": 4.3,
+      "stab": 0.023,
+      "backbeat": 0.15
      },
      "beat": {
-      "conf": 3.44,
-      "lock": 1.26,
+      "conf": 3.42,
+      "lock": 0.41,
       "stab": 0.0,
-      "backbeat": 0.64
+      "backbeat": 1.08
      }
     },
     "key": {
-     "vocal": "F#m",
-     "beat": "Gm",
-     "shift": 1,
-     "match": "same key"
+     "vocal": "A",
+     "beat": "F#m",
+     "shift": 0,
+     "match": "relative key"
     },
     "peers": {
      "vocal": {
-      "artist": "Naira Marley",
+      "artist": "Asake",
       "style": "afro",
       "tier": 2
      },
      "beat": {
-      "artist": "Rema",
+      "artist": "Burna Boy",
       "style": "afro",
       "tier": 1
      }
     },
-    "fit_score": 4.3,
-    "excitement": 11.03
-   }
+    "fit_score": 5.648,
+    "excitement": 12.466
+   },
+   "replaced": true
   },
   {
    "n": 93,
@@ -7737,74 +7739,238 @@
   },
   {
    "n": 95,
-   "id": "nb-toma-toma-x-goals",
-   "slug": "toma-toma-x-goals",
-   "viral": "/viral/toma-toma-x-goals",
-   "name": "Tiwa Savage × Rema — Toma Toma × Goals",
-   "t": "Toma Toma × Goals",
-   "d": "Tiwa Savage's vocal on Rema's beat",
-   "v": 3049911471,
-   "b": 4022865081,
-   "vn": "Toma Toma",
-   "va": "Ruger",
-   "bn": "Goals",
-   "ba": "LISA",
-   "k": -2,
-   "vt": 129.97,
-   "bt": 130.97,
+   "id": "nb-reincarnated-x-boiled-peanuts",
+   "slug": "reincarnated-x-boiled-peanuts",
+   "viral": "/viral/reincarnated-x-boiled-peanuts",
+   "name": "Kendrick Lamar × Doechii — reincarnated × BOILED PEANUTS",
+   "t": "reincarnated × BOILED PEANUTS",
+   "d": "Kendrick Lamar's vocal on Doechii's beat",
+   "v": 3106586671,
+   "b": 2959869821,
+   "vn": "reincarnated",
+   "va": "Kendrick Lamar",
+   "bn": "BOILED PEANUTS",
+   "ba": "Doechii",
+   "k": -1,
+   "vt": 91.05,
+   "bt": 90.01,
    "preview": {
-    "vocal": "/api/dz?p=/track/3049911471",
-    "beat": "/api/dz?p=/track/4022865081"
+    "vocal": "/api/dz?p=/track/3106586671",
+    "beat": "/api/dz?p=/track/2959869821"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/7b53fdf22f2af7bdf64ddd57854d1a6a/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/8d26b51a325ab59c594708d1c8c71bf2/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/da5256ff8cacfe9ad90521f6e3792259/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/6859bfeb4c552a6e9de93b5eec59098c/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 24.207,
-    "beat_bar1_s": 1.173,
+    "vocal_in_s": 1.985,
+    "beat_bar1_s": 1.416,
     "lag8": 0,
-    "rate": 1.0077,
+    "rate": 0.98864,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
     "verdict": "PASS-NOTE",
     "notes": [
-     "vocal pitched -2 semitones",
-     "key read on a 30-sec preview is low-confidence; check by ear"
+     "1.15% stretch (over the 1% clean line, under the 2% cap)",
+     "vocal pitched -1 semitone"
     ],
     "tempo": {
-     "vocal_bpm": 129.974,
-     "beat_bpm": 130.975,
-     "stretch_pct": 0.76,
+     "vocal_bpm": 91.047,
+     "beat_bpm": 90.013,
+     "stretch_pct": 1.15,
      "feel": "same"
     },
-    "groove_sim": 0.96,
-    "density_ratio": 1.1,
-    "energy_dist": 0.847,
+    "groove_sim": 0.97,
+    "density_ratio": 1.01,
+    "energy_dist": 0.232,
     "beat_grid": {
      "vocal": {
-      "conf": 3.38,
-      "lock": 4.09,
-      "stab": 0.0,
-      "backbeat": 1.89
+      "conf": 3.67,
+      "lock": 3.84,
+      "stab": 0.018,
+      "backbeat": 0.91
      },
      "beat": {
-      "conf": 3.44,
-      "lock": 1.26,
-      "stab": 0.0,
-      "backbeat": 0.64
+      "conf": 3.72,
+      "lock": 2.15,
+      "stab": 0.017,
+      "backbeat": 2.79
      }
     },
     "key": {
      "vocal": "Am",
-     "beat": "Gm",
-     "shift": -2,
+     "beat": "B",
+     "shift": -1,
+     "match": "relative key"
+    },
+    "peers": {
+     "vocal": {
+      "artist": "Kendrick Lamar",
+      "style": "usrap",
+      "tier": 1
+     },
+     "beat": {
+      "artist": "Doechii",
+      "style": "usrap",
+      "tier": 2
+     }
+    },
+    "fit_score": 5.64,
+    "excitement": 12.499
+   },
+   "replaced": true
+  },
+  {
+   "n": 96,
+   "id": "nb-nzaza-x-gbona",
+   "slug": "nzaza-x-gbona",
+   "viral": "/viral/nzaza-x-gbona",
+   "name": "Asake × Burna Boy — Nzaza × Gbona",
+   "t": "Nzaza × Gbona",
+   "d": "Asake's vocal on Burna Boy's beat",
+   "v": 1841735047,
+   "b": 558727482,
+   "vn": "Nzaza",
+   "va": "Asake",
+   "bn": "Gbona",
+   "ba": "Burna Boy",
+   "k": 0,
+   "vt": 125.27,
+   "bt": 125.14,
+   "preview": {
+    "vocal": "/api/dz?p=/track/1841735047",
+    "beat": "/api/dz?p=/track/558727482"
+   },
+   "cover": {
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/f15012ed6d84db07276cff80e8dcd75f/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/f270e126a51295c0042411f529b2f9d6/250x250-000000-80-0-0.jpg"
+   },
+   "mix": {
+    "vocal_in_s": 3.622,
+    "beat_bar1_s": 1.753,
+    "lag8": 0,
+    "rate": 0.99899,
+    "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
+   },
+   "quality": {
+    "verdict": "PASS",
+    "notes": [],
+    "tempo": {
+     "vocal_bpm": 125.267,
+     "beat_bpm": 125.14,
+     "stretch_pct": 0.1,
+     "feel": "same"
+    },
+    "groove_sim": 0.96,
+    "density_ratio": 1.08,
+    "energy_dist": 0.519,
+    "beat_grid": {
+     "vocal": {
+      "conf": 2.4,
+      "lock": 2.19,
+      "stab": 0.024,
+      "backbeat": 0.58
+     },
+     "beat": {
+      "conf": 2.49,
+      "lock": 3.6,
+      "stab": 0.012,
+      "backbeat": 1.04
+     }
+    },
+    "key": {
+     "vocal": "G",
+     "beat": "Em",
+     "shift": 0,
+     "match": "relative key"
+    },
+    "peers": {
+     "vocal": {
+      "artist": "Asake",
+      "style": "afro",
+      "tier": 2
+     },
+     "beat": {
+      "artist": "Burna Boy",
+      "style": "afro",
+      "tier": 1
+     }
+    },
+    "fit_score": 5.638,
+    "excitement": 12.521
+   },
+   "replaced": true
+  },
+  {
+   "n": 97,
+   "id": "nb-soapy-x-azaman",
+   "slug": "soapy-x-azaman",
+   "viral": "/viral/soapy-x-azaman",
+   "name": "Naira Marley × Rema — Soapy × AZAMAN",
+   "t": "Soapy × AZAMAN",
+   "d": "Naira Marley's vocal on Rema's beat",
+   "v": 2061530907,
+   "b": 2876974962,
+   "vn": "Soapy",
+   "va": "Naira Marley",
+   "bn": "AZAMAN",
+   "ba": "Rema",
+   "k": 2,
+   "vt": 122.95,
+   "bt": 123.02,
+   "preview": {
+    "vocal": "/api/dz?p=/track/2061530907",
+    "beat": "/api/dz?p=/track/2876974962"
+   },
+   "cover": {
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/f75d99f456d47ee697efc46db8bdb7b3/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/4891a944de9418f059cabda0c7699160/250x250-000000-80-0-0.jpg"
+   },
+   "mix": {
+    "vocal_in_s": 20.376,
+    "beat_bar1_s": 1.126,
+    "lag8": 0,
+    "rate": 1.0006,
+    "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
+   },
+   "quality": {
+    "verdict": "PASS-NOTE",
+    "notes": [
+     "vocal pitched +2 semitones"
+    ],
+    "tempo": {
+     "vocal_bpm": 122.948,
+     "beat_bpm": 123.022,
+     "stretch_pct": 0.06,
+     "feel": "same"
+    },
+    "groove_sim": 0.93,
+    "density_ratio": 1.11,
+    "energy_dist": 0.348,
+    "beat_grid": {
+     "vocal": {
+      "conf": 2.55,
+      "lock": 0.87,
+      "stab": 0.036,
+      "backbeat": 0.24
+     },
+     "beat": {
+      "conf": 2.68,
+      "lock": 3.04,
+      "stab": 0.024,
+      "backbeat": 0.35
+     }
+    },
+    "key": {
+     "vocal": "D#m",
+     "beat": "Fm",
+     "shift": 2,
      "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "Tiwa Savage",
+      "artist": "Naira Marley",
       "style": "afro",
       "tier": 2
      },
@@ -7814,257 +7980,93 @@
       "tier": 1
      }
     },
-    "fit_score": 4.009,
-    "excitement": 10.855
-   }
-  },
-  {
-   "n": 96,
-   "id": "nb-sensational-x-beauty-in-the-madness",
-   "slug": "sensational-x-beauty-in-the-madness",
-   "viral": "/viral/sensational-x-beauty-in-the-madness",
-   "name": "Davido × Fireboy DML — Sensational × Beauty In The Madness",
-   "t": "Sensational × Beauty In The Madness",
-   "d": "Davido's vocal on Fireboy DML's beat",
-   "v": 2504834531,
-   "b": 1663606582,
-   "vn": "Sensational",
-   "va": "Chris Brown",
-   "bn": "Beauty In The Madness",
-   "ba": "Rexx Life Raj",
-   "k": 0,
-   "vt": 99.98,
-   "bt": 98.02,
-   "preview": {
-    "vocal": "/api/dz?p=/track/2504834531",
-    "beat": "/api/dz?p=/track/1663606582"
+    "fit_score": 5.633,
+    "excitement": 12.466
    },
-   "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/e8b1b523f139f23bac60bc70528f386a/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/557a0b89d92f378dc9a749d7187ddfac/250x250-000000-80-0-0.jpg"
-   },
-   "mix": {
-    "vocal_in_s": 25.588,
-    "beat_bar1_s": 2.043,
-    "lag8": 0,
-    "rate": 0.98036,
-    "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
-   },
-   "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "1.96% stretch (over the 1% clean line, under the 2% cap)"
-    ],
-    "tempo": {
-     "vocal_bpm": 99.98,
-     "beat_bpm": 98.016,
-     "stretch_pct": 1.96,
-     "feel": "same"
-    },
-    "groove_sim": 0.91,
-    "density_ratio": 1.04,
-    "energy_dist": 0.583,
-    "beat_grid": {
-     "vocal": {
-      "conf": 3.54,
-      "lock": 0.55,
-      "stab": 0.0,
-      "backbeat": 1.97
-     },
-     "beat": {
-      "conf": 3.93,
-      "lock": 0.44,
-      "stab": 0.0,
-      "backbeat": 2.19
-     }
-    },
-    "key": {
-     "vocal": "G#",
-     "beat": "Fm",
-     "shift": 0,
-     "match": "relative key"
-    },
-    "peers": {
-     "vocal": {
-      "artist": "Davido",
-      "style": "afro",
-      "tier": 1
-     },
-     "beat": {
-      "artist": "Fireboy DML",
-      "style": "afro",
-      "tier": 2
-     }
-    },
-    "fit_score": 4.065,
-    "excitement": 10.844
-   }
-  },
-  {
-   "n": 97,
-   "id": "nb-i-want-more-ft-fireboy-dml-and-ivory-scott-x-with-you",
-   "slug": "i-want-more-ft-fireboy-dml-and-ivory-scott-x-with-you",
-   "viral": "/viral/i-want-more-ft-fireboy-dml-and-ivory-scott-x-with-you",
-   "name": "Fireboy DML × Davido — I WANT MORE. ft. Fireboy DML & Ivory Scott. × With You",
-   "t": "I WANT MORE. ft. Fireboy DML & Ivory Scott. × With You",
-   "d": "Fireboy DML's vocal on Davido's beat",
-   "v": 4413576881,
-   "b": 3324595541,
-   "vn": "I WANT MORE. ft. Fireboy DML & Ivory Scott.",
-   "va": "YFN Lucci",
-   "bn": "With You",
-   "ba": "Davido",
-   "k": -2,
-   "vt": 126.65,
-   "bt": 124.99,
-   "preview": {
-    "vocal": "/api/dz?p=/track/4413576881",
-    "beat": "/api/dz?p=/track/3324595541"
-   },
-   "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/e4cb1464b6f69088901dcb96ee8dd3dd/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/08304eb172098540c635de98530d4929/250x250-000000-80-0-0.jpg"
-   },
-   "mix": {
-    "vocal_in_s": 12.597,
-    "beat_bar1_s": 0.801,
-    "lag8": 0,
-    "rate": 0.98686,
-    "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
-   },
-   "quality": {
-    "verdict": "PASS-NOTE",
-    "notes": [
-     "1.33% stretch (over the 1% clean line, under the 2% cap)",
-     "vocal pitched -2 semitones"
-    ],
-    "tempo": {
-     "vocal_bpm": 126.653,
-     "beat_bpm": 124.989,
-     "stretch_pct": 1.33,
-     "feel": "same"
-    },
-    "groove_sim": 0.8,
-    "density_ratio": 1.12,
-    "energy_dist": 0.417,
-    "beat_grid": {
-     "vocal": {
-      "conf": 2.81,
-      "lock": 2.4,
-      "stab": 0.0,
-      "backbeat": 1.45
-     },
-     "beat": {
-      "conf": 3.85,
-      "lock": 3.27,
-      "stab": 0.0,
-      "backbeat": 1.61
-     }
-    },
-    "key": {
-     "vocal": "F#",
-     "beat": "C#m",
-     "shift": -2,
-     "match": "relative key"
-    },
-    "peers": {
-     "vocal": {
-      "artist": "Fireboy DML",
-      "style": "afro",
-      "tier": 2
-     },
-     "beat": {
-      "artist": "Davido",
-      "style": "afro",
-      "tier": 1
-     }
-    },
-    "fit_score": 4.047,
-    "excitement": 10.802
-   }
+   "replaced": true
   },
   {
    "n": 98,
-   "id": "nb-energy-x-nsv",
-   "slug": "energy-x-nsv",
-   "viral": "/viral/energy-x-nsv",
-   "name": "L.A.X × Tiwa Savage — Energy × NSV",
-   "t": "Energy × NSV",
-   "d": "L.A.X's vocal on Tiwa Savage's beat",
-   "v": 2239482057,
-   "b": 2265593937,
-   "vn": "Energy",
-   "va": "L.A.X",
-   "bn": "NSV",
-   "ba": "Bella Shmurda",
-   "k": 2,
-   "vt": 111.99,
-   "bt": 111.99,
+   "id": "nb-letting-go-x-whatcha-doing",
+   "slug": "letting-go-x-whatcha-doing",
+   "viral": "/viral/letting-go-x-whatcha-doing",
+   "name": "Fireboy DML × Dua Lipa — letting go × Whatcha Doing",
+   "t": "letting go × Whatcha Doing",
+   "d": "Fireboy DML's vocal on Dua Lipa's beat",
+   "v": 2965571371,
+   "b": 2773576681,
+   "vn": "letting go",
+   "va": "Fireboy DML",
+   "bn": "Whatcha Doing",
+   "ba": "Dua Lipa",
+   "k": 0,
+   "vt": 106.0,
+   "bt": 105.03,
    "preview": {
-    "vocal": "/api/dz?p=/track/2239482057",
-    "beat": "/api/dz?p=/track/2265593937"
+    "vocal": "/api/dz?p=/track/2965571371",
+    "beat": "/api/dz?p=/track/2773576681"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/8f20cbcd5bcf4210c0c20b858771505a/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/f7226f06935bb3669b305af50f8411c1/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/a687087e03dff683b56b53044b52c551/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/e77de425a3ba0c69f00e6525daec5738/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 1.358,
-    "beat_bar1_s": 0.557,
+    "vocal_in_s": 14.35,
+    "beat_bar1_s": 1.683,
     "lag8": 0,
-    "rate": 1.0,
+    "rate": 0.99085,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
     "verdict": "PASS-NOTE",
     "notes": [
-     "vocal pitched +2 semitones",
      "key read on a 30-sec preview is low-confidence; check by ear"
     ],
     "tempo": {
-     "vocal_bpm": 111.988,
-     "beat_bpm": 111.988,
-     "stretch_pct": 0.0,
+     "vocal_bpm": 105.996,
+     "beat_bpm": 105.026,
+     "stretch_pct": 0.92,
      "feel": "same"
     },
-    "groove_sim": 0.93,
-    "density_ratio": 1.16,
-    "energy_dist": 0.79,
+    "groove_sim": 0.96,
+    "density_ratio": 1.07,
+    "energy_dist": 0.394,
     "beat_grid": {
      "vocal": {
-      "conf": 2.9,
-      "lock": 0.39,
-      "stab": 0.011,
-      "backbeat": 0.88
+      "conf": 3.69,
+      "lock": 4.02,
+      "stab": 0.01,
+      "backbeat": 1.6
      },
      "beat": {
-      "conf": 3.23,
-      "lock": 0.69,
-      "stab": 0.011,
-      "backbeat": 1.09
+      "conf": 4.13,
+      "lock": 5.02,
+      "stab": 0.0,
+      "backbeat": 0.85
      }
     },
     "key": {
-     "vocal": "F#m",
-     "beat": "G#m",
-     "shift": 2,
+     "vocal": "A#",
+     "beat": "A#",
+     "shift": 0,
      "match": "same key"
     },
     "peers": {
      "vocal": {
-      "artist": "L.A.X",
-      "style": "afro",
-      "tier": 3
-     },
-     "beat": {
-      "artist": "Tiwa Savage",
+      "artist": "Fireboy DML",
       "style": "afro",
       "tier": 2
+     },
+     "beat": {
+      "artist": "Dua Lipa",
+      "style": "pop",
+      "tier": 1
      }
     },
-    "fit_score": 4.55,
-    "excitement": 10.736
-   }
+    "fit_score": 5.621,
+    "excitement": 12.211
+   },
+   "replaced": true
   },
   {
    "n": 99,
@@ -8152,70 +8154,69 @@
   },
   {
    "n": 100,
-   "id": "nb-ma-lo-x-let-me-know",
-   "slug": "ma-lo-x-let-me-know",
-   "viral": "/viral/ma-lo-x-let-me-know",
-   "name": "Tiwa Savage × L.A.X — Ma Lo × Let Me Know",
-   "t": "Ma Lo × Let Me Know",
-   "d": "Tiwa Savage's vocal on L.A.X's beat",
-   "v": 3392372161,
-   "b": 2949269081,
-   "vn": "Ma Lo",
-   "va": "Spellz",
-   "bn": "Let Me Know",
-   "ba": "L.A.X",
+   "id": "nb-kilimanjaro-x-jaiye",
+   "slug": "kilimanjaro-x-jaiye",
+   "viral": "/viral/kilimanjaro-x-jaiye",
+   "name": "Tiwa Savage × Naira Marley — Kilimanjaro × Jaiye",
+   "t": "Kilimanjaro × Jaiye",
+   "d": "Tiwa Savage's vocal on Naira Marley's beat",
+   "v": 2774017521,
+   "b": 4360551281,
+   "vn": "Kilimanjaro",
+   "va": "Tiwa Savage",
+   "bn": "Jaiye",
+   "ba": "Naira Marley",
    "k": -2,
-   "vt": 104.96,
-   "bt": 106.02,
+   "vt": 116.06,
+   "bt": 115.99,
    "preview": {
-    "vocal": "/api/dz?p=/track/3392372161",
-    "beat": "/api/dz?p=/track/2949269081"
+    "vocal": "/api/dz?p=/track/2774017521",
+    "beat": "/api/dz?p=/track/4360551281"
    },
    "cover": {
-    "vocal": "https://cdn-images.dzcdn.net/images/cover/ab78245a891d3dad863b735b8afc1b89/250x250-000000-80-0-0.jpg",
-    "beat": "https://cdn-images.dzcdn.net/images/cover/e571fb0653491205eee9f987447f43d4/250x250-000000-80-0-0.jpg"
+    "vocal": "https://cdn-images.dzcdn.net/images/cover/13bdca0e12011753a0c1912e8c8a63c1/250x250-000000-80-0-0.jpg",
+    "beat": "https://cdn-images.dzcdn.net/images/cover/ee873a65328375d0b79a16ae7f728837/250x250-000000-80-0-0.jpg"
    },
    "mix": {
-    "vocal_in_s": 6.072,
-    "beat_bar1_s": 1.045,
+    "vocal_in_s": 8.452,
+    "beat_bar1_s": 1.115,
     "lag8": 0,
-    "rate": 1.01005,
+    "rate": 0.99941,
     "note": "vocal enters on a bar line after a breath (whole line); words keep their beat positions, no half-beat shift"
    },
    "quality": {
     "verdict": "PASS-NOTE",
     "notes": [
-     "1.01% stretch (over the 1% clean line, under the 2% cap)",
      "vocal pitched -2 semitones"
     ],
     "tempo": {
-     "vocal_bpm": 104.962,
-     "beat_bpm": 106.017,
-     "stretch_pct": 1.01,
+     "vocal_bpm": 116.061,
+     "beat_bpm": 115.992,
+     "stretch_pct": 0.06,
      "feel": "same"
     },
-    "groove_sim": 0.97,
-    "density_ratio": 1.03,
-    "energy_dist": 0.782,
+    "groove_sim": 0.92,
+    "density_ratio": 1.05,
+    "energy_dist": 0.473,
     "beat_grid": {
      "vocal": {
-      "conf": 3.29,
-      "lock": 0.69,
-      "stab": 0.01,
-      "backbeat": 0.41
+      "conf": 3.11,
+      "lock": 3.62,
+      "stab": 0.022,
+      "backbeat": 0.26
      },
      "beat": {
-      "conf": 3.7,
-      "lock": 1.7,
+      "conf": 2.92,
+      "lock": 0.28,
       "stab": 0.0,
-      "backbeat": 1.79
+      "backbeat": 0.25
      }
     },
     "key": {
-     "vocal": "C#",
-     "beat": "B",
+     "vocal": "D#",
+     "beat": "A#m",
      "shift": -2,
-     "match": "same key"
+     "match": "relative key"
     },
     "peers": {
      "vocal": {
@@ -8224,14 +8225,15 @@
       "tier": 2
      },
      "beat": {
-      "artist": "L.A.X",
+      "artist": "Naira Marley",
       "style": "afro",
-      "tier": 3
+      "tier": 2
      }
     },
-    "fit_score": 4.069,
-    "excitement": 10.596
-   }
+    "fit_score": 5.61,
+    "excitement": 12.034
+   },
+   "replaced": true
   }
  ]
 }
