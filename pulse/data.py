@@ -17,8 +17,11 @@ Aliases: "@pop:8" pulls the top 8 non-cool songs of lane pop (new first, then ho
 """
 import json, os, re, sys, datetime
 
-WEEK = "2026-12-06"
+WEEK = "2026-12-07"
 SOURCES = [
+    "Spotify daily charts via kworb, read Dec 7 2026 on Lizzy's Chrome: Global Dec 6 (Wham! #1, Christmas wave, CODE KUNST x Jung Kook, GDEE Alice debut), US Dec 6 (Brenda Lee #1, Don Toliver NITROUS cooling), Nigeria Dec 5 (BNXN If You Like #1, Zinoleesky album debut, EF Moon climbing)",
+    "tokchart TikTok worldwide Dec 7 2026 (Mariah, Wham!, Resenha dos Amigos 2.0, Boom Clap, Cochita Consentida, Bonito Bonito, GDEE Alice, Coming Up Roses, Babydoll, Dilruba Dilnasheen)",
+    "IBIZA /api/pulse?op=report Dec 7 21:50 UTC: chart heat per lane; crowd plays afrobeats 184, china 53, hsm 40; no tune-outs or hooked songs yet",
     "tokchart TikTok worldwide Dec 5-6 2026 (Mariah #1, Wham!, Conan Gray Heather, Nico Salas Cochita Consentida, Dilruba Dilnasheen, Bonito Bonito, Babydoll, BbY WOW, Prince Royce Rechazame); read Dec 6 via web (Lizzy's Chrome offline)",
     "Billboard Hot 100 dated Dec 5 2026 still current (Ella Langley Choosin' Texas #1 30th week; 6 Christmas songs in top 10); Dec 12 chart publishes Dec 8",
     "IBIZA /api/pulse?op=report Dec 6 21:47 UTC: chart heat per lane (YouTube/Apple/Deezer); crowd plays afrobeats 190, china 55, hsm 42; no tune-outs or hooked songs yet",
@@ -37,9 +40,9 @@ def L(status, *pairs):
 
 LANES = {
   "afrobeats":
-    L("new", ("Kidd Carder & BNXN", "Oh My"), ("Abefe & Muyeez", "Ire"), ("Shoday", "WHITE LAMBO"), ("Olamide", "Alujon"),
-      ("2Baba", "Permit Me"), ("Terry Apala", "Mushin"))
-    + L("hot", ("Asake", "WHY LOVE"), ("Rema & Wizkid", "Feel Alright"), ("Burna Boy", "Bigger"), ("Tems", "African Love Story"), ("Rema", "Velvet"),
+    L("new", ("Zinoleesky & Kizz Daniel", "Loner"), ("Zinoleesky & Adekunle Gold", "Fast Fast"), ("EF Moon", "Me Gan Gan"),
+      ("Terry Apala", "Mushin"))
+    + L("hot", ("Kidd Carder & BNXN", "Oh My"), ("Abefe & Muyeez", "Ire"), ("Shoday", "WHITE LAMBO"), ("Olamide", "Alujon"), ("2Baba", "Permit Me"), ("Asake", "WHY LOVE"), ("Rema & Wizkid", "Feel Alright"), ("Burna Boy", "Bigger"), ("Tems", "African Love Story"), ("Rema", "Velvet"),
         ("Rema", "TANZANIA"), ("Rema", "SUGA"), ("BNXN", "If You Like"), ("Olamide & FOLA", "Jaiye"), ("Seyi Vibez", "Back 2 U"),
         ("Asake", "Gratitude"), ("FOLA", "miss u ii (nriri)"), ("FOLA", "waf"), ("Peruzzi, Zlatan & Shoday", "INFERNO"), ("Rema", "Oh No"),
         ("Blaqbonez & Asake", "IKEBE 3000"), ("Davido, Mayorkun & FOLA", "B4 B4"), ("Asake", "Forgiveness"), ("Seyi Vibez", "GTA"),
@@ -49,8 +52,8 @@ LANES = {
         ("FOLA & Ayra Starr", "Treat U Right"), ("Sleepy Hallow & Davido", "Sad Face"), ("Tyla", "Is It Love"), ("FOLA", "Attention!"),
         ("Rema", "FUN"), ("Asake", "Remember")),
   "yoruba":
-    L("new", ("Abefe & Muyeez", "Ire"), ("Olamide", "Alujon"), ("Terry Apala", "Mushin"))
-    + L("hot", ("Seyi Vibez", "Back 2 U"), ("Seyi Vibez", "GTA"), ("Seyi Vibez", "VOLUME"), ("Zinoleesky", "Omo Ologo"),
+    L("new", ("Zinoleesky & Kizz Daniel", "Loner"), ("Zinoleesky & Adekunle Gold", "Fast Fast"), ("EF Moon", "Me Gan Gan"), ("Terry Apala", "Mushin"))
+    + L("hot", ("Abefe & Muyeez", "Ire"), ("Olamide", "Alujon"), ("Seyi Vibez", "Back 2 U"), ("Seyi Vibez", "GTA"), ("Seyi Vibez", "VOLUME"), ("Zinoleesky", "Omo Ologo"),
         ("Olamide & FOLA", "Jaiye"), ("Asake", "Forgiveness"), ("Asake", "MCBH"), ("Seyi Vibez", "ILOME")),
   "amapiano":
     L("new", ("TxC", "Nakupenda"), ("Dj Smallz", "ZEP"), ("House Of ESAMA", "Askies I'm Sorry"), ("Diamond Platnumz, Xduppy & DJ Maphorisa", "Tse Monate"), ("Kabza De Small & Msaki", "Vukani"), ("DJ Maphorisa & Xduppy", "Sorry Batswadi Baka"), ("ShakaMan YKTV & Royal MusiQ", "Xigubu"))
@@ -59,9 +62,8 @@ LANES = {
         ("Empro", "Polo"), ("Focalistic", "Gumba Fire"))
     + L("core", ("Sam Deep", "Shela"), ("DJ Maphorisa", "Abantwana Bakho")),
   "hiphop":
-    L("new", ("Don Toliver", "MSG"),
-      ("Lil Baby", "Dead Fresh"), ("Cardi B", "AH HA"), ("Travis Scott", "RHYNO"))
-    + L("hot", ("Don Toliver, FKA twigs & Tame Impala", "VOGUE"), ("Don Toliver", "CENTERSTAGE"), ("Don Toliver", "$100,000,000"), ("Drake", "Janice STFU"), ("Travis Scott", "Burn This Shit Down"), ("Don Toliver", "E85"), ("BigXthaPlug & Ella Langley", "Hell At Night"),
+    L("new", ("Lil Baby", "Dead Fresh"), ("Cardi B", "AH HA"), ("Travis Scott", "RHYNO"))
+    + L("hot", ("Don Toliver, FKA twigs & Tame Impala", "VOGUE"), ("Don Toliver & SZA", "MSG"), ("Don Toliver", "CENTERSTAGE"), ("Don Toliver", "$100,000,000"), ("Drake", "Janice STFU"), ("Travis Scott", "Burn This Shit Down"), ("Don Toliver", "E85"), ("BigXthaPlug & Ella Langley", "Hell At Night"),
         ("Dave & Tems", "Raindance"), ("Playboi Carti", "Ahh Yea"), ("Drake & Don Toliver", "Solar Eclipse"),
         ("Don Toliver", "Party With The Boys"), ("Drake", "Quebec"), ("Gunna", "Count Up"), ("Megan Thee Stallion", "Thin Ice"),
         ("BigXthaPlug", "Give It All"))
@@ -73,14 +75,14 @@ LANES = {
         ("Leon Thomas", "Trophy"), ("Daniel Caesar", "Who Knows"), ("Rod Wave", "Dope Girl"), ("Durand Bernarr", "My Life"), ("Victony, Don Toliver & Summer Walker", "Slick"))
     + L("core", ("Kehlani", "Folded"), ("Miguel", "Sure Thing"), ("SZA", "Snooze"), ("The Weeknd", "Blinding Lights"), ("TLC", "No Scrubs")),
   "pop":
-    L("new", ("Conan Gray", "Heather"), ("Taylor Swift", "I Knew It, I Knew You"), ("Dua Lipa", "Go Easy"), ("PinkPantheress & Zara Larsson", "Stateside"), ("CODE KUNST & Jung Kook", "Love is Blind"), ("Bruno Mars", "Risk It All"))
-    + L("hot", ("Justice, Tame Impala & SZA", "Flower In A Hurricane"), ("Olivia Rodrigo", "the cure"), ("Olivia Rodrigo", "stupid song"),
+    L("new", ("CODE KUNST & Jung Kook", "Love is Blind"), ("Steve Lacy", "nothing"), ("Olivia Rodrigo", "deja vu"))
+    + L("hot", ("Conan Gray", "Heather"), ("Taylor Swift", "I Knew It, I Knew You"), ("Dua Lipa", "Go Easy"), ("Bruno Mars", "Risk It All"), ("Justice, Tame Impala & SZA", "Flower In A Hurricane"), ("Olivia Rodrigo", "the cure"), ("Olivia Rodrigo", "stupid song"),
         ("Malcolm Todd", "Earrings"), ("Tate McRae", "Housewife"), ("Ashe", "Stop The Wedding!"), ("Olivia Dean", "Man I Need"),
         ("ADÉLA", "Nicole Kidman"), ("Ariana Grande", "hate that i made you love me"), ("Tame Impala & JENNIE", "Dracula"),
         ("Taylor Swift", "Patient Zero"), ("SIENNA SPIRO", "Great Expectation"), ("Jamie Miller", "Babydoll"), ("sombr", "back to friends"),
         ("Olivia Rodrigo", "drop dead"), ("Harry Styles", "Coming Up Roses"),
         ("Teddy Swims", "What More Can I Say"), ("Charli xcx", "Boom Clap"), ("ADÉLA", "Ain't In LA"), ("Noah Kahan", "Draw You Out"))
-    + L("core", ("Bella Kay", "iloveitiloveitiloveit"), ("Taylor Swift", "The Fate of Ophelia"), ("Dominic Fike", "Babydoll"), ("JADE", "Angel of My Dreams"), ("Justin Bieber", "DAISIES"),
+    + L("core", ("Bella Kay", "iloveitiloveitiloveit"), ("PinkPantheress & Zara Larsson", "Stateside"), ("Taylor Swift", "The Fate of Ophelia"), ("Dominic Fike", "Babydoll"), ("JADE", "Angel of My Dreams"), ("Justin Bieber", "DAISIES"),
         ("The Black Eyed Peas", "Pump It"), ("Lady Gaga & Bruno Mars", "Die With A Smile"), ("Alex Warren", "Ordinary"), ("Djo", "End of Beginning")),
   "country":
     L("new", ("Ella Langley", "Loving Life Again"), ("Lainey Wilson", "Just A Woman"), ("Ella Langley", "weren't for the wind"))
@@ -91,12 +93,12 @@ LANES = {
     + L("core", ("Riley Green", "Worst Way"), ("Brooks & Dunn", "Neon Moon")),
   "latin":
     L("new", ("Anuel AA", "Vuelve"), ("Prince Royce", "Rechazame"), ("Nico Salas", "Cochita Consentida"), ("Myke Towers & Rauw Alejandro", "Tremendo Desastre"))
-    + L("hot", ("Anuel AA, Cosculluela & Chris Jedi", "LOS DIABLOS"), ("Anuel AA & Ovy On The Drums", "NEBLINA"), ("KAROL G", "BbY WOW"), ("Bad Bunny", "DtMF"), ("Bad Bunny", "BAILE INoLVIDABLE"), ("Bad Bunny", "EoO"), ("Fuerza Regida", "Suzuki"),
+    + L("hot", ("Anuel AA & De La Rose", "Sexo Nama"), ("Anuel AA, Cosculluela & Chris Jedi", "LOS DIABLOS"), ("Anuel AA & Ovy On The Drums", "NEBLINA"), ("KAROL G", "BbY WOW"), ("Bad Bunny", "DtMF"), ("Bad Bunny", "BAILE INoLVIDABLE"), ("Bad Bunny", "EoO"), ("Fuerza Regida", "Suzuki"),
         ("KAROL G & Drake", "Ahi"), ("Omar Courtz", "Koko"), ("Neton Vega & Fuerza Regida", "Olimpo"), ("Thiago Navarro Music", "Bonito, Bonito"))
     + L("core", ("Bad Bunny", "NUEVAYoL"), ("KAROL G", "Si Antes Te Hubiera Conocido")),
   "reggaeton":
     L("new", ("Anuel AA", "Vuelve"), ("Myke Towers & Rauw Alejandro", "Tremendo Desastre"))
-    + L("hot", ("Anuel AA, Cosculluela & Chris Jedi", "LOS DIABLOS"), ("Anuel AA & Ovy On The Drums", "NEBLINA"), ("Anuel AA, Blessd & Wisin", "INSTAGRAM"), ("KAROL G", "BbY WOW"), ("Bad Bunny", "BAILE INoLVIDABLE"), ("Omar Courtz", "Koko"), ("Bad Bunny", "Callaita"), ("KAROL G & Drake", "Ahi"), ("Bad Bunny", "DtMF")),
+    + L("hot", ("Anuel AA, Cosculluela & Chris Jedi", "LOS DIABLOS"), ("Anuel AA & Ovy On The Drums", "NEBLINA"), ("Anuel AA, Blessd & Wisin", "INSTAGRAM"), ("Anuel AA & De La Rose", "Sexo Nama"), ("KAROL G", "BbY WOW"), ("Bad Bunny", "BAILE INoLVIDABLE"), ("Omar Courtz", "Koko"), ("Bad Bunny", "Callaita"), ("KAROL G & Drake", "Ahi"), ("Bad Bunny", "DtMF")),
   "regional":
     L("new", ("Fuerza Regida & Neton Vega", "La Noche Perfecta"), ("Fuerza Regida", "Sentimental"), ("Fuerza Regida", "Es De Tejas"), ("Fuerza Regida", "El Próximo Viernes"))
     + L("hot", ("Rey Quinto & Peso Pluma", "ATRAVESAO"), ("Luis Miguel", "Mi Gran Amor"), ("Fuerza Regida", "Suzuki"), ("Neton Vega & Fuerza Regida", "Olimpo"), ("Natanael Cano", "Mar Azul"), ("Los Dos de Tamaulipas", "Ayudame")),
@@ -107,8 +109,9 @@ LANES = {
         ("KATO & Jon", "Turn The Lights Off"), ("Justin Bieber", "Beauty And A Beat"))
     + L("core", ("Daft Punk", "One More Time"), ("Avicii", "Wake Me Up")),
   "christmas":
-    L("new", ("Olivia Rodrigo", "take me home (4 christmas)"))
-    + L("hot", ("Jonas Brothers", "Like It's Christmas"), ("Brenda Lee", "Rockin' Around The Christmas Tree"), ("Mariah Carey", "All I Want for Christmas Is You"), ("Bobby Helms", "Jingle Bell Rock"),
+    L("new", ("Vince Guaraldi Trio", "Christmas Time Is Here"), ("Laufey", "Winter Wonderland"), ("Sabrina Carpenter", "A Nonsense Christmas"),
+      ("Chris Rea", "Driving Home for Christmas"), ("Shakin' Stevens", "Merry Christmas Everyone"), ("Bleachers", "Merry Christmas, Please Don't Call"))
+    + L("hot", ("Olivia Rodrigo", "take me home (4 christmas)"), ("John Lennon & Yoko Ono", "Happy Xmas (War Is Over)"), ("Band Aid", "Do They Know It's Christmas?"), ("Jonas Brothers", "Like It's Christmas"), ("Brenda Lee", "Rockin' Around The Christmas Tree"), ("Mariah Carey", "All I Want for Christmas Is You"), ("Bobby Helms", "Jingle Bell Rock"),
       ("Wham!", "Last Christmas"), ("Andy Williams", "It's the Most Wonderful Time of the Year"), ("Ariana Grande", "Santa Tell Me"),
       ("Kelly Clarkson", "Underneath the Tree"), ("Dean Martin", "Let It Snow! Let It Snow! Let It Snow!"), ("The Ronettes", "Sleigh Ride"),
       ("Darlene Love", "Christmas (Baby Please Come Home)"), ("Nat King Cole", "The Christmas Song"), ("José Feliciano", "Feliz Navidad"),
@@ -118,8 +121,8 @@ LANES = {
         ("Bing Crosby", "White Christmas"), ("Paul McCartney", "Wonderful Christmastime"), ("Elvis Presley", "Blue Christmas"),
         ("Frank Sinatra", "Jingle Bells"), ("Eartha Kitt", "Santa Baby"), ("The Beach Boys", "Little Saint Nick"), ("The Pogues", "Fairytale of New York")),
   "tiktok":
-    L("new", ("Conan Gray", "Heather"), ("Nico Salas", "Cochita Consentida"), ("Prince Royce", "Rechazame"), ("Masicka", "Peppa Pot"), ("Skillibeng & Skippa", "GTA VI"))
-    + L("hot", ("Mariah Carey", "All I Want for Christmas Is You"), ("Siddhant Kaushal & Rito Riba", "Dilruba Dilnasheen"), ("KAROL G", "BbY WOW"), ("2Baba", "Permit Me"), ("Charli xcx", "Boom Clap"), ("Jamie Miller", "Babydoll"), ("Brenda Lee", "Rockin' Around The Christmas Tree"), ("Wham!", "Last Christmas"), ("Tate McRae", "Housewife"), ("Bruno Mars", "Risk It All"),
+    L("new", ("GDEE", "Alice"), ("Arapuca Hits", "Resenha dos Amigos 2.0"), ("Nico Salas", "Cochita Consentida"), ("Masicka", "Peppa Pot"), ("Skillibeng & Skippa", "GTA VI"))
+    + L("hot", ("Harry Styles", "Coming Up Roses"), ("Conan Gray", "Heather"), ("Prince Royce", "Rechazame"), ("Mariah Carey", "All I Want for Christmas Is You"), ("Siddhant Kaushal & Rito Riba", "Dilruba Dilnasheen"), ("KAROL G", "BbY WOW"), ("2Baba", "Permit Me"), ("Charli xcx", "Boom Clap"), ("Jamie Miller", "Babydoll"), ("Brenda Lee", "Rockin' Around The Christmas Tree"), ("Wham!", "Last Christmas"), ("Tate McRae", "Housewife"), ("Bruno Mars", "Risk It All"),
         ("ZXKAI & slxughter", "No Batidao"), ("Peruzzi, Zlatan & Shoday", "INFERNO"), ("Travis Scott", "Burn This Shit Down"),
         ("Teddy Swims", "What More Can I Say"), ("Justice, Tame Impala & SZA", "Flower In A Hurricane"))
     + L("core", ("Jason Derulo", "Whatcha Say"), ("Steve Lacy", "The Feeling"), ("Thiago Navarro Music", "Bonito, Bonito"), ("Shakira & Burna Boy", "Dai Dai"), ("Feist", "My Moon My Man"), ("JADE", "Angel of My Dreams"), ("Carl Douglas", "Kung Fu Fighting"),
@@ -131,7 +134,7 @@ LANES = {
       ("Koryn Hawthorne", "His Favorite"), ("Pastor Mike Jr.", "Suddenly"), ("Kirk Franklin & Davido", "Hope In You"),
       ("Brandon Lake", "Hard Fought Hallelujah"), ("Forrest Frank", "Your Way's Better"), ("Elevation Rhythm", "Washed"), ("Marvin Sapp", "He's Not Finished")),
   "kpop":
-    L("new", ("Hearts2Hearts", "Lemon Tang"), ("IVE", "Looks Can Kill"), ("CODE KUNST & Jung Kook", "Love is Blind"))
+    L("new", ("CODE KUNST & Jung Kook", "Love is Blind"), ("ILLIT", "You're Under Arrest"), ("Hearts2Hearts", "Lemon Tang"), ("IVE", "Looks Can Kill"))
     + L("hot", ("HWASA", "Good Goodbye"), ("ILLIT", "It's Me"), ("BTS", "SWIM"), ("Tame Impala & JENNIE", "Dracula"), ("aespa", "KISS N TELL"), ("Hearts2Hearts", "RUDE!"))
     + L("core", ("HUNTR/X", "Golden"), ("ROSÉ & Bruno Mars", "APT.")),
   "soul":
@@ -146,7 +149,8 @@ LANES = {
     L("hot", ("HUNTR/X", "Golden"), ("Saja Boys", "Soda Pop"), ("HUNTR/X", "How It's Done"), ("Gene Autry", "Rudolph the Red-Nosed Reindeer"),
       ("Bobby Helms", "Jingle Bell Rock"), ("Brenda Lee", "Rockin' Around The Christmas Tree"), ("Burl Ives", "A Holly Jolly Christmas"),
       ("Gayla Peevey", "I Want a Hippopotamus for Christmas"), ("The Beach Boys", "Little Saint Nick"),
-      ("Mariah Carey", "All I Want for Christmas Is You"), ("Sia", "Snowman"))
+      ("Mariah Carey", "All I Want for Christmas Is You"), ("Sia", "Snowman"), ("Thurl Ravenscroft", "You're A Mean One, Mr. Grinch"),
+      ("Vince Guaraldi Trio", "Linus And Lucy"), ("Burl Ives", "Rudolph The Red-Nosed Reindeer"))
     + L("core", ("Gene Autry", "Frosty the Snowman"), ("Gene Autry", "Here Comes Santa Claus"), ("Carl Douglas", "Kung Fu Fighting")),
   # General DJs: Americans first, the biggest recognisable songs, a little Afrobeats spice.
   "all": ["@pop:8", "@hiphop:4", "@christmas:5", "@country:2", "@afrobeats:3"],
