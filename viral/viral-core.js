@@ -1,7 +1,7 @@
 // Ibiza · Viral Hits page builder (Dec 2 2026). Called by viral-build.js with the pinned GitHub base URL.
 // Writes public/viral/index.html, public/viral/<slug>.html, public/viral/a/*, public/viral/media/*,
 // adds the pages (+ video entries) to the sitemap and injects the menu entry (viralnav) into the app pages.
-// Adding a new viral blend = add its file to media/ and one entry to viral.json on the viral-hits branch, then bump the pinned commit.
+// Adding a new viral blend (Dec 7 live sync) = push its file to media/ on branch viral-hits as <vocal>-x-<beat>[-vN].mp4|mp3 (+ same-name .jpg poster). Nothing else: the next app deploy adds it (details filled from the app's blend library) and a higher -vN or a video replaces the older cut. viral.json entries still win for titles/captions/order; "hide":true removes one.
 'use strict';
 const crypto = require('crypto'), fs = require('fs'), path = require('path');
 const SITE = 'https://ibizadj.app';
@@ -11,12 +11,22 @@ const ld = o => JSON.stringify(o).replace(/</g, '\\u003c');
 const iso = s => { const m = Math.round(s); return 'PT' + Math.floor(m / 60) + 'M' + (m % 60) + 'S'; };
 const pic = (aid) => aid ? 'https://api.deezer.com/artist/' + aid + '/image?size=xl' : '';
 
-module.exports = async function build(BASE, root) {
+module.exports = async function build(BASE, root, opt) {
+  opt = opt || {};
   const get = async f => { const r = await fetch(BASE + f); if (!r.ok) throw new Error(f + ' ' + r.status); return Buffer.from(await r.arrayBuffer()); };
   const pub = path.join(root, 'public'), out = path.join(pub, 'viral');
   fs.mkdirSync(path.join(out, 'a'), { recursive: true }); fs.mkdirSync(path.join(out, 'media'), { recursive: true });
-  const data = JSON.parse((await get('viral.json')).toString('utf8'));
-  const items = data.items.filter(x => x && x.slug && x.media);
+  // LIVE SYNC (Dan Dec 7 'make viral dynamic, no statics'): code + styles stay pinned (BASE, sha-checked), but the
+  // list + media come from the newest commit of branch viral-hits, so every app deploy shows every finished blend.
+  // Any problem reading the live branch = falls back to the pinned commit.
+  const live = await liveSnapshot(opt).catch(e => { console.log('[viral] live branch unreadable, using pinned list:', e.message); return null; });
+  let DATA = live ? live.base : BASE, data;
+  try { data = JSON.parse((await getAt(DATA, 'viral.json')).toString('utf8')); if (!Array.isArray(data.items)) throw new Error('no items'); }
+  catch (e) { console.log('[viral] live viral.json bad, using pinned:', e.message); DATA = BASE; data = JSON.parse((await get('viral.json')).toString('utf8')); }
+  const getD = f => getAt(DATA, f);
+  const hidden = new Set(data.items.filter(x => x && x.slug && x.hide).map(x => x.slug));
+  const items = data.items.filter(x => x && x.slug && x.media && !x.hide);
+  if (live && DATA === live.base) autoSync(items, live.files, appBlends(pub), pub, hidden);
   // static assets
   const asset = {};
   for (const f of ['viral.css', 'viral.js', 'viralnav.js', 'viralnav.css', 'viralbs.js', 'viralbs.css', 'viralx.css', 'viralx.js', 'viralf.css', 'viralf.js', 'vcom.css', 'vcom.js', 'adm-vcom.js']) {
@@ -26,26 +36,28 @@ module.exports = async function build(BASE, root) {
   const ok = [];
   for (const it of items) {
     try {
-      const b = await get(it.media); if (it.sha1 && sha1(b) !== it.sha1) throw new Error('sha');
+      const b = await getD(it.media); if (b.length < 1000) throw new Error('tiny'); if (it.sha1 && sha1(b) !== it.sha1) throw new Error('sha');
       fs.writeFileSync(path.join(out, 'media', path.basename(it.media)), b);
-      if (it.poster) { const p = await get(it.poster); fs.writeFileSync(path.join(out, 'media', path.basename(it.poster)), p); }
+      if (it.poster) { const p = await getD(it.poster); fs.writeFileSync(path.join(out, 'media', path.basename(it.poster)), p); }
       if (it.full) {
         try {
-          const fb = await get(it.full.media); if (it.full.sha1 && sha1(fb) !== it.full.sha1) throw new Error('full sha');
+          const fb = await getD(it.full.media); if (it.full.sha1 && sha1(fb) !== it.full.sha1) throw new Error('full sha');
           fs.writeFileSync(path.join(out, 'media', path.basename(it.full.media)), fb);
-          if (it.full.poster) fs.writeFileSync(path.join(out, 'media', path.basename(it.full.poster)), await get(it.full.poster));
+          if (it.full.poster) fs.writeFileSync(path.join(out, 'media', path.basename(it.full.poster)), await getD(it.full.poster));
         } catch (e) { console.log('[viral] no full video', it.slug, e.message); delete it.full; }
       }
       if (it.wide) { // Dec 3: 16:9 textless cut of the same edit, for the clear desktop backdrop (media = 1080p, uhd = 4K for big fast screens)
         for (const k of ['media', 'uhd']) {
           if (!it.wide[k]) continue;
           try {
-            const wb = await get(it.wide[k]); const want = k === 'media' ? it.wide.sha1 : it.wide.uhd_sha1; if (want && sha1(wb) !== want) throw new Error('wide sha');
+            const wb = await getD(it.wide[k]); const want = k === 'media' ? it.wide.sha1 : it.wide.uhd_sha1; if (want && sha1(wb) !== want) throw new Error('wide sha');
             fs.writeFileSync(path.join(out, 'media', path.basename(it.wide[k])), wb);
           } catch (e) { console.log('[viral] no wide', k, it.slug, e.message); delete it.wide[k]; }
         }
         if (!it.wide.media && !it.wide.uhd) delete it.wide;
       }
+      if (it._dur) { const d = mediaDur(b); if (d) it.dur = d; if (it.hk == null || it.hk > (it.dur || 0) - 6) it.hk = Math.round(Math.min(20, (it.dur || 30) * .3) * 100) / 100; delete it._dur; } // auto items: length + a hook point for the megamix
+      if (!it.dur) it.dur = 30;
       ok.push(it);
     } catch (e) { console.log('[viral] drop', it.slug, e.message); }
   }
@@ -70,9 +82,10 @@ module.exports = async function build(BASE, root) {
     const f = 'cv-' + it.slug + '-' + key + '.svg'; fs.writeFileSync(path.join(out, 'media', f), svgCover(side.artist, side.song, h));
     return { f: '/viral/media/' + f, real: 0 };
   };
-  await Promise.all(ok.filter(it => it.type !== 'video').map(async (it, i) => {
+  await Promise.all(ok.filter(it => it.type !== 'video' || !it.poster).map(async (it, i) => {
     const h = (i * 47 + 300) % 360;
     const [v, b] = await Promise.all([coverOf(it.vocal, it, 'v', h), coverOf(it.beat, it, 'b', (h + 160) % 360)]);
+    if (it.type === 'video') { it.poster = 'media/' + path.basename(v.f); return; } // auto-added video with no still: record cover is the poster
     it._cv = v.f; it._cb = b.f; it._cvr = v.real;
     console.log('[viral] cover', it.slug, v.real ? 'real' : 'made', b.real ? 'real' : 'made');
   }));
@@ -103,7 +116,7 @@ module.exports = async function build(BASE, root) {
 <h2 class="vh-h">${esc(it.artists)}</h2><p class="vh-s">${esc(it.title)}</p><div class="vh-act">${acts}</div></div></article>`;
   };
   const list = ok.map((it, i) => `<li><a href="/viral/${esc(it.slug)}" data-slug="${esc(it.slug)}"><span class="n">${i + 1}</span><span class="t"><b>${esc(it.artists)}</b><span>${esc(it.title)}</span></span><span class="ty">${it.type === 'video' ? 'VIDEO' : 'AUDIO'}</span></a></li>`).join('');
-  const names = [...new Set(ok.flatMap(it => [it.vocal.artist, it.beat.artist]))].slice(0, 14).join(', ');
+  const names = [...new Set(ok.flatMap(it => [it.vocal.artist, it.beat.artist]))].filter(Boolean).slice(0, 14).join(', ');
 
   const page = (it) => {
     const url = SITE + '/viral/scroll';
@@ -164,7 +177,7 @@ ${ok.map(card).join('\n')}
   const sq = it => `<a class="vx-c sq" href="/viral/${esc(it.slug)}"><span class="m duo"><i style="background-image:url('${esc(cv(it))}')"></i><i style="background-image:url('${esc(cb(it))}')"></i><u>${ICP}</u>${E(it)}</span>${cap(it)}</a>`;
   const vids = ok.filter(it => it.type === 'video'), fulls = ok.filter(it => it.full), auds = ok.filter(it => it.type !== 'video');
   const row = (h, sub, list, fn, more) => list.length ? `<section class="vx-sec"><div class="vx-sh"><h2>${h}</h2>${sub ? `<small>${sub}</small>` : ''}${more || ''}</div><div class="vx-row">${list.map(fn).join('')}</div></section>` : '';
-  const artists = [...new Set(ok.flatMap(it => [it.vocal.artist, it.beat.artist]))];
+  const artists = [...new Set(ok.flatMap(it => [it.vocal.artist, it.beat.artist]))].filter(Boolean);
   const firstBy = a => ok.find(it => it.vocal.artist === a || it.beat.artist === a);
 
   const home = () => {
@@ -269,5 +282,99 @@ ${vxjs}</body></html>`;
   { const p = path.join(pub, 'adm-ui', 'index.html');
     if (fs.existsSync(p)) { let s = fs.readFileSync(p, 'utf8');
       if (!s.includes('/viral/a/adm-vcom.js') && s.includes('</body>')) { s = s.replace(/<\/body>(?![\s\S]*<\/body>)/, `<script src="/viral/a/adm-vcom.js?v=${asset['adm-vcom.js']}" defer></script></body>`); fs.writeFileSync(p, s); adm = 1; } } }
+  // no dead ends (Dec 7): an old or not-yet-made /viral/<slug> link lands on the live feed, never a blank 404
+  try {
+    const nf = path.join(pub, '404.html'), go = `<script>(function(){var p=location.pathname;if(/^\/viral\//.test(p)&&!/^\/viral\/(media|a)\//.test(p)){location.replace('/viral');}})()</script>`;
+    if (fs.existsSync(nf)) { let h = fs.readFileSync(nf, 'utf8'); if (!h.includes("location.replace('/viral')")) fs.writeFileSync(nf, h.replace(/<head[^>]*>/i, m => m + go)); }
+    else fs.writeFileSync(nf, `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>IBIZA</title>${go}<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#050505;color:#fff;font:600 17px system-ui,sans-serif;text-align:center}a{color:#fff;background:#ff4fa3;padding:12px 22px;border-radius:99px;text-decoration:none;display:inline-block;margin-top:14px}</style></head><body><div><div style="letter-spacing:.4em;font-size:13px;opacity:.7">IBIZA</div><p>That page moved.</p><a href="/">Open the DJ</a> <a href="/viral" style="background:#222">Viral Hits</a></div><script>setTimeout(function(){location.replace('/')},4000)</script></body></html>`);
+  } catch (e) { console.log('[viral] 404 step', e.message); }
   console.log('[viral] ok', ok.length, 'items, nav in', n, 'pages, studio shelf', bs, 'comment moderation', adm);
 };
+
+// ---------- live sync helpers (Dec 7) ----------
+const REPO = '2badagoldman/ibiza-', BRANCH = 'viral-hits';
+async function getAt(base, f) { const r = await fetch(base + f); if (!r.ok) throw new Error(f + ' ' + r.status); return Buffer.from(await r.arrayBuffer()); }
+async function liveSnapshot(opt) {
+  if (opt.live === false) throw new Error('off');
+  const H = { 'User-Agent': 'ibiza-build', Accept: 'application/vnd.github+json' };
+  const T = (typeof AbortSignal !== 'undefined' && AbortSignal.timeout) ? AbortSignal.timeout(10000) : undefined;
+  const c = await fetch(`https://api.github.com/repos/${REPO}/commits/${BRANCH}`, { headers: H, signal: T }); if (!c.ok) throw new Error('head ' + c.status);
+  const sha = (await c.json()).sha; if (!/^[0-9a-f]{40}$/.test(sha || '')) throw new Error('head sha');
+  const t = await fetch(`https://api.github.com/repos/${REPO}/git/trees/${sha}?recursive=1`, { headers: H, signal: T }); if (!t.ok) throw new Error('tree ' + t.status);
+  const tj = await t.json();
+  const files = (tj.tree || []).filter(x => x.type === 'blob' && /^viral\/media\/[^/]+$/.test(x.path)).map(x => ({ name: x.path.slice(12), size: x.size }));
+  console.log('[viral] live branch', BRANCH, sha.slice(0, 8), files.length, 'media files');
+  return { base: `https://raw.githubusercontent.com/${REPO}/${sha}/viral/`, sha, files };
+}
+const norm = s => String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '');
+const slugify = s => String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+// the app's own blend library (public/aiblends.js, after every earlier build step patched it)
+function appBlends(pub) {
+  const m = new Map();
+  try {
+    const s = fs.readFileSync(path.join(pub, 'aiblends.js'), 'utf8'), i = s.indexOf('var BLENDS = ['); if (i < 0) return m;
+    let d = 0, j = i + 13, q = 0;
+    for (; j < s.length; j++) { const ch = s[j]; if (q) { if (ch === '\\') j++; else if (ch === q) q = 0; continue; } if (ch === '"' || ch === "'") q = ch; else if (ch === '[') d++; else if (ch === ']' && !--d) break; }
+    for (const b of JSON.parse(s.slice(i + 13, j + 1))) if (b && b.vn && b.bn) m.set(norm(b.vn + 'x' + b.bn), b);
+  } catch (e) { console.log('[viral] app blends unreadable', e.message); }
+  return m;
+}
+const MEDIA_RE = /^(.+?)(?:-v(\d+))?\.(mp4|mp3|m4a)$/i, SKIP_RE = /-(wide|wide4k|full|uhd|src|raw|master|clean|tmp)(-|\.|$)|^cv-|\d{3,4}x\d{3,4}/i;
+// mp4/m4a duration from the mvhd box; mp3 from the first frame's bitrate
+function mediaDur(b) {
+  try {
+    const k = b.indexOf('mvhd');
+    if (k > 3) { const v = b[k + 4]; const ts = v === 1 ? b.readUInt32BE(k + 24) : b.readUInt32BE(k + 16); const du = v === 1 ? Number(b.readBigUInt64BE(k + 28)) : b.readUInt32BE(k + 20); if (ts) return Math.round(du / ts * 10) / 10; }
+    let o = 0; if (b.slice(0, 3).toString() === 'ID3') o = 10 + ((b[6] & 127) << 21 | (b[7] & 127) << 14 | (b[8] & 127) << 7 | (b[9] & 127));
+    for (; o < Math.min(b.length - 4, 200000); o++) if (b[o] === 255 && (b[o + 1] & 0xE0) === 0xE0) {
+      const br = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320][b[o + 2] >> 4]; if (br) return Math.round((b.length - o) * 8 / (br * 1000) * 10) / 10;
+    }
+  } catch (e) {}
+  return 0;
+}
+function autoSync(items, files, blends, pub, hidden) {
+  const ver = n => { const m = MEDIA_RE.exec(n); return m ? +(m[2] || 0) : 0; };
+  const isVid = n => /\.mp4$/i.test(n);
+  const groups = new Map(); // base name -> newest media file
+  for (const f of files) {
+    const m = MEDIA_RE.exec(f.name); if (!m || SKIP_RE.test(f.name) || f.size < 1000) continue;
+    const g = groups.get(m[1]), better = !g || (isVid(f.name) && !isVid(g.name)) || (isVid(f.name) === isVid(g.name) && ver(f.name) > ver(g.name));
+    if (better) groups.set(m[1], f);
+  }
+  const used = new Set();
+  // 1) newer cut of a listed blend (higher -vN, or a video replacing an audio card) swaps in by itself (Dan's auto-swap rule)
+  for (const it of items) {
+    const cur = path.basename(it.media), m = MEDIA_RE.exec(cur), keys = [...new Set([it.slug, m && m[1]].filter(Boolean))];
+    for (const k of keys) {
+      const f = groups.get(k); if (!f) continue; used.add(k);
+      if (f.name === cur) continue;
+      const up = (isVid(f.name) && it.type !== 'video') || (isVid(f.name) === (it.type === 'video') && ver(f.name) > ver(cur) && (k === (m && m[1]) || k === it.slug));
+      if (!up) continue;
+      console.log('[viral] auto-swap', it.slug, cur, '->', f.name);
+      it.media = 'media/' + f.name; delete it.sha1; it.bytes = f.size; it._dur = 1;
+      const jpg = f.name.replace(/\.(mp4|mp3|m4a)$/i, '.jpg');
+      if (isVid(f.name)) { it.type = 'video'; it.poster = files.some(x => x.name === jpg) ? 'media/' + jpg : undefined; delete it.poster_sha1; delete it.wide; }
+    }
+  }
+  // 2) a blend file on the branch with no entry yet becomes a card by itself, filled in from the app's blend library
+  const fresh = [];
+  for (const [base, f] of groups) {
+    if (used.has(base) || hidden.has(base) || items.some(x => x.slug === base)) continue;
+    const b = blends.get(norm(base.replace(/-x-/g, 'x'))) || null;
+    if (!b && !/-x-/.test(base)) continue; // only blend-named files (vocal-x-beat) or ones the app knows
+    const words = base.split('-x-').map(w => w.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()));
+    const vocal = b ? { artist: b.va, song: b.vn } : { artist: '', song: words[0] }, beat = b ? { artist: b.ba, song: b.bn } : { artist: '', song: words[1] || words[0] };
+    const jpg = f.name.replace(/\.(mp4|mp3|m4a)$/i, '.jpg');
+    const blendPage = b && [path.join(pub, 'blend', base + '.html'), path.join(pub, 'blend', base, 'index.html')].some(p => fs.existsSync(p)) ? base : undefined;
+    fresh.push({
+      slug: base, type: isVid(f.name) ? 'video' : 'audio', auto: 1,
+      artists: b ? b.va + ' × ' + b.ba : words.join(' × '), title: vocal.song + ' on the ' + beat.song + ' beat', vocal, beat,
+      caption: b ? `${b.va}'s ${b.vn} on ${b.ba}'s ${b.bn}. ${b.d || ''}`.trim() : `${words.join(' × ')}: a new IBIZA blend.`,
+      media: 'media/' + f.name, bytes: f.size, explicit: false, added: new Date().toISOString().slice(0, 10),
+      poster: isVid(f.name) && files.some(x => x.name === jpg) ? 'media/' + jpg : undefined,
+      bpm: b && (b.bt || b.vt) || undefined, blend: blendPage, _dur: 1
+    });
+  }
+  if (fresh.length) { items.splice(Math.min(2, items.length), 0, ...fresh.sort((a, b) => (b.type === 'video') - (a.type === 'video'))); console.log('[viral] auto-added', fresh.map(x => x.slug).join(', ')); }
+}
+module.exports._t = { autoSync, appBlends, mediaDur, MEDIA_RE, SKIP_RE };

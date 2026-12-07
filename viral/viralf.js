@@ -182,10 +182,10 @@
     var at=cards[cur+1]||null;feed.insertBefore(c,at);cards.splice(cur+1,0,c);wire(c);if(io)io.observe(c);load(c);setTimeout(function(){go(cur+1)},60)});
   root.querySelectorAll('.vf-nav button').forEach(function(b){b.addEventListener('click',function(){arm();go(cur+(+b.dataset.d))})});
 
-  /* ---------- IBIZA DJ opening megamix (Dec 3): ~40 s: 5 hits x ~8 s at their best part (Dan 11:03; was 5 s), whole bars, music videos first, new order every visit ---------- */
+  /* ---------- IBIZA DJ opening megamix (Dec 3): ~25 s: 5 hits x ~5 s at their best part (Dan Dec 7; was 8 s), whole bars, music videos first, new order every visit ---------- */
   var mx=null,mxEl=root.querySelector('.vf-mx'),decks=[].slice.call(root.querySelectorAll('.vf-mxd')),mxc=root.querySelector('.vf-mxc'),mxbar=root.querySelector('.vf-mxbar');
   var mxT=mxEl.querySelector('.vf-mxt'),mxA=mxT.querySelector('.vf-mxa'),mxS=mxT.querySelector('.vf-mxn'),mxN=mxT.querySelector('em');
-  function segLen(it,k){var b=it.bpm||118,spb=60/b,bars=Math.max(2,Math.round(8/(4*spb)));return bars*4*spb} // ~8 s per hit, whole 4-beat bars (Dan 11:03)
+  function segLen(it,k){var b=it.bpm||118,spb=60/b,bars=Math.max(2,Math.round(5/(4*spb)));return bars*4*spb} // ~5 s per hit, whole 4-beat bars (Dan Dec 7: '5 seconds')
   function mxAt(it){var L=segLen(it),d=+it.dur||0,h=+it.hk||0;return d?Math.max(0,Math.min(h,d-L-.3)):h} // never run off the end of a short clip
   function mxPick(land){
     var last=st.mx||[],pool=order(items).filter(function(x){return x.hk!=null&&x!==land}).slice(0,16);
