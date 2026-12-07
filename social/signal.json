@@ -1,29 +1,31 @@
 {
  "v": 1,
- "updated": "2026-12-07T06:58:57Z",
+ "updated": "2026-12-07T11:45:25Z",
  "sources": [
-  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 6 2026, via linked TikTok account)",
-  "NewEngen TikTok trends, December 2026 (newengen.com/insights/tiktok-trends)",
-  "Revid.ai viral TikTok songs, Dec 5 2026 (most-reused sounds, last 30 days)",
-  "IBIZA /api/pulse?op=report chart heat per DJ lane (Spotify/YouTube/Billboard), Dec 6 2026",
-  "Metricool IBIZA brand 8616056: TikTok, Instagram, Facebook, X, YouTube, last 7 days (tracking began Dec 5-6)"
+  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 7 2026, via linked TikTok account)",
+  "Tokchart worldwide TikTok chart, Dec 7 2026 (videos/day + 7-day growth)",
+  "Virlo trending Instagram Reels audio, 7 days to Dec 7 2026",
+  "Revid.ai viral TikTok songs, Dec 6 2026 (most-reused sounds, last 30 days)",
+  "Metricool trending TikTok songs, Dec 2 2026",
+  "IBIZA pulse branch chart heat per DJ lane (Spotify/YouTube/Billboard), Dec 7 2026",
+  "Metricool IBIZA brand 8616056: TikTok, Instagram, Facebook, X, YouTube, Nov 30 - Dec 7 2026"
  ],
  "accounts": {
+  "tiktok": {
+   "views": 203,
+   "views7": 203,
+   "followers": 2,
+   "via": "Metricool IBIZA brand"
+  },
   "instagram": {
-   "views": 209,
-   "views7": 209,
+   "views": 219,
+   "views7": 219,
    "followers": 11,
    "via": "Metricool IBIZA brand"
   },
   "youtube": {
-   "views": 83,
-   "views7": 83,
-   "followers": 2,
-   "via": "Metricool IBIZA brand"
-  },
-  "tiktok": {
-   "views": 0,
-   "views7": 0,
+   "views": 85,
+   "views7": 85,
    "followers": 2,
    "via": "Metricool IBIZA brand"
   },
@@ -42,13 +44,57 @@
  },
  "posts": [
   {
-   "net": "instagram",
-   "title": "IBIZA x GTA VI loading screen: GloRilla x Central Cee on one beat",
-   "slug": "tgif-x-doja",
-   "views": 170,
+   "net": "tiktok",
+   "title": "AI DJ Ibiza just dropped a set that doesn't miss",
+   "views": 186,
    "likes": 7,
    "shares": 0,
-   "url": "https://www.instagram.com/reel/Dgf6-bnO1vJ/"
+   "url": "https://www.tiktok.com/@ibizagta6/video/7714674222429162766"
+  },
+  {
+   "net": "instagram",
+   "title": "IBIZA x GTA VI loading screen: GloRilla x Central Cee on one beat",
+   "views": 178,
+   "likes": 7,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/Dgf6-bnO1vJ/",
+   "slug": "tgif-x-doja"
+  },
+  {
+   "net": "tiktok",
+   "title": "Kendrick's Not Like Us on Skepta & Wizkid's Energy beat",
+   "views": 98,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716477816992271629",
+   "slug": "energy-x-not-like-us"
+  },
+  {
+   "net": "tiktok",
+   "title": "Last Christmas x All I Want For Christmas Is You on ONE beat",
+   "views": 38,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716470103881059597",
+   "slug": "christmas-party-mix"
+  },
+  {
+   "net": "tiktok",
+   "title": "What if Wizkid and Rema made Feel Alright together?",
+   "views": 36,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716467407312768269",
+   "slug": "rema-x-wizkid-feel-alright"
+  },
+  {
+   "net": "tiktok",
+   "title": "Watch Doja Cat turn into a GTA VI character",
+   "views": 34,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716475167353867534",
+   "slug": "watch-her-turn-into-gta-vi"
   },
   {
    "net": "instagram",
@@ -57,6 +103,39 @@
    "likes": 6,
    "shares": 13,
    "url": "https://www.instagram.com/reel/DgdFVNTO8ZP/"
+  },
+  {
+   "net": "tiktok",
+   "title": "Mariah x Feliz Navidad on ONE beat",
+   "views": 17,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716480387446213901",
+   "slug": "mariah-x-feliz-navidad"
+  },
+  {
+   "net": "tiktok",
+   "title": "GTA VI vs real life: can you tell which is which?",
+   "views": 1,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716493277205138701"
+  },
+  {
+   "net": "tiktok",
+   "title": "L.A.X x Wizkid Go Low",
+   "views": 0,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716492604740783374"
+  },
+  {
+   "net": "tiktok",
+   "title": "Doja Cat's Say So on J Hus's Militerian beat",
+   "views": 0,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716487590982978830"
   }
  ],
  "songs": [
@@ -69,21 +148,79 @@
     "youtube",
     "spotify"
    ],
-   "note": "#1 across IBIZA's all-lanes chart; 'It's Time' holiday-reveal audio",
+   "note": "#1 on Tokchart worldwide TikTok chart Dec 7; top-5 Reels audio",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey"
   },
   {
-   "t": "Housewife",
-   "a": "Tate McRae",
+   "t": "Last Christmas",
+   "a": "Wham!",
+   "on": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "spotify"
+   ],
+   "note": "#2 TikTok worldwide, +40K videos/day (+44% w/w); instrumental #3 on Reels",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Last%20Christmas%20Wham!"
+  },
+  {
+   "t": "Flower In A Hurricane",
+   "a": "Justice, Tame Impala & SZA",
+   "on": [
+    "instagram",
+    "tiktok",
+    "spotify"
+   ],
+   "note": "#1 Instagram Reels audio this week (GTA VI score); top-3 reused TikTok sound",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Flower%20In%20A%20Hurricane%20Justice,%20Tame%20Impala%20%26%20SZA"
+  },
+  {
+   "t": "Boom Clap",
+   "a": "Charli xcx",
    "on": [
     "tiktok",
     "instagram",
     "spotify"
    ],
-   "note": "Confident outfit reveals + glow-ups; #2 on pop chart heat",
+   "note": "Comeback: #4 TikTok worldwide (+62% w/w), #6 on Reels, up 18 on Spotify",
    "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Housewife%20Tate%20McRae"
+   "url": "https://www.tiktok.com/search?q=Boom%20Clap%20Charli%20xcx"
+  },
+  {
+   "t": "Coming Up Roses",
+   "a": "Harry Styles",
+   "on": [
+    "tiktok",
+    "spotify"
+   ],
+   "note": "#8 TikTok worldwide, +19K videos/day (+54% w/w)",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Coming%20Up%20Roses%20Harry%20Styles"
+  },
+  {
+   "t": "Go Easy",
+   "a": "Dua Lipa",
+   "on": [
+    "instagram",
+    "spotify",
+    "youtube"
+   ],
+   "note": "GTA VI album cut; top-10 Reels audio and #3 on IBIZA pop chart heat",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Go%20Easy%20Dua%20Lipa"
+  },
+  {
+   "t": "Training Season",
+   "a": "Dua Lipa",
+   "on": [
+    "instagram"
+   ],
+   "note": "Royal Albert Hall live version is #9 Reels audio this week",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Training%20Season%20Dua%20Lipa"
   },
   {
    "t": "Rockin' Around The Christmas Tree",
@@ -92,21 +229,87 @@
     "tiktok",
     "spotify"
    ],
-   "note": "Most-reused TikTok song of the last 30 days; #1 Christmas chart",
+   "note": "Most-reused TikTok song of the last 30 days",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Rockin'%20Around%20The%20Christmas%20Tree%20Brenda%20Lee"
   },
   {
-   "t": "Last Christmas",
-   "a": "Wham!",
+   "t": "Dilruba Dilnasheen",
+   "a": "Siddhant Kaushal & Rito Riba",
+   "on": [
+    "instagram",
+    "tiktok"
+   ],
+   "note": "#2 Reels audio, #10 TikTok worldwide (+39% w/w)",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Dilruba%20Dilnasheen%20Siddhant%20Kaushal%20%26%20Rito%20Riba"
+  },
+  {
+   "t": "Cochita Consentida",
+   "a": "Nico Salas",
    "on": [
     "tiktok",
-    "youtube",
     "spotify"
    ],
-   "note": "Top of pop chart heat this week",
+   "note": "#5 TikTok worldwide, +15K videos/day (+59% w/w)",
    "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Last%20Christmas%20Wham!"
+   "url": "https://www.tiktok.com/search?q=Cochita%20Consentida%20Nico%20Salas"
+  },
+  {
+   "t": "Babydoll",
+   "a": "Jamie Miller",
+   "on": [
+    "tiktok",
+    "spotify"
+   ],
+   "note": "#9 TikTok worldwide (+73% w/w), up 29 on Spotify",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Babydoll%20Jamie%20Miller"
+  },
+  {
+   "t": "Heather",
+   "a": "Conan Gray",
+   "on": [
+    "tiktok",
+    "spotify"
+   ],
+   "note": "#1 on IBIZA's TikTok + all-lanes chart heat",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Heather%20Conan%20Gray"
+  },
+  {
+   "t": "Snowman",
+   "a": "Sia",
+   "on": [
+    "instagram",
+    "tiktok",
+    "spotify"
+   ],
+   "note": "Winter edits; top-15 Reels audio",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Snowman%20Sia"
+  },
+  {
+   "t": "My Moon My Man",
+   "a": "Feist (Finneas cover)",
+   "on": [
+    "instagram",
+    "tiktok"
+   ],
+   "note": "Soft launches and couple edits; #7 Reels audio",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=My%20Moon%20My%20Man%20Feist%20(Finneas%20cover)"
+  },
+  {
+   "t": "What More Can I Say",
+   "a": "Teddy Swims",
+   "on": [
+    "tiktok",
+    "youtube"
+   ],
+   "note": "#2 Metricool TikTok songs this week; relationship storytelling",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=What%20More%20Can%20I%20Say%20Teddy%20Swims"
   },
   {
    "t": "VOGUE",
@@ -115,31 +318,9 @@
     "spotify",
     "youtube"
    ],
-   "note": "#1 hip-hop chart heat; top-3 all lanes",
+   "note": "Top-5 hip-hop chart heat",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Vogue%20Don%20Toliver"
-  },
-  {
-   "t": "Flower In A Hurricane",
-   "a": "Justice, Tame Impala & SZA",
-   "on": [
-    "tiktok",
-    "spotify"
-   ],
-   "note": "Top-5 most-reused TikTok sound this month",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Flower%20In%20A%20Hurricane%20Justice,%20Tame%20Impala%20%26%20SZA"
-  },
-  {
-   "t": "Snowman",
-   "a": "Sia",
-   "on": [
-    "tiktok",
-    "spotify"
-   ],
-   "note": "#2 across all lanes; winter edits",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Snowman%20Sia"
   },
   {
    "t": "Feel Alright",
@@ -153,17 +334,6 @@
    "url": "https://www.tiktok.com/search?q=Feel%20Alright%20Rema%20%26%20Wizkid"
   },
   {
-   "t": "Forgiveness",
-   "a": "Asake",
-   "on": [
-    "youtube",
-    "spotify"
-   ],
-   "note": "#1 Afrobeats chart heat",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Forgiveness%20Asake"
-  },
-  {
    "t": "BbY WOW",
    "a": "KAROL G",
    "on": [
@@ -171,72 +341,9 @@
     "spotify",
     "tiktok"
    ],
-   "note": "#1 Latin + reggaeton chart heat",
+   "note": "Latin + reggaeton chart heat, on IBIZA's TikTok lane",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=BbY%20WOW%20KAROL%20G"
-  },
-  {
-   "t": "Choosin' Texas",
-   "a": "Ella Langley",
-   "on": [
-    "spotify",
-    "tiktok"
-   ],
-   "note": "#1 country, top-5 all lanes",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Choosin'%20Texas%20Ella%20Langley"
-  },
-  {
-   "t": "stupid song",
-   "a": "Olivia Rodrigo",
-   "on": [
-    "spotify",
-    "youtube"
-   ],
-   "note": "Top-10 pop + all lanes",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=stupid%20song%20Olivia%20Rodrigo"
-  },
-  {
-   "t": "Coming Up Roses",
-   "a": "Harry Styles",
-   "on": [
-    "tiktok"
-   ],
-   "note": "Romance edits and 'only me and you' montages",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Coming%20Up%20Roses%20Harry%20Styles"
-  },
-  {
-   "t": "The Feeling",
-   "a": "Steve Lacy",
-   "on": [
-    "tiktok"
-   ],
-   "note": "Soft-focus lifestyle montages, late-night drives",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=The%20Feeling%20Steve%20Lacy"
-  },
-  {
-   "t": "Famous (I'm the One)",
-   "a": "Mozzy & Iamsu!",
-   "on": [
-    "tiktok"
-   ],
-   "note": "'Tries to act nonchalant' then-vs-now throwbacks",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Famous%20(I'm%20the%20One)%20Mozzy%20%26%20Iamsu!"
-  },
-  {
-   "t": "My Moon My Man",
-   "a": "Feist (Finneas cover)",
-   "on": [
-    "tiktok",
-    "instagram"
-   ],
-   "note": "Finneas cover behind soft launches and couple edits",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=My%20Moon%20My%20Man%20Feist%20(Finneas%20cover)"
   },
   {
    "t": "GTA VI",
@@ -245,62 +352,81 @@
     "tiktok",
     "youtube"
    ],
-   "note": "GTA VI hype; top of IBIZA's TikTok lane heat",
+   "note": "GTA VI hype; IBIZA's TikTok lane heat",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=GTA%20VI%20Skillibeng%20ft.%20Skippa"
   },
   {
-   "t": "Can I Ride",
-   "a": "SIDEPIECE & 95 South",
-   "on": [
-    "tiktok"
-   ],
-   "note": "Weekend kick-off videos; #3 house chart heat",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Can%20I%20Ride%20SIDEPIECE%20%26%2095%20South"
-  },
-  {
-   "t": "Nicole Kidman",
-   "a": "ADÉLA",
+   "t": "Choosin' Texas",
+   "a": "Ella Langley",
    "on": [
     "spotify",
     "tiktok"
    ],
-   "note": "Top-6 all lanes chart heat",
+   "note": "Top country chart heat",
    "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Nicole%20Kidman%20ADÉLA"
+   "url": "https://www.tiktok.com/search?q=Choosin'%20Texas%20Ella%20Langley"
   },
   {
-   "t": "Boston",
-   "a": "Stella Lefty",
+   "t": "Santa Tell Me",
+   "a": "Ariana Grande",
    "on": [
-    "spotify",
-    "tiktok"
-   ],
-   "note": "Country breakout, top-10 all lanes",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Boston%20Stella%20Lefty"
-  },
-  {
-   "t": "Kung Fu Fighting",
-   "a": "Carl Douglas",
-   "on": [
-    "tiktok"
-   ],
-   "note": "Tag-team water-bottle stacking with kung fu poses",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Kung%20Fu%20Fighting%20Carl%20Douglas"
-  },
-  {
-   "t": "Abantwana Bakho",
-   "a": "DJ Maphorisa",
-   "on": [
-    "youtube",
+    "tiktok",
     "spotify"
    ],
-   "note": "#1 Amapiano chart heat",
+   "note": "Remixed Christmas sound, top-20 reused TikTok audio",
    "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Abantwana%20Bakho%20DJ%20Maphorisa"
+   "url": "https://www.tiktok.com/search?q=Santa%20Tell%20Me%20Ariana%20Grande"
+  },
+  {
+   "t": "Whatcha Say",
+   "a": "Jason Derulo",
+   "on": [
+    "tiktok"
+   ],
+   "note": "Holiday family-video comeback (Metricool TikTok picks)",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Whatcha%20Say%20Jason%20Derulo"
+  },
+  {
+   "t": "03' Bonnie & Clyde",
+   "a": "JAY-Z ft. Beyonce",
+   "on": [
+    "instagram"
+   ],
+   "note": "Top-11 Reels audio this week; couple edits",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=Bonnie%20and%20Clyde%20Jay-Z%20Beyonce"
+  },
+  {
+   "t": "Calico Christmas",
+   "a": "Lana Del Rey",
+   "on": [
+    "tiktok"
+   ],
+   "note": "New: fastest-rising TikTok sound in Revid sample (3.1x)",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=Calico%20Christmas%20Lana%20Del%20Rey"
+  },
+  {
+   "t": "Alice",
+   "a": "Gdee",
+   "on": [
+    "tiktok"
+   ],
+   "note": "#7 TikTok worldwide, +28K videos/day (+78% w/w)",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=Alice%20Gdee"
+  },
+  {
+   "t": "Bang!",
+   "a": "AJR",
+   "on": [
+    "tiktok"
+   ],
+   "note": "Top-10 reused TikTok sound, last 30 days",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=Bang!%20AJR"
   },
   {
    "t": "Gonna Make You Sweat (Everybody Dance Now)",
@@ -308,106 +434,101 @@
    "on": [
     "tiktok"
    ],
-   "note": "Top creator sound (NFL highlights), cooling -56% w/w",
+   "note": "NFL highlight sound, cooling -70% w/w",
    "inApp": false,
    "url": "https://www.tiktok.com/search?q=Gonna%20Make%20You%20Sweat%20(Everybody%20Dance%20Now)%20C+C%20Music%20Factory"
-  },
-  {
-   "t": "I'm With You",
-   "a": "Avril Lavigne",
-   "on": [
-    "tiktok"
-   ],
-   "note": "Slowed sincere lip-syncs as kids/pets move through frame",
-   "inApp": false,
-   "url": "https://www.tiktok.com/search?q=I'm%20With%20You%20Avril%20Lavigne"
-  },
-  {
-   "t": "Just Give Me a Reason",
-   "a": "P!nk ft. Nate Ruess",
-   "on": [
-    "tiktok"
-   ],
-   "note": "Top-5 most-reused TikTok sound this month",
-   "inApp": false,
-   "url": "https://www.tiktok.com/search?q=Just%20Give%20Me%20a%20Reason%20P!nk%20ft.%20Nate%20Ruess"
   }
  ],
  "sounds": [
   {
    "rank": 1,
    "t": "Sunset in Girona",
-   "a": "Noah Preminger & Max Light"
+   "a": "Noah Preminger & Max Light",
+   "inApp": false
   },
   {
    "rank": 3,
    "t": "Ok I Like It",
-   "a": "Milky Chance"
+   "a": "Milky Chance",
+   "inApp": false
   },
   {
    "rank": 7,
    "t": "Take Me (To The Moon)",
-   "a": "Ian Asher & D A N N Y"
+   "a": "Ian Asher & D A N N Y",
+   "inApp": false
   },
   {
    "rank": 9,
    "t": "Between Kisses and Rhymes",
-   "a": "GALEGO_BJJ"
+   "a": "GALEGO_BJJ",
+   "inApp": false
   },
   {
    "rank": 10,
    "t": "A Somehow, It's Always",
-   "a": "Rodney Johnathan Smith"
+   "a": "Rodney Johnathan Smith",
+   "inApp": false
   },
   {
    "rank": 15,
    "t": "Christmas",
-   "a": "Axby"
+   "a": "Axby",
+   "inApp": false
   },
   {
    "rank": 16,
    "t": "Plenty of Time",
-   "a": "The Albatross"
+   "a": "The Albatross",
+   "inApp": false
   },
   {
    "rank": 17,
    "t": "AKON'S BEAUTIFUL DAY",
-   "a": "Akon"
+   "a": "Akon",
+   "inApp": false
   },
   {
    "rank": 18,
    "t": "Red Room",
-   "a": "Hiatus Kaiyote"
+   "a": "Hiatus Kaiyote",
+   "inApp": false
   },
   {
    "rank": 19,
    "t": "Bon Bon",
-   "a": "Fcukers"
+   "a": "Fcukers",
+   "inApp": false
   },
   {
    "rank": 20,
    "t": "final wish",
-   "a": "dreem"
+   "a": "dreem",
+   "inApp": false
+  },
+  {
+   "rank": 23,
+   "t": "A Confident Push",
+   "a": "The Sura Quintet",
+   "inApp": false
   },
   {
    "rank": 25,
    "t": "Over & Over",
-   "a": "The Broken Orchestra"
+   "a": "The Broken Orchestra",
+   "inApp": false
+  },
+  {
+   "rank": 27,
+   "t": "Reb!rth",
+   "a": "Earl Major",
+   "inApp": false
   },
   {
    "rank": 30,
    "t": "TREND DAS FRUTAS",
-   "a": "Dj Rhamon Dm"
-  },
-  {
-   "rank": 32,
-   "t": "Sunset Lover",
-   "a": "Petit Biscuit"
-  },
-  {
-   "rank": 41,
-   "t": "TURAJE (RWANDA SHIMA IMANA)",
-   "a": "Ben & Chance"
+   "a": "Dj Rhamon Dm",
+   "inApp": false
   }
  ],
  "facebook": {
