@@ -1,62 +1,74 @@
 {
- "checked": "2026-12-07T13:00:50Z",
+ "checked": "2026-12-07T19:00:16Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 147,
-   "failed": 21,
-   "pending": 54,
+   "published": 178,
+   "failed": 44,
+   "pending": 0,
    "drafts": 0,
    "nets": {
-    "youtube": {
-     "published": 20,
-     "failed": 8,
-     "pending": 9
+    "facebook": {
+     "published": 37,
+     "failed": 0,
+     "pending": 0
+    },
+    "instagram": {
+     "published": 37,
+     "failed": 0,
+     "pending": 0
     },
     "tiktok": {
      "published": 15,
-     "failed": 13,
-     "pending": 9
+     "failed": 22,
+     "pending": 0
     },
-    "instagram": {
-     "published": 28,
-     "failed": 0,
-     "pending": 9
-    },
-    "facebook": {
-     "published": 28,
-     "failed": 0,
-     "pending": 9
+    "youtube": {
+     "published": 20,
+     "failed": 17,
+     "pending": 0
     },
     "twitter": {
-     "published": 28,
-     "failed": 0,
-     "pending": 9
+     "published": 32,
+     "failed": 5,
+     "pending": 0
     },
     "threads": {
-     "published": 28,
+     "published": 37,
      "failed": 0,
-     "pending": 9
+     "pending": 0
     }
    },
    "reasons": [
     {
+     "why": "Could not publish tweet: 503 Service Unavailable",
+     "fix": "",
+     "n": 5,
+     "last": "2026-12-07T08:23:00"
+    },
+    {
      "why": "Auto publish failed. This TikTok creator has made too many posts via…",
      "fix": "",
-     "n": 13,
-     "last": "2026-12-07T06:50:00"
+     "n": 21,
+     "last": "2026-12-07T08:20:00"
     },
     {
      "why": "Metricool plan limit reached",
      "fix": "Upgrade Metricool (Starter has unlimited posts), or wait for the monthly reset",
-     "n": 8,
-     "last": "2026-12-07T06:50:00"
+     "n": 17,
+     "last": "2026-12-07T08:20:00"
+    },
+    {
+     "why": "Auto publish failed. Could not publish TikTok video: Remote host term…",
+     "fix": "",
+     "n": 1,
+     "last": "2026-12-07T08:00:00"
     }
    ],
-   "lastOk": "2026-12-07T06:53:00",
-   "lastFail": "2026-12-07T06:50:00",
+   "lastOk": "2026-12-07T08:23:00",
+   "lastFail": "2026-12-07T08:23:00",
    "status": "ok",
    "blocking": null
   },
@@ -64,49 +76,43 @@
    "id": "7750692",
    "name": "Daniel Cognitive Ai",
    "ibiza": false,
-   "published": 53,
-   "failed": 57,
+   "published": 8,
+   "failed": 16,
    "pending": 12,
    "drafts": 212,
    "nets": {
-    "instagram": {
-     "published": 13,
-     "failed": 14,
-     "pending": 2
-    },
-    "youtube": {
-     "published": 12,
-     "failed": 7,
-     "pending": 2
-    },
     "facebook": {
-     "published": 12,
-     "failed": 12,
+     "published": 2,
+     "failed": 2,
      "pending": 2
     },
-    "threads": {
-     "published": 13,
-     "failed": 6,
+    "instagram": {
+     "published": 2,
+     "failed": 2,
      "pending": 2
     },
     "tiktok": {
-     "published": 3,
-     "failed": 8,
+     "published": 0,
+     "failed": 4,
+     "pending": 2
+    },
+    "youtube": {
+     "published": 2,
+     "failed": 2,
+     "pending": 2
+    },
+    "threads": {
+     "published": 2,
+     "failed": 2,
      "pending": 2
     },
     "bluesky": {
      "published": 0,
-     "failed": 10,
+     "failed": 4,
      "pending": 2
     }
    },
    "reasons": [
-    {
-     "why": "Account email not confirmed",
-     "fix": "Confirm the email on that social account",
-     "n": 4,
-     "last": "2026-12-06T18:00:00"
-    },
     {
      "why": "The post has high spamming risk.",
      "fix": "",
@@ -114,22 +120,16 @@
      "last": "2026-12-06T18:00:00"
     },
     {
+     "why": "Account email not confirmed",
+     "fix": "Confirm the email on that social account",
+     "n": 2,
+     "last": "2026-12-06T18:00:00"
+    },
+    {
      "why": "Metricool plan limit reached",
      "fix": "Upgrade Metricool (Starter has unlimited posts), or wait for the monthly reset",
-     "n": 37,
+     "n": 12,
      "last": "2026-12-05T18:00:00"
-    },
-    {
-     "why": "Account disconnected",
-     "fix": "Reconnect this network in Metricool > Brand settings > Connections",
-     "n": 8,
-     "last": "2026-12-04T03:03:00"
-    },
-    {
-     "why": "Facebook page not connected",
-     "fix": "Connect the Facebook page to this brand in Metricool",
-     "n": 6,
-     "last": "2026-12-04T02:59:00"
     }
    ],
    "lastOk": "2026-12-06T18:00:00",
@@ -140,411 +140,250 @@
  ],
  "failures": [
   {
-   "at": "2026-12-07T06:50:00",
+   "at": "2026-12-07T08:23:00",
    "brand": "IBIZA",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…"
-  },
-  {
-   "at": "2026-12-07T06:50:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…"
-  },
-  {
-   "at": "2026-12-07T06:40:00",
-   "brand": "IBIZA",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "Megan Thee Stallion's Mamushi on Future's Like That beat 🐍 Megan or F…"
-  },
-  {
-   "at": "2026-12-07T06:40:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "Megan Thee Stallion's Mamushi on Future's Like That beat 🐍 Megan or F…"
-  },
-  {
-   "at": "2026-12-07T06:30:00",
-   "brand": "IBIZA",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "Megan Thee Stallion's Body on Drake's Nice For What 🍑 Hot Girl Summer…"
-  },
-  {
-   "at": "2026-12-07T06:30:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "Megan Thee Stallion's Body on Drake's Nice For What 🍑 Hot Girl Summer…"
-  },
-  {
-   "at": "2026-12-07T06:20:00",
-   "brand": "IBIZA",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "21 Savage's redrum on Eminem's Till I Collapse 💀 Gym playlist or car…"
-  },
-  {
-   "at": "2026-12-07T06:20:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "21 Savage's redrum on Eminem's Till I Collapse 💀 Gym playlist or car…"
-  },
-  {
-   "at": "2026-12-07T06:10:00",
-   "brand": "IBIZA",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "Doja Cat × Eminem on ONE beat 😮 Kiss Me More meets Without Me Doja or…"
-  },
-  {
-   "at": "2026-12-07T06:10:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "Doja Cat × Eminem on ONE beat 😮 Kiss Me More meets Without Me Doja or…"
-  },
-  {
-   "at": "2026-12-07T06:00:00",
-   "brand": "IBIZA",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…"
-  },
-  {
-   "at": "2026-12-07T06:00:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…"
-  },
-  {
-   "at": "2026-12-07T05:50:00",
-   "brand": "IBIZA",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺 Kendrick or Ushe…"
-  },
-  {
-   "at": "2026-12-07T05:50:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺 Kendrick or Ushe…"
-  },
-  {
-   "at": "2026-12-07T05:40:00",
-   "brand": "IBIZA",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎 Did this blend…"
-  },
-  {
-   "at": "2026-12-07T05:40:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎 Did this blend…"
-  },
-  {
-   "at": "2026-12-07T05:30:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat 🐕 Classic or rem…"
-  },
-  {
-   "at": "2026-12-07T05:20:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "Busta Rhymes × Cardi B on ONE beat 🔥 Break Ya Neck meets Up Old schoo…"
-  },
-  {
-   "at": "2026-12-07T05:10:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat 🌊 Doechii or…"
-  },
-  {
-   "at": "2026-12-07T04:53:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "Central Cee × GloRilla in GTA VI 🎮 Which rapper belongs in GTA VI? 👇…"
-  },
-  {
-   "at": "2026-12-07T04:43:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
-   "text": "Lil Wayne and 2Pac on Additup's Gangsta B*tch beat 🐐🐐 Wayne or Pac? O…"
-  },
-  {
-   "at": "2026-12-06T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "POV: Mia sold 11 candles last December."
-  },
-  {
-   "at": "2026-12-06T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "bluesky",
-   "why": "Account email not confirmed",
-   "text": "Mia sold 11 candles (Bluesky)"
-  },
-  {
-   "at": "2026-12-06T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Mike plows 40 driveways a night."
-  },
-  {
-   "at": "2026-12-06T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "bluesky",
-   "why": "Account email not confirmed",
-   "text": "Mike plows 40 driveways a night (Bluesky)"
-  },
-  {
-   "at": "2026-12-05T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "instagram",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸…"
-  },
-  {
-   "at": "2026-12-05T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "tiktok",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸…"
-  },
-  {
-   "at": "2026-12-05T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸…"
-  },
-  {
-   "at": "2026-12-05T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "threads",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸…"
-  },
-  {
-   "at": "2026-12-05T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "facebook",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸…"
-  }
- ],
- "next": [
-  {
-   "at": "2026-12-07T07:00:00",
-   "brand": "IBIZA",
-   "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos or…",
-   "nets": [
-    "youtube",
-    "tiktok",
-    "instagram",
-    "facebook"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:03:00",
-   "brand": "IBIZA",
-   "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos or…",
-   "nets": [
-    "twitter",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:10:00",
-   "brand": "IBIZA",
-   "text": "Rema's FUN on Master KG's Jerusalema 🔥 Afrobeats or Amapiano, who win…",
-   "nets": [
-    "youtube",
-    "tiktok",
-    "instagram",
-    "facebook"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:13:00",
-   "brand": "IBIZA",
-   "text": "Rema's FUN on Master KG's Jerusalema 🔥 Afrobeats or Amapiano, who win…",
-   "nets": [
-    "twitter",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:20:00",
-   "brand": "IBIZA",
-   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu 💸 Wizkid…",
-   "nets": [
-    "youtube",
-    "tiktok",
-    "instagram",
-    "facebook"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:23:00",
-   "brand": "IBIZA",
-   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu 💸 Wizkid…",
-   "nets": [
-    "twitter",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:30:00",
-   "brand": "IBIZA",
-   "text": "Hozier's Too Sweet on Dua Lipa's Houdini 🎩 Hozier or Dua, who owns th…",
-   "nets": [
-    "youtube",
-    "tiktok",
-    "instagram",
-    "facebook"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:33:00",
-   "brand": "IBIZA",
-   "text": "Hozier's Too Sweet on Dua Lipa's Houdini 🎩 Hozier or Dua, who owns th…",
-   "nets": [
-    "twitter",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:40:00",
-   "brand": "IBIZA",
-   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 🎧 Full…",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:40:00",
-   "brand": "IBIZA",
-   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 💬 Comme…",
-   "nets": [
-    "tiktok",
-    "instagram"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:40:00",
-   "brand": "IBIZA",
-   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 Tell us…",
-   "nets": [
-    "facebook"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:43:00",
-   "brand": "IBIZA",
-   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 Reply I…",
-   "nets": [
-    "twitter",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:50:00",
-   "brand": "IBIZA",
-   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
-   "nets": [
-    "youtube",
-    "tiktok",
-    "instagram",
-    "facebook"
-   ]
-  },
-  {
-   "at": "2026-12-07T07:53:00",
-   "brand": "IBIZA",
-   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
-   "nets": [
-    "twitter",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-07T08:00:00",
-   "brand": "IBIZA",
-   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋",
-   "nets": [
-    "youtube",
-    "tiktok",
-    "instagram",
-    "facebook"
-   ]
-  },
-  {
-   "at": "2026-12-07T08:03:00",
-   "brand": "IBIZA",
-   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋",
-   "nets": [
-    "twitter",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-07T08:10:00",
-   "brand": "IBIZA",
-   "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas 💃",
-   "nets": [
-    "youtube",
-    "tiktok",
-    "instagram",
-    "facebook"
-   ]
-  },
-  {
-   "at": "2026-12-07T08:13:00",
-   "brand": "IBIZA",
-   "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas 💃",
-   "nets": [
-    "twitter",
-    "threads"
-   ]
+   "net": "twitter",
+   "why": "Could not publish tweet: 503 Service Unavailable",
+   "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬"
   },
   {
    "at": "2026-12-07T08:20:00",
    "brand": "IBIZA",
-   "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬"
+  },
+  {
+   "at": "2026-12-07T08:20:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬"
+  },
+  {
+   "at": "2026-12-07T08:13:00",
+   "brand": "IBIZA",
+   "net": "twitter",
+   "why": "Could not publish tweet: 503 Service Unavailable",
+   "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas 💃"
+  },
+  {
+   "at": "2026-12-07T08:10:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas 💃"
+  },
+  {
+   "at": "2026-12-07T08:10:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas 💃"
+  },
+  {
+   "at": "2026-12-07T08:03:00",
+   "brand": "IBIZA",
+   "net": "twitter",
+   "why": "Could not publish tweet: 503 Service Unavailable",
+   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋"
+  },
+  {
+   "at": "2026-12-07T08:00:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…"
+  },
+  {
+   "at": "2026-12-07T08:00:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. Could not publish TikTok video: Remote host term…",
+   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…"
+  },
+  {
+   "at": "2026-12-07T07:53:00",
+   "brand": "IBIZA",
+   "net": "twitter",
+   "why": "Could not publish tweet: 503 Service Unavailable",
+   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…"
+  },
+  {
+   "at": "2026-12-07T07:50:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…"
+  },
+  {
+   "at": "2026-12-07T07:50:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…"
+  },
+  {
+   "at": "2026-12-07T07:43:00",
+   "brand": "IBIZA",
+   "net": "twitter",
+   "why": "Could not publish tweet: 503 Service Unavailable",
+   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 Reply I…"
+  },
+  {
+   "at": "2026-12-07T07:40:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 🎧 Full…"
+  },
+  {
+   "at": "2026-12-07T07:40:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 💬 Comme…"
+  },
+  {
+   "at": "2026-12-07T07:30:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Hozier's Too Sweet on Dua Lipa's Houdini 🎩 Hozier or Dua, who owns th…"
+  },
+  {
+   "at": "2026-12-07T07:30:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Hozier's Too Sweet on Dua Lipa's Houdini 🎩 Hozier or Dua, who owns th…"
+  },
+  {
+   "at": "2026-12-07T07:20:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu 💸 Wizkid…"
+  },
+  {
+   "at": "2026-12-07T07:20:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu 💸 Wizkid…"
+  },
+  {
+   "at": "2026-12-07T07:10:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Rema's FUN on Master KG's Jerusalema 🔥 Afrobeats or Amapiano, who win…"
+  },
+  {
+   "at": "2026-12-07T07:10:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Rema's FUN on Master KG's Jerusalema 🔥 Afrobeats or Amapiano, who win…"
+  },
+  {
+   "at": "2026-12-07T07:00:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos or…"
+  },
+  {
+   "at": "2026-12-07T07:00:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos or…"
+  },
+  {
+   "at": "2026-12-07T06:50:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…"
+  },
+  {
+   "at": "2026-12-07T06:50:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…"
+  },
+  {
+   "at": "2026-12-07T06:40:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Megan Thee Stallion's Mamushi on Future's Like That beat 🐍 Megan or F…"
+  },
+  {
+   "at": "2026-12-07T06:40:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Megan Thee Stallion's Mamushi on Future's Like That beat 🐍 Megan or F…"
+  },
+  {
+   "at": "2026-12-07T06:30:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Megan Thee Stallion's Body on Drake's Nice For What 🍑 Hot Girl Summer…"
+  },
+  {
+   "at": "2026-12-07T06:30:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Megan Thee Stallion's Body on Drake's Nice For What 🍑 Hot Girl Summer…"
+  },
+  {
+   "at": "2026-12-07T06:20:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "21 Savage's redrum on Eminem's Till I Collapse 💀 Gym playlist or car…"
+  }
+ ],
+ "next": [
+  {
+   "at": "2026-12-26T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "Kim had $310 in holiday returns and the deadlines passed. 🎁",
    "nets": [
-    "youtube",
-    "tiktok",
-    "instagram",
-    "facebook"
+    "bluesky"
    ]
   },
   {
-   "at": "2026-12-07T08:23:00",
-   "brand": "IBIZA",
-   "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬",
+   "at": "2026-12-26T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "Kim had $310 in holiday returns. The deadlines passed. 🎁",
    "nets": [
-    "twitter",
+    "facebook",
+    "instagram",
+    "tiktok",
+    "youtube",
     "threads"
+   ]
+  },
+  {
+   "at": "2026-12-30T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "Rachel's reset lasted 6 days. 🥗",
+   "nets": [
+    "facebook",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "threads",
+    "bluesky"
    ]
   }
  ],
- "pendingTotal": 66
+ "pendingTotal": 12
 }
