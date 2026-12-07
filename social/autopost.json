@@ -1,19 +1,63 @@
 {
- "checked": "2026-12-07T06:58:57Z",
+ "checked": "2026-12-07T13:00:50Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 0,
-   "failed": 0,
-   "pending": 0,
+   "published": 147,
+   "failed": 21,
+   "pending": 54,
    "drafts": 0,
-   "nets": {},
-   "reasons": [],
-   "lastOk": null,
-   "lastFail": null,
-   "status": "idle",
+   "nets": {
+    "youtube": {
+     "published": 20,
+     "failed": 8,
+     "pending": 9
+    },
+    "tiktok": {
+     "published": 15,
+     "failed": 13,
+     "pending": 9
+    },
+    "instagram": {
+     "published": 28,
+     "failed": 0,
+     "pending": 9
+    },
+    "facebook": {
+     "published": 28,
+     "failed": 0,
+     "pending": 9
+    },
+    "twitter": {
+     "published": 28,
+     "failed": 0,
+     "pending": 9
+    },
+    "threads": {
+     "published": 28,
+     "failed": 0,
+     "pending": 9
+    }
+   },
+   "reasons": [
+    {
+     "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+     "fix": "",
+     "n": 13,
+     "last": "2026-12-07T06:50:00"
+    },
+    {
+     "why": "Metricool plan limit reached",
+     "fix": "Upgrade Metricool (Starter has unlimited posts), or wait for the monthly reset",
+     "n": 8,
+     "last": "2026-12-07T06:50:00"
+    }
+   ],
+   "lastOk": "2026-12-07T06:53:00",
+   "lastFail": "2026-12-07T06:50:00",
+   "status": "ok",
    "blocking": null
   },
   {
@@ -22,43 +66,38 @@
    "ibiza": false,
    "published": 53,
    "failed": 57,
-   "pending": 209,
-   "drafts": 0,
+   "pending": 12,
+   "drafts": 212,
    "nets": {
     "instagram": {
      "published": 13,
      "failed": 14,
-     "pending": 34
+     "pending": 2
     },
     "youtube": {
      "published": 12,
      "failed": 7,
-     "pending": 34
+     "pending": 2
     },
     "facebook": {
      "published": 12,
      "failed": 12,
-     "pending": 34
+     "pending": 2
     },
     "threads": {
      "published": 13,
      "failed": 6,
-     "pending": 34
+     "pending": 2
     },
     "tiktok": {
      "published": 3,
      "failed": 8,
-     "pending": 34
+     "pending": 2
     },
     "bluesky": {
      "published": 0,
      "failed": 10,
-     "pending": 34
-    },
-    "linkedin": {
-     "published": 0,
-     "failed": 0,
-     "pending": 5
+     "pending": 2
     }
    },
    "reasons": [
@@ -101,32 +140,179 @@
  ],
  "failures": [
   {
+   "at": "2026-12-07T06:50:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…"
+  },
+  {
+   "at": "2026-12-07T06:50:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…"
+  },
+  {
+   "at": "2026-12-07T06:40:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Megan Thee Stallion's Mamushi on Future's Like That beat 🐍 Megan or F…"
+  },
+  {
+   "at": "2026-12-07T06:40:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Megan Thee Stallion's Mamushi on Future's Like That beat 🐍 Megan or F…"
+  },
+  {
+   "at": "2026-12-07T06:30:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Megan Thee Stallion's Body on Drake's Nice For What 🍑 Hot Girl Summer…"
+  },
+  {
+   "at": "2026-12-07T06:30:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Megan Thee Stallion's Body on Drake's Nice For What 🍑 Hot Girl Summer…"
+  },
+  {
+   "at": "2026-12-07T06:20:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "21 Savage's redrum on Eminem's Till I Collapse 💀 Gym playlist or car…"
+  },
+  {
+   "at": "2026-12-07T06:20:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "21 Savage's redrum on Eminem's Till I Collapse 💀 Gym playlist or car…"
+  },
+  {
+   "at": "2026-12-07T06:10:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Doja Cat × Eminem on ONE beat 😮 Kiss Me More meets Without Me Doja or…"
+  },
+  {
+   "at": "2026-12-07T06:10:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Doja Cat × Eminem on ONE beat 😮 Kiss Me More meets Without Me Doja or…"
+  },
+  {
+   "at": "2026-12-07T06:00:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…"
+  },
+  {
+   "at": "2026-12-07T06:00:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…"
+  },
+  {
+   "at": "2026-12-07T05:50:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺 Kendrick or Ushe…"
+  },
+  {
+   "at": "2026-12-07T05:50:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺 Kendrick or Ushe…"
+  },
+  {
+   "at": "2026-12-07T05:40:00",
+   "brand": "IBIZA",
+   "net": "youtube",
+   "why": "Metricool plan limit reached",
+   "text": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎 Did this blend…"
+  },
+  {
+   "at": "2026-12-07T05:40:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎 Did this blend…"
+  },
+  {
+   "at": "2026-12-07T05:30:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat 🐕 Classic or rem…"
+  },
+  {
+   "at": "2026-12-07T05:20:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Busta Rhymes × Cardi B on ONE beat 🔥 Break Ya Neck meets Up Old schoo…"
+  },
+  {
+   "at": "2026-12-07T05:10:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat 🌊 Doechii or…"
+  },
+  {
+   "at": "2026-12-07T04:53:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Central Cee × GloRilla in GTA VI 🎮 Which rapper belongs in GTA VI? 👇…"
+  },
+  {
+   "at": "2026-12-07T04:43:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "Auto publish failed. This TikTok creator has made too many posts via…",
+   "text": "Lil Wayne and 2Pac on Additup's Gangsta B*tch beat 🐐🐐 Wayne or Pac? O…"
+  },
+  {
    "at": "2026-12-06T18:00:00",
    "brand": "Daniel Cognitive Ai",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "POV: Mia sold 11 candles last December. Orders by DM. Half got lost."
+   "text": "POV: Mia sold 11 candles last December."
   },
   {
    "at": "2026-12-06T18:00:00",
    "brand": "Daniel Cognitive Ai",
    "net": "bluesky",
    "why": "Account email not confirmed",
-   "text": "Mia sold 11 candles last December. Orders by DM, half got lost."
+   "text": "Mia sold 11 candles (Bluesky)"
   },
   {
    "at": "2026-12-06T08:00:00",
    "brand": "Daniel Cognitive Ai",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Mike plows 40 driveways a night. Every booking came in by text."
+   "text": "Mike plows 40 driveways a night."
   },
   {
    "at": "2026-12-06T08:00:00",
    "brand": "Daniel Cognitive Ai",
    "net": "bluesky",
    "why": "Account email not confirmed",
-   "text": "Mike plows 40 driveways a night and took every booking by text."
+   "text": "Mike plows 40 driveways a night (Bluesky)"
   },
   {
    "at": "2026-12-05T18:00:00",
@@ -162,345 +348,203 @@
    "net": "facebook",
    "why": "Metricool plan limit reached",
    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸…"
-  },
-  {
-   "at": "2026-12-05T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "bluesky",
-   "why": "Metricool plan limit reached",
-   "text": "Jade saved $0 in 2026. Promised in January, gone by February. 💸 One s…"
-  },
-  {
-   "at": "2026-12-05T09:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "facebook",
-   "why": "Metricool plan limit reached",
-   "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄 Comments, DMs,…"
-  },
-  {
-   "at": "2026-12-05T09:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "instagram",
-   "why": "Metricool plan limit reached",
-   "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄 Comments, DMs,…"
-  },
-  {
-   "at": "2026-12-05T09:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "tiktok",
-   "why": "Metricool plan limit reached",
-   "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄 Comments, DMs,…"
-  },
-  {
-   "at": "2026-12-05T09:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄 Comments, DMs,…"
-  },
-  {
-   "at": "2026-12-05T09:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "threads",
-   "why": "Metricool plan limit reached",
-   "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄 Comments, DMs,…"
-  },
-  {
-   "at": "2026-12-05T09:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "bluesky",
-   "why": "Metricool plan limit reached",
-   "text": "Ava sold out of ornament kits and still lost 60 orders. 🎄 One sentenc…"
-  },
-  {
-   "at": "2026-12-04T07:30:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "instagram",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Priya is owed $6,400. Three clients overdue. Zero reminders sent…"
-  },
-  {
-   "at": "2026-12-04T07:30:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "tiktok",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Priya is owed $6,400. Three clients overdue. Zero reminders sent…"
-  },
-  {
-   "at": "2026-12-04T07:30:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Priya is owed $6,400. Three clients overdue. Zero reminders sent…"
-  },
-  {
-   "at": "2026-12-04T07:30:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "threads",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Priya is owed $6,400. Three clients overdue. Zero reminders sent…"
-  },
-  {
-   "at": "2026-12-04T07:30:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "facebook",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Priya is owed $6,400. Three clients overdue. Zero reminders sent…"
-  },
-  {
-   "at": "2026-12-04T07:30:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "bluesky",
-   "why": "Metricool plan limit reached",
-   "text": "Priya is owed $6,400. Three clients overdue, zero reminders sent. 😮‍💨…"
-  },
-  {
-   "at": "2026-12-04T05:56:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "instagram",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Dave missed 11 calls under one sink. Every missed call, someone…"
-  },
-  {
-   "at": "2026-12-04T05:56:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "tiktok",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Dave missed 11 calls under one sink. Every missed call, someone…"
-  },
-  {
-   "at": "2026-12-04T05:56:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Dave missed 11 calls under one sink. Every missed call, someone…"
-  },
-  {
-   "at": "2026-12-04T05:56:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "threads",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Dave missed 11 calls under one sink. Every missed call, someone…"
-  },
-  {
-   "at": "2026-12-04T05:56:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "facebook",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Dave missed 11 calls under one sink. Every missed call, someone…"
-  },
-  {
-   "at": "2026-12-04T05:56:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "bluesky",
-   "why": "Metricool plan limit reached",
-   "text": "Dave missed 11 calls under one sink. Every missed call, someone else'…"
-  },
-  {
-   "at": "2026-12-04T05:44:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "instagram",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Sam quit every resolution by Jan 9. New year. Same story. 📅 One…"
-  },
-  {
-   "at": "2026-12-04T05:44:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "tiktok",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Sam quit every resolution by Jan 9. New year. Same story. 📅 One…"
   }
  ],
  "next": [
   {
    "at": "2026-12-07T07:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Chris sent 83 job applications. No system.",
+   "brand": "IBIZA",
+   "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos or…",
    "nets": [
-    "facebook",
-    "instagram",
-    "tiktok",
     "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "at": "2026-12-07T07:03:00",
+   "brand": "IBIZA",
+   "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos or…",
+   "nets": [
+    "twitter",
     "threads"
    ]
   },
   {
-   "at": "2026-12-07T07:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Chris sent 83 job applications with no system.",
+   "at": "2026-12-07T07:10:00",
+   "brand": "IBIZA",
+   "text": "Rema's FUN on Master KG's Jerusalema 🔥 Afrobeats or Amapiano, who win…",
    "nets": [
-    "bluesky"
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
    ]
   },
   {
-   "at": "2026-12-07T10:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "One sentence. A real coffee roastery website — built live, start to f…",
+   "at": "2026-12-07T07:13:00",
+   "brand": "IBIZA",
+   "text": "Rema's FUN on Master KG's Jerusalema 🔥 Afrobeats or Amapiano, who win…",
    "nets": [
-    "instagram",
-    "tiktok",
-    "youtube",
+    "twitter",
     "threads"
    ]
   },
   {
-   "at": "2026-12-07T10:15:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Ever wonder how fast a business could get online?",
+   "at": "2026-12-07T07:20:00",
+   "brand": "IBIZA",
+   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu 💸 Wizkid…",
+   "nets": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "at": "2026-12-07T07:23:00",
+   "brand": "IBIZA",
+   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu 💸 Wizkid…",
+   "nets": [
+    "twitter",
+    "threads"
+   ]
+  },
+  {
+   "at": "2026-12-07T07:30:00",
+   "brand": "IBIZA",
+   "text": "Hozier's Too Sweet on Dua Lipa's Houdini 🎩 Hozier or Dua, who owns th…",
+   "nets": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "at": "2026-12-07T07:33:00",
+   "brand": "IBIZA",
+   "text": "Hozier's Too Sweet on Dua Lipa's Houdini 🎩 Hozier or Dua, who owns th…",
+   "nets": [
+    "twitter",
+    "threads"
+   ]
+  },
+  {
+   "at": "2026-12-07T07:40:00",
+   "brand": "IBIZA",
+   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 🎧 Full…",
+   "nets": [
+    "youtube"
+   ]
+  },
+  {
+   "at": "2026-12-07T07:40:00",
+   "brand": "IBIZA",
+   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 💬 Comme…",
+   "nets": [
+    "tiktok",
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-07T07:40:00",
+   "brand": "IBIZA",
+   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 Tell us…",
    "nets": [
     "facebook"
    ]
   },
   {
-   "at": "2026-12-07T10:30:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "One sentence in. A working coffee roastery website out.",
+   "at": "2026-12-07T07:43:00",
+   "brand": "IBIZA",
+   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 Reply I…",
    "nets": [
-    "linkedin"
+    "twitter",
+    "threads"
    ]
   },
   {
-   "at": "2026-12-07T10:45:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "One sentence. A real coffee roastery website — built live. Real time,…",
+   "at": "2026-12-07T07:50:00",
+   "brand": "IBIZA",
+   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
    "nets": [
-    "bluesky"
-   ]
-  },
-  {
-   "at": "2026-12-07T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "POV: Rent was due before the sales came in. Good month on paper.",
-   "nets": [
-    "instagram",
-    "tiktok",
     "youtube",
-    "threads",
+    "tiktok",
+    "instagram",
     "facebook"
    ]
   },
   {
-   "at": "2026-12-07T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Rent was due before the sales came in. Good month on paper, empty on…",
+   "at": "2026-12-07T07:53:00",
+   "brand": "IBIZA",
+   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
    "nets": [
-    "bluesky"
-   ]
-  },
-  {
-   "at": "2026-12-08T07:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "30 parents texting about winter-break tutoring.",
-   "nets": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "youtube",
+    "twitter",
     "threads"
    ]
   },
   {
-   "at": "2026-12-08T07:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "30 parents texting about winter-break tutoring. One sentence to Daniel",
+   "at": "2026-12-07T08:00:00",
+   "brand": "IBIZA",
+   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋",
    "nets": [
-    "bluesky"
-   ]
-  },
-  {
-   "at": "2026-12-08T10:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "One sentence. A budget tracker with a live pie chart — built live, st…",
-   "nets": [
-    "instagram",
-    "tiktok",
     "youtube",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-08T10:15:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Managing money shouldn't need a developer.",
-   "nets": [
+    "tiktok",
+    "instagram",
     "facebook"
    ]
   },
   {
-   "at": "2026-12-08T10:30:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "One sentence in. A working budget tracker with a live pie chart out.",
+   "at": "2026-12-07T08:03:00",
+   "brand": "IBIZA",
+   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋",
    "nets": [
-    "linkedin"
-   ]
-  },
-  {
-   "at": "2026-12-08T10:45:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "One sentence. A budget tracker with a live pie chart. Real time, real…",
-   "nets": [
-    "bluesky"
-   ]
-  },
-  {
-   "at": "2026-12-08T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Best pizza in town. Google says 4.1",
-   "nets": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "youtube",
+    "twitter",
     "threads"
    ]
   },
   {
-   "at": "2026-12-08T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Best pizza in town. Google says 4.1. Happy people don't review, angry…",
+   "at": "2026-12-07T08:10:00",
+   "brand": "IBIZA",
+   "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas 💃",
    "nets": [
-    "bluesky"
-   ]
-  },
-  {
-   "at": "2026-12-09T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Maria copied 300 orders by hand. Copy. Paste. Typo. Again.",
-   "nets": [
-    "facebook",
-    "instagram",
-    "tiktok",
     "youtube",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-09T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Maria copied 300 orders by hand. Copy, paste, typo, again.",
-   "nets": [
-    "bluesky"
-   ]
-  },
-  {
-   "at": "2026-12-09T10:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "One sentence. A habit tracker app — built live, start to finish.",
-   "nets": [
-    "instagram",
     "tiktok",
-    "youtube",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-09T10:15:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Building better habits shouldn't need a dev team.",
-   "nets": [
+    "instagram",
     "facebook"
+   ]
+  },
+  {
+   "at": "2026-12-07T08:13:00",
+   "brand": "IBIZA",
+   "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas 💃",
+   "nets": [
+    "twitter",
+    "threads"
+   ]
+  },
+  {
+   "at": "2026-12-07T08:20:00",
+   "brand": "IBIZA",
+   "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬",
+   "nets": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "at": "2026-12-07T08:23:00",
+   "brand": "IBIZA",
+   "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬",
+   "nets": [
+    "twitter",
+    "threads"
    ]
   }
  ],
- "pendingTotal": 209
+ "pendingTotal": 66
 }

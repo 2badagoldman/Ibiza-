@@ -5,7 +5,7 @@
   "url": "https://www.facebook.com/1468989209635840"
  },
  "via": "Metricool · IBIZA brand",
- "updated": "2026-12-07T06:58:57Z",
+ "updated": "2026-12-07T13:00:50Z",
  "daily": [
   [
    "2026-12-05",
@@ -15,10 +15,17 @@
    null
   ],
   [
+   "2026-12-06",
+   0,
+   null,
+   6,
+   null
+  ],
+  [
    "2026-12-07",
    null,
    0,
-   0,
+   null,
    0
   ]
  ],
@@ -28,9 +35,9 @@
   "note": "Personal profiles can't be connected (Facebook only shares Page data). Share profile videos to the Ibizadj page and they count here."
  },
  "totals": {
-  "days": 2,
-  "followers": 0,
-  "gained": 0,
+  "days": 3,
+  "followers": 6,
+  "gained": 6,
   "lost": 0,
   "views": 0,
   "views7": 0,
