@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-08T13:01:12Z",
+ "updated": "2026-12-08T19:01:44Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 8 2026, via linked TikTok account)",
   "Tokchart worldwide TikTok chart, Dec 8 2026 (videos/day + 7-day growth)",
@@ -991,7 +991,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-08T13:01:12Z",
+  "updated": "2026-12-08T19:01:44Z",
   "daily": [
    [
     "2026-12-05",
@@ -1590,15 +1590,15 @@
   }
  },
  "autopost": {
-  "checked": "2026-12-08T13:01:12Z",
+  "checked": "2026-12-08T19:01:44Z",
   "brands": [
    {
     "id": "8616056",
     "name": "IBIZA",
     "ibiza": true,
-    "published": 178,
-    "failed": 5,
-    "pending": 111,
+    "published": 180,
+    "failed": 6,
+    "pending": 108,
     "drafts": 0,
     "nets": {
      "facebook": {
@@ -1607,19 +1607,19 @@
       "pending": 0
      },
      "instagram": {
-      "published": 37,
+      "published": 38,
       "failed": 0,
-      "pending": 37
+      "pending": 36
      },
      "tiktok": {
       "published": 15,
-      "failed": 0,
-      "pending": 37
+      "failed": 1,
+      "pending": 36
      },
      "youtube": {
-      "published": 20,
+      "published": 21,
       "failed": 0,
-      "pending": 37
+      "pending": 36
      },
      "twitter": {
       "published": 32,
@@ -1634,14 +1634,20 @@
     },
     "reasons": [
      {
+      "why": "The post has high spamming risk.",
+      "fix": "",
+      "n": 1,
+      "last": "2026-12-08T10:05:00"
+     },
+     {
       "why": "Could not publish tweet: 503 Service Unavailable",
       "fix": "",
       "n": 5,
       "last": "2026-12-07T08:23:00"
      }
     ],
-    "lastOk": "2026-12-07T08:23:00",
-    "lastFail": "2026-12-07T08:23:00",
+    "lastOk": "2026-12-08T10:10:00",
+    "lastFail": "2026-12-08T10:05:00",
     "status": "ok",
     "blocking": null
    },
@@ -1713,6 +1719,13 @@
   ],
   "failures": [
    {
+    "at": "2026-12-08T10:05:00",
+    "brand": "IBIZA",
+    "net": "tiktok",
+    "why": "The post has high spamming risk.",
+    "text": "Play this one LOUD 🔊 The #1 and #2 Christmas songs on ONE beat 🎄 Last…"
+   },
+   {
     "at": "2026-12-07T08:23:00",
     "brand": "IBIZA",
     "net": "twitter",
@@ -1738,157 +1751,133 @@
     "brand": "IBIZA",
     "net": "twitter",
     "why": "Could not publish tweet: 503 Service Unavailable",
-    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸"
+    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…"
    },
    {
     "at": "2026-12-07T07:43:00",
     "brand": "IBIZA",
     "net": "twitter",
     "why": "Could not publish tweet: 503 Service Unavailable",
-    "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸"
+    "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 Reply I…"
    },
    {
     "at": "2026-12-06T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "POV: Mia sold 11 candles last December."
+    "text": "POV: Mia sold 11 candles last December. Orders by DM. Half got lost.…"
    },
    {
     "at": "2026-12-06T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "bluesky",
     "why": "Account email not confirmed",
-    "text": "Mia sold 11 candles last December."
+    "text": "Mia sold 11 candles last December. Orders by DM, half got lost. 🕯️"
    },
    {
     "at": "2026-12-06T08:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Mike plows 40 driveways a night."
+    "text": "Mike plows 40 driveways a night. Every booking came in by text. ❄️"
    },
    {
     "at": "2026-12-06T08:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "bluesky",
     "why": "Account email not confirmed",
-    "text": "Mike plows 40 driveways a night."
+    "text": "Mike plows 40 driveways a night and took every booking by text. ❄️"
    },
    {
     "at": "2026-12-05T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "instagram",
     "why": "Metricool plan limit reached",
-    "text": "POV: Jade saved $0 in 2026."
+    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
    },
    {
     "at": "2026-12-05T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "tiktok",
     "why": "Metricool plan limit reached",
-    "text": "POV: Jade saved $0 in 2026."
+    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
    },
    {
     "at": "2026-12-05T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "youtube",
     "why": "Metricool plan limit reached",
-    "text": "POV: Jade saved $0 in 2026."
+    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
    },
    {
     "at": "2026-12-05T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "threads",
     "why": "Metricool plan limit reached",
-    "text": "POV: Jade saved $0 in 2026."
+    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
    },
    {
     "at": "2026-12-05T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "facebook",
     "why": "Metricool plan limit reached",
-    "text": "POV: Jade saved $0 in 2026."
+    "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
    },
    {
     "at": "2026-12-05T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "bluesky",
     "why": "Metricool plan limit reached",
-    "text": "Jade saved $0 in 2026."
+    "text": "Jade saved $0 in 2026. Promised in January, gone by February. 💸"
    },
    {
     "at": "2026-12-05T09:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "facebook",
     "why": "Metricool plan limit reached",
-    "text": "Ava sold out of ornament kits. Still lost 60 orders."
+    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
    },
    {
     "at": "2026-12-05T09:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "instagram",
     "why": "Metricool plan limit reached",
-    "text": "Ava sold out of ornament kits. Still lost 60 orders."
+    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
    },
    {
     "at": "2026-12-05T09:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "tiktok",
     "why": "Metricool plan limit reached",
-    "text": "Ava sold out of ornament kits. Still lost 60 orders."
+    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
    },
    {
     "at": "2026-12-05T09:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "youtube",
     "why": "Metricool plan limit reached",
-    "text": "Ava sold out of ornament kits. Still lost 60 orders."
+    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
    },
    {
     "at": "2026-12-05T09:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "threads",
     "why": "Metricool plan limit reached",
-    "text": "Ava sold out of ornament kits. Still lost 60 orders."
+    "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
    },
    {
     "at": "2026-12-05T09:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "bluesky",
     "why": "Metricool plan limit reached",
-    "text": "Ava sold out of ornament kits and still lost 60 orders."
+    "text": "Ava sold out of ornament kits and still lost 60 orders. 🎄"
    }
   ],
   "next": [
    {
-    "at": "2026-12-08T10:00:00",
-    "brand": "IBIZA",
-    "text": "The #1 and #2 Christmas songs on ONE beat",
-    "nets": [
-     "youtube"
-    ]
-   },
-   {
-    "at": "2026-12-08T10:05:00",
-    "brand": "IBIZA",
-    "text": "The #1 and #2 Christmas songs on ONE beat",
-    "nets": [
-     "tiktok"
-    ]
-   },
-   {
-    "at": "2026-12-08T10:10:00",
-    "brand": "IBIZA",
-    "text": "The #1 and #2 Christmas songs on ONE beat",
-    "nets": [
-     "instagram"
-    ]
-   },
-   {
     "at": "2026-12-08T13:00:00",
     "brand": "IBIZA",
-    "text": "Feel Alright",
+    "text": "Wait for the drop 👀 What if Wizkid and Rema made Feel Alright togethe…",
     "nets": [
      "youtube"
     ]
@@ -1896,7 +1885,7 @@
    {
     "at": "2026-12-08T13:05:00",
     "brand": "IBIZA",
-    "text": "Feel Alright",
+    "text": "Wait for the drop 👀 What if Wizkid and Rema made Feel Alright togethe…",
     "nets": [
      "tiktok"
     ]
@@ -1904,7 +1893,7 @@
    {
     "at": "2026-12-08T13:10:00",
     "brand": "IBIZA",
-    "text": "Feel Alright",
+    "text": "Wait for the drop 👀 What if Wizkid and Rema made Feel Alright togethe…",
     "nets": [
      "instagram"
     ]
@@ -1912,7 +1901,7 @@
    {
     "at": "2026-12-08T19:00:00",
     "brand": "IBIZA",
-    "text": "luther x Million Dollar Baby",
+    "text": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎",
     "nets": [
      "youtube"
     ]
@@ -1920,7 +1909,7 @@
    {
     "at": "2026-12-08T19:05:00",
     "brand": "IBIZA",
-    "text": "luther x Million Dollar Baby",
+    "text": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎",
     "nets": [
      "tiktok"
     ]
@@ -1928,7 +1917,7 @@
    {
     "at": "2026-12-08T19:10:00",
     "brand": "IBIZA",
-    "text": "luther x Million Dollar Baby",
+    "text": "This shouldn't work… but it does 😳 Kendrick Lamar & SZA's luther on M…",
     "nets": [
      "instagram"
     ]
@@ -1936,7 +1925,7 @@
    {
     "at": "2026-12-09T10:00:00",
     "brand": "IBIZA",
-    "text": "Mariah x Feliz Navidad",
+    "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄",
     "nets": [
      "youtube"
     ]
@@ -1944,7 +1933,7 @@
    {
     "at": "2026-12-09T10:05:00",
     "brand": "IBIZA",
-    "text": "Mariah x Feliz Navidad",
+    "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄",
     "nets": [
      "tiktok"
     ]
@@ -1952,7 +1941,7 @@
    {
     "at": "2026-12-09T10:10:00",
     "brand": "IBIZA",
-    "text": "Mariah x Feliz Navidad",
+    "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄",
     "nets": [
      "instagram"
     ]
@@ -1960,7 +1949,7 @@
    {
     "at": "2026-12-09T13:00:00",
     "brand": "IBIZA",
-    "text": "Water x Under The Influence",
+    "text": "Tyla's Water on Chris Brown's Under The Influence 💧",
     "nets": [
      "youtube"
     ]
@@ -1968,7 +1957,7 @@
    {
     "at": "2026-12-09T13:05:00",
     "brand": "IBIZA",
-    "text": "Water x Under The Influence",
+    "text": "Tyla's Water on Chris Brown's Under The Influence 💧",
     "nets": [
      "tiktok"
     ]
@@ -1976,7 +1965,7 @@
    {
     "at": "2026-12-09T13:10:00",
     "brand": "IBIZA",
-    "text": "Water x Under The Influence",
+    "text": "Nobody was ready for this one 🔥 Tyla's Water on Chris Brown's Under T…",
     "nets": [
      "instagram"
     ]
@@ -1984,7 +1973,7 @@
    {
     "at": "2026-12-09T19:00:00",
     "brand": "IBIZA",
-    "text": "Not Like Us x Paint The Town Red",
+    "text": "Turn your sound ON 🎧 Kendrick × Doja Cat on ONE beat 🔴 Not Like Us me…",
     "nets": [
      "youtube"
     ]
@@ -1992,7 +1981,7 @@
    {
     "at": "2026-12-09T19:05:00",
     "brand": "IBIZA",
-    "text": "Not Like Us x Paint The Town Red",
+    "text": "Turn your sound ON 🎧 Kendrick × Doja Cat on ONE beat 🔴 Not Like Us me…",
     "nets": [
      "tiktok"
     ]
@@ -2000,7 +1989,7 @@
    {
     "at": "2026-12-09T19:10:00",
     "brand": "IBIZA",
-    "text": "Not Like Us x Paint The Town Red",
+    "text": "Turn your sound ON 🎧 Kendrick × Doja Cat on ONE beat 🔴 Not Like Us me…",
     "nets": [
      "instagram"
     ]
@@ -2008,7 +1997,7 @@
    {
     "at": "2026-12-10T10:00:00",
     "brand": "IBIZA",
-    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
+    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸",
     "nets": [
      "youtube"
     ]
@@ -2016,12 +2005,36 @@
    {
     "at": "2026-12-10T10:05:00",
     "brand": "IBIZA",
-    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
+    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸",
+    "nets": [
+     "tiktok"
+    ]
+   },
+   {
+    "at": "2026-12-10T10:10:00",
+    "brand": "IBIZA",
+    "text": "Nobody was ready for this one 🔥 Taylor Swift's Shake It Off on Djo's…",
+    "nets": [
+     "instagram"
+    ]
+   },
+   {
+    "at": "2026-12-10T13:00:00",
+    "brand": "IBIZA",
+    "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
+    "nets": [
+     "youtube"
+    ]
+   },
+   {
+    "at": "2026-12-10T13:05:00",
+    "brand": "IBIZA",
+    "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
     "nets": [
      "tiktok"
     ]
    }
   ],
-  "pendingTotal": 123
+  "pendingTotal": 120
  }
 }
