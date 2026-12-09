@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-09T13:00:35Z",
+ "checked": "2026-12-09T19:00:46Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 184,
-   "failed": 8,
-   "pending": 102,
+   "published": 186,
+   "failed": 9,
+   "pending": 99,
    "drafts": 0,
    "nets": {
     "facebook": {
@@ -16,19 +16,19 @@
      "pending": 0
     },
     "instagram": {
-     "published": 40,
+     "published": 41,
      "failed": 0,
-     "pending": 34
+     "pending": 33
     },
     "tiktok": {
      "published": 15,
-     "failed": 3,
-     "pending": 34
+     "failed": 4,
+     "pending": 33
     },
     "youtube": {
-     "published": 23,
+     "published": 24,
      "failed": 0,
-     "pending": 34
+     "pending": 33
     },
     "twitter": {
      "published": 32,
@@ -45,8 +45,8 @@
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 3,
-     "last": "2026-12-08T19:05:00"
+     "n": 4,
+     "last": "2026-12-09T10:05:00"
     },
     {
      "why": "Could not publish tweet: 503 Service Unavailable",
@@ -55,8 +55,8 @@
      "last": "2026-12-07T08:23:00"
     }
    ],
-   "lastOk": "2026-12-08T19:10:00",
-   "lastFail": "2026-12-08T19:05:00",
+   "lastOk": "2026-12-09T10:10:00",
+   "lastFail": "2026-12-09T10:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -67,7 +67,7 @@
    "published": 8,
    "failed": 4,
    "pending": 12,
-   "drafts": 220,
+   "drafts": 212,
    "nets": {
     "facebook": {
      "published": 2,
@@ -122,6 +122,13 @@
  ],
  "failures": [
   {
+   "at": "2026-12-09T10:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄 the…"
+  },
+  {
    "at": "2026-12-08T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
@@ -133,14 +140,14 @@
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "What if Wizkid and Rema made Feel Alright together? 🦅🔥"
+   "text": "Wait for the drop 👀 What if Wizkid and Rema made Feel Alright togethe…"
   },
   {
    "at": "2026-12-08T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "The #1 and #2 Christmas songs on ONE beat 🎄 Last Christmas × All I Wa…"
+   "text": "Play this one LOUD 🔊 The #1 and #2 Christmas songs on ONE beat 🎄 Last…"
   },
   {
    "at": "2026-12-07T08:23:00",
@@ -208,30 +215,6 @@
  ],
  "next": [
   {
-   "at": "2026-12-09T10:00:00",
-   "brand": "IBIZA",
-   "text": "Mariah × Feliz Navidad on ONE beat 🎄 the Christmas mashup your playli…",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-09T10:05:00",
-   "brand": "IBIZA",
-   "text": "Mariah × Feliz Navidad on ONE beat 🎄 the Christmas mashup your playli…",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-09T10:10:00",
-   "brand": "IBIZA",
-   "text": "Mariah × Feliz Navidad on ONE beat 🎄 the Christmas mashup your playli…",
-   "nets": [
-    "instagram"
-   ]
-  },
-  {
    "at": "2026-12-09T13:00:00",
    "brand": "IBIZA",
    "text": "Tyla's Water on Chris Brown's Under The Influence 💧",
@@ -250,7 +233,7 @@
   {
    "at": "2026-12-09T13:10:00",
    "brand": "IBIZA",
-   "text": "Tyla's Water on Chris Brown's Under The Influence 💧",
+   "text": "Nobody was ready for this one 🔥 Tyla's Water on Chris Brown's Under T…",
    "nets": [
     "instagram"
    ]
@@ -258,7 +241,7 @@
   {
    "at": "2026-12-09T19:00:00",
    "brand": "IBIZA",
-   "text": "Kendrick × Doja Cat on ONE beat 🔴 Not Like Us meets Paint The Town Red",
+   "text": "Turn your sound ON 🎧 Kendrick × Doja Cat on ONE beat 🔴 Not Like Us me…",
    "nets": [
     "youtube"
    ]
@@ -266,7 +249,7 @@
   {
    "at": "2026-12-09T19:05:00",
    "brand": "IBIZA",
-   "text": "Kendrick × Doja Cat on ONE beat 🔴 Not Like Us meets Paint The Town Red",
+   "text": "Turn your sound ON 🎧 Kendrick × Doja Cat on ONE beat 🔴 Not Like Us me…",
    "nets": [
     "tiktok"
    ]
@@ -274,7 +257,7 @@
   {
    "at": "2026-12-09T19:10:00",
    "brand": "IBIZA",
-   "text": "Kendrick × Doja Cat on ONE beat 🔴 Not Like Us meets Paint The Town Red",
+   "text": "Turn your sound ON 🎧 Kendrick × Doja Cat on ONE beat 🔴 Not Like Us me…",
    "nets": [
     "instagram"
    ]
@@ -298,7 +281,7 @@
   {
    "at": "2026-12-10T10:10:00",
    "brand": "IBIZA",
-   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸",
+   "text": "Nobody was ready for this one 🔥 Taylor Swift's Shake It Off on Djo's…",
    "nets": [
     "instagram"
    ]
@@ -306,7 +289,7 @@
   {
    "at": "2026-12-10T13:00:00",
    "brand": "IBIZA",
-   "text": "Kendrick's Not Like Us on Skepta & Wizkid's Energy beat 🇺🇸🇬🇧🇳🇬",
+   "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
    "nets": [
     "youtube"
    ]
@@ -314,7 +297,7 @@
   {
    "at": "2026-12-10T13:05:00",
    "brand": "IBIZA",
-   "text": "Kendrick's Not Like Us on Skepta & Wizkid's Energy beat 🇺🇸🇬🇧🇳🇬",
+   "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
    "nets": [
     "tiktok"
    ]
@@ -322,7 +305,7 @@
   {
    "at": "2026-12-10T13:10:00",
    "brand": "IBIZA",
-   "text": "Kendrick's Not Like Us on Skepta & Wizkid's Energy beat 🇺🇸🇬🇧🇳🇬",
+   "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
    "nets": [
     "instagram"
    ]
@@ -346,7 +329,7 @@
   {
    "at": "2026-12-10T19:10:00",
    "brand": "IBIZA",
-   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋",
+   "text": "Turn your sound ON 🎧 Sabrina Carpenter's Taste on Kenya Grace's Stran…",
    "nets": [
     "instagram"
    ]
@@ -366,7 +349,31 @@
    "nets": [
     "tiktok"
    ]
+  },
+  {
+   "at": "2026-12-11T10:10:00",
+   "brand": "IBIZA",
+   "text": "Turn your sound ON 🎧 Kanye West's Stronger on Dua Lipa's Levitating ✨…",
+   "nets": [
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-11T13:00:00",
+   "brand": "IBIZA",
+   "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬 Fireboy or Rema, who made t…",
+   "nets": [
+    "youtube"
+   ]
+  },
+  {
+   "at": "2026-12-11T13:05:00",
+   "brand": "IBIZA",
+   "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬 Fireboy or Rema, who made t…",
+   "nets": [
+    "tiktok"
+   ]
   }
  ],
- "pendingTotal": 114
+ "pendingTotal": 111
 }
