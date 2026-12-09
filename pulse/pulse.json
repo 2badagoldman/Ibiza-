@@ -1,8 +1,12 @@
 {
  "v": 1,
- "week": "2026-12-08",
- "next": "2026-12-09",
+ "week": "2026-12-09",
+ "next": "2026-12-10",
  "sources": [
+  "Spotify daily charts via kworb, read Dec 9 via web (Lizzy's Chrome not connected): Nigeria Dec 7 (EF Moon Me Gan Gan +3 to #1, Kidd Carder & Mavo Big Bum Bum +10 to #9, Zinoleesky & Qing Madi Sisi Eko debut, scottyolorin ROCKSTAR/RANGE ROVER +8), US Dec 6 (Bublé Holly Jolly +4, Eartha Kitt +7, Malcolm Todd +5), Global Dec 6 (Katy Perry The One That Got Away, Sweater Weather +6, Ravyn Lenae Love Me Not)",
+  "tokchart TikTok worldwide Dec 9 2026 (Wham!, Mariah, Cochita Consentida, GDEE Alice, Boom Clap, Bonito Bonito, BbY WOW, Henrique Raul cinta si sokolil, Babydoll, Dilruba Dilnasheen); Yakap 2018 + Resenha dos Amigos 2.0 dropped out",
+  "New songs week of Dec 7-13 2026: Lana Del Rey Calico Christmas, LISA Christmas Came Early, Sienna Spiro The End of the World, Monaleo Parking Lot Pimpin, Joel Corry U Remind Me, Alan Walker/Khalid/ERA SOLITAIRE",
+  "IBIZA /api/pulse?op=report Dec 9 21:49 UTC: chart heat per lane; crowd plays afrobeats 173, china 49, hsm 38; no tune-outs or hooked songs yet",
   "Billboard Hot 100 dated Dec 12 2026, read Dec 8 on Lizzy's Chrome (Mariah back to #1, Christmas wave fills the top 15; debuts Kanye West Out Of My Mind, Carly Rae Jepsen Run Away With Me, Elton John & CMAT Step Into Christmas, FINNEAS My Moon My Man)",
   "Spotify daily charts via kworb, read Dec 8 on Lizzy's Chrome: Global Dec 6 (Wham! #1, GDEE Alice + Vince Guaraldi debuts, Queen Thank God It's Christmas +60), US Dec 6 (Brenda Lee #1), Nigeria Dec 6 (BNXN If You Like #1, EF Moon Me Gan Gan +20 to #4, Zinoleesky Banku Riddim/Activate, Zaylevelten Style)",
   "tokchart TikTok worldwide Dec 8 2026 (Wham!, Mariah, Cochita Consentida, Boom Clap, Bonito Bonito, GDEE Alice, Resenha dos Amigos 2.0, Babydoll, Yakap 2018, Coming Up Roses)",
@@ -53,6 +57,21 @@
    {
     "a": "Terry Apala",
     "t": "Mushin",
+    "st": "new"
+   },
+   {
+    "a": "Kidd Carder & Mavo",
+    "t": "Big Bum Bum",
+    "st": "new"
+   },
+   {
+    "a": "Zinoleesky & Qing Madi",
+    "t": "Sisi Eko",
+    "st": "new"
+   },
+   {
+    "a": "scottyolorin",
+    "t": "ROCKSTAR/RANGE ROVER",
     "st": "new"
    },
    {
@@ -298,6 +317,11 @@
     "st": "new"
    },
    {
+    "a": "Zinoleesky & Qing Madi",
+    "t": "Sisi Eko",
+    "st": "new"
+   },
+   {
     "a": "EF Moon",
     "t": "Me Gan Gan",
     "st": "hot"
@@ -479,6 +503,16 @@
    {
     "a": "Travis Scott",
     "t": "RHYNO",
+    "st": "new"
+   },
+   {
+    "a": "Monaleo",
+    "t": "Parking Lot Pimpin",
+    "st": "new"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "Are You In Love?",
     "st": "new"
    },
    {
@@ -741,6 +775,11 @@
     "st": "new"
    },
    {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "new"
+   },
+   {
     "a": "Olivia Rodrigo & Chappell Roan",
     "t": "Expectations",
     "st": "hot"
@@ -876,6 +915,11 @@
     "st": "hot"
    },
    {
+    "a": "Ravyn Lenae",
+    "t": "Love Me Not",
+    "st": "hot"
+   },
+   {
     "a": "Bella Kay",
     "t": "iloveitiloveitiloveit",
     "st": "core"
@@ -923,6 +967,16 @@
    {
     "a": "Djo",
     "t": "End of Beginning",
+    "st": "core"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "The One That Got Away",
+    "st": "core"
+   },
+   {
+    "a": "The Neighbourhood",
+    "t": "Sweater Weather",
     "st": "core"
    }
   ],
@@ -1331,6 +1385,16 @@
     "st": "new"
    },
    {
+    "a": "Joel Corry",
+    "t": "U Remind Me",
+    "st": "new"
+   },
+   {
+    "a": "Alan Walker, Khalid & ERA",
+    "t": "SOLITAIRE",
+    "st": "new"
+   },
+   {
     "a": "Imael Angel & Cali Bee",
     "t": "BAD TIMES",
     "st": "hot"
@@ -1453,8 +1517,13 @@
     "st": "new"
    },
    {
-    "a": "Eagles",
-    "t": "Please Come Home for Christmas",
+    "a": "LISA",
+    "t": "Christmas Came Early",
+    "st": "new"
+   },
+   {
+    "a": "Lana Del Rey",
+    "t": "Calico Christmas",
     "st": "new"
    },
    {
@@ -1560,6 +1629,31 @@
    {
     "a": "Michael Bublé",
     "t": "Holly Jolly Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Eartha Kitt",
+    "t": "Santa Baby",
+    "st": "hot"
+   },
+   {
+    "a": "Eagles",
+    "t": "Please Come Home for Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Perry Como & The Fontane Sisters",
+    "t": "It's Beginning to Look a Lot Like Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "John Williams",
+    "t": "Carol of the Bells",
+    "st": "core"
+   },
+   {
+    "a": "Bing Crosby & The Andrews Sisters",
+    "t": "Mele Kalikimaka",
     "st": "core"
    },
    {
@@ -1590,11 +1684,6 @@
    {
     "a": "Frank Sinatra",
     "t": "Jingle Bells",
-    "st": "core"
-   },
-   {
-    "a": "Eartha Kitt",
-    "t": "Santa Baby",
     "st": "core"
    },
    {
@@ -1655,13 +1744,8 @@
     "st": "new"
    },
    {
-    "a": "jikamarie",
-    "t": "Yakap 2018",
-    "st": "new"
-   },
-   {
-    "a": "Arapuca Hits",
-    "t": "Resenha dos Amigos 2.0",
+    "a": "Henrique Raul",
+    "t": "cinta si sokolil (Wetan Style)",
     "st": "new"
    },
    {
@@ -1818,6 +1902,16 @@
     "a": "Michael Jackson",
     "t": "Beat It",
     "st": "core"
+   },
+   {
+    "a": "jikamarie",
+    "t": "Yakap 2018",
+    "st": "cool"
+   },
+   {
+    "a": "Arapuca Hits",
+    "t": "Resenha dos Amigos 2.0",
+    "st": "cool"
    }
   ],
   "gospel": [
@@ -2238,14 +2332,14 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo & Chappell Roan",
-    "t": "Expectations",
-    "st": "hot",
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "new",
     "via": "pop"
    },
    {
-    "a": "KATSEYE",
-    "t": "Animal",
+    "a": "Olivia Rodrigo & Chappell Roan",
+    "t": "Expectations",
     "st": "hot",
     "via": "pop"
    },
@@ -2396,14 +2490,14 @@
     "via": "house"
    },
    {
-    "a": "jikamarie",
-    "t": "Yakap 2018",
+    "a": "Henrique Raul",
+    "t": "cinta si sokolil (Wetan Style)",
     "st": "new",
     "via": "tiktok"
    },
    {
-    "a": "Arapuca Hits",
-    "t": "Resenha dos Amigos 2.0",
+    "a": "Nico Salas",
+    "t": "Cochita Consentida",
     "st": "new",
     "via": "tiktok"
    },
@@ -2464,6 +2558,12 @@
     "via": "pop"
    },
    {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "new",
+    "via": "pop"
+   },
+   {
     "a": "Olivia Rodrigo & Chappell Roan",
     "t": "Expectations",
     "st": "hot",
@@ -2478,12 +2578,6 @@
    {
     "a": "Ariana Grande",
     "t": "petal",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Conan Gray",
-    "t": "Heather",
     "st": "hot",
     "via": "pop"
    },
@@ -2586,14 +2680,14 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo & Chappell Roan",
-    "t": "Expectations",
-    "st": "hot",
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "new",
     "via": "pop"
    },
    {
-    "a": "KATSEYE",
-    "t": "Animal",
+    "a": "Olivia Rodrigo & Chappell Roan",
+    "t": "Expectations",
     "st": "hot",
     "via": "pop"
    },
@@ -2628,9 +2722,9 @@
     "via": "hiphop"
    },
    {
-    "a": "Don Toliver, FKA twigs & Tame Impala",
-    "t": "VOGUE",
-    "st": "hot",
+    "a": "Monaleo",
+    "t": "Parking Lot Pimpin",
+    "st": "new",
     "via": "hiphop"
    },
    {
