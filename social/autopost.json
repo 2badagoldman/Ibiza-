@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-09T01:02:08Z",
+ "checked": "2026-12-09T06:59:57Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 182,
-   "failed": 7,
-   "pending": 105,
+   "published": 184,
+   "failed": 8,
+   "pending": 102,
    "drafts": 0,
    "nets": {
     "facebook": {
@@ -16,19 +16,19 @@
      "pending": 0
     },
     "instagram": {
-     "published": 39,
+     "published": 40,
      "failed": 0,
-     "pending": 35
+     "pending": 34
     },
     "tiktok": {
      "published": 15,
-     "failed": 2,
-     "pending": 35
+     "failed": 3,
+     "pending": 34
     },
     "youtube": {
-     "published": 22,
+     "published": 23,
      "failed": 0,
-     "pending": 35
+     "pending": 34
     },
     "twitter": {
      "published": 32,
@@ -45,8 +45,8 @@
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 2,
-     "last": "2026-12-08T13:05:00"
+     "n": 3,
+     "last": "2026-12-08T19:05:00"
     },
     {
      "why": "Could not publish tweet: 503 Service Unavailable",
@@ -55,8 +55,8 @@
      "last": "2026-12-07T08:23:00"
     }
    ],
-   "lastOk": "2026-12-08T13:10:00",
-   "lastFail": "2026-12-08T13:05:00",
+   "lastOk": "2026-12-08T19:10:00",
+   "lastFail": "2026-12-08T19:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -122,6 +122,13 @@
  ],
  "failures": [
   {
+   "at": "2026-12-08T19:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎"
+  },
+  {
    "at": "2026-12-08T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
@@ -133,7 +140,7 @@
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Play this one LOUD 🔊 The #1 and #2 Christmas songs on ONE beat 🎄 Last…"
+   "text": "Play this one LOUD 🔊 The #1 and #2 Christmas songs on ONE beat 🎄"
   },
   {
    "at": "2026-12-07T08:23:00",
@@ -161,28 +168,28 @@
    "brand": "IBIZA",
    "net": "twitter",
    "why": "Could not publish tweet: 503 Service Unavailable",
-   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸"
+   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…"
   },
   {
    "at": "2026-12-07T07:43:00",
    "brand": "IBIZA",
    "net": "twitter",
    "why": "Could not publish tweet: 503 Service Unavailable",
-   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸"
+   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 Reply I…"
   },
   {
    "at": "2026-12-06T18:00:00",
    "brand": "Daniel Cognitive Ai",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "POV: Mia sold 11 candles last December. Orders by DM. Half got lost.…"
+   "text": "POV: Mia sold 11 candles last December."
   },
   {
    "at": "2026-12-06T18:00:00",
    "brand": "Daniel Cognitive Ai",
    "net": "bluesky",
    "why": "Account email not confirmed",
-   "text": "Mia sold 11 candles last December. Orders by DM, half got lost. 🕯️"
+   "text": "Mia sold 11 candles last December."
   },
   {
    "at": "2026-12-06T08:00:00",
@@ -200,30 +207,6 @@
   }
  ],
  "next": [
-  {
-   "at": "2026-12-08T19:00:00",
-   "brand": "IBIZA",
-   "text": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-08T19:05:00",
-   "brand": "IBIZA",
-   "text": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-08T19:10:00",
-   "brand": "IBIZA",
-   "text": "This shouldn't work… but it does 😳 Kendrick Lamar & SZA's luther on M…",
-   "nets": [
-    "instagram"
-   ]
-  },
   {
    "at": "2026-12-09T10:00:00",
    "brand": "IBIZA",
@@ -251,7 +234,7 @@
   {
    "at": "2026-12-09T13:00:00",
    "brand": "IBIZA",
-   "text": "Tyla's Water on Chris Brown's Under The Influence 💧",
+   "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…",
    "nets": [
     "youtube"
    ]
@@ -259,7 +242,7 @@
   {
    "at": "2026-12-09T13:05:00",
    "brand": "IBIZA",
-   "text": "Tyla's Water on Chris Brown's Under The Influence 💧",
+   "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…",
    "nets": [
     "tiktok"
    ]
@@ -299,7 +282,7 @@
   {
    "at": "2026-12-10T10:00:00",
    "brand": "IBIZA",
-   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸",
+   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
    "nets": [
     "youtube"
    ]
@@ -307,7 +290,7 @@
   {
    "at": "2026-12-10T10:05:00",
    "brand": "IBIZA",
-   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸",
+   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
    "nets": [
     "tiktok"
    ]
@@ -359,7 +342,31 @@
    "nets": [
     "tiktok"
    ]
+  },
+  {
+   "at": "2026-12-10T19:10:00",
+   "brand": "IBIZA",
+   "text": "Turn your sound ON 🎧 Sabrina Carpenter's Taste on Kenya Grace's Stran…",
+   "nets": [
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-11T10:00:00",
+   "brand": "IBIZA",
+   "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…",
+   "nets": [
+    "youtube"
+   ]
+  },
+  {
+   "at": "2026-12-11T10:05:00",
+   "brand": "IBIZA",
+   "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…",
+   "nets": [
+    "tiktok"
+   ]
   }
  ],
- "pendingTotal": 117
+ "pendingTotal": 114
 }
