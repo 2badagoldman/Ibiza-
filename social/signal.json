@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-09T11:45:09Z",
+ "updated": "2026-12-09T13:00:36Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 9 2026, via linked TikTok account)",
   "Tokchart worldwide TikTok chart, Dec 9 2026 (videos/day + 7-day growth)",
@@ -38,8 +38,8 @@
    "via": "Metricool IBIZA brand"
   },
   "facebook": {
-   "views": 82,
-   "views7": 82,
+   "views": 117,
+   "views7": 117,
    "followers": 6,
    "via": "Metricool IBIZA brand"
   }
@@ -289,6 +289,24 @@
   },
   {
    "net": "facebook",
+   "title": "What if Wizkid and Rema made Feel Alright together? 🦅🔥",
+   "views": 12,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/1792002945235772/",
+   "img": null
+  },
+  {
+   "net": "facebook",
+   "title": "Tyla's Water on Chris Brown's Under The Influence 💧",
+   "views": 10,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/1546527737536130/",
+   "img": null
+  },
+  {
+   "net": "facebook",
    "title": "Wizkid's Show You the Money beat under Young Jonn's Elumelu 💸",
    "views": 9,
    "likes": 1,
@@ -298,29 +316,47 @@
   },
   {
    "net": "facebook",
-   "title": "Tyla's Water on Chris Brown's Under The Influence 💧",
-   "views": 7,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/1546527737536130/",
-   "img": null
-  },
-  {
-   "net": "facebook",
-   "title": "What if Wizkid and Rema made Feel Alright together? 🦅🔥",
-   "views": 7,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/1792002945235772/",
-   "img": null
-  },
-  {
-   "net": "facebook",
    "title": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬",
-   "views": 4,
+   "views": 7,
    "likes": 0,
    "shares": 0,
    "url": "https://www.facebook.com/reel/1636817891055323/",
+   "img": null
+  },
+  {
+   "net": "facebook",
+   "title": "Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat 🌊",
+   "views": 6,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/2149114672637068/",
+   "img": null
+  },
+  {
+   "net": "facebook",
+   "title": "Watch Doja Cat turn into a GTA VI character 🎮 wait for the switch",
+   "views": 6,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/3305154706540745/",
+   "img": null
+  },
+  {
+   "net": "facebook",
+   "title": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋",
+   "views": 5,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/2413572229469904/",
+   "img": null
+  },
+  {
+   "net": "facebook",
+   "title": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎",
+   "views": 5,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/1125770840440849/",
    "img": null
   },
   {
@@ -334,11 +370,29 @@
   },
   {
    "net": "facebook",
-   "title": "Watch Doja Cat turn into a GTA VI character 🎮 wait for the switch",
+   "title": "Rema's FUN on Master KG's Jerusalema 🔥",
    "views": 4,
    "likes": 0,
    "shares": 0,
-   "url": "https://www.facebook.com/reel/3305154706540745/",
+   "url": "https://www.facebook.com/reel/29945730055031327/",
+   "img": null
+  },
+  {
+   "net": "facebook",
+   "title": "21 Savage's redrum on Eminem's Till I Collapse 💀",
+   "views": 4,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/1589582883205218/",
+   "img": null
+  },
+  {
+   "net": "facebook",
+   "title": "Doja Cat × Eminem on ONE beat 😮 Kiss Me More meets Without Me",
+   "views": 4,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/29641160285568866/",
    "img": null
   },
   {
@@ -361,44 +415,8 @@
   },
   {
    "net": "facebook",
-   "title": "Rema's FUN on Master KG's Jerusalema 🔥",
-   "views": 3,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/29945730055031327/",
-   "img": null
-  },
-  {
-   "net": "facebook",
-   "title": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎",
-   "views": 3,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/1125770840440849/",
-   "img": null
-  },
-  {
-   "net": "facebook",
-   "title": "Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat 🌊",
-   "views": 3,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/2149114672637068/",
-   "img": null
-  },
-  {
-   "net": "facebook",
-   "title": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋",
-   "views": 2,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/2413572229469904/",
-   "img": null
-  },
-  {
-   "net": "facebook",
    "title": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "shares": 0,
    "url": "https://www.facebook.com/reel/2236416320248092/",
@@ -406,20 +424,65 @@
   },
   {
    "net": "facebook",
-   "title": "21 Savage's redrum on Eminem's Till I Collapse 💀",
-   "views": 2,
+   "title": "Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say 🎤 nobody saw this coming",
+   "views": 3,
    "likes": 0,
    "shares": 0,
-   "url": "https://www.facebook.com/reel/1589582883205218/",
+   "url": "https://www.facebook.com/reel/1436485031895324/",
    "img": null
   },
   {
    "net": "facebook",
    "title": "Kendrick × Doja Cat on ONE beat 🔴 Not Like Us meets Paint The Town Red",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "shares": 0,
    "url": "https://www.facebook.com/reel/1080760355024582/",
+   "img": null
+  },
+  {
+   "net": "facebook",
+   "title": "GTA VI vs real life 🎮 can you tell which is which?",
+   "views": 3,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/2216687795578721/",
+   "img": null
+  },
+  {
+   "net": "facebook",
+   "title": "Doja Cat's Say So on J Hus's Militerian beat 🇬🇧 smoother than it should be",
+   "views": 3,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/3644208552426683/",
+   "img": null
+  },
+  {
+   "net": "facebook",
+   "title": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲",
+   "views": 2,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/1667140148424256/",
+   "img": null
+  },
+  {
+   "net": "facebook",
+   "title": "Kanye West's Stronger on Dua Lipa's Levitating ✨",
+   "views": 2,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/2227782154809284/",
+   "img": null
+  },
+  {
+   "net": "facebook",
+   "title": "Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺",
+   "views": 2,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.facebook.com/reel/1478208644286682/",
    "img": null
   },
   {
@@ -433,24 +496,6 @@
   },
   {
    "net": "facebook",
-   "title": "GTA VI vs real life 🎮 can you tell which is which?",
-   "views": 2,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/2216687795578721/",
-   "img": null
-  },
-  {
-   "net": "facebook",
-   "title": "Doja Cat's Say So on J Hus's Militerian beat 🇬🇧 smoother than it should be",
-   "views": 2,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/3644208552426683/",
-   "img": null
-  },
-  {
-   "net": "facebook",
    "title": "Kendrick's Not Like Us on Skepta & Wizkid's Energy beat 🇺🇸🇬🇧🇳🇬",
    "views": 2,
    "likes": 0,
@@ -460,47 +505,11 @@
   },
   {
    "net": "facebook",
-   "title": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲",
-   "views": 1,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/1667140148424256/",
-   "img": null
-  },
-  {
-   "net": "facebook",
    "title": "Megan Thee Stallion's Body on Drake's Nice For What 🍑",
    "views": 1,
    "likes": 0,
    "shares": 0,
    "url": "https://www.facebook.com/reel/2303746536835544/",
-   "img": null
-  },
-  {
-   "net": "facebook",
-   "title": "Doja Cat × Eminem on ONE beat 😮 Kiss Me More meets Without Me",
-   "views": 1,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/29641160285568866/",
-   "img": null
-  },
-  {
-   "net": "facebook",
-   "title": "Kanye West's Stronger on Dua Lipa's Levitating ✨",
-   "views": 1,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/2227782154809284/",
-   "img": null
-  },
-  {
-   "net": "facebook",
-   "title": "Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺",
-   "views": 1,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/1478208644286682/",
    "img": null
   },
   {
@@ -582,15 +591,6 @@
    "likes": 0,
    "shares": 0,
    "url": "https://www.facebook.com/reel/1450994657120236/",
-   "img": null
-  },
-  {
-   "net": "facebook",
-   "title": "Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say 🎤 nobody saw this coming",
-   "views": 0,
-   "likes": 0,
-   "shares": 0,
-   "url": "https://www.facebook.com/reel/1436485031895324/",
    "img": null
   },
   {
@@ -1058,7 +1058,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-09T06:59:57Z",
+  "updated": "2026-12-09T13:00:35Z",
   "daily": [
    [
     "2026-12-05",
@@ -1077,12 +1077,49 @@
    [
     "2026-12-07",
     82,
-    73,
+    110,
     6,
     38
+   ],
+   [
+    "2026-12-08",
+    35,
+    null,
+    6,
+    null
    ]
   ],
   "videos": [
+   {
+    "kind": "reel",
+    "id": "1792002945235772",
+    "at": "20261207075517",
+    "title": "What if Wizkid and Rema made Feel Alright together? 🦅🔥",
+    "url": "https://www.facebook.com/reel/1792002945235772/",
+    "img": null,
+    "views": 12,
+    "reach": 0,
+    "likes": 0,
+    "actions": 1,
+    "eng": null,
+    "avgWatch": 18.0,
+    "perDay": null
+   },
+   {
+    "kind": "reel",
+    "id": "1546527737536130",
+    "at": "20261207125021",
+    "title": "Tyla's Water on Chris Brown's Under The Influence 💧",
+    "url": "https://www.facebook.com/reel/1546527737536130/",
+    "img": null,
+    "views": 10,
+    "reach": 0,
+    "likes": 0,
+    "actions": 1,
+    "eng": null,
+    "avgWatch": 1.0,
+    "perDay": null
+   },
    {
     "kind": "reel",
     "id": "1660748722180388",
@@ -1100,12 +1137,27 @@
    },
    {
     "kind": "reel",
-    "id": "1546527737536130",
-    "at": "20261207125021",
-    "title": "Tyla's Water on Chris Brown's Under The Influence 💧",
-    "url": "https://www.facebook.com/reel/1546527737536130/",
+    "id": "1636817891055323",
+    "at": "20261207142551",
+    "title": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬",
+    "url": "https://www.facebook.com/reel/1636817891055323/",
     "img": null,
     "views": 7,
+    "reach": 0,
+    "likes": 0,
+    "actions": 1,
+    "eng": null,
+    "avgWatch": 2.0,
+    "perDay": null
+   },
+   {
+    "kind": "reel",
+    "id": "2149114672637068",
+    "at": "20261207111024",
+    "title": "Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat 🌊",
+    "url": "https://www.facebook.com/reel/2149114672637068/",
+    "img": null,
+    "views": 6,
     "reach": 0,
     "likes": 0,
     "actions": 1,
@@ -1115,27 +1167,42 @@
    },
    {
     "kind": "reel",
-    "id": "1792002945235772",
-    "at": "20261207075517",
-    "title": "What if Wizkid and Rema made Feel Alright together? 🦅🔥",
-    "url": "https://www.facebook.com/reel/1792002945235772/",
+    "id": "3305154706540745",
+    "at": "20261207082517",
+    "title": "Watch Doja Cat turn into a GTA VI character 🎮 wait for the switch",
+    "url": "https://www.facebook.com/reel/3305154706540745/",
     "img": null,
-    "views": 7,
+    "views": 6,
     "reach": 0,
     "likes": 0,
     "actions": 1,
     "eng": null,
-    "avgWatch": 18.0,
+    "avgWatch": 7.0,
     "perDay": null
    },
    {
     "kind": "reel",
-    "id": "1636817891055323",
-    "at": "20261207142551",
-    "title": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬",
-    "url": "https://www.facebook.com/reel/1636817891055323/",
+    "id": "2413572229469904",
+    "at": "20261207140935",
+    "title": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋",
+    "url": "https://www.facebook.com/reel/2413572229469904/",
     "img": null,
-    "views": 4,
+    "views": 5,
+    "reach": 0,
+    "likes": 0,
+    "actions": 1,
+    "eng": null,
+    "avgWatch": 0.0,
+    "perDay": null
+   },
+   {
+    "kind": "reel",
+    "id": "1125770840440849",
+    "at": "20261207114022",
+    "title": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎",
+    "url": "https://www.facebook.com/reel/1125770840440849/",
+    "img": null,
+    "views": 5,
     "reach": 0,
     "likes": 0,
     "actions": 1,
@@ -1160,17 +1227,47 @@
    },
    {
     "kind": "reel",
-    "id": "3305154706540745",
-    "at": "20261207082517",
-    "title": "Watch Doja Cat turn into a GTA VI character 🎮 wait for the switch",
-    "url": "https://www.facebook.com/reel/3305154706540745/",
+    "id": "29945730055031327",
+    "at": "20261207131734",
+    "title": "Rema's FUN on Master KG's Jerusalema 🔥",
+    "url": "https://www.facebook.com/reel/29945730055031327/",
     "img": null,
     "views": 4,
     "reach": 0,
     "likes": 0,
     "actions": 1,
     "eng": null,
-    "avgWatch": 6.0,
+    "avgWatch": 1.0,
+    "perDay": null
+   },
+   {
+    "kind": "reel",
+    "id": "1589582883205218",
+    "at": "20261207122023",
+    "title": "21 Savage's redrum on Eminem's Till I Collapse 💀",
+    "url": "https://www.facebook.com/reel/1589582883205218/",
+    "img": null,
+    "views": 4,
+    "reach": 0,
+    "likes": 0,
+    "actions": 1,
+    "eng": null,
+    "avgWatch": 1.0,
+    "perDay": null
+   },
+   {
+    "kind": "reel",
+    "id": "29641160285568866",
+    "at": "20261207121021",
+    "title": "Doja Cat × Eminem on ONE beat 😮 Kiss Me More meets Without Me",
+    "url": "https://www.facebook.com/reel/29641160285568866/",
+    "img": null,
+    "views": 4,
+    "reach": 0,
+    "likes": 0,
+    "actions": 1,
+    "eng": null,
+    "avgWatch": 1.0,
     "perDay": null
    },
    {
@@ -1205,72 +1302,12 @@
    },
    {
     "kind": "reel",
-    "id": "29945730055031327",
-    "at": "20261207131734",
-    "title": "Rema's FUN on Master KG's Jerusalema 🔥",
-    "url": "https://www.facebook.com/reel/29945730055031327/",
-    "img": null,
-    "views": 3,
-    "reach": 0,
-    "likes": 0,
-    "actions": 1,
-    "eng": null,
-    "avgWatch": 1.0,
-    "perDay": null
-   },
-   {
-    "kind": "reel",
-    "id": "1125770840440849",
-    "at": "20261207114022",
-    "title": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎",
-    "url": "https://www.facebook.com/reel/1125770840440849/",
-    "img": null,
-    "views": 3,
-    "reach": 0,
-    "likes": 0,
-    "actions": 1,
-    "eng": null,
-    "avgWatch": 1.0,
-    "perDay": null
-   },
-   {
-    "kind": "reel",
-    "id": "2149114672637068",
-    "at": "20261207111024",
-    "title": "Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat 🌊",
-    "url": "https://www.facebook.com/reel/2149114672637068/",
-    "img": null,
-    "views": 3,
-    "reach": 0,
-    "likes": 0,
-    "actions": 1,
-    "eng": null,
-    "avgWatch": 1.0,
-    "perDay": null
-   },
-   {
-    "kind": "reel",
-    "id": "2413572229469904",
-    "at": "20261207140935",
-    "title": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋",
-    "url": "https://www.facebook.com/reel/2413572229469904/",
-    "img": null,
-    "views": 2,
-    "reach": 0,
-    "likes": 0,
-    "actions": 1,
-    "eng": null,
-    "avgWatch": 0.0,
-    "perDay": null
-   },
-   {
-    "kind": "reel",
     "id": "2236416320248092",
     "at": "20261207135021",
     "title": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸",
     "url": "https://www.facebook.com/reel/2236416320248092/",
     "img": null,
-    "views": 2,
+    "views": 3,
     "reach": 0,
     "likes": 0,
     "actions": 1,
@@ -1280,17 +1317,17 @@
    },
    {
     "kind": "reel",
-    "id": "1589582883205218",
-    "at": "20261207122023",
-    "title": "21 Savage's redrum on Eminem's Till I Collapse 💀",
-    "url": "https://www.facebook.com/reel/1589582883205218/",
+    "id": "1436485031895324",
+    "at": "20261207101317",
+    "title": "Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say 🎤 nobody saw this coming",
+    "url": "https://www.facebook.com/reel/1436485031895324/",
     "img": null,
-    "views": 2,
+    "views": 3,
     "reach": 0,
     "likes": 0,
     "actions": 1,
     "eng": null,
-    "avgWatch": 2.0,
+    "avgWatch": 11.0,
     "perDay": null
    },
    {
@@ -1299,6 +1336,81 @@
     "at": "20261207095317",
     "title": "Kendrick × Doja Cat on ONE beat 🔴 Not Like Us meets Paint The Town Red",
     "url": "https://www.facebook.com/reel/1080760355024582/",
+    "img": null,
+    "views": 3,
+    "reach": 0,
+    "likes": 0,
+    "actions": 1,
+    "eng": null,
+    "avgWatch": 0.0,
+    "perDay": null
+   },
+   {
+    "kind": "reel",
+    "id": "2216687795578721",
+    "at": "20261207092316",
+    "title": "GTA VI vs real life 🎮 can you tell which is which?",
+    "url": "https://www.facebook.com/reel/2216687795578721/",
+    "img": null,
+    "views": 3,
+    "reach": 0,
+    "likes": 0,
+    "actions": 1,
+    "eng": null,
+    "avgWatch": 1.0,
+    "perDay": null
+   },
+   {
+    "kind": "reel",
+    "id": "3644208552426683",
+    "at": "20261207091317",
+    "title": "Doja Cat's Say So on J Hus's Militerian beat 🇬🇧 smoother than it should be",
+    "url": "https://www.facebook.com/reel/3644208552426683/",
+    "img": null,
+    "views": 3,
+    "reach": 0,
+    "likes": 0,
+    "actions": 1,
+    "eng": null,
+    "avgWatch": 7.0,
+    "perDay": null
+   },
+   {
+    "kind": "reel",
+    "id": "1667140148424256",
+    "at": "20261207130533",
+    "title": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲",
+    "url": "https://www.facebook.com/reel/1667140148424256/",
+    "img": null,
+    "views": 2,
+    "reach": 0,
+    "likes": 0,
+    "actions": 1,
+    "eng": null,
+    "avgWatch": 1.0,
+    "perDay": null
+   },
+   {
+    "kind": "reel",
+    "id": "2227782154809284",
+    "at": "20261207120240",
+    "title": "Kanye West's Stronger on Dua Lipa's Levitating ✨",
+    "url": "https://www.facebook.com/reel/2227782154809284/",
+    "img": null,
+    "views": 2,
+    "reach": 0,
+    "likes": 0,
+    "actions": 1,
+    "eng": null,
+    "avgWatch": 0.0,
+    "perDay": null
+   },
+   {
+    "kind": "reel",
+    "id": "1478208644286682",
+    "at": "20261207115020",
+    "title": "Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺",
+    "url": "https://www.facebook.com/reel/1478208644286682/",
     "img": null,
     "views": 2,
     "reach": 0,
@@ -1325,36 +1437,6 @@
    },
    {
     "kind": "reel",
-    "id": "2216687795578721",
-    "at": "20261207092316",
-    "title": "GTA VI vs real life 🎮 can you tell which is which?",
-    "url": "https://www.facebook.com/reel/2216687795578721/",
-    "img": null,
-    "views": 2,
-    "reach": 0,
-    "likes": 0,
-    "actions": 1,
-    "eng": null,
-    "avgWatch": 1.0,
-    "perDay": null
-   },
-   {
-    "kind": "reel",
-    "id": "3644208552426683",
-    "at": "20261207091317",
-    "title": "Doja Cat's Say So on J Hus's Militerian beat 🇬🇧 smoother than it should be",
-    "url": "https://www.facebook.com/reel/3644208552426683/",
-    "img": null,
-    "views": 2,
-    "reach": 0,
-    "likes": 0,
-    "actions": 1,
-    "eng": null,
-    "avgWatch": 4.0,
-    "perDay": null
-   },
-   {
-    "kind": "reel",
     "id": "1629278141739130",
     "at": "20261207083518",
     "title": "Kendrick's Not Like Us on Skepta & Wizkid's Energy beat 🇺🇸🇬🇧🇳🇬",
@@ -1370,70 +1452,10 @@
    },
    {
     "kind": "reel",
-    "id": "1667140148424256",
-    "at": "20261207130533",
-    "title": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲",
-    "url": "https://www.facebook.com/reel/1667140148424256/",
-    "img": null,
-    "views": 1,
-    "reach": 0,
-    "likes": 0,
-    "actions": 1,
-    "eng": null,
-    "avgWatch": 1.0,
-    "perDay": null
-   },
-   {
-    "kind": "reel",
     "id": "2303746536835544",
     "at": "20261207123149",
     "title": "Megan Thee Stallion's Body on Drake's Nice For What 🍑",
     "url": "https://www.facebook.com/reel/2303746536835544/",
-    "img": null,
-    "views": 1,
-    "reach": 0,
-    "likes": 0,
-    "actions": 1,
-    "eng": null,
-    "avgWatch": 0.0,
-    "perDay": null
-   },
-   {
-    "kind": "reel",
-    "id": "29641160285568866",
-    "at": "20261207121021",
-    "title": "Doja Cat × Eminem on ONE beat 😮 Kiss Me More meets Without Me",
-    "url": "https://www.facebook.com/reel/29641160285568866/",
-    "img": null,
-    "views": 1,
-    "reach": 0,
-    "likes": 0,
-    "actions": 1,
-    "eng": null,
-    "avgWatch": 1.0,
-    "perDay": null
-   },
-   {
-    "kind": "reel",
-    "id": "2227782154809284",
-    "at": "20261207120240",
-    "title": "Kanye West's Stronger on Dua Lipa's Levitating ✨",
-    "url": "https://www.facebook.com/reel/2227782154809284/",
-    "img": null,
-    "views": 1,
-    "reach": 0,
-    "likes": 0,
-    "actions": 1,
-    "eng": null,
-    "avgWatch": 0.0,
-    "perDay": null
-   },
-   {
-    "kind": "reel",
-    "id": "1478208644286682",
-    "at": "20261207115020",
-    "title": "Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺",
-    "url": "https://www.facebook.com/reel/1478208644286682/",
     "img": null,
     "views": 1,
     "reach": 0,
@@ -1580,21 +1602,6 @@
    },
    {
     "kind": "reel",
-    "id": "1436485031895324",
-    "at": "20261207101317",
-    "title": "Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say 🎤 nobody saw this coming",
-    "url": "https://www.facebook.com/reel/1436485031895324/",
-    "img": null,
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
-    "actions": 1,
-    "eng": null,
-    "avgWatch": 0.0,
-    "perDay": null
-   },
-   {
-    "kind": "reel",
     "id": "2186466988905257",
     "at": "20261207100734",
     "title": "What if Doja Cat was in GTA VI? 🎮",
@@ -1644,20 +1651,20 @@
    "note": "Personal profiles can't be connected (Facebook only shares Page data). Share profile videos to the Ibizadj page and they count here."
   },
   "totals": {
-   "days": 3,
+   "days": 4,
    "followers": 6,
    "gained": 6,
    "lost": 0,
-   "views": 82,
-   "views7": 82,
-   "reelViews": 73,
-   "reelViews7": 73,
+   "views": 117,
+   "views7": 117,
+   "reelViews": 110,
+   "reelViews7": 110,
    "interactions": 38,
    "content": 37
   }
  },
  "autopost": {
-  "checked": "2026-12-09T06:59:57Z",
+  "checked": "2026-12-09T13:00:35Z",
   "brands": [
    {
     "id": "8616056",
@@ -1725,7 +1732,7 @@
     "published": 8,
     "failed": 4,
     "pending": 12,
-    "drafts": 212,
+    "drafts": 220,
     "nets": {
      "facebook": {
       "published": 2,
@@ -1791,14 +1798,14 @@
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Wait for the drop 👀 What if Wizkid and Rema made Feel Alright togethe…"
+    "text": "What if Wizkid and Rema made Feel Alright together? 🦅🔥"
    },
    {
     "at": "2026-12-08T10:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Play this one LOUD 🔊 The #1 and #2 Christmas songs on ONE beat 🎄"
+    "text": "The #1 and #2 Christmas songs on ONE beat 🎄 Last Christmas × All I Wa…"
    },
    {
     "at": "2026-12-07T08:23:00",
@@ -1826,28 +1833,28 @@
     "brand": "IBIZA",
     "net": "twitter",
     "why": "Could not publish tweet: 503 Service Unavailable",
-    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…"
+    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸"
    },
    {
     "at": "2026-12-07T07:43:00",
     "brand": "IBIZA",
     "net": "twitter",
     "why": "Could not publish tweet: 503 Service Unavailable",
-    "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 Reply I…"
+    "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸"
    },
    {
     "at": "2026-12-06T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "POV: Mia sold 11 candles last December."
+    "text": "POV: Mia sold 11 candles last December. Orders by DM. Half got lost.…"
    },
    {
     "at": "2026-12-06T18:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "bluesky",
     "why": "Account email not confirmed",
-    "text": "Mia sold 11 candles last December."
+    "text": "Mia sold 11 candles last December. Orders by DM, half got lost. 🕯️"
    },
    {
     "at": "2026-12-06T08:00:00",
@@ -1868,7 +1875,7 @@
    {
     "at": "2026-12-09T10:00:00",
     "brand": "IBIZA",
-    "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄 the…",
+    "text": "Mariah × Feliz Navidad on ONE beat 🎄 the Christmas mashup your playli…",
     "nets": [
      "youtube"
     ]
@@ -1876,7 +1883,7 @@
    {
     "at": "2026-12-09T10:05:00",
     "brand": "IBIZA",
-    "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄 the…",
+    "text": "Mariah × Feliz Navidad on ONE beat 🎄 the Christmas mashup your playli…",
     "nets": [
      "tiktok"
     ]
@@ -1884,7 +1891,7 @@
    {
     "at": "2026-12-09T10:10:00",
     "brand": "IBIZA",
-    "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄 the…",
+    "text": "Mariah × Feliz Navidad on ONE beat 🎄 the Christmas mashup your playli…",
     "nets": [
      "instagram"
     ]
@@ -1892,7 +1899,7 @@
    {
     "at": "2026-12-09T13:00:00",
     "brand": "IBIZA",
-    "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…",
+    "text": "Tyla's Water on Chris Brown's Under The Influence 💧",
     "nets": [
      "youtube"
     ]
@@ -1900,7 +1907,7 @@
    {
     "at": "2026-12-09T13:05:00",
     "brand": "IBIZA",
-    "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…",
+    "text": "Tyla's Water on Chris Brown's Under The Influence 💧",
     "nets": [
      "tiktok"
     ]
@@ -1908,7 +1915,7 @@
    {
     "at": "2026-12-09T13:10:00",
     "brand": "IBIZA",
-    "text": "Nobody was ready for this one 🔥 Tyla's Water on Chris Brown's Under T…",
+    "text": "Tyla's Water on Chris Brown's Under The Influence 💧",
     "nets": [
      "instagram"
     ]
@@ -1916,7 +1923,7 @@
    {
     "at": "2026-12-09T19:00:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick × Doja Cat on ONE beat 🔴 Not Like Us me…",
+    "text": "Kendrick × Doja Cat on ONE beat 🔴 Not Like Us meets Paint The Town Red",
     "nets": [
      "youtube"
     ]
@@ -1924,7 +1931,7 @@
    {
     "at": "2026-12-09T19:05:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick × Doja Cat on ONE beat 🔴 Not Like Us me…",
+    "text": "Kendrick × Doja Cat on ONE beat 🔴 Not Like Us meets Paint The Town Red",
     "nets": [
      "tiktok"
     ]
@@ -1932,7 +1939,7 @@
    {
     "at": "2026-12-09T19:10:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick × Doja Cat on ONE beat 🔴 Not Like Us me…",
+    "text": "Kendrick × Doja Cat on ONE beat 🔴 Not Like Us meets Paint The Town Red",
     "nets": [
      "instagram"
     ]
@@ -1940,7 +1947,7 @@
    {
     "at": "2026-12-10T10:00:00",
     "brand": "IBIZA",
-    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
+    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸",
     "nets": [
      "youtube"
     ]
@@ -1948,7 +1955,7 @@
    {
     "at": "2026-12-10T10:05:00",
     "brand": "IBIZA",
-    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
+    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸",
     "nets": [
      "tiktok"
     ]
@@ -1956,7 +1963,7 @@
    {
     "at": "2026-12-10T10:10:00",
     "brand": "IBIZA",
-    "text": "Nobody was ready for this one 🔥 Taylor Swift's Shake It Off on Djo's…",
+    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸",
     "nets": [
      "instagram"
     ]
@@ -1964,7 +1971,7 @@
    {
     "at": "2026-12-10T13:00:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
+    "text": "Kendrick's Not Like Us on Skepta & Wizkid's Energy beat 🇺🇸🇬🇧🇳🇬",
     "nets": [
      "youtube"
     ]
@@ -1972,7 +1979,7 @@
    {
     "at": "2026-12-10T13:05:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
+    "text": "Kendrick's Not Like Us on Skepta & Wizkid's Energy beat 🇺🇸🇬🇧🇳🇬",
     "nets": [
      "tiktok"
     ]
@@ -1980,7 +1987,7 @@
    {
     "at": "2026-12-10T13:10:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
+    "text": "Kendrick's Not Like Us on Skepta & Wizkid's Energy beat 🇺🇸🇬🇧🇳🇬",
     "nets": [
      "instagram"
     ]
@@ -1988,7 +1995,7 @@
    {
     "at": "2026-12-10T19:00:00",
     "brand": "IBIZA",
-    "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…",
+    "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋",
     "nets": [
      "youtube"
     ]
@@ -1996,7 +2003,7 @@
    {
     "at": "2026-12-10T19:05:00",
     "brand": "IBIZA",
-    "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…",
+    "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋",
     "nets": [
      "tiktok"
     ]
@@ -2004,7 +2011,7 @@
    {
     "at": "2026-12-10T19:10:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Sabrina Carpenter's Taste on Kenya Grace's Stran…",
+    "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋",
     "nets": [
      "instagram"
     ]
