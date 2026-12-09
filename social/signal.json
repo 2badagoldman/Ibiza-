@@ -1,32 +1,33 @@
 {
  "v": 1,
- "updated": "2026-12-09T06:59:57Z",
+ "updated": "2026-12-09T11:45:09Z",
  "sources": [
-  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 8 2026, via linked TikTok account)",
-  "Tokchart worldwide TikTok chart, Dec 8 2026 (videos/day + 7-day growth)",
+  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 9 2026, via linked TikTok account)",
+  "Tokchart worldwide TikTok chart, Dec 9 2026 (videos/day + 7-day growth)",
+  "Virlo TikTok trends, December 2026 (Christmas transitions, SZA, Avril Lavigne slow-mo)",
   "YouTube US weekly songs chart, week ending Dec 3 2026 (via PPC Land)",
   "Official Charts UK Trending chart, Dec 1 2026",
   "Metricool trending Instagram Reels songs, Dec 2 2026",
   "TikTok Year on TikTok 2026 top songs (Dec 4 2026)",
-  "IBIZA pulse report chart heat per DJ lane (Spotify/YouTube/Billboard), Dec 8 2026",
-  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 1 - Dec 8 2026"
+  "IBIZA pulse branch song list (inApp check), Dec 9 2026",
+  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 2 - Dec 9 2026"
  ],
  "accounts": {
   "tiktok": {
-   "views": 739,
-   "views7": 739,
+   "views": 765,
+   "views7": 765,
    "followers": 5,
-   "via": "Metricool IBIZA brand (sum of post views; account metric lags at 202)"
+   "via": "Metricool IBIZA brand (Dec 8 TikTok posts failed: spam-risk flag)"
   },
   "instagram": {
-   "views": 2937,
-   "views7": 2937,
-   "followers": 14,
+   "views": 3095,
+   "views7": 3095,
+   "followers": 15,
    "via": "Metricool IBIZA brand"
   },
   "youtube": {
-   "views": 96,
-   "views7": 96,
+   "views": 85,
+   "views7": 85,
    "followers": 5,
    "via": "Metricool IBIZA brand"
   },
@@ -47,7 +48,7 @@
   {
    "net": "tiktok",
    "title": "Kendrick's Not Like Us on Skepta & Wizkid's Energy beat",
-   "views": 208,
+   "views": 212,
    "likes": 13,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716477816992271629",
@@ -56,7 +57,7 @@
   {
    "net": "instagram",
    "title": "IBIZA x GTA VI loading screen: GloRilla x Central Cee on one beat",
-   "views": 193,
+   "views": 198,
    "likes": 7,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dgf6-bnO1vJ/",
@@ -145,7 +146,7 @@
   {
    "net": "instagram",
    "title": "Mariah x Feliz Navidad on ONE beat",
-   "views": 131,
+   "views": 132,
    "likes": 7,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpCIXgytlL/",
@@ -154,7 +155,7 @@
   {
    "net": "instagram",
    "title": "Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat",
-   "views": 129,
+   "views": 130,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpSk_Thf1M/",
@@ -163,7 +164,7 @@
   {
    "net": "instagram",
    "title": "Kendrick x Doja Cat: Not Like Us meets Paint The Town Red",
-   "views": 128,
+   "views": 129,
    "likes": 3,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpJvwGuG7_/",
@@ -172,7 +173,7 @@
   {
    "net": "instagram",
    "title": "Kendrick Lamar & SZA's luther on Million Dollar Baby",
-   "views": 121,
+   "views": 122,
    "likes": 3,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpWHZttaCO/",
@@ -181,7 +182,7 @@
   {
    "net": "instagram",
    "title": "Shakira's Hips Don't Lie on Ayra Starr's Commas",
-   "views": 120,
+   "views": 124,
    "likes": 8,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dgpod4wTf6J/",
@@ -207,8 +208,53 @@
   },
   {
    "net": "instagram",
+   "title": "Megan Thee Stallion's Body on Drake's Nice For What",
+   "views": 109,
+   "likes": 5,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/Dgpb5FAhzuO/",
+   "slug": "body-x-nice-for-what"
+  },
+  {
+   "net": "instagram",
+   "title": "Doja Cat x Tate McRae: Say So meets Greedy",
+   "views": 63,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DgpOVSVu74o/",
+   "slug": "say-so-x-greedy"
+  },
+  {
+   "net": "instagram",
+   "title": "Wizkid & Drake's Come Closer on Byron Messia's Talibans",
+   "views": 52,
+   "likes": 2,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/Dgpf7ahpEif/",
+   "slug": "come-closer-x-talibans"
+  },
+  {
+   "net": "instagram",
+   "title": "Fireboy DML's Peru on Rema's Calm Down",
+   "views": 48,
+   "likes": 3,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DgppQ7yhcmD/",
+   "slug": "peru-x-calm-down"
+  },
+  {
+   "net": "tiktok",
+   "title": "What if Doja Cat was in GTA VI?",
+   "views": 23,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716501287398886669",
+   "slug": "rebel-doja-gta-vi"
+  },
+  {
+   "net": "instagram",
    "title": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat",
-   "views": 100,
+   "views": 107,
    "likes": 4,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpVEbsta-X/",
@@ -217,7 +263,7 @@
   {
    "net": "tiktok",
    "title": "Mariah x Feliz Navidad on ONE beat",
-   "views": 50,
+   "views": 51,
    "likes": 2,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716480387446213901",
@@ -226,7 +272,7 @@
   {
    "net": "tiktok",
    "title": "What if Wizkid and Rema made Feel Alright together?",
-   "views": 46,
+   "views": 47,
    "likes": 1,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716467407312768269",
@@ -235,7 +281,7 @@
   {
    "net": "tiktok",
    "title": "Watch Doja Cat turn into a GTA VI character",
-   "views": 41,
+   "views": 44,
    "likes": 1,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716475167353867534",
@@ -585,7 +631,7 @@
     "youtube",
     "spotify"
    ],
-   "note": "#1 TikTok worldwide Dec 8, +43K videos/day (+33% w/w); #3 YouTube US (4.9M/wk); top-10 Reels audio",
+   "note": "#1 TikTok worldwide Dec 9 (+20K videos/day, +20% w/w); #3 YouTube US (4.9M/wk); Last Christmas x Phat winter dance trend",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Last%20Christmas%20Wham!"
   },
@@ -597,7 +643,7 @@
     "youtube",
     "spotify"
    ],
-   "note": "#1 YouTube US (6.5M views/wk); #2 TikTok worldwide (+28% w/w)",
+   "note": "#1 YouTube US (6.5M views/wk); #2 TikTok worldwide (+80% w/w); It's Time Christmas transition trend",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey"
   },
@@ -646,7 +692,7 @@
     "spotify",
     "tiktok"
    ],
-   "note": "#6 YouTube US (3.1M/wk); #1 Latin + reggaeton heat; UK trending",
+   "note": "#7 TikTok worldwide (+36K videos/day); #6 YouTube US (3.1M/wk)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=BbY%20WOW%20KAROL%20G,%20Judeline%20%26%20rusowsky"
   },
@@ -658,7 +704,7 @@
     "instagram",
     "spotify"
    ],
-   "note": "Comeback: #4 TikTok worldwide, +23K videos/day",
+   "note": "Comeback: #5 TikTok worldwide, +34K videos/day (+33% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Boom%20Clap%20Charli%20xcx"
   },
@@ -680,7 +726,7 @@
     "tiktok",
     "spotify"
    ],
-   "note": "#8 TikTok worldwide, +19K videos/day; top pop + TikTok lane heat",
+   "note": "#9 TikTok worldwide, +17K videos/day (+36% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Babydoll%20Jamie%20Miller"
   },
@@ -780,7 +826,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#3 TikTok worldwide, +29K videos/day (+68% w/w)",
+   "note": "#3 TikTok worldwide (+66% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Cochita%20Consentida%20Nico%20Salas"
   },
@@ -791,7 +837,7 @@
     "tiktok",
     "spotify"
    ],
-   "note": "#6 TikTok worldwide (+70% w/w); Spotify global debut",
+   "note": "#4 TikTok worldwide, +44K videos/day (+42% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Alice%20Gdee"
   },
@@ -801,7 +847,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#5 TikTok worldwide, +31K videos/day",
+   "note": "#6 TikTok worldwide, +43K videos/day (+56% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Bonito,%20Bonito%20Thiago%20Navarro%20Music"
   },
@@ -813,7 +859,7 @@
     "instagram",
     "youtube"
    ],
-   "note": "IBIZA's teaser: 46 TikTok + 53 IG views",
+   "note": "IBIZA's teaser: 47 TikTok + 57 IG views",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Feel%20Alright%20Rema%20%26%20Wizkid"
   },
@@ -850,6 +896,27 @@
    "url": "https://www.tiktok.com/search?q=Callaita%20Bad%20Bunny"
   },
   {
+   "t": "Dilruba Dilnasheen",
+   "a": "Siddhant Kaushal & Rito Riba",
+   "on": [
+    "tiktok",
+    "instagram"
+   ],
+   "note": "#10 TikTok worldwide, +43K videos/day (+90% w/w), fastest riser",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Dilruba%20Dilnasheen%20Siddhant%20Kaushal%20%26%20Rito%20Riba"
+  },
+  {
+   "t": "Living So Good",
+   "a": "SZA",
+   "on": [
+    "tiktok"
+   ],
+   "note": "SZA affirmation trend on TikTok (Dec 2026)",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=SZA%20Living%20So%20Good"
+  },
+  {
    "t": "Mr. Know It All",
    "a": "Teddy Swims",
    "on": [
@@ -877,8 +944,8 @@
    "on": [
     "tiktok"
    ],
-   "note": "#9 TikTok worldwide, +27K videos/day (+26% w/w)",
-   "inApp": false,
+   "note": "Was #9 TikTok worldwide Dec 8 (+27K videos/day)",
+   "inApp": true,
    "url": "https://www.tiktok.com/search?q=Yakap%202018%20jikamarie,%20Skusta%20Clee%20%26%20more"
   },
   {
@@ -906,12 +973,6 @@
    "inApp": false
   },
   {
-   "rank": 7,
-   "t": "Take Me (To The Moon)",
-   "a": "Ian Asher & D A N N Y",
-   "inApp": false
-  },
-  {
    "rank": 8,
    "t": "Between Kisses and Rhymes",
    "a": "GALEGO_BJJ",
@@ -924,9 +985,21 @@
    "inApp": false
   },
   {
-   "rank": 12,
+   "rank": 10,
+   "t": "Take Me (To The Moon)",
+   "a": "Ian Asher & D A N N Y",
+   "inApp": false
+  },
+  {
+   "rank": 11,
    "t": "Christmas",
    "a": "Axby",
+   "inApp": false
+  },
+  {
+   "rank": 12,
+   "t": "Red Room",
+   "a": "Hiatus Kaiyote",
    "inApp": false
   },
   {
@@ -937,48 +1010,42 @@
   },
   {
    "rank": 14,
-   "t": "Red Room",
-   "a": "Hiatus Kaiyote",
-   "inApp": false
-  },
-  {
-   "rank": 15,
-   "t": "Plenty of Time",
-   "a": "The Albatross",
-   "inApp": false
-  },
-  {
-   "rank": 18,
    "t": "Bon Bon",
    "a": "Fcukers",
    "inApp": false
   },
   {
-   "rank": 19,
+   "rank": 15,
    "t": "Christmas",
    "a": "neozilla",
    "inApp": false
   },
   {
-   "rank": 20,
-   "t": "A Confident Push",
-   "a": "The Sura Quintet",
-   "inApp": false
-  },
-  {
-   "rank": 24,
-   "t": "Over & Over",
-   "a": "The Broken Orchestra",
-   "inApp": false
-  },
-  {
-   "rank": 26,
+   "rank": 19,
    "t": "Sunset Lover",
    "a": "Petit Biscuit",
    "inApp": false
   },
   {
-   "rank": 30,
+   "rank": 20,
+   "t": "Over & Over",
+   "a": "The Broken Orchestra",
+   "inApp": false
+  },
+  {
+   "rank": 23,
+   "t": "All Yours (Instrumental)",
+   "a": "Tyler Herwig",
+   "inApp": false
+  },
+  {
+   "rank": 25,
+   "t": "LENS FLARE",
+   "a": "Louis La Roche",
+   "inApp": false
+  },
+  {
+   "rank": 27,
    "t": "N(ex)t",
    "a": "Bryson Jarrett",
    "inApp": false
