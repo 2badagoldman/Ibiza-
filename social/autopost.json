@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-08T19:01:44Z",
+ "checked": "2026-12-09T01:02:08Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 180,
-   "failed": 6,
-   "pending": 108,
+   "published": 182,
+   "failed": 7,
+   "pending": 105,
    "drafts": 0,
    "nets": {
     "facebook": {
@@ -16,19 +16,19 @@
      "pending": 0
     },
     "instagram": {
-     "published": 38,
+     "published": 39,
      "failed": 0,
-     "pending": 36
+     "pending": 35
     },
     "tiktok": {
      "published": 15,
-     "failed": 1,
-     "pending": 36
+     "failed": 2,
+     "pending": 35
     },
     "youtube": {
-     "published": 21,
+     "published": 22,
      "failed": 0,
-     "pending": 36
+     "pending": 35
     },
     "twitter": {
      "published": 32,
@@ -45,8 +45,8 @@
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 1,
-     "last": "2026-12-08T10:05:00"
+     "n": 2,
+     "last": "2026-12-08T13:05:00"
     },
     {
      "why": "Could not publish tweet: 503 Service Unavailable",
@@ -55,8 +55,8 @@
      "last": "2026-12-07T08:23:00"
     }
    ],
-   "lastOk": "2026-12-08T10:10:00",
-   "lastFail": "2026-12-08T10:05:00",
+   "lastOk": "2026-12-08T13:10:00",
+   "lastFail": "2026-12-08T13:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -65,38 +65,38 @@
    "name": "Daniel Cognitive Ai",
    "ibiza": false,
    "published": 8,
-   "failed": 16,
+   "failed": 4,
    "pending": 12,
    "drafts": 212,
    "nets": {
     "facebook": {
      "published": 2,
-     "failed": 2,
+     "failed": 0,
      "pending": 2
     },
     "instagram": {
      "published": 2,
-     "failed": 2,
+     "failed": 0,
      "pending": 2
     },
     "tiktok": {
      "published": 0,
-     "failed": 4,
+     "failed": 2,
      "pending": 2
     },
     "youtube": {
      "published": 2,
-     "failed": 2,
+     "failed": 0,
      "pending": 2
     },
     "threads": {
      "published": 2,
-     "failed": 2,
+     "failed": 0,
      "pending": 2
     },
     "bluesky": {
      "published": 0,
-     "failed": 4,
+     "failed": 2,
      "pending": 2
     }
    },
@@ -112,12 +112,6 @@
      "fix": "Confirm the email on that social account",
      "n": 2,
      "last": "2026-12-06T18:00:00"
-    },
-    {
-     "why": "Metricool plan limit reached",
-     "fix": "Upgrade Metricool (Starter has unlimited posts), or wait for the monthly reset",
-     "n": 12,
-     "last": "2026-12-05T18:00:00"
     }
    ],
    "lastOk": "2026-12-06T18:00:00",
@@ -127,6 +121,13 @@
   }
  ],
  "failures": [
+  {
+   "at": "2026-12-08T13:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Wait for the drop 👀 What if Wizkid and Rema made Feel Alright togethe…"
+  },
   {
    "at": "2026-12-08T10:05:00",
    "brand": "IBIZA",
@@ -160,14 +161,14 @@
    "brand": "IBIZA",
    "net": "twitter",
    "why": "Could not publish tweet: 503 Service Unavailable",
-   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…"
+   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸"
   },
   {
    "at": "2026-12-07T07:43:00",
    "brand": "IBIZA",
    "net": "twitter",
    "why": "Could not publish tweet: 503 Service Unavailable",
-   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 Reply I…"
+   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸"
   },
   {
    "at": "2026-12-06T18:00:00",
@@ -196,117 +197,9 @@
    "net": "bluesky",
    "why": "Account email not confirmed",
    "text": "Mike plows 40 driveways a night and took every booking by text. ❄️"
-  },
-  {
-   "at": "2026-12-05T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "instagram",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
-  },
-  {
-   "at": "2026-12-05T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "tiktok",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
-  },
-  {
-   "at": "2026-12-05T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
-  },
-  {
-   "at": "2026-12-05T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "threads",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
-  },
-  {
-   "at": "2026-12-05T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "facebook",
-   "why": "Metricool plan limit reached",
-   "text": "POV: Jade saved $0 in 2026. Promised in January. Gone by February. 💸"
-  },
-  {
-   "at": "2026-12-05T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "bluesky",
-   "why": "Metricool plan limit reached",
-   "text": "Jade saved $0 in 2026. Promised in January, gone by February. 💸"
-  },
-  {
-   "at": "2026-12-05T09:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "facebook",
-   "why": "Metricool plan limit reached",
-   "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
-  },
-  {
-   "at": "2026-12-05T09:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "instagram",
-   "why": "Metricool plan limit reached",
-   "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
-  },
-  {
-   "at": "2026-12-05T09:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "tiktok",
-   "why": "Metricool plan limit reached",
-   "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
-  },
-  {
-   "at": "2026-12-05T09:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "youtube",
-   "why": "Metricool plan limit reached",
-   "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
-  },
-  {
-   "at": "2026-12-05T09:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "threads",
-   "why": "Metricool plan limit reached",
-   "text": "Ava sold out of ornament kits. Still lost 60 orders. 🎄"
-  },
-  {
-   "at": "2026-12-05T09:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "bluesky",
-   "why": "Metricool plan limit reached",
-   "text": "Ava sold out of ornament kits and still lost 60 orders. 🎄"
   }
  ],
  "next": [
-  {
-   "at": "2026-12-08T13:00:00",
-   "brand": "IBIZA",
-   "text": "Wait for the drop 👀 What if Wizkid and Rema made Feel Alright togethe…",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-08T13:05:00",
-   "brand": "IBIZA",
-   "text": "Wait for the drop 👀 What if Wizkid and Rema made Feel Alright togethe…",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-08T13:10:00",
-   "brand": "IBIZA",
-   "text": "Wait for the drop 👀 What if Wizkid and Rema made Feel Alright togethe…",
-   "nets": [
-    "instagram"
-   ]
-  },
   {
    "at": "2026-12-08T19:00:00",
    "brand": "IBIZA",
@@ -334,7 +227,7 @@
   {
    "at": "2026-12-09T10:00:00",
    "brand": "IBIZA",
-   "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄",
+   "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄 the…",
    "nets": [
     "youtube"
    ]
@@ -342,7 +235,7 @@
   {
    "at": "2026-12-09T10:05:00",
    "brand": "IBIZA",
-   "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄",
+   "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄 the…",
    "nets": [
     "tiktok"
    ]
@@ -350,7 +243,7 @@
   {
    "at": "2026-12-09T10:10:00",
    "brand": "IBIZA",
-   "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄",
+   "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄 the…",
    "nets": [
     "instagram"
    ]
@@ -442,7 +335,31 @@
    "nets": [
     "tiktok"
    ]
+  },
+  {
+   "at": "2026-12-10T13:10:00",
+   "brand": "IBIZA",
+   "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
+   "nets": [
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-10T19:00:00",
+   "brand": "IBIZA",
+   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…",
+   "nets": [
+    "youtube"
+   ]
+  },
+  {
+   "at": "2026-12-10T19:05:00",
+   "brand": "IBIZA",
+   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…",
+   "nets": [
+    "tiktok"
+   ]
   }
  ],
- "pendingTotal": 120
+ "pendingTotal": 117
 }
