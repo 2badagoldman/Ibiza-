@@ -5,7 +5,7 @@
   "url": "https://www.facebook.com/1468989209635840"
  },
  "via": "Metricool · IBIZA brand",
- "updated": "2026-12-10T01:03:28Z",
+ "updated": "2026-12-10T06:59:35Z",
  "daily": [
   [
    "2026-12-05",
@@ -24,15 +24,29 @@
   [
    "2026-12-07",
    82,
-   110,
+   125,
    6,
-   38
+   39
   ],
   [
    "2026-12-08",
    35,
    null,
    6,
+   null
+  ],
+  [
+   "2026-12-09",
+   15,
+   null,
+   7,
+   null
+  ],
+  [
+   "2026-12-10",
+   null,
+   0,
+   null,
    null
   ]
  ],
@@ -44,12 +58,12 @@
    "title": "What if Wizkid and Rema made Feel Alright together? 🦅🔥",
    "url": "https://www.facebook.com/reel/1792002945235772/",
    "img": null,
-   "views": 12,
+   "views": 13,
    "reach": 0,
    "likes": 0,
    "actions": 1,
    "eng": null,
-   "avgWatch": 18.0,
+   "avgWatch": 17.0,
    "perDay": null
   },
   {
@@ -84,17 +98,47 @@
   },
   {
    "kind": "reel",
+   "id": "1436485031895324",
+   "at": "20261207101317",
+   "title": "Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say 🎤 nobody saw this coming",
+   "url": "https://www.facebook.com/reel/1436485031895324/",
+   "img": null,
+   "views": 9,
+   "reach": 0,
+   "likes": 1,
+   "actions": 1,
+   "eng": null,
+   "avgWatch": 11.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
    "id": "1636817891055323",
    "at": "20261207142551",
    "title": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬",
    "url": "https://www.facebook.com/reel/1636817891055323/",
    "img": null,
-   "views": 7,
+   "views": 8,
    "reach": 0,
    "likes": 0,
    "actions": 1,
    "eng": null,
    "avgWatch": 2.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
+   "id": "3305154706540745",
+   "at": "20261207082517",
+   "title": "Watch Doja Cat turn into a GTA VI character 🎮 wait for the switch",
+   "url": "https://www.facebook.com/reel/3305154706540745/",
+   "img": null,
+   "views": 8,
+   "reach": 0,
+   "likes": 0,
+   "actions": 1,
+   "eng": null,
+   "avgWatch": 5.0,
    "perDay": null
   },
   {
@@ -110,21 +154,6 @@
    "actions": 1,
    "eng": null,
    "avgWatch": 1.0,
-   "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "3305154706540745",
-   "at": "20261207082517",
-   "title": "Watch Doja Cat turn into a GTA VI character 🎮 wait for the switch",
-   "url": "https://www.facebook.com/reel/3305154706540745/",
-   "img": null,
-   "views": 6,
-   "reach": 0,
-   "likes": 0,
-   "actions": 1,
-   "eng": null,
-   "avgWatch": 7.0,
    "perDay": null
   },
   {
@@ -155,6 +184,21 @@
    "actions": 1,
    "eng": null,
    "avgWatch": 1.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
+   "id": "2236416320248092",
+   "at": "20261207135021",
+   "title": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸",
+   "url": "https://www.facebook.com/reel/2236416320248092/",
+   "img": null,
+   "views": 4,
+   "reach": 0,
+   "likes": 0,
+   "actions": 1,
+   "eng": null,
+   "avgWatch": 0.0,
    "perDay": null
   },
   {
@@ -219,6 +263,21 @@
   },
   {
    "kind": "reel",
+   "id": "2597040590764525",
+   "at": "20261207113149",
+   "title": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat 🐕",
+   "url": "https://www.facebook.com/reel/2597040590764525/",
+   "img": null,
+   "views": 4,
+   "reach": 0,
+   "likes": 0,
+   "actions": 1,
+   "eng": null,
+   "avgWatch": 0.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
    "id": "3092612804416479",
    "at": "20261207081524",
    "title": "Wizkid's Go Low verse on repeat for 60 seconds 🔁 zero skips",
@@ -245,36 +304,6 @@
    "actions": 1,
    "eng": null,
    "avgWatch": 1.0,
-   "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "2236416320248092",
-   "at": "20261207135021",
-   "title": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸",
-   "url": "https://www.facebook.com/reel/2236416320248092/",
-   "img": null,
-   "views": 3,
-   "reach": 0,
-   "likes": 0,
-   "actions": 1,
-   "eng": null,
-   "avgWatch": 0.0,
-   "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "1436485031895324",
-   "at": "20261207101317",
-   "title": "Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say 🎤 nobody saw this coming",
-   "url": "https://www.facebook.com/reel/1436485031895324/",
-   "img": null,
-   "views": 3,
-   "reach": 0,
-   "likes": 0,
-   "actions": 1,
-   "eng": null,
-   "avgWatch": 11.0,
    "perDay": null
   },
   {
@@ -429,6 +458,21 @@
   },
   {
    "kind": "reel",
+   "id": "29409202888728998",
+   "at": "20261210033718",
+   "title": "new music #asake #burnaboy #slick #victony #laho #afrobeats finest comment \"ibiza\" to get…",
+   "url": "https://www.facebook.com/reel/29409202888728998/",
+   "img": null,
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "actions": 0,
+   "eng": null,
+   "avgWatch": 0.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
    "id": "1917913609364165",
    "at": "20261207133106",
    "title": "Hozier's Too Sweet on Dua Lipa's Houdini 🎩",
@@ -448,21 +492,6 @@
    "at": "20261207124021",
    "title": "Megan Thee Stallion's Mamushi on Future's Like That beat 🐍",
    "url": "https://www.facebook.com/reel/1031115620066866/",
-   "img": null,
-   "views": 0,
-   "reach": 0,
-   "likes": 0,
-   "actions": 1,
-   "eng": null,
-   "avgWatch": 0.0,
-   "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "2597040590764525",
-   "at": "20261207113149",
-   "title": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat 🐕",
-   "url": "https://www.facebook.com/reel/2597040590764525/",
    "img": null,
    "views": 0,
    "reach": 0,
@@ -598,15 +627,15 @@
   "note": "Personal profiles can't be connected (Facebook only shares Page data). Share profile videos to the Ibizadj page and they count here."
  },
  "totals": {
-  "days": 4,
-  "followers": 6,
-  "gained": 6,
+  "days": 6,
+  "followers": 7,
+  "gained": 7,
   "lost": 0,
-  "views": 117,
-  "views7": 117,
-  "reelViews": 110,
-  "reelViews7": 110,
-  "interactions": 38,
-  "content": 37
+  "views": 132,
+  "views7": 132,
+  "reelViews": 125,
+  "reelViews7": 125,
+  "interactions": 39,
+  "content": 38
  }
 }

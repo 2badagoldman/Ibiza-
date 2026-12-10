@@ -1,62 +1,46 @@
 {
- "checked": "2026-12-10T01:03:28Z",
+ "checked": "2026-12-10T06:59:35Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 188,
-   "failed": 10,
-   "pending": 96,
+   "published": 12,
+   "failed": 6,
+   "pending": 114,
    "drafts": 0,
    "nets": {
-    "facebook": {
-     "published": 37,
+    "youtube": {
+     "published": 6,
      "failed": 0,
-     "pending": 0
+     "pending": 31
     },
     "instagram": {
-     "published": 42,
+     "published": 6,
      "failed": 0,
-     "pending": 32
+     "pending": 31
     },
     "tiktok": {
-     "published": 15,
-     "failed": 5,
-     "pending": 32
-    },
-    "youtube": {
-     "published": 25,
-     "failed": 0,
-     "pending": 32
+     "published": 0,
+     "failed": 6,
+     "pending": 31
     },
     "twitter": {
-     "published": 32,
-     "failed": 5,
-     "pending": 0
-    },
-    "threads": {
-     "published": 37,
+     "published": 0,
      "failed": 0,
-     "pending": 0
+     "pending": 21
     }
    },
    "reasons": [
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 5,
-     "last": "2026-12-09T13:05:00"
-    },
-    {
-     "why": "Could not publish tweet: 503 Service Unavailable",
-     "fix": "",
-     "n": 5,
-     "last": "2026-12-07T08:23:00"
+     "n": 6,
+     "last": "2026-12-09T19:05:00"
     }
    ],
-   "lastOk": "2026-12-09T13:10:00",
-   "lastFail": "2026-12-09T13:05:00",
+   "lastOk": "2026-12-09T19:10:00",
+   "lastFail": "2026-12-09T19:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -64,191 +48,98 @@
    "id": "7750692",
    "name": "Daniel Cognitive Ai",
    "ibiza": false,
-   "published": 8,
-   "failed": 4,
+   "published": 0,
+   "failed": 0,
    "pending": 12,
    "drafts": 212,
    "nets": {
+    "bluesky": {
+     "published": 0,
+     "failed": 0,
+     "pending": 2
+    },
     "facebook": {
-     "published": 2,
+     "published": 0,
      "failed": 0,
      "pending": 2
     },
     "instagram": {
-     "published": 2,
+     "published": 0,
      "failed": 0,
      "pending": 2
     },
     "tiktok": {
      "published": 0,
-     "failed": 2,
+     "failed": 0,
      "pending": 2
     },
     "youtube": {
-     "published": 2,
+     "published": 0,
      "failed": 0,
      "pending": 2
     },
     "threads": {
-     "published": 2,
-     "failed": 0,
-     "pending": 2
-    },
-    "bluesky": {
      "published": 0,
-     "failed": 2,
+     "failed": 0,
      "pending": 2
     }
    },
-   "reasons": [
-    {
-     "why": "The post has high spamming risk.",
-     "fix": "",
-     "n": 2,
-     "last": "2026-12-06T18:00:00"
-    },
-    {
-     "why": "Account email not confirmed",
-     "fix": "Confirm the email on that social account",
-     "n": 2,
-     "last": "2026-12-06T18:00:00"
-    }
-   ],
-   "lastOk": "2026-12-06T18:00:00",
-   "lastFail": "2026-12-06T18:00:00",
-   "status": "ok",
+   "reasons": [],
+   "lastOk": null,
+   "lastFail": null,
+   "status": "idle",
    "blocking": null
   }
  ],
  "failures": [
   {
+   "at": "2026-12-09T19:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Turn your sound ON 🎧 Kendrick × Doja Cat on ONE beat 🔴 Not Like Us me…"
+  },
+  {
    "at": "2026-12-09T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Tyla's Water on Chris Brown's Under The Influence"
+   "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…"
   },
   {
    "at": "2026-12-09T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Round 2 - Mariah x Feliz Navidad on ONE beat"
+   "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄 the…"
   },
   {
    "at": "2026-12-08T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Kendrick Lamar & SZA's luther on Million Dollar Baby"
+   "text": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎"
   },
   {
    "at": "2026-12-08T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Wait for the drop - Wizkid and Rema Feel Alright"
+   "text": "Wait for the drop 👀 What if Wizkid and Rema made Feel Alright togethe…"
   },
   {
    "at": "2026-12-08T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Play this one LOUD - Christmas songs on ONE beat"
-  },
-  {
-   "at": "2026-12-07T08:23:00",
-   "brand": "IBIZA",
-   "net": "twitter",
-   "why": "Could not publish tweet: 503 Service Unavailable",
-   "text": "Fireboy DML's Peru on Rema's Calm Down"
-  },
-  {
-   "at": "2026-12-07T08:13:00",
-   "brand": "IBIZA",
-   "net": "twitter",
-   "why": "Could not publish tweet: 503 Service Unavailable",
-   "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas"
-  },
-  {
-   "at": "2026-12-07T08:03:00",
-   "brand": "IBIZA",
-   "net": "twitter",
-   "why": "Could not publish tweet: 503 Service Unavailable",
-   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers"
-  },
-  {
-   "at": "2026-12-07T07:53:00",
-   "brand": "IBIZA",
-   "net": "twitter",
-   "why": "Could not publish tweet: 503 Service Unavailable",
-   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning"
-  },
-  {
-   "at": "2026-12-07T07:43:00",
-   "brand": "IBIZA",
-   "net": "twitter",
-   "why": "Could not publish tweet: 503 Service Unavailable",
-   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini"
-  },
-  {
-   "at": "2026-12-06T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "POV: Mia sold 11 candles last December. Orders by DM. Half got lost."
-  },
-  {
-   "at": "2026-12-06T18:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "bluesky",
-   "why": "Account email not confirmed",
-   "text": "Mia sold 11 candles last December. Orders by DM, half got lost."
-  },
-  {
-   "at": "2026-12-06T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Mike plows 40 driveways a night. Every booking came in by text."
-  },
-  {
-   "at": "2026-12-06T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "bluesky",
-   "why": "Account email not confirmed",
-   "text": "Mike plows 40 driveways a night and took every booking by text."
+   "text": "Play this one LOUD 🔊 The #1 and #2 Christmas songs on ONE beat 🎄"
   }
  ],
  "next": [
   {
-   "at": "2026-12-09T19:00:00",
-   "brand": "IBIZA",
-   "text": "Turn your sound ON - Kendrick x Doja Cat on ONE beat",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-09T19:05:00",
-   "brand": "IBIZA",
-   "text": "Turn your sound ON - Kendrick x Doja Cat on ONE beat",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-09T19:10:00",
-   "brand": "IBIZA",
-   "text": "Turn your sound ON - Kendrick x Doja Cat on ONE beat",
-   "nets": [
-    "instagram"
-   ]
-  },
-  {
    "at": "2026-12-10T10:00:00",
    "brand": "IBIZA",
-   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning",
+   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
    "nets": [
     "youtube"
    ]
@@ -256,7 +147,7 @@
   {
    "at": "2026-12-10T10:05:00",
    "brand": "IBIZA",
-   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning",
+   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
    "nets": [
     "tiktok"
    ]
@@ -264,7 +155,7 @@
   {
    "at": "2026-12-10T10:10:00",
    "brand": "IBIZA",
-   "text": "Nobody was ready for this one - Shake It Off x End of Beginning",
+   "text": "Nobody was ready for this one 🔥 Taylor Swift's Shake It Off on Djo's…",
    "nets": [
     "instagram"
    ]
@@ -272,15 +163,23 @@
   {
    "at": "2026-12-10T13:00:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON - Not Like Us on Skepta & Wizkid's Energy beat",
+   "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
    "nets": [
     "youtube"
    ]
   },
   {
+   "at": "2026-12-10T13:00:00",
+   "brand": "IBIZA",
+   "text": "Turn your sound ON 🎧 Kendrick × Doja Cat: Not Like Us on Paint The To…",
+   "nets": [
+    "twitter"
+   ]
+  },
+  {
    "at": "2026-12-10T13:05:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON - Not Like Us on Skepta & Wizkid's Energy beat",
+   "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
    "nets": [
     "tiktok"
    ]
@@ -288,7 +187,7 @@
   {
    "at": "2026-12-10T13:10:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON - Not Like Us on Skepta & Wizkid's Energy beat",
+   "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
    "nets": [
     "instagram"
    ]
@@ -296,15 +195,23 @@
   {
    "at": "2026-12-10T19:00:00",
    "brand": "IBIZA",
-   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers",
+   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…",
    "nets": [
     "youtube"
    ]
   },
   {
+   "at": "2026-12-10T19:00:00",
+   "brand": "IBIZA",
+   "text": "Turn your sound ON 🎧 Tyla × Chris Brown: Water on Under The Influence…",
+   "nets": [
+    "twitter"
+   ]
+  },
+  {
    "at": "2026-12-10T19:05:00",
    "brand": "IBIZA",
-   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers",
+   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…",
    "nets": [
     "tiktok"
    ]
@@ -312,7 +219,7 @@
   {
    "at": "2026-12-10T19:10:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON - Sabrina Carpenter's Taste on Strangers",
+   "text": "Turn your sound ON 🎧 Sabrina Carpenter's Taste on Kenya Grace's Stran…",
    "nets": [
     "instagram"
    ]
@@ -320,7 +227,7 @@
   {
    "at": "2026-12-11T10:00:00",
    "brand": "IBIZA",
-   "text": "Kanye West's Stronger on Dua Lipa's Levitating",
+   "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…",
    "nets": [
     "youtube"
    ]
@@ -328,7 +235,7 @@
   {
    "at": "2026-12-11T10:05:00",
    "brand": "IBIZA",
-   "text": "Kanye West's Stronger on Dua Lipa's Levitating",
+   "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…",
    "nets": [
     "tiktok"
    ]
@@ -336,7 +243,7 @@
   {
    "at": "2026-12-11T10:10:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON - Stronger on Levitating",
+   "text": "Turn your sound ON 🎧 Kanye West's Stronger on Dua Lipa's Levitating ✨…",
    "nets": [
     "instagram"
    ]
@@ -344,15 +251,23 @@
   {
    "at": "2026-12-11T13:00:00",
    "brand": "IBIZA",
-   "text": "Fireboy DML's Peru on Rema's Calm Down",
+   "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬 Fireboy or Rema, who made t…",
    "nets": [
     "youtube"
    ]
   },
   {
+   "at": "2026-12-11T13:00:00",
+   "brand": "IBIZA",
+   "text": "Turn your sound ON 🎧 Megan Thee Stallion × Future: Mamushi on Like Th…",
+   "nets": [
+    "twitter"
+   ]
+  },
+  {
    "at": "2026-12-11T13:05:00",
    "brand": "IBIZA",
-   "text": "Fireboy DML's Peru on Rema's Calm Down",
+   "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬 Fireboy or Rema, who made t…",
    "nets": [
     "tiktok"
    ]
@@ -360,7 +275,7 @@
   {
    "at": "2026-12-11T13:10:00",
    "brand": "IBIZA",
-   "text": "Wait for the drop - Peru on Calm Down",
+   "text": "Wait for the drop 👀 Fireboy DML's Peru on Rema's Calm Down 🇳🇬 Fireboy…",
    "nets": [
     "instagram"
    ]
@@ -368,19 +283,19 @@
   {
    "at": "2026-12-11T19:00:00",
    "brand": "IBIZA",
-   "text": "Doja Cat x Eminem on ONE beat",
+   "text": "Doja Cat × Eminem on ONE beat 😮 Kiss Me More meets Without Me Doja or…",
    "nets": [
     "youtube"
    ]
   },
   {
-   "at": "2026-12-11T19:05:00",
+   "at": "2026-12-11T19:00:00",
    "brand": "IBIZA",
-   "text": "Doja Cat x Eminem on ONE beat",
+   "text": "Turn your sound ON 🎧 Fireboy DML × Rema: Peru on Calm Down 🔥 Who made…",
    "nets": [
-    "tiktok"
+    "twitter"
    ]
   }
  ],
- "pendingTotal": 108
+ "pendingTotal": 126
 }
