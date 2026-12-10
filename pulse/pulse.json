@@ -1,8 +1,11 @@
 {
  "v": 1,
- "week": "2026-12-09",
- "next": "2026-12-10",
+ "week": "2026-12-10",
+ "next": "2026-12-11",
  "sources": [
+  "Spotify daily charts via kworb, read Dec 10 via web (Lizzy's Chrome not connected): Nigeria Dec 8 (Kidd Carder & Mavo Big Bum Bum +5 to #4, Abefe Money +14, Double Gee2x Ore Agbako +18, Young Jonn Glass in the Air +16, Asake Wa +18, Rema FUN +11; Zinoleesky Activate/Sisi Eko/Fast Fast falling), US Dec 8 (Christmas top 4, Paul McCartney +7, Noah Kahan Willing and Able +8, The Killers Mr. Brightside), Global Dec 8 (Gigi Perez Sailor Song +11, Ravyn Lenae +7, P!nk, Iris, Treat You Better, DG Resenha 011)",
+  "tokchart TikTok worldwide Dec 9-10 2026 (Wham!, Mariah, Cochita Consentida, GDEE Alice, Boom Clap, Bonito Bonito, BbY WOW, cinta si sokolil, Babydoll, Dilruba Dilnasheen)",
+  "IBIZA /api/pulse?op=report Dec 10 21:48 UTC: chart heat per lane (adds KAGE Right Now, Zee Nxumalo Ngithathiwe, Ozuna x De La Rose Malas Ideas, TXT Angel Bite, Rey Quinto Increible); crowd plays afrobeats 167, ibiza 79, china 48, hsm 37; no tune-outs or hooked songs yet",
   "Spotify daily charts via kworb, read Dec 9 via web (Lizzy's Chrome not connected): Nigeria Dec 7 (EF Moon Me Gan Gan +3 to #1, Kidd Carder & Mavo Big Bum Bum +10 to #9, Zinoleesky & Qing Madi Sisi Eko debut, scottyolorin ROCKSTAR/RANGE ROVER +8), US Dec 6 (Bublé Holly Jolly +4, Eartha Kitt +7, Malcolm Todd +5), Global Dec 6 (Katy Perry The One That Got Away, Sweater Weather +6, Ravyn Lenae Love Me Not)",
   "tokchart TikTok worldwide Dec 9 2026 (Wham!, Mariah, Cochita Consentida, GDEE Alice, Boom Clap, Bonito Bonito, BbY WOW, Henrique Raul cinta si sokolil, Babydoll, Dilruba Dilnasheen); Yakap 2018 + Resenha dos Amigos 2.0 dropped out",
   "New songs week of Dec 7-13 2026: Lana Del Rey Calico Christmas, LISA Christmas Came Early, Sienna Spiro The End of the World, Monaleo Parking Lot Pimpin, Joel Corry U Remind Me, Alan Walker/Khalid/ERA SOLITAIRE",
@@ -35,23 +38,8 @@
     "st": "new"
    },
    {
-    "a": "Zinoleesky & Adekunle Gold",
-    "t": "Fast Fast",
-    "st": "new"
-   },
-   {
     "a": "Zinoleesky",
     "t": "Banku Riddim",
-    "st": "new"
-   },
-   {
-    "a": "Zinoleesky",
-    "t": "Activate",
-    "st": "new"
-   },
-   {
-    "a": "Zaylevelten & Txmmyily",
-    "t": "Style",
     "st": "new"
    },
    {
@@ -60,19 +48,59 @@
     "st": "new"
    },
    {
-    "a": "Kidd Carder & Mavo",
-    "t": "Big Bum Bum",
+    "a": "Abefe",
+    "t": "Money",
     "st": "new"
    },
    {
-    "a": "Zinoleesky & Qing Madi",
-    "t": "Sisi Eko",
+    "a": "Double Gee2x",
+    "t": "Ore Agbako",
     "st": "new"
+   },
+   {
+    "a": "Young Jonn",
+    "t": "Glass in the Air",
+    "st": "new"
+   },
+   {
+    "a": "Asake",
+    "t": "Wa",
+    "st": "new"
+   },
+   {
+    "a": "OMAH LAY",
+    "t": "Bad Influence",
+    "st": "new"
+   },
+   {
+    "a": "Kidd Carder & Mavo",
+    "t": "Big Bum Bum",
+    "st": "hot"
    },
    {
     "a": "scottyolorin",
     "t": "ROCKSTAR/RANGE ROVER",
-    "st": "new"
+    "st": "hot"
+   },
+   {
+    "a": "Rema",
+    "t": "FUN",
+    "st": "hot"
+   },
+   {
+    "a": "Zinoleesky",
+    "t": "Activate",
+    "st": "hot"
+   },
+   {
+    "a": "Zaylevelten & Txmmyily",
+    "t": "Style",
+    "st": "hot"
+   },
+   {
+    "a": "Zinoleesky & Qing Madi",
+    "t": "Sisi Eko",
+    "st": "hot"
    },
    {
     "a": "EF Moon",
@@ -235,6 +263,11 @@
     "st": "hot"
    },
    {
+    "a": "Zinoleesky & Adekunle Gold",
+    "t": "Fast Fast",
+    "st": "hot"
+   },
+   {
     "a": "Shakira & Burna Boy",
     "t": "Dai Dai",
     "st": "core"
@@ -275,11 +308,6 @@
     "st": "core"
    },
    {
-    "a": "Rema",
-    "t": "FUN",
-    "st": "core"
-   },
-   {
     "a": "Asake",
     "t": "Remember",
     "st": "core"
@@ -292,13 +320,23 @@
   ],
   "yoruba": [
    {
-    "a": "Zinoleesky & Kizz Daniel",
-    "t": "Loner",
+    "a": "Abefe",
+    "t": "Money",
     "st": "new"
    },
    {
-    "a": "Zinoleesky & Adekunle Gold",
-    "t": "Fast Fast",
+    "a": "Double Gee2x",
+    "t": "Ore Agbako",
+    "st": "new"
+   },
+   {
+    "a": "Asake",
+    "t": "Wa",
+    "st": "new"
+   },
+   {
+    "a": "Zinoleesky & Kizz Daniel",
+    "t": "Loner",
     "st": "new"
    },
    {
@@ -307,23 +345,28 @@
     "st": "new"
    },
    {
-    "a": "Zinoleesky",
-    "t": "Activate",
-    "st": "new"
-   },
-   {
     "a": "Terry Apala",
     "t": "Mushin",
     "st": "new"
    },
    {
-    "a": "Zinoleesky & Qing Madi",
-    "t": "Sisi Eko",
-    "st": "new"
-   },
-   {
     "a": "EF Moon",
     "t": "Me Gan Gan",
+    "st": "hot"
+   },
+   {
+    "a": "Zinoleesky",
+    "t": "Activate",
+    "st": "hot"
+   },
+   {
+    "a": "Zinoleesky & Qing Madi",
+    "t": "Sisi Eko",
+    "st": "hot"
+   },
+   {
+    "a": "Zinoleesky & Adekunle Gold",
+    "t": "Fast Fast",
     "st": "hot"
    },
    {
@@ -469,6 +512,11 @@
     "st": "hot"
    },
    {
+    "a": "Zee Nxumalo",
+    "t": "Ngithathiwe",
+    "st": "hot"
+   },
+   {
     "a": "Sam Deep",
     "t": "Shela",
     "st": "core"
@@ -571,11 +619,6 @@
     "st": "hot"
    },
    {
-    "a": "Don Toliver",
-    "t": "Party With The Boys",
-    "st": "hot"
-   },
-   {
     "a": "Drake",
     "t": "Quebec",
     "st": "hot"
@@ -604,6 +647,11 @@
     "a": "Dolly Babe & Megan Thee Stallion",
     "t": "Pink Blush",
     "st": "hot"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "Party With The Boys",
+    "st": "core"
    },
    {
     "a": "Cardi B",
@@ -660,6 +708,11 @@
    {
     "a": "Tems",
     "t": "What You Need",
+    "st": "new"
+   },
+   {
+    "a": "KAGE",
+    "t": "Right Now",
     "st": "new"
    },
    {
@@ -741,6 +794,11 @@
     "a": "Chris Brown",
     "t": "Residuals",
     "st": "core"
+   },
+   {
+    "a": "Luther Vandross",
+    "t": "Never Too Much",
+    "st": "core"
    }
   ],
   "pop": [
@@ -760,13 +818,8 @@
     "st": "new"
    },
    {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
-    "st": "new"
-   },
-   {
-    "a": "Steve Lacy",
-    "t": "nothing",
+    "a": "Noah Kahan",
+    "t": "Willing and Able",
     "st": "new"
    },
    {
@@ -778,6 +831,31 @@
     "a": "Sienna Spiro",
     "t": "The End of the World",
     "st": "new"
+   },
+   {
+    "a": "Steve Lacy",
+    "t": "nothing",
+    "st": "hot"
+   },
+   {
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
+    "st": "hot"
+   },
+   {
+    "a": "Gigi Perez",
+    "t": "Sailor Song",
+    "st": "hot"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "The One That Got Away",
+    "st": "hot"
+   },
+   {
+    "a": "Lady Gaga & Bruno Mars",
+    "t": "Die With A Smile",
+    "st": "hot"
    },
    {
     "a": "Olivia Rodrigo & Chappell Roan",
@@ -955,11 +1033,6 @@
     "st": "core"
    },
    {
-    "a": "Lady Gaga & Bruno Mars",
-    "t": "Die With A Smile",
-    "st": "core"
-   },
-   {
     "a": "Alex Warren",
     "t": "Ordinary",
     "st": "core"
@@ -970,13 +1043,28 @@
     "st": "core"
    },
    {
-    "a": "Katy Perry",
-    "t": "The One That Got Away",
+    "a": "The Neighbourhood",
+    "t": "Sweater Weather",
     "st": "core"
    },
    {
-    "a": "The Neighbourhood",
-    "t": "Sweater Weather",
+    "a": "The Killers",
+    "t": "Mr. Brightside",
+    "st": "core"
+   },
+   {
+    "a": "P!nk & Nate Ruess",
+    "t": "Just Give Me a Reason",
+    "st": "core"
+   },
+   {
+    "a": "The Goo Goo Dolls",
+    "t": "Iris",
+    "st": "core"
+   },
+   {
+    "a": "Shawn Mendes",
+    "t": "Treat You Better",
     "st": "core"
    }
   ],
@@ -1119,6 +1207,16 @@
   ],
   "latin": [
    {
+    "a": "Ozuna & De La Rose",
+    "t": "Malas Ideas",
+    "st": "new"
+   },
+   {
+    "a": "DG & Batidão Stronda",
+    "t": "Resenha 011",
+    "st": "new"
+   },
+   {
     "a": "Anuel AA",
     "t": "Vuelve",
     "st": "new"
@@ -1221,6 +1319,11 @@
   ],
   "reggaeton": [
    {
+    "a": "Ozuna & De La Rose",
+    "t": "Malas Ideas",
+    "st": "new"
+   },
+   {
     "a": "Anuel AA",
     "t": "Vuelve",
     "st": "new"
@@ -1318,6 +1421,16 @@
     "st": "new"
    },
    {
+    "a": "Fuerza Regida",
+    "t": "Y Todo Para Qué",
+    "st": "new"
+   },
+   {
+    "a": "Rey Quinto & Tito Double P",
+    "t": "Increíble",
+    "st": "new"
+   },
+   {
     "a": "Rey Quinto & Peso Pluma",
     "t": "ATRAVESAO",
     "st": "hot"
@@ -1392,6 +1505,11 @@
    {
     "a": "Alan Walker, Khalid & ERA",
     "t": "SOLITAIRE",
+    "st": "new"
+   },
+   {
+    "a": "LATIN MAFIA",
+    "t": "Te Estoy Correteando",
     "st": "new"
    },
    {
@@ -1525,6 +1643,26 @@
     "a": "Lana Del Rey",
     "t": "Calico Christmas",
     "st": "new"
+   },
+   {
+    "a": "Frank Sinatra",
+    "t": "Have Yourself A Merry Little Christmas",
+    "st": "new"
+   },
+   {
+    "a": "Chuck Berry",
+    "t": "Run Rudolph Run",
+    "st": "hot"
+   },
+   {
+    "a": "Paul McCartney",
+    "t": "Wonderful Christmastime",
+    "st": "hot"
+   },
+   {
+    "a": "Bing Crosby",
+    "t": "White Christmas",
+    "st": "hot"
    },
    {
     "a": "Olivia Rodrigo",
@@ -1662,21 +1800,6 @@
     "st": "core"
    },
    {
-    "a": "Chuck Berry",
-    "t": "Run Rudolph Run",
-    "st": "core"
-   },
-   {
-    "a": "Bing Crosby",
-    "t": "White Christmas",
-    "st": "core"
-   },
-   {
-    "a": "Paul McCartney",
-    "t": "Wonderful Christmastime",
-    "st": "core"
-   },
-   {
     "a": "Elvis Presley",
     "t": "Blue Christmas",
     "st": "core"
@@ -1761,6 +1884,11 @@
    {
     "a": "Skillibeng & Skippa",
     "t": "GTA VI",
+    "st": "new"
+   },
+   {
+    "a": "Ozuna & De La Rose",
+    "t": "Malas Ideas",
     "st": "new"
    },
    {
@@ -2053,6 +2181,11 @@
     "st": "new"
    },
    {
+    "a": "TOMORROW X TOGETHER",
+    "t": "Angel Bite",
+    "st": "new"
+   },
+   {
     "a": "HWASA",
     "t": "Good Goodbye",
     "st": "hot"
@@ -2090,6 +2223,11 @@
    {
     "a": "ROSÉ & Bruno Mars",
     "t": "APT.",
+    "st": "core"
+   },
+   {
+    "a": "Crush & j-hope",
+    "t": "Rush Hour",
     "st": "core"
    }
   ],
@@ -2169,6 +2307,21 @@
    {
     "a": "Jind Universe",
     "t": "High On You",
+    "st": "new"
+   },
+   {
+    "a": "Shashwat Sachdev",
+    "t": "Jaiye Sajana",
+    "st": "new"
+   },
+   {
+    "a": "Anirudh Ravichander",
+    "t": "Raga of Revenge",
+    "st": "new"
+   },
+   {
+    "a": "Sai Abhyankkar",
+    "t": "Magale",
     "st": "new"
    },
    {
@@ -2314,14 +2467,8 @@
     "via": "pop"
    },
    {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Steve Lacy",
-    "t": "nothing",
+    "a": "Noah Kahan",
+    "t": "Willing and Able",
     "st": "new",
     "via": "pop"
    },
@@ -2338,8 +2485,14 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo & Chappell Roan",
-    "t": "Expectations",
+    "a": "Steve Lacy",
+    "t": "nothing",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
     "st": "hot",
     "via": "pop"
    },
@@ -2416,14 +2569,14 @@
     "via": "afrobeats"
    },
    {
-    "a": "Zinoleesky & Adekunle Gold",
-    "t": "Fast Fast",
+    "a": "Zinoleesky",
+    "t": "Banku Riddim",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "Zinoleesky",
-    "t": "Banku Riddim",
+    "a": "Terry Apala",
+    "t": "Mushin",
     "st": "new",
     "via": "afrobeats"
    }
@@ -2448,20 +2601,20 @@
     "via": "pop"
    },
    {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Steve Lacy",
-    "t": "nothing",
+    "a": "Noah Kahan",
+    "t": "Willing and Able",
     "st": "new",
     "via": "pop"
    },
    {
     "a": "Olivia Rodrigo",
     "t": "deja vu",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
     "st": "new",
     "via": "pop"
    },
@@ -2508,14 +2661,14 @@
     "via": "afrobeats"
    },
    {
-    "a": "Zinoleesky & Adekunle Gold",
-    "t": "Fast Fast",
+    "a": "Zinoleesky",
+    "t": "Banku Riddim",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "Zinoleesky",
-    "t": "Banku Riddim",
+    "a": "Terry Apala",
+    "t": "Mushin",
     "st": "new",
     "via": "afrobeats"
    }
@@ -2540,14 +2693,8 @@
     "via": "pop"
    },
    {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Steve Lacy",
-    "t": "nothing",
+    "a": "Noah Kahan",
+    "t": "Willing and Able",
     "st": "new",
     "via": "pop"
    },
@@ -2564,20 +2711,26 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo & Chappell Roan",
-    "t": "Expectations",
+    "a": "Steve Lacy",
+    "t": "nothing",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "KATSEYE",
-    "t": "Animal",
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Ariana Grande",
-    "t": "petal",
+    "a": "Gigi Perez",
+    "t": "Sailor Song",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "The One That Got Away",
     "st": "hot",
     "via": "pop"
    },
@@ -2630,14 +2783,14 @@
     "via": "country"
    },
    {
-    "a": "Anuel AA",
-    "t": "Vuelve",
+    "a": "Ozuna & De La Rose",
+    "t": "Malas Ideas",
     "st": "new",
     "via": "latin"
    },
    {
-    "a": "Prince Royce",
-    "t": "Rechazame",
+    "a": "DG & Batidão Stronda",
+    "t": "Resenha 011",
     "st": "new",
     "via": "latin"
    }
@@ -2662,14 +2815,8 @@
     "via": "pop"
    },
    {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Steve Lacy",
-    "t": "nothing",
+    "a": "Noah Kahan",
+    "t": "Willing and Able",
     "st": "new",
     "via": "pop"
    },
@@ -2686,8 +2833,14 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo & Chappell Roan",
-    "t": "Expectations",
+    "a": "Steve Lacy",
+    "t": "nothing",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
     "st": "hot",
     "via": "pop"
    },
