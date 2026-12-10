@@ -1,16 +1,21 @@
 {
  "v": 1,
- "updated": "2026-12-07",
+ "updated": "2026-12-10",
  "sources": {
   "tok": {
    "name": "Tokchart, TikTok trending songs worldwide",
+   "url": "https://tokchart.com/tiktok-trending-songs",
+   "date": "2026-12-09"
+  },
+  "tok7": {
+   "name": "Tokchart, TikTok trending songs worldwide (earlier snapshot)",
    "url": "https://tokchart.com/tiktok-trending-songs",
    "date": "2026-12-07"
   },
   "tokus": {
    "name": "Tokchart, TikTok trending sounds in the US",
    "url": "https://tokchart.com/tiktok-trending-sounds/united-states",
-   "date": "2026-12-07"
+   "date": "2026-12-09"
   },
   "ne": {
    "name": "NewEngen, TikTok Trends: December 2026",
@@ -35,12 +40,27 @@
   "spot": {
    "name": "Spotify global daily chart (via kworb)",
    "url": "https://kworb.net/spotify/country/global_daily.html",
-   "date": "2026-12-04"
+   "date": "2026-12-08"
   },
   "bb": {
-   "name": "Billboard Hot 100",
-   "url": "https://www.billboard.com/charts/hot-100/",
+   "name": "Billboard Hot 100, chart dated Dec 5",
+   "url": "https://www.musictimes.com/articles/113497/20261207/holiday-songs-take-six-billboard-hot-100-top-10-spots-ella-langley-holds-no-1.htm",
    "date": "2026-12-05"
+  },
+  "bb12": {
+   "name": "Billboard Hot 100, chart dated Dec 12",
+   "url": "https://www.officialcharts.com/charts/billboard-hot-100-chart/",
+   "date": "2026-12-12"
+  },
+  "rg": {
+   "name": "RatingsGameMusic, Mariah Carey returns to No. 1 on the Hot 100 for a 23rd week",
+   "url": "https://ratingsgamemusic.com/2026/12/07/mariah-carey-christmas-hot-100-23rd-week/",
+   "date": "2026-12-07"
+  },
+  "rg2": {
+   "name": "RatingsGameMusic, Olivia Rodrigo's the cure becomes Spotify's most-streamed 2026 song by a female artist",
+   "url": "https://ratingsgamemusic.com/2026/11/16/olivia-rodrigo-the-cure-drop-dead-spotify-2026/",
+   "date": "2026-11-16"
   },
   "yt": {
    "name": "YouTube 2026 Culture and Trends recap",
@@ -77,7 +97,8 @@
   "hiphop": "Hip-Hop DJ",
   "bigmichael": "Big Michael Radio",
   "bollywood": "Bollywood DJ",
-  "reggaeton": "Reggaeton DJ"
+  "reggaeton": "Reggaeton DJ",
+  "usa": "American DJ"
  },
  "hub": {
   "intro": "What the internet is playing right now, explained. Ibiza tracks the songs and sounds taking off across TikTok, Instagram Reels, YouTube Shorts, Spotify and the Billboard charts, then tells you what each trend is, why it is working and how to ride it. Every song links straight into a free nonstop DJ mix, so you can go from scrolling to playing in one tap."
@@ -97,19 +118,19 @@
    "since": "2026-11-01",
    "platforms": [
     [
+     "Billboard",
+     "Back at No. 1 on the Hot 100, its 23rd week at the top",
+     "rg"
+    ],
+    [
      "TikTok",
-     "No. 1 song worldwide, about 6,640 new videos a day, up 9% in a week",
+     "No. 2 song worldwide, about 13,200 new videos a day, up 80% in a week",
      "tok"
     ],
     [
      "Spotify",
-     "No. 2 on the global daily chart, about 5.85 million streams a day",
+     "No. 2 on the global daily chart, about 5.64 million streams a day",
      "spot"
-    ],
-    [
-     "Billboard",
-     "No. 2 on the Hot 100",
-     "bb"
     ],
     [
      "Instagram",
@@ -117,8 +138,8 @@
      "buf"
     ]
    ],
-   "hook": "Mariah Carey's 1994 classic is the No. 1 song on TikTok and Spotify again. Here is the 'It's time' trend, how creators use it and where to play it nonstop.",
-   "intro": "Every year the internet waits for one moment: Mariah Carey announcing that it is time. In December 2026 the wait is over. All I Want for Christmas Is You sits at No. 1 on TikTok's worldwide song chart, trades the top spot on Spotify's global daily chart with Wham!, and is back in the top two of the Billboard Hot 100. It is the clearest sign the holiday season has officially started online.",
+   "hook": "Mariah Carey's 1994 classic is back at No. 1 on the Hot 100 and climbing fast on TikTok. Here is the 'It's time' trend, how creators use it and where to play it nonstop.",
+   "intro": "Every year the internet waits for one moment: Mariah Carey announcing that it is time. In December 2026 the wait is over. All I Want for Christmas Is You returned to No. 1 on the Billboard Hot 100 on the chart dated December 12, its 23rd week at the top, and it sits at No. 2 on both TikTok's worldwide song chart and Spotify's global daily chart, right behind Wham!. It is the clearest sign the holiday season has officially started online.",
    "trend": "On TikTok the song is tied to the 'It's time' trend: creators use Mariah's audio to mark the first day of decorating, the first holiday drink of the year or the moment the tree goes up. On Instagram it has become the default sound for anything Christmas: outfit reveals, gift wrapping and family videos. The whistle-note intro and the explosion into the full band make it perfect for a slow-to-fast reveal edit.",
    "why": "It is one of the few songs every generation knows word for word, so it works for any audience. The structure helps too: a soft, almost music-box opening that builds into a full-speed chorus gives editors a built-in before and after. And because the song returns every year, people search it again every November and December.",
    "tips": [
@@ -129,7 +150,7 @@
    "faq": [
     [
      "Why is All I Want for Christmas Is You trending again?",
-     "It returns to the top of the charts every holiday season. In early December 2026 it is No. 1 on TikTok worldwide and in the top two on Spotify's global daily chart."
+     "It returns to the top of the charts every holiday season. In December 2026 it is back at No. 1 on the Billboard Hot 100 for a 23rd week, and its TikTok use grew about 80% in a week."
     ],
     [
      "Where can I listen to it nonstop with other Christmas songs?",
@@ -143,7 +164,7 @@
     "underneath-the-tree-kelly-clarkson"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "last-christmas-wham",
@@ -158,18 +179,18 @@
    "platforms": [
     [
      "TikTok",
-     "No. 2 song worldwide, about 40,100 new videos a day, up 44% in a week",
+     "No. 1 song worldwide, about 20,100 new videos a day, up 20% in a week",
      "tok"
     ],
     [
      "Spotify",
-     "No. 1 on the global daily chart, about 5.9 million streams a day",
+     "No. 1 on the global daily chart, about 6.08 million streams a day",
      "spot"
     ],
     [
      "Billboard",
      "No. 3 on the Hot 100",
-     "bb"
+     "bb12"
     ],
     [
      "Instagram",
@@ -177,8 +198,8 @@
      "mig"
     ]
    ],
-   "hook": "Wham!'s Last Christmas just took No. 1 on Spotify's global chart and is exploding on TikTok. Here is why, the edits people make and how DJs flip it.",
-   "intro": "Last Christmas is having the biggest week of any holiday song on TikTok. It is the No. 2 song on TikTok worldwide with roughly 40,000 new videos a day, about six times as many as Mariah Carey's classic, and it has passed Mariah to become No. 1 on Spotify's global daily chart. It is also No. 3 on the Billboard Hot 100.",
+   "hook": "Wham!'s Last Christmas is No. 1 on both TikTok and Spotify worldwide. Here is why, the edits people make and how DJs flip it.",
+   "intro": "Last Christmas is the holiday song of the moment online. It is the No. 1 song on TikTok worldwide, with about 20,000 new videos a day, and it holds No. 1 on Spotify's global daily chart with more than 6 million streams a day, just ahead of Mariah Carey. It is also No. 3 on the Billboard Hot 100.",
    "trend": "On Instagram it soundtracks festive outfit transitions, party highlights, winter giveaways and holiday mishaps. On TikTok, DJs and producers are mashing the melody with hip-hop and R&B beats, so the synth line from 1984 plays under a modern drum pattern. Those mashups are being copied by other DJs, which is pushing the sound even higher.",
    "why": "The song is bittersweet, so it fits both happy party clips and heartbreak storytelling. Its steady mid-tempo groove and famous synth riff are easy to loop, which is exactly what DJ mashups need. It is also one of the most streamed Christmas songs of all time, so the audience is already there.",
    "tips": [
@@ -189,7 +210,7 @@
    "faq": [
     [
      "Why is Last Christmas trending on TikTok in 2026?",
-     "It is growing more than 40% week over week on TikTok and is No. 1 on Spotify's global chart, driven by outfit transitions and DJ mashups that put its synth riff over hip-hop beats."
+     "It is No. 1 on TikTok's worldwide chart and on Spotify's global chart, driven by outfit transitions and DJ mashups that put its synth riff over hip-hop beats."
     ],
     [
      "Can I hear Last Christmas in a nonstop mix?",
@@ -202,14 +223,14 @@
     "drop-it-like-its-hot-x-stayin-alive-mashup"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "mistletoe-justin-bieber",
    "song": "Mistletoe",
    "artist": "Justin Bieber",
    "kind": "song",
-   "status": "rising",
+   "status": "hot",
    "genre": "Christmas pop",
    "dj": "christmas",
    "artists": [
@@ -219,12 +240,12 @@
    "platforms": [
     [
      "Spotify",
-     "No. 30 on the global daily chart, up 9 places in a day",
+     "No. 29 on the global daily chart, about 2.55 million streams a day",
      "spot"
     ]
    ],
-   "hook": "Justin Bieber's Mistletoe is climbing Spotify's global chart again after a big TikTok run. Here is the trend and where to play it.",
-   "intro": "Fourteen years after its release, Mistletoe is one of TikTok's breakout holiday songs again. After a run in TikTok's worldwide top 10 at the start of December, it is now climbing Spotify's global daily chart, up nine places in a day to No. 30.",
+   "hook": "Justin Bieber's Mistletoe is holding in Spotify's global top 30 after a big TikTok run. Here is the trend and where to play it.",
+   "intro": "Fourteen years after its release, Mistletoe is one of TikTok's breakout holiday songs again. After a run in TikTok's worldwide top 10 at the start of December, it is holding steady on Spotify's global daily chart at No. 29, with about 2.5 million streams a day.",
    "trend": "Creators use the chorus for cozy couple clips, first-date-of-the-season posts and nostalgic throwbacks to 2011. It also shows up in 'Pinksmas' and whimsical holiday aesthetic edits, where the easy reggae-pop bounce fits soft lighting and slow camera moves.",
    "why": "A whole generation grew up with this song, so it hits nostalgia and holiday mood at the same time. Its laid-back tempo is gentler than most Christmas songs, which makes it the go-to sound for romantic holiday content rather than party content.",
    "tips": [
@@ -235,7 +256,7 @@
    "faq": [
     [
      "Is Justin Bieber's Mistletoe trending?",
-     "Yes. It hit TikTok's worldwide top 10 in early December 2026 and is climbing Spotify's global chart."
+     "Yes. It hit TikTok's worldwide top 10 in early December 2026 and is No. 29 on Spotify's global chart."
     ]
    ],
    "related": [
@@ -244,14 +265,14 @@
     "last-christmas-wham"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "santa-tell-me-ariana-grande",
    "song": "Santa Tell Me",
    "artist": "Ariana Grande",
    "kind": "song",
-   "status": "hot",
+   "status": "rising",
    "genre": "Christmas pop",
    "dj": "christmas",
    "artists": [
@@ -261,17 +282,17 @@
    "platforms": [
     [
      "Spotify",
-     "No. 8 on the global daily chart",
+     "No. 6 on the global daily chart, up 2 places, about 4 million streams a day",
      "spot"
     ],
     [
      "Billboard",
-     "No. 9 on the Hot 100",
-     "bb"
+     "No. 6 on the Hot 100, up from No. 9",
+     "bb12"
     ]
    ],
-   "hook": "Ariana Grande's Santa Tell Me is top 10 on Spotify and the Hot 100 again. Why it keeps coming back and the edits that work with it.",
-   "intro": "Santa Tell Me has turned into a modern standard. In early December 2026 it is No. 8 on Spotify's global daily chart and No. 9 on the Billboard Hot 100, sitting with songs that are decades older.",
+   "hook": "Ariana Grande's Santa Tell Me is No. 6 on Spotify and the Hot 100 and still climbing. Why it keeps coming back and the edits that work with it.",
+   "intro": "Santa Tell Me has turned into a modern standard. In December 2026 it climbed to No. 6 on both Spotify's global daily chart and the Billboard Hot 100, sitting with songs that are decades older.",
    "trend": "The song works for playful, slightly dramatic holiday content: 'is this real or just for the season' storytelling, festive glam routines and holiday nails or makeup reveals. The clapping beat gives editors easy cut points.",
    "why": "It is the rare Christmas song built like a current pop single, with a punchy beat and Ariana's runs, so it does not feel old-fashioned next to everyday music. Younger listeners treat it as their Christmas song in the way older fans treat Mariah's.",
    "tips": [
@@ -282,7 +303,7 @@
    "faq": [
     [
      "Is Santa Tell Me on the charts in 2026?",
-     "Yes. It is top 10 on both Spotify's global daily chart and the Billboard Hot 100 in early December 2026."
+     "Yes. In December 2026 it is No. 6 on both Spotify's global daily chart and the Billboard Hot 100."
     ]
    ],
    "related": [
@@ -291,7 +312,7 @@
     "mistletoe-justin-bieber"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "underneath-the-tree-kelly-clarkson",
@@ -308,13 +329,13 @@
    "platforms": [
     [
      "Spotify",
-     "No. 9 on the global daily chart, up 5 places",
+     "No. 9 on the global daily chart, about 3.77 million streams a day",
      "spot"
     ],
     [
      "Billboard",
-     "No. 14 on the Hot 100, up from No. 28",
-     "bb"
+     "No. 8 on the Hot 100, up from No. 14",
+     "bb12"
     ],
     [
      "Instagram",
@@ -323,7 +344,7 @@
     ]
    ],
    "hook": "Kelly Clarkson's Underneath the Tree is a top-10 Spotify song and a go-to Instagram Reels sound. Here is how people use it.",
-   "intro": "Underneath the Tree is now firmly part of the Christmas canon. It is No. 9 on Spotify's global daily chart in early December 2026, and it is one of the trending festive sounds on Instagram Reels.",
+   "intro": "Underneath the Tree is now firmly part of the Christmas canon. It is No. 9 on Spotify's global daily chart, it jumped to No. 8 on the Billboard Hot 100 in December 2026, and it is one of the trending festive sounds on Instagram Reels.",
    "trend": "On Reels it soundtracks decorating montages, holiday market visits and family gatherings. The big-band 'wall of sound' production makes even simple clips feel cinematic.",
    "why": "The song sounds like a 1960s classic but was released in 2013, so it bridges generations. Its fast, joyful energy makes it a natural pick for montages that need momentum.",
    "tips": [
@@ -342,7 +363,7 @@
     "all-i-want-for-christmas-is-you-mariah-carey"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "flower-in-a-hurricane-gta-6",
@@ -359,7 +380,7 @@
    "platforms": [
     [
      "Spotify",
-     "No. 6 on the global daily chart, about 4.2 million streams a day",
+     "No. 11 on the global daily chart, about 3.5 million streams a day",
      "spot"
     ],
     [
@@ -368,8 +389,8 @@
      "bb"
     ]
    ],
-   "hook": "Flower In A Hurricane from the GTA VI soundtrack is top 10 on Spotify and jumped 34 spots on the Hot 100. The song, the collaboration and why the game made it a hit.",
-   "intro": "Grand Theft Auto VI did not just break gaming records, it broke a song. Flower In A Hurricane, the collaboration between Justice, Tame Impala and SZA from the game's soundtrack, is No. 6 on Spotify's global daily chart in early December 2026, even with Christmas songs flooding the top 10, and it jumped from No. 45 to No. 11 on the Billboard Hot 100.",
+   "hook": "Flower In A Hurricane from the GTA VI soundtrack is No. 11 on Spotify worldwide and jumped 34 Hot 100 spots. The song, the collaboration and why the game made it a hit.",
+   "intro": "Grand Theft Auto VI did not just break gaming records, it broke a song. Flower In A Hurricane, the collaboration between Justice, Tame Impala and SZA from the game's soundtrack, is No. 11 on Spotify's global daily chart in December 2026, the highest non-holiday song outside a handful of pop hits as Christmas music floods the top 10, and it jumped from No. 45 to No. 11 on the Billboard Hot 100 chart dated December 5.",
    "trend": "Fans are using the track for 'GTA 6 in real life' edits, sunset drives, Vice City-style neon city footage and loading-screen style photo edits that copy the game's painted art. It is also the soundtrack to a lot of first-impressions and gameplay highlight videos.",
    "why": "It combines three fan bases: French electronic duo Justice, psychedelic pop act Tame Impala and SZA's R&B audience. The game gave it a massive launch moment, and its dreamy, driving groove fits the night-drive aesthetic people associate with GTA.",
    "tips": [
@@ -380,7 +401,7 @@
    "faq": [
     [
      "What is the song from GTA 6 that everyone is playing?",
-     "Flower In A Hurricane by Justice, Tame Impala and SZA. In early December 2026 it is top 10 on Spotify's global chart and No. 11 on the Hot 100."
+     "Flower In A Hurricane by Justice, Tame Impala and SZA. In December 2026 it is No. 11 on Spotify's global chart and reached No. 11 on the Hot 100."
     ],
     [
      "Can I hear the GTA VI songs mixed together?",
@@ -393,7 +414,7 @@
     "olimpo-neton-vega-fuerza-regida"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "gta-6-soundtrack-trending-songs",
@@ -420,7 +441,7 @@
     ],
     [
      "Spotify",
-     "Three soundtrack songs in the global top 60: Flower In A Hurricane No. 6, Fuerza Regida's Suzuki No. 23, Travis Scott's Burn This Shit Down No. 60",
+     "Three soundtrack songs in the global top 90: Flower In A Hurricane No. 11, Fuerza Regida's Suzuki No. 31, Travis Scott's Burn This Shit Down No. 84",
      "spot"
     ],
     [
@@ -430,7 +451,7 @@
     ]
    ],
    "hook": "The GTA 6 soundtrack songs that are trending right now on Spotify, TikTok and YouTube Shorts, plus the edit formats everyone is copying.",
-   "intro": "Grand Theft Auto VI arrived on November 19 and took over every platform at once. YouTube says the game drew about 3.5 billion views on release day, and even with Christmas music taking over, three songs from its soundtrack are still inside Spotify's global top 60: Flower In A Hurricane by Justice, Tame Impala and SZA, Suzuki by Fuerza Regida, and Burn This Shit Down by Travis Scott.",
+   "intro": "Grand Theft Auto VI arrived on November 19 and took over every platform at once. YouTube says the game drew about 3.5 billion views on release day, and even with Christmas music taking over, three songs from its soundtrack are still inside Spotify's global top 90: Flower In A Hurricane by Justice, Tame Impala and SZA, Suzuki by Fuerza Regida, and Burn This Shit Down by Travis Scott.",
    "trend": "Two video formats dominate. The first is 'GTA 6 in real life': people film their own city, car or night out and grade it to look like the game. The second is the loading-screen edit, where a celebrity, a friend or a pet becomes a painted GTA cover with a bold title like 'What if Doja was in GTA VI?'. Both need a soundtrack song to feel official.",
    "why": "GTA soundtracks have always been how millions of people discover music. This one mixes electronic, R&B, hip-hop and regional Mexican music, so each song reaches a different audience, and the game's huge streaming and video presence keeps sending people to search the tracks.",
    "tips": [
@@ -441,7 +462,7 @@
    "faq": [
     [
      "What songs are on the GTA 6 soundtrack that are trending?",
-     "In early December 2026 the biggest are Flower In A Hurricane (Justice, Tame Impala and SZA), Suzuki (Fuerza Regida) and Burn This Shit Down (Travis Scott)."
+     "In December 2026 the biggest are Flower In A Hurricane (Justice, Tame Impala and SZA), Suzuki (Fuerza Regida) and Burn This Shit Down (Travis Scott)."
     ],
     [
      "How do I make a GTA 6 loading-screen edit?",
@@ -453,14 +474,14 @@
     "olimpo-neton-vega-fuerza-regida",
     "beat-it-michael-jackson"
    ],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "whatcha-say-jason-derulo",
    "song": "Whatcha Say",
    "artist": "Jason Derulo",
    "kind": "song",
-   "status": "hot",
+   "status": "cooling",
    "genre": "Pop / R&B throwback",
    "dj": "y2010",
    "artists": [
@@ -499,14 +520,14 @@
     "pump-it-black-eyed-peas"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "what-more-can-i-say-teddy-swims",
    "song": "What More Can I Say",
    "artist": "Teddy Swims",
    "kind": "song",
-   "status": "hot",
+   "status": "cooling",
    "genre": "Soul pop",
    "dj": "pop",
    "artists": [],
@@ -519,7 +540,7 @@
     ]
    ],
    "hook": "Teddy Swims' What More Can I Say is climbing TikTok's top songs. What the song is about, how creators use it and where to play it.",
-   "intro": "Teddy Swims' What More Can I Say is one of the songs pushing into TikTok's top-10 lists in early December 2026. After Lose Control made him one of the biggest new voices of the decade, this one is following the same path: one big emotional chorus that people cannot stop using.",
+   "intro": "Teddy Swims' What More Can I Say was one of the songs pushing into TikTok's top-10 lists in early December 2026. After Lose Control made him one of the biggest new voices of the decade, this one is following the same path: one big emotional chorus that people cannot stop using.",
    "trend": "Creators use it for emotional storytelling, apology and 'things I never said' posts, as well as vocal covers, since his raspy soul delivery is a challenge singers love to try.",
    "why": "Big, honest vocals cut through a feed full of fast edits. The song builds slowly to a chorus that feels like a release, which is perfect for videos that save their emotional moment for the end.",
    "tips": [
@@ -530,7 +551,7 @@
    "faq": [
     [
      "Is Teddy Swims' What More Can I Say trending on TikTok?",
-     "Yes. It is in this week's top-10 TikTok song lists in early December 2026."
+     "It was. It reached weekly top-10 TikTok song lists in early December 2026, and it has eased off since as holiday songs took over."
     ]
    ],
    "related": [
@@ -539,14 +560,14 @@
     "boom-clap-charli-xcx"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "boom-clap-charli-xcx",
    "song": "Boom Clap",
    "artist": "Charli xcx",
    "kind": "song",
-   "status": "rising",
+   "status": "hot",
    "genre": "Pop",
    "dj": "pop",
    "artists": [
@@ -556,12 +577,12 @@
    "platforms": [
     [
      "TikTok",
-     "No. 4 song worldwide, up 62% in a week",
+     "No. 5 song worldwide, about 34,200 new videos a day, up 33% in a week",
      "tok"
     ]
    ],
-   "hook": "Charli xcx's Boom Clap is a top-5 TikTok song worldwide, up 62% in a week. Why a 2014 song is back and the edits that use it.",
-   "intro": "Boom Clap, Charli xcx's 2014 breakout, is one of TikTok's fastest climbers this week. It climbed into the worldwide top 5 in early December, sitting at No. 4 and still growing more than 60% in seven days.",
+   "hook": "Charli xcx's Boom Clap is a top-5 TikTok song worldwide, up 33% in a week. Why a 2014 song is back and the edits that use it.",
+   "intro": "Boom Clap, Charli xcx's 2014 breakout, is one of TikTok's fastest climbers this week. It climbed into the worldwide top 5 in early December and is still there, at No. 5 with about 34,000 new videos a day and growing by a third in seven days.",
    "trend": "The 'boom clap, the sound of my heart' hook is being used for heart-eyes moments: crushes, pets, best friends and favorite places. Many clips pair the chorus with a camera beat-drop on the claps.",
    "why": "Charli xcx's recent run made fans dig into her catalog, and Boom Clap is the most instantly joyful song in it. The claps are perfect edit points, so it is easy to make something that looks polished.",
    "tips": [
@@ -572,7 +593,7 @@
    "faq": [
     [
      "Why is Boom Clap by Charli xcx trending again?",
-     "It is a top-5 TikTok song worldwide, up 62% in a week, as creators use its 'sound of my heart' hook for crush, pet and best-friend videos."
+     "It is a top-5 TikTok song worldwide, up 33% in a week, as creators use its 'sound of my heart' hook for crush, pet and best-friend videos."
     ]
    ],
    "related": [
@@ -581,14 +602,14 @@
     "angel-of-my-dreams-jade-runway-trend"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "bonito-bonito-thiago-navarro",
    "song": "Bonito, Bonito",
    "artist": "Thiago Navarro Music",
    "kind": "song",
-   "status": "hot",
+   "status": "rising",
    "genre": "Spanish-language pop",
    "dj": "latin",
    "artists": [],
@@ -596,12 +617,12 @@
    "platforms": [
     [
      "TikTok",
-     "No. 6 song worldwide, about 38,200 new videos a day",
+     "No. 6 song worldwide, about 42,700 new videos a day, up 56% in a week",
      "tok"
     ]
    ],
    "hook": "Bonito, Bonito by Thiago Navarro Music is one of the most-used songs on TikTok worldwide. What it is and why creators love it.",
-   "intro": "Bonito, Bonito is the biggest surprise on TikTok's worldwide chart. The Spanish-language pop song by Thiago Navarro Music is No. 6 worldwide with about 38,200 new videos a day, still one of the most-used sounds on the whole platform.",
+   "intro": "Bonito, Bonito is the biggest surprise on TikTok's worldwide chart. The Spanish-language pop song by Thiago Navarro Music is No. 6 worldwide with about 42,700 new videos a day, up 56% in a week, one of the most-used sounds on the whole platform.",
    "trend": "The repeated 'bonito, bonito' (beautiful, beautiful) hook is used to show off anything pretty: outfits, food, travel views, babies and pets. Because the word is so simple, the sound travels across languages and countries.",
    "why": "A one-word hook that everyone understands, a warm Latin pop groove and a positive message make it easy for anyone to use. Songs like this spread from creator to creator long before they reach the radio.",
    "tips": [
@@ -625,14 +646,14 @@
     "dai-dai-shakira-burna-boy"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "olimpo-neton-vega-fuerza-regida",
    "song": "Olimpo",
    "artist": "Neton Vega & Fuerza Regida",
    "kind": "song",
-   "status": "rising",
+   "status": "hot",
    "genre": "Regional Mexican",
    "dj": "regional",
    "artists": [
@@ -642,7 +663,7 @@
    "platforms": [
     [
      "Spotify",
-     "No. 43 on the global daily chart, about 2.3 million streams a day",
+     "No. 41 on the global daily chart, about 2.3 million streams a day",
      "spot"
     ]
    ],
@@ -667,7 +688,7 @@
     "callaita-bad-bunny"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "dai-dai-shakira-burna-boy",
@@ -693,12 +714,12 @@
     ],
     [
      "Spotify",
-     "No. 109 on the global daily chart months after release",
+     "No. 154 on the global daily chart months after release",
      "spot"
     ]
    ],
    "hook": "Shakira and Burna Boy's Dai Dai is YouTube's No. 2 song of 2026 in the US. Why the Latin x Afrobeats collab won the year.",
-   "intro": "Dai Dai, the collaboration between Shakira and Burna Boy, is one of the songs of 2026. YouTube's year-end recap lists it as the No. 2 song of the year in the US, and it is still in Spotify's global top 120 months after release.",
+   "intro": "Dai Dai, the collaboration between Shakira and Burna Boy, is one of the songs of 2026. YouTube's year-end recap lists it as the No. 2 song of the year in the US, and it is still in Spotify's global top 160 months after release.",
    "trend": "It is a celebration song: dance challenges, wedding and party clips, and sports highlights. Its blend of Latin pop and Afrobeats rhythm means it works on dance floors in Lagos, Bogotá and Miami alike.",
    "why": "Shakira has a long history of global crossover anthems, and Burna Boy is one of Afrobeats' biggest stars. Putting the two audiences together gave the song a reach almost no other release had this year.",
    "tips": [
@@ -721,7 +742,7 @@
     "bonito-bonito-thiago-navarro",
     "beat-it-michael-jackson"
    ],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "jogodo-asake-wizkid",
@@ -770,7 +791,7 @@
     "dai-dai-shakira-burna-boy",
     "olimpo-neton-vega-fuerza-regida"
    ],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "housewife-tate-mcrae",
@@ -795,7 +816,7 @@
     ],
     [
      "Spotify",
-     "No. 14 on the global daily chart",
+     "No. 14 on the global daily chart, about 3.2 million streams a day",
      "spot"
     ],
     [
@@ -824,7 +845,7 @@
     "boom-clap-charli-xcx",
     "upside-down-diana-ross"
    ],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "my-moon-my-man-trend",
@@ -873,7 +894,7 @@
     "upside-down-diana-ross"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "angel-of-my-dreams-jade-runway-trend",
@@ -913,7 +934,7 @@
     "you-spin-me-round-chipmunks-dance"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "you-spin-me-round-chipmunks-dance",
@@ -953,7 +974,7 @@
     "pump-it-black-eyed-peas"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "kung-fu-fighting-bottle-stack",
@@ -992,7 +1013,7 @@
     "pump-it-black-eyed-peas"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "upside-down-diana-ross",
@@ -1034,7 +1055,7 @@
     "pump-it-black-eyed-peas"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "drop-it-like-its-hot-x-stayin-alive-mashup",
@@ -1084,7 +1105,7 @@
     "touch-the-sky-kanye-west-toggle-on",
     "pump-it-black-eyed-peas"
    ],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "touch-the-sky-kanye-west-toggle-on",
@@ -1126,7 +1147,7 @@
     "famous-mozzy-iamsu-nonchalant-trend"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "pump-it-black-eyed-peas",
@@ -1168,7 +1189,7 @@
     "whatcha-say-jason-derulo"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "famous-mozzy-iamsu-nonchalant-trend",
@@ -1207,7 +1228,7 @@
     "touch-the-sky-kanye-west-toggle-on"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "beat-it-michael-jackson",
@@ -1253,7 +1274,7 @@
     "babydoll-dominic-fike"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "babydoll-dominic-fike",
@@ -1273,7 +1294,7 @@
     ],
     [
      "Spotify",
-     "No. 48 on the global daily chart",
+     "No. 49 on the global daily chart, about 2.1 million streams a day",
      "spot"
     ]
    ],
@@ -1303,14 +1324,14 @@
     "beat-it-michael-jackson"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "dilruba-dilnasheen-siddhant-kaushal",
    "song": "Dilruba Dilnasheen",
    "artist": "Siddhant Kaushal & Rito Riba",
    "kind": "song",
-   "status": "hot",
+   "status": "rising",
    "genre": "Indian pop",
    "dj": "bollywood",
    "artists": [],
@@ -1318,12 +1339,17 @@
    "platforms": [
     [
      "TikTok",
-     "No. 10 song worldwide, about 21,500 new videos a day, up 39% in a week",
+     "No. 10 song worldwide, about 43,300 new videos a day, up 90% in a week",
      "tok"
+    ],
+    [
+     "Spotify",
+     "No. 189 on the global daily chart",
+     "spot"
     ]
    ],
    "hook": "Dilruba Dilnasheen is a top-10 TikTok song worldwide. The Indian pop track and the trend behind it.",
-   "intro": "Dilruba Dilnasheen by Siddhant Kaushal and Rito Riba is one of the world's biggest TikTok songs right now. It is in TikTok's worldwide top 10 with about 21,500 new videos a day, up 39% in a week.",
+   "intro": "Dilruba Dilnasheen by Siddhant Kaushal and Rito Riba is one of the world's biggest TikTok songs right now. It is in TikTok's worldwide top 10 with about 43,300 new videos a day, up 90% in a week, the fastest growth in the top 10, and it has crossed over to Spotify's global daily chart.",
    "trend": "It is used for romantic edits, wedding season content and dance clips, with its sweeping melody fitting slow-motion and dramatic close-ups.",
    "why": "South Asian music has one of the biggest and most active audiences on short video, and a romantic hook during wedding season travels quickly across the diaspora worldwide.",
    "tips": [
@@ -1334,7 +1360,7 @@
    "faq": [
     [
      "Who sings Dilruba Dilnasheen?",
-     "Siddhant Kaushal and Rito Riba. It is a top-10 song on TikTok's worldwide chart in early December 2026."
+     "Siddhant Kaushal and Rito Riba. It is a top-10 song on TikTok's worldwide chart in December 2026."
     ]
    ],
    "related": [
@@ -1342,7 +1368,7 @@
     "dai-dai-shakira-burna-boy"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "callaita-bad-bunny",
@@ -1384,14 +1410,14 @@
     "dai-dai-shakira-burna-boy"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "rockin-around-the-christmas-tree-brenda-lee",
    "song": "Rockin' Around the Christmas Tree",
    "artist": "Brenda Lee",
    "kind": "song",
-   "status": "rising",
+   "status": "hot",
    "genre": "Christmas rock and roll",
    "dj": "christmas",
    "artists": [],
@@ -1399,18 +1425,18 @@
    "platforms": [
     [
      "TikTok",
-     "No. 3 trending sound in the US, about 3 million videos and 32,000 more a day",
+     "No. 4 trending sound in the US, about 4 million videos and 23,600 more a day",
      "tokus"
     ],
     [
      "Spotify",
-     "No. 3 on the global daily chart, up 4 places",
+     "No. 3 on the global daily chart, about 4.46 million streams a day",
      "spot"
     ],
     [
      "Billboard",
-     "No. 5 on the Hot 100, up from No. 14",
-     "bb"
+     "No. 4 on the Hot 100, up from No. 5",
+     "bb12"
     ],
     [
      "TikTok",
@@ -1419,7 +1445,7 @@
     ]
    ],
    "hook": "Brenda Lee's Rockin' Around the Christmas Tree is a top-5 hit on Spotify and the Hot 100 and a top US TikTok sound. Why a 1958 song still wins December.",
-   "intro": "Brenda Lee was 13 years old when she recorded Rockin' Around the Christmas Tree in 1958. In December 2026 it is one of the biggest songs in the world again: No. 3 on Spotify's global daily chart, No. 5 on the Billboard Hot 100 after jumping nine places, and the No. 3 trending sound in the US on TikTok, with around 3 million videos.",
+   "intro": "Brenda Lee was 13 years old when she recorded Rockin' Around the Christmas Tree in 1958. In December 2026 it is one of the biggest songs in the world again: No. 3 on Spotify's global daily chart, No. 4 on the Billboard Hot 100, and a top-5 trending sound in the US on TikTok, with around 4 million videos.",
    "trend": "On TikTok it is the soundtrack for decorating in fast motion, kids dancing around the tree, pets in holiday sweaters and 'Christmas party prep' montages. A lot of creators lean into the line about a 'new old-fashioned way', showing classic traditions with a modern twist, and the sax break is a favorite moment for a reveal.",
    "why": "It is short, upbeat and joyful from the first second, which suits short video better than slower carols. Families know it from movie scenes and holiday parties, so parents and kids can share it, and its swinging rock and roll beat makes people want to move rather than just listen.",
    "tips": [
@@ -1434,7 +1460,7 @@
     ],
     [
      "Is Rockin' Around the Christmas Tree trending in 2026?",
-     "Yes. In early December 2026 it is No. 3 on Spotify's global daily chart, No. 5 on the Hot 100 and a top-3 TikTok sound in the US."
+     "Yes. In December 2026 it is No. 3 on Spotify's global daily chart, No. 4 on the Hot 100 and a top-5 TikTok sound in the US."
     ]
    ],
    "related": [
@@ -1444,7 +1470,7 @@
     "snowman-sia"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "jingle-bell-rock-bobby-helms",
@@ -1459,17 +1485,17 @@
    "platforms": [
     [
      "Billboard",
-     "No. 4 on the Hot 100, up from No. 9",
-     "bb"
+     "No. 2 on the Hot 100, up from No. 4",
+     "bb12"
     ],
     [
      "Spotify",
-     "No. 7 on the global daily chart, up 2 places",
+     "No. 4 on the global daily chart, about 4.41 million streams a day",
      "spot"
     ]
    ],
-   "hook": "Bobby Helms' Jingle Bell Rock is No. 4 on the Hot 100 and top 10 on Spotify. The dance, the movie moment and where to play it nonstop.",
-   "intro": "Jingle Bell Rock first came out in 1957, and it is still racing up the charts every December. In the first week of December 2026 it climbed to No. 4 on the Billboard Hot 100 and No. 7 on Spotify's global daily chart, one of six Christmas songs inside the Hot 100's top 10.",
+   "hook": "Bobby Helms' Jingle Bell Rock is No. 2 on the Hot 100 and top 5 on Spotify. The dance, the movie moment and where to play it nonstop.",
+   "intro": "Jingle Bell Rock first came out in 1957, and it is still racing up the charts every December. In December 2026 it climbed to No. 2 on the Billboard Hot 100 and No. 4 on Spotify's global daily chart, one of nine holiday songs inside the Hot 100's top 10 on the chart dated December 12.",
    "trend": "The song is tied to one of the most copied dance routines in pop culture: the school talent show scene from the movie Mean Girls. Friend groups, teams and classrooms recreate the routine, often in matching Santa outfits, and the result is posted from early December right up to Christmas.",
    "why": "It has the easiest Christmas groove there is: a steady rockabilly shuffle with jingle bells on every beat. That makes it simple to dance to at any age, and a famous movie routine gives everyone a ready-made challenge to copy.",
    "tips": [
@@ -1484,7 +1510,7 @@
     ],
     [
      "Where is Jingle Bell Rock on the charts in 2026?",
-     "In early December 2026 it is No. 4 on the Billboard Hot 100 and No. 7 on Spotify's global daily chart."
+     "In December 2026 it is No. 2 on the Billboard Hot 100 and No. 4 on Spotify's global daily chart."
     ]
    ],
    "related": [
@@ -1493,14 +1519,14 @@
     "you-spin-me-round-chipmunks-dance"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "snowman-sia",
    "song": "Snowman",
    "artist": "Sia",
    "kind": "song",
-   "status": "hot",
+   "status": "rising",
    "genre": "Christmas pop",
    "dj": "christmas",
    "artists": [
@@ -1510,12 +1536,12 @@
    "platforms": [
     [
      "Spotify",
-     "No. 10 on the global daily chart, up 2 places, about 3.8 million streams a day",
+     "No. 7 on the global daily chart, up 2 places, about 3.9 million streams a day",
      "spot"
     ]
    ],
    "hook": "Sia's Snowman is back in Spotify's global top 10. Why the gentle winter song keeps growing every year and how to use it.",
-   "intro": "Sia's Snowman has grown from an album track into one of the most streamed winter songs of its generation. In early December 2026 it is No. 10 on Spotify's global daily chart with about 3.8 million streams a day, right alongside Christmas classics that are decades older.",
+   "intro": "Sia's Snowman has grown from an album track into one of the most streamed winter songs of its generation. In December 2026 it climbed to No. 7 on Spotify's global daily chart with about 3.9 million streams a day, right alongside Christmas classics that are decades older.",
    "trend": "Creators use it for soft, cozy winter moments: the first snowfall, building a snowman with kids, hot chocolate by the window and slow couple clips. A sped-up version is also popular for playful snow-day edits.",
    "why": "It is a love song that sounds like a lullaby, so it works for families and couples alike. It never mentions Santa or presents, which makes it a winter song people can keep using well into January.",
    "tips": [
@@ -1530,7 +1556,7 @@
     ],
     [
      "Is Sia's Snowman trending in 2026?",
-     "Yes. In early December 2026 it is No. 10 on Spotify's global daily chart."
+     "Yes. In December 2026 it is No. 7 on Spotify's global daily chart."
     ]
    ],
    "related": [
@@ -1539,14 +1565,14 @@
     "rockin-around-the-christmas-tree-brenda-lee"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "babydoll-jamie-miller",
    "song": "Babydoll",
    "artist": "Jamie Miller",
    "kind": "song",
-   "status": "rising",
+   "status": "hot",
    "genre": "Pop",
    "dj": "pop",
    "artists": [],
@@ -1554,12 +1580,12 @@
    "platforms": [
     [
      "TikTok",
-     "No. 9 song worldwide, about 11,800 new videos a day, up 73% in a week",
+     "No. 9 song worldwide, about 16,700 new videos a day, up 36% in a week",
      "tok"
     ],
     [
      "Spotify",
-     "No. 13 on the global daily chart",
+     "No. 12 on the global daily chart, about 3.5 million streams a day",
      "spot"
     ],
     [
@@ -1568,8 +1594,8 @@
      "udm"
     ]
    ],
-   "hook": "Jamie Miller's Babydoll is up 73% on TikTok in a week after five weeks at No. 1 in the UK. The dance trend, the Elton John video and how to join in.",
-   "intro": "Babydoll by Jamie Miller is the feel-good pop hit that will not slow down. After five weeks at No. 1 on the UK Singles Chart, it is surging on TikTok again in December 2026, No. 9 worldwide and up 73% in a week, and it is No. 13 on Spotify's global daily chart.",
+   "hook": "Jamie Miller's Babydoll is a top-10 TikTok song worldwide after five weeks at No. 1 in the UK. The dance trend, the Elton John video and how to join in.",
+   "intro": "Babydoll by Jamie Miller is the feel-good pop hit that will not slow down. After five weeks at No. 1 on the UK Singles Chart, it is surging on TikTok again in December 2026, No. 9 worldwide with about 16,700 new videos a day, and it is No. 12 on Spotify's global daily chart.",
    "trend": "It started with Jamie Miller posting clips of himself singing and dancing to the song, and the moves turned into a dance trend that celebrities and pro dancers joined. A new music video with an Elton John cameo, styled like an old Hollywood musical, has given the trend a second wave.",
    "why": "The song is big, bright and theatrical, with a chorus that feels made for a dance number. Because it took off through a simple routine anyone can copy, every new video brings more people to the song.",
    "tips": [
@@ -1594,14 +1620,14 @@
     "coming-up-roses-harry-styles"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "coming-up-roses-harry-styles",
    "song": "Coming Up Roses",
    "artist": "Harry Styles",
    "kind": "song",
-   "status": "rising",
+   "status": "cooling",
    "genre": "Pop",
    "dj": "pop",
    "artists": [
@@ -1612,7 +1638,7 @@
     [
      "TikTok",
      "No. 8 song worldwide, about 19,400 new videos a day, up 54% in a week",
-     "tok"
+     "tok7"
     ],
     [
      "TikTok",
@@ -1621,12 +1647,12 @@
     ],
     [
      "Spotify",
-     "No. 54 on the global daily chart",
+     "No. 68 on the global daily chart, down 16 places",
      "spot"
     ]
    ],
-   "hook": "Harry Styles' Coming Up Roses is a top-10 TikTok song worldwide, up 54% in a week. The romance edits and how to use the waltz-time love song.",
-   "intro": "Coming Up Roses, the orchestral love song from Harry Styles' 2026 album Kiss All the Time. Disco, Occasionally, has become one of TikTok's fastest climbers. It is the No. 8 song worldwide with about 19,400 new videos a day, up 54% in a week.",
+   "hook": "Harry Styles' Coming Up Roses was a top-10 TikTok song worldwide in early December. The romance edits and how to use the waltz-time love song.",
+   "intro": "Coming Up Roses, the orchestral love song from Harry Styles' 2026 album Kiss All the Time. Disco, Occasionally, became one of TikTok's fastest climbers. It reached No. 8 worldwide in early December with about 19,400 new videos a day, up 54% in a week, before easing off as Christmas songs took over.",
    "trend": "It is the soundtrack for romance edits, lyric videos and couple montages. Many creators copy the music video's waltz, spinning slowly with a partner, a parent or a grandparent, and wedding season and holiday parties are giving the trend extra fuel.",
    "why": "The song is hopeful but a little nervous about whether a new love will last, which fits almost every relationship story. Its swaying orchestra sounds cinematic on a phone speaker, and the waltz gives people a simple move to copy.",
    "tips": [
@@ -1641,7 +1667,7 @@
     ],
     [
      "Why is Coming Up Roses trending on TikTok?",
-     "Creators use it for romance edits and couple montages, many copying the waltz from the music video. It is up more than 50% in a week."
+     "Creators use it for romance edits and couple montages, many copying the waltz from the music video. It climbed into TikTok's worldwide top 10 in early December 2026."
     ]
    ],
    "related": [
@@ -1650,7 +1676,7 @@
     "what-more-can-i-say-teddy-swims"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "stop-the-wedding-ashe",
@@ -1665,7 +1691,7 @@
    "platforms": [
     [
      "Spotify",
-     "No. 4 on the global daily chart, about 4.3 million streams a day",
+     "No. 5 on the global daily chart, about 4.05 million streams a day",
      "spot"
     ],
     [
@@ -1679,8 +1705,8 @@
      "oc"
     ]
    ],
-   "hook": "Ashe's Stop The Wedding! is No. 4 on Spotify worldwide and just reached No. 1 in the UK. The true story behind the song and how people use it.",
-   "intro": "Stop The Wedding! is the slow-burn pop hit of the season. Released in August, it took 16 weeks to climb to No. 1 on the UK Singles Chart, finally passing Jamie Miller's Babydoll in the first week of December 2026. It is also No. 4 on Spotify's global daily chart and inside the Billboard Hot 100's top 20.",
+   "hook": "Ashe's Stop The Wedding! is top 5 on Spotify worldwide and just reached No. 1 in the UK. The true story behind the song and how people use it.",
+   "intro": "Stop The Wedding! is the slow-burn pop hit of the season. Released in August, it took 16 weeks to climb to No. 1 on the UK Singles Chart, finally passing Jamie Miller's Babydoll in the first week of December 2026. It is also No. 5 on Spotify's global daily chart, the highest non-holiday song there, and inside the Billboard Hot 100's top 20.",
    "trend": "The song is Ashe looking back at her first marriage and wishing she could warn her younger self before the wedding. On TikTok people use it for 'what I would tell my younger self' posts, red flags they ignored, choices they would undo and glow-ups after leaving something that was not right.",
    "why": "It takes a heavy, personal story and puts it in a big, catchy pop chorus, so it feels honest without being sad. The message of choosing yourself fits everything from relationships to jobs, which is why the song keeps finding new viewers and kept climbing for months.",
    "tips": [
@@ -1699,7 +1725,7 @@
     ],
     [
      "How big is Stop The Wedding! in the US?",
-     "It is No. 18 on the Billboard Hot 100 and No. 4 on Spotify's global daily chart in early December 2026."
+     "It reached No. 18 on the Billboard Hot 100 chart dated December 5 and is No. 5 on Spotify's global daily chart in December 2026."
     ]
    ],
    "related": [
@@ -1708,7 +1734,7 @@
     "coming-up-roses-harry-styles"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "bby-wow-karol-g",
@@ -1724,8 +1750,13 @@
    "since": "2026-12-01",
    "platforms": [
     [
+     "TikTok",
+     "No. 7 song worldwide, about 35,600 new videos a day, up 22% in a week",
+     "tok"
+    ],
+    [
      "Spotify",
-     "No. 5 on the global daily chart, about 4.3 million streams a day",
+     "No. 8 on the global daily chart, about 3.8 million streams a day",
      "spot"
     ],
     [
@@ -1734,8 +1765,8 @@
      "bb"
     ]
    ],
-   "hook": "Karol G's BbY WOW with Judeline and rusowsky is still No. 5 on Spotify worldwide months after release. The dance, the collab and where to play it.",
-   "intro": "BbY WOW is the Latin song that refuses to leave the top of the charts. Karol G's collaboration with Spanish singer Judeline and producer-artist rusowsky is No. 5 on Spotify's global daily chart in early December 2026, with about 4.3 million streams a day, and No. 13 on the Billboard Hot 100, holding its ground against a wave of Christmas songs.",
+   "hook": "Karol G's BbY WOW with Judeline and rusowsky is top 10 on both Spotify and TikTok worldwide months after release. The dance, the collab and where to play it.",
+   "intro": "BbY WOW is the Latin song that refuses to leave the top of the charts. Karol G's collaboration with Spanish singer Judeline and producer-artist rusowsky is No. 8 on Spotify's global daily chart in December 2026, with about 3.8 million streams a day, No. 7 on TikTok's worldwide song chart, and it reached No. 13 on the Billboard Hot 100, holding its ground against a wave of Christmas songs.",
    "trend": "A fan-made dance to the chorus became the song's signature move, popular enough that Karol G invited its creators onto her world tour. Dance groups, fitness classes and party clips keep the routine going, and the song is a staple of nightlife and getting-ready videos.",
    "why": "Karol G is one of the biggest artists in the world, and pairing her with two of Spain's most exciting new names gave the song a fresh, softer sound than standard reggaeton. A hook that is fun to say plus a dance that is easy to learn is the formula for a long run.",
    "tips": [
@@ -1750,7 +1781,7 @@
     ],
     [
      "Is BbY WOW still on the charts?",
-     "Yes. In early December 2026 it is No. 5 on Spotify's global daily chart and No. 13 on the Billboard Hot 100."
+     "Yes. In December 2026 it is No. 8 on Spotify's global daily chart and No. 7 on TikTok's worldwide song chart."
     ]
    ],
    "related": [
@@ -1759,14 +1790,14 @@
     "dai-dai-shakira-burna-boy"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "slug": "vogue-don-toliver",
    "song": "VOGUE",
    "artist": "Don Toliver",
    "kind": "song",
-   "status": "rising",
+   "status": "hot",
    "genre": "Hip-hop",
    "dj": "hiphop",
    "artists": [],
@@ -1774,7 +1805,7 @@
    "platforms": [
     [
      "Spotify",
-     "New entry at No. 11 on the global daily chart, the top debut from his album NITROUS",
+     "No. 20 on the global daily chart, about 2.9 million streams a day",
      "spot"
     ],
     [
@@ -1784,7 +1815,7 @@
     ]
    ],
    "hook": "Don Toliver's VOGUE debuted at No. 11 on Spotify's global chart the day his album NITROUS dropped. What the song is and why it took off.",
-   "intro": "Don Toliver's new album NITROUS arrived on December 4, 2026, and it went straight onto the global charts. VOGUE debuted at No. 11 on Spotify's global daily chart, the highest of four NITROUS songs that entered the top 60 on release day, even with Christmas music filling the top of the list.",
+   "intro": "Don Toliver's new album NITROUS arrived on December 4, 2026, and it went straight onto the global charts. VOGUE debuted at No. 11 on Spotify's global daily chart, the highest of four NITROUS songs that entered the top 60 on release day, and days later it is still holding at No. 20 with about 2.9 million streams a day, even with Christmas music filling the top of the list.",
    "trend": "Release week is all about first reactions: fans posting their top picks from the album, car-test videos with the bass turned up, and outfit and night-out clips cut to the hook. VOGUE features Tame Impala and FKA twigs, so it is reaching fans of all three artists at once.",
    "why": "Don Toliver's melodic, spacey style already made him one of rap's most reliable hitmakers, and putting Tame Impala's psychedelic sound next to FKA twigs' voice made VOGUE the album's talking point. Big release-week streams often decide which song becomes the album's lasting single.",
    "tips": [
@@ -1808,7 +1839,323 @@
     "touch-the-sky-kanye-west-toggle-on"
    ],
    "viral": [],
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
+  },
+  {
+   "slug": "feliz-navidad-jose-feliciano",
+   "song": "Feliz Navidad",
+   "artist": "José Feliciano",
+   "kind": "song",
+   "status": "rising",
+   "genre": "Christmas / Latin",
+   "dj": "christmas",
+   "artists": [],
+   "since": "2026-12-08",
+   "platforms": [
+    [
+     "Billboard",
+     "No. 12 on the Hot 100, up from No. 21",
+     "bb12"
+    ],
+    [
+     "Spotify",
+     "No. 15 on the global daily chart, up 4 places, about 3.1 million streams a day",
+     "spot"
+    ]
+   ],
+   "hook": "José Feliciano's Feliz Navidad jumped nine places on the Hot 100 and is climbing Spotify worldwide. Why the bilingual classic is everywhere in December.",
+   "intro": "Feliz Navidad is having one of its strongest Decembers ever. José Feliciano's 1970 classic jumped from No. 21 to No. 12 on the Billboard Hot 100 chart dated December 12, 2026, and it is No. 15 on Spotify's global daily chart, up four places in a day with more than 3 million streams.",
+   "trend": "It is the song for any holiday clip that mixes families, languages and cultures: abuela's kitchen, tamales and pozole on the table, cousins dancing in the living room, and office parties where everyone can sing at least the chorus. Because the lyrics switch from Spanish to English, it also shows up in language-learning and 'my first bilingual Christmas' posts.",
+   "why": "The whole song is two simple lines, one in Spanish and one in English, so anyone can sing along by the second chorus. The bright acoustic guitar and quick tempo make it feel like a party instead of a carol, and as Latin music keeps growing in the US, more families claim it as their Christmas song.",
+   "tips": [
+    "Get everyone in frame singing the chorus together: it is made for group clips.",
+    "Show a family tradition, like food or a gathering, on the first 'Feliz Navidad'.",
+    "Switch your on-screen text from Spanish to English along with the lyrics."
+   ],
+   "faq": [
+    [
+     "Who sings Feliz Navidad?",
+     "José Feliciano, the Puerto Rican singer and guitarist, who released it in 1970."
+    ],
+    [
+     "Is Feliz Navidad on the charts in 2026?",
+     "Yes. It is No. 12 on the Billboard Hot 100 chart dated December 12, 2026, up from No. 21, and No. 15 on Spotify's global daily chart."
+    ]
+   ],
+   "related": [
+    "all-i-want-for-christmas-is-you-mariah-carey",
+    "rockin-around-the-christmas-tree-brenda-lee",
+    "bonito-bonito-thiago-navarro"
+   ],
+   "viral": [],
+   "updated": "2026-12-10"
+  },
+  {
+   "slug": "its-the-most-wonderful-time-of-the-year-andy-williams",
+   "song": "It's the Most Wonderful Time of the Year",
+   "artist": "Andy Williams",
+   "kind": "song",
+   "status": "rising",
+   "genre": "Christmas classic",
+   "dj": "christmas",
+   "artists": [],
+   "since": "2026-12-08",
+   "platforms": [
+    [
+     "Billboard",
+     "No. 5 on the Hot 100, up from No. 7",
+     "bb12"
+    ],
+    [
+     "Spotify",
+     "No. 13 on the global daily chart, about 3.3 million streams a day",
+     "spot"
+    ]
+   ],
+   "hook": "Andy Williams' It's the Most Wonderful Time of the Year is now a top-5 Hot 100 song. Why the 1963 waltz is a December favorite and how to use it.",
+   "intro": "It's the Most Wonderful Time of the Year has climbed into the Billboard Hot 100's top five, reaching No. 5 on the chart dated December 12, 2026, a week after it jumped from No. 27 to No. 7. On Spotify it is No. 13 worldwide with about 3.3 million streams a day.",
+   "trend": "The song is the soundtrack to the big, joyful 'holiday season is here' montage: school concerts, ice rinks, the office party, the first snow and the city lit up at night. It is also a go-to for funny contrast videos, where the cheerful orchestra plays over chaos like a packed mall or wrapping paper everywhere.",
+   "why": "Andy Williams' warm voice and the swirling waltz-time orchestra sound exactly like old holiday TV specials, which makes even a phone clip feel festive. The title says the mood in one line, so creators can use it as a caption and a soundtrack at the same time.",
+   "tips": [
+    "Build a fast montage of your favorite December moments.",
+    "Try the ironic version: play it over holiday stress for an easy laugh.",
+    "Let the title line land on your best shot."
+   ],
+   "faq": [
+    [
+     "When did Andy Williams release It's the Most Wonderful Time of the Year?",
+     "In 1963, on his holiday album The Andy Williams Christmas Album."
+    ],
+    [
+     "Is It's the Most Wonderful Time of the Year a top-10 hit in 2026?",
+     "Yes. It reached No. 5 on the Billboard Hot 100 chart dated December 12, 2026."
+    ]
+   ],
+   "related": [
+    "jingle-bell-rock-bobby-helms",
+    "sleigh-ride-the-ronettes",
+    "underneath-the-tree-kelly-clarkson"
+   ],
+   "viral": [],
+   "updated": "2026-12-10"
+  },
+  {
+   "slug": "sleigh-ride-the-ronettes",
+   "song": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "kind": "song",
+   "status": "rising",
+   "genre": "Christmas pop",
+   "dj": "christmas",
+   "artists": [],
+   "since": "2026-12-08",
+   "platforms": [
+    [
+     "Billboard",
+     "No. 9 on the Hot 100, up from No. 17",
+     "bb12"
+    ],
+    [
+     "Spotify",
+     "No. 17 on the global daily chart, about 3.1 million streams a day",
+     "spot"
+    ]
+   ],
+   "hook": "The Ronettes' Sleigh Ride jumped into the Hot 100's top 10. The horse whinny, the 'ring-a-ling' backing vocals and why it works on short video.",
+   "intro": "The Ronettes' version of Sleigh Ride raced from No. 17 to No. 9 on the Billboard Hot 100 chart dated December 12, 2026, one of nine holiday songs in the top 10 that week. It is also No. 17 on Spotify's global daily chart with about 3.1 million streams a day.",
+   "trend": "It fits anything that moves: sledding, ice skating, kids running out into the snow and road trips to see the lights. The galloping beat and the 'ring-a-ling-a-ling, ding-dong-ding' backing vocals give editors a steady rhythm to cut to, and the horse whinny at the end is a favorite punchline.",
+   "why": "It is a 1960s girl-group record, so it has a big beat and a chorus of harmonies that sound bright even on a phone speaker. It moves fast without feeling frantic, which is perfect for montages of snow-day fun.",
+   "tips": [
+    "Cut your clips on the clip-clop rhythm.",
+    "Snow, sleds and skating are the perfect visuals.",
+    "Save a funny final shot for the horse whinny at the end."
+   ],
+   "faq": [
+    [
+     "Who sings the Sleigh Ride version on the charts?",
+     "The Ronettes, from their 1963 recording. It is No. 9 on the Billboard Hot 100 chart dated December 12, 2026."
+    ],
+    [
+     "Is Sleigh Ride a Christmas song?",
+     "It is a winter song about a sleigh ride in the snow, and it has become one of the most played songs of the Christmas season."
+    ]
+   ],
+   "related": [
+    "its-the-most-wonderful-time-of-the-year-andy-williams",
+    "rockin-around-the-christmas-tree-brenda-lee",
+    "jingle-bell-rock-bobby-helms"
+   ],
+   "viral": [],
+   "updated": "2026-12-10"
+  },
+  {
+   "slug": "choosin-texas-ella-langley",
+   "song": "Choosin' Texas",
+   "artist": "Ella Langley",
+   "kind": "song",
+   "status": "steady",
+   "genre": "Country",
+   "dj": "usa",
+   "artists": [],
+   "since": "2026-12-08",
+   "platforms": [
+    [
+     "Billboard",
+     "30 weeks at No. 1 on the Hot 100, the longest run in the chart's history",
+     "rg"
+    ],
+    [
+     "Billboard",
+     "No. 7 on the Hot 100 as holiday songs take over the top",
+     "bb12"
+    ],
+    [
+     "Spotify",
+     "No. 47 on the global daily chart, about 2.2 million streams a day",
+     "spot"
+    ]
+   ],
+   "hook": "Ella Langley's Choosin' Texas spent a record 30 weeks at No. 1 on the Hot 100. The country song of 2026, explained, and where to play it.",
+   "intro": "Choosin' Texas is the song of the year in America. Ella Langley's country hit spent 30 weeks at No. 1 on the Billboard Hot 100, the longest run at the top in the chart's history, passing Mariah Carey's All I Want for Christmas Is You. Even with Christmas classics pushing it down to No. 7 on the chart dated December 12, 2026, it is still in Spotify's global top 50.",
+   "trend": "On TikTok and Reels the song soundtracks road trips, small-town pride, line dancing at the bar and friends belting the chorus in the truck. It is also a go-to for year-in-review posts, since it was on top of the chart for most of 2026.",
+   "why": "Ella Langley, a 27-year-old singer from Alabama, broke through the organic way: the song grew on TikTok, streaming and country radio at the same time. A big sing-along chorus and a title that is easy to shout back made it a hit with country fans and pop listeners alike.",
+   "tips": [
+    "Road-trip and truck sing-along clips fit perfectly.",
+    "Group line dances get the most shares.",
+    "Use it in your 2026 recap: it was the year's longest No. 1."
+   ],
+   "faq": [
+    [
+     "How many weeks was Choosin' Texas No. 1?",
+     "It spent 30 weeks at No. 1 on the Billboard Hot 100, the longest run at the top in the chart's history."
+    ],
+    [
+     "Who sings Choosin' Texas?",
+     "Ella Langley, a country singer from Alabama."
+    ],
+    [
+     "Where can I play country hits nonstop?",
+     "Ibiza's free American DJ mixes country, hip-hop, pop and more, back to back in your browser."
+    ]
+   ],
+   "related": [
+    "all-i-want-for-christmas-is-you-mariah-carey",
+    "stop-the-wedding-ashe",
+    "the-cure-olivia-rodrigo"
+   ],
+   "viral": [],
+   "updated": "2026-12-10"
+  },
+  {
+   "slug": "the-cure-olivia-rodrigo",
+   "song": "the cure",
+   "artist": "Olivia Rodrigo",
+   "kind": "song",
+   "status": "hot",
+   "genre": "Pop rock",
+   "dj": "pop",
+   "artists": [
+    "olivia-rodrigo"
+   ],
+   "since": "2026-12-08",
+   "platforms": [
+    [
+     "Spotify",
+     "No. 10 on the global daily chart, up 2 places, about 3.5 million streams a day",
+     "spot"
+    ],
+    [
+     "Spotify",
+     "The most-streamed 2026 song by a female artist, No. 4 among all 2026 songs",
+     "rg2"
+    ],
+    [
+     "Billboard",
+     "Her album track Stupid Song is No. 20 on the Hot 100",
+     "bb12"
+    ]
+   ],
+   "hook": "Olivia Rodrigo's the cure is back in Spotify's global top 10 in December. Why the 2026 single is still climbing and how fans use it.",
+   "intro": "Olivia Rodrigo's the cure is one of the few songs from this year that can push into Spotify's global top 10 in the middle of Christmas season. It is No. 10 worldwide on Spotify, up two places with about 3.5 million streams a day, and it has become the most-streamed 2026 release by a female artist on the platform.",
+   "trend": "Fans use it for emotional lyric edits, 'healing era' glow-ups and crowd videos where fans sing its biggest lines back at full volume. As 2026 wrap-ups arrive, it is also turning up in 'my top songs of the year' posts.",
+   "why": "Olivia Rodrigo has called it her favorite song from her third album, you seem pretty sad for a girl so in love, and fans agreed. It mixes her soft, confessional verses with a chorus that explodes, the same formula behind her biggest hits. Despite the title, it has nothing to do with the band The Cure.",
+   "tips": [
+    "Lyric edits work best: put the chorus line on screen.",
+    "Concert crowd clips are the strongest content for this song.",
+    "Use it in your year-end top songs post."
+   ],
+   "faq": [
+    [
+     "Is Olivia Rodrigo's the cure about the band The Cure?",
+     "No. The title is not connected to the band, and Olivia Rodrigo has said so herself."
+    ],
+    [
+     "What album is the cure on?",
+     "It is from her 2026 album you seem pretty sad for a girl so in love."
+    ],
+    [
+     "How popular is the cure?",
+     "It is the most-streamed 2026 song by a female artist on Spotify and No. 10 on Spotify's global daily chart in December 2026."
+    ]
+   ],
+   "related": [
+    "stop-the-wedding-ashe",
+    "babydoll-jamie-miller",
+    "housewife-tate-mcrae"
+   ],
+   "viral": [],
+   "updated": "2026-12-10"
+  },
+  {
+   "slug": "one-dance-drake-wizkid",
+   "song": "One Dance",
+   "artist": "Drake, Wizkid & Kyla",
+   "kind": "song",
+   "status": "rising",
+   "genre": "Afrobeats / dancehall pop",
+   "dj": "afrobeats",
+   "artists": [
+    "drake",
+    "wizkid"
+   ],
+   "since": "2026-12-08",
+   "platforms": [
+    [
+     "Spotify",
+     "No. 66 on the global daily chart, up 20 places in a day, about 1.8 million streams a day",
+     "spot"
+    ]
+   ],
+   "hook": "Drake, Wizkid and Kyla's One Dance jumped 20 places on Spotify's global chart in a day, ten years after release. Why the Afrobeats crossover keeps coming back.",
+   "intro": "One Dance came out in 2016, and it is climbing again. Drake's hit with Wizkid and Kyla jumped 20 places in a single day to No. 66 on Spotify's global daily chart in December 2026, with about 1.8 million streams a day, one of the biggest one-day moves of any non-holiday song in the top 70.",
+   "trend": "It is the warm-weather song people reach for when winter hits: vacation throwbacks, 'take me back to summer' edits, beach and pool clips and party highlights. DJs also use it to move a crowd from hip-hop into Afrobeats, since almost everyone knows the opening.",
+   "why": "One Dance was one of the songs that brought Afrobeats to a global mainstream audience, thanks to Wizkid's feature and its relaxed, bouncy groove. A decade later it still sounds current, and its easy mid-tempo rhythm works in almost any mix.",
+   "tips": [
+    "Use it for summer throwback edits in winter.",
+    "Start your clip on the opening piano and Kyla's vocal: it is instantly recognizable.",
+    "Pair it with modern Afrobeats in a set: it bridges hip-hop and Afrobeats fans."
+   ],
+   "faq": [
+    [
+     "Who is on One Dance with Drake?",
+     "Nigerian star Wizkid and UK singer Kyla."
+    ],
+    [
+     "Is One Dance trending again?",
+     "Yes. In December 2026 it jumped 20 places in a day to No. 66 on Spotify's global daily chart."
+    ],
+    [
+     "Where can I hear Wizkid and Drake in a nonstop mix?",
+     "Ibiza's free Afrobeats DJ plays Wizkid, Burna Boy, Rema and more nonstop, and Ibiza's American DJ covers Drake."
+    ]
+   ],
+   "related": [
+    "jogodo-asake-wizkid",
+    "dai-dai-shakira-burna-boy",
+    "callaita-bad-bunny"
+   ],
+   "viral": [],
+   "updated": "2026-12-10"
   }
  ]
 }
