@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-10T11:45:55Z",
+ "updated": "2026-12-10T12:59:32Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 10 2026, via linked TikTok account)",
   "Tokchart worldwide TikTok chart, Dec 9 2026 (videos/day + 7-day growth)",
@@ -1131,7 +1131,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-10T06:59:35Z",
+  "updated": "2026-12-10T12:59:32Z",
   "daily": [
    [
     "2026-12-05",
@@ -1766,23 +1766,38 @@
   }
  },
  "autopost": {
-  "checked": "2026-12-10T06:59:35Z",
+  "checked": "2026-12-10T12:59:32Z",
   "brands": [
    {
     "id": "8616056",
     "name": "IBIZA",
     "ibiza": true,
-    "published": 12,
-    "failed": 6,
+    "published": 43,
+    "failed": 11,
     "pending": 114,
     "drafts": 0,
     "nets": {
-     "youtube": {
-      "published": 6,
+     "instagram": {
+      "published": 15,
       "failed": 0,
       "pending": 31
      },
-     "instagram": {
+     "facebook": {
+      "published": 9,
+      "failed": 0,
+      "pending": 0
+     },
+     "twitter": {
+      "published": 4,
+      "failed": 5,
+      "pending": 21
+     },
+     "threads": {
+      "published": 9,
+      "failed": 0,
+      "pending": 0
+     },
+     "youtube": {
       "published": 6,
       "failed": 0,
       "pending": 31
@@ -1791,11 +1806,6 @@
       "published": 0,
       "failed": 6,
       "pending": 31
-     },
-     "twitter": {
-      "published": 0,
-      "failed": 0,
-      "pending": 21
      }
     },
     "reasons": [
@@ -1804,6 +1814,12 @@
       "fix": "",
       "n": 6,
       "last": "2026-12-09T19:05:00"
+     },
+     {
+      "why": "Could not publish tweet: 503 Service Unavailable",
+      "fix": "",
+      "n": 5,
+      "last": "2026-12-07T08:23:00"
      }
     ],
     "lastOk": "2026-12-09T19:10:00",
@@ -1864,49 +1880,84 @@
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Turn your sound ON 🎧 Kendrick × Doja Cat on ONE beat 🔴 Not Like Us me…"
+    "text": "Not Like Us x Paint The Town Red"
    },
    {
     "at": "2026-12-09T13:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…"
+    "text": "Water x Under The Influence"
    },
    {
     "at": "2026-12-09T10:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄 the…"
+    "text": "Mariah x Feliz Navidad"
    },
    {
     "at": "2026-12-08T19:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎"
+    "text": "luther x Million Dollar Baby"
    },
    {
     "at": "2026-12-08T13:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Wait for the drop 👀 What if Wizkid and Rema made Feel Alright togethe…"
+    "text": "Feel Alright Wizkid x Rema"
    },
    {
     "at": "2026-12-08T10:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Play this one LOUD 🔊 The #1 and #2 Christmas songs on ONE beat 🎄"
+    "text": "Christmas Party Mix"
+   },
+   {
+    "at": "2026-12-07T08:23:00",
+    "brand": "IBIZA",
+    "net": "twitter",
+    "why": "Could not publish tweet: 503 Service Unavailable",
+    "text": "Peru x Calm Down"
+   },
+   {
+    "at": "2026-12-07T08:13:00",
+    "brand": "IBIZA",
+    "net": "twitter",
+    "why": "Could not publish tweet: 503 Service Unavailable",
+    "text": "Hips Dont Lie x Commas"
+   },
+   {
+    "at": "2026-12-07T08:03:00",
+    "brand": "IBIZA",
+    "net": "twitter",
+    "why": "Could not publish tweet: 503 Service Unavailable",
+    "text": "Taste x Strangers"
+   },
+   {
+    "at": "2026-12-07T07:53:00",
+    "brand": "IBIZA",
+    "net": "twitter",
+    "why": "Could not publish tweet: 503 Service Unavailable",
+    "text": "Shake It Off x End of Beginning"
+   },
+   {
+    "at": "2026-12-07T07:43:00",
+    "brand": "IBIZA",
+    "net": "twitter",
+    "why": "Could not publish tweet: 503 Service Unavailable",
+    "text": "Flowers x Houdini"
    }
   ],
   "next": [
    {
     "at": "2026-12-10T10:00:00",
     "brand": "IBIZA",
-    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
+    "text": "Shake It Off x End of Beginning",
     "nets": [
      "youtube"
     ]
@@ -1914,7 +1965,7 @@
    {
     "at": "2026-12-10T10:05:00",
     "brand": "IBIZA",
-    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…",
+    "text": "Shake It Off x End of Beginning",
     "nets": [
      "tiktok"
     ]
@@ -1922,7 +1973,7 @@
    {
     "at": "2026-12-10T10:10:00",
     "brand": "IBIZA",
-    "text": "Nobody was ready for this one 🔥 Taylor Swift's Shake It Off on Djo's…",
+    "text": "Shake It Off x End of Beginning",
     "nets": [
      "instagram"
     ]
@@ -1930,7 +1981,7 @@
    {
     "at": "2026-12-10T13:00:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
+    "text": "Energy x Not Like Us",
     "nets": [
      "youtube"
     ]
@@ -1938,7 +1989,7 @@
    {
     "at": "2026-12-10T13:00:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick × Doja Cat: Not Like Us on Paint The To…",
+    "text": "NLU x PTTR",
     "nets": [
      "twitter"
     ]
@@ -1946,7 +1997,7 @@
    {
     "at": "2026-12-10T13:05:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
+    "text": "Energy x Not Like Us",
     "nets": [
      "tiktok"
     ]
@@ -1954,7 +2005,7 @@
    {
     "at": "2026-12-10T13:10:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…",
+    "text": "Energy x Not Like Us",
     "nets": [
      "instagram"
     ]
@@ -1962,7 +2013,7 @@
    {
     "at": "2026-12-10T19:00:00",
     "brand": "IBIZA",
-    "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…",
+    "text": "Taste x Strangers",
     "nets": [
      "youtube"
     ]
@@ -1970,7 +2021,7 @@
    {
     "at": "2026-12-10T19:00:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Tyla × Chris Brown: Water on Under The Influence…",
+    "text": "Water",
     "nets": [
      "twitter"
     ]
@@ -1978,7 +2029,7 @@
    {
     "at": "2026-12-10T19:05:00",
     "brand": "IBIZA",
-    "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…",
+    "text": "Taste x Strangers",
     "nets": [
      "tiktok"
     ]
@@ -1986,7 +2037,7 @@
    {
     "at": "2026-12-10T19:10:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Sabrina Carpenter's Taste on Kenya Grace's Stran…",
+    "text": "Taste x Strangers",
     "nets": [
      "instagram"
     ]
@@ -1994,7 +2045,7 @@
    {
     "at": "2026-12-11T10:00:00",
     "brand": "IBIZA",
-    "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…",
+    "text": "Stronger x Levitating",
     "nets": [
      "youtube"
     ]
@@ -2002,7 +2053,7 @@
    {
     "at": "2026-12-11T10:05:00",
     "brand": "IBIZA",
-    "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…",
+    "text": "Stronger x Levitating",
     "nets": [
      "tiktok"
     ]
@@ -2010,7 +2061,7 @@
    {
     "at": "2026-12-11T10:10:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kanye West's Stronger on Dua Lipa's Levitating ✨…",
+    "text": "Stronger x Levitating",
     "nets": [
      "instagram"
     ]
@@ -2018,7 +2069,7 @@
    {
     "at": "2026-12-11T13:00:00",
     "brand": "IBIZA",
-    "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬 Fireboy or Rema, who made t…",
+    "text": "Peru x Calm Down",
     "nets": [
      "youtube"
     ]
@@ -2026,7 +2077,7 @@
    {
     "at": "2026-12-11T13:00:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Megan Thee Stallion × Future: Mamushi on Like Th…",
+    "text": "Mamushi",
     "nets": [
      "twitter"
     ]
@@ -2034,7 +2085,7 @@
    {
     "at": "2026-12-11T13:05:00",
     "brand": "IBIZA",
-    "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬 Fireboy or Rema, who made t…",
+    "text": "Peru x Calm Down",
     "nets": [
      "tiktok"
     ]
@@ -2042,7 +2093,7 @@
    {
     "at": "2026-12-11T13:10:00",
     "brand": "IBIZA",
-    "text": "Wait for the drop 👀 Fireboy DML's Peru on Rema's Calm Down 🇳🇬 Fireboy…",
+    "text": "Peru x Calm Down",
     "nets": [
      "instagram"
     ]
@@ -2050,7 +2101,7 @@
    {
     "at": "2026-12-11T19:00:00",
     "brand": "IBIZA",
-    "text": "Doja Cat × Eminem on ONE beat 😮 Kiss Me More meets Without Me Doja or…",
+    "text": "Kiss Me More x Without Me",
     "nets": [
      "youtube"
     ]
@@ -2058,7 +2109,7 @@
    {
     "at": "2026-12-11T19:00:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Fireboy DML × Rema: Peru on Calm Down 🔥 Who made…",
+    "text": "Peru",
     "nets": [
      "twitter"
     ]
