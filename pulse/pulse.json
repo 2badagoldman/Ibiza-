@@ -1,8 +1,11 @@
 {
  "v": 1,
- "week": "2026-12-10",
- "next": "2026-12-11",
+ "week": "2026-12-11",
+ "next": "2026-12-12",
  "sources": [
+  "Spotify daily charts via kworb, read Dec 11 via web (Lizzy's Chrome not connected): Nigeria Dec 9 (EF Moon Me Gan Gan #1, Seyi Vibez BACK 2 U +3, FOLA attention! +7, Burna Boy 23 +11, Seyi Vibez ILOME +5, Asake MCBH +3; Zinoleesky Loner -11, Banku Riddim -4), US Dec 8 (Christmas top 4, Paul McCartney +7, Bieber Mistletoe +5, Drake Headlines +16, Hold On We're Going Home +43, Laufey Santa Baby +28), Global Dec 8 (Ravyn Lenae +7, Gigi Perez +11, JLo On The Floor +69, Chainsmokers Closer +45, Dua Lipa Training Season +28, Anuel AA Amanece +19, Fuerza Regida La Noche Perfecta debut)",
+  "tokchart TikTok worldwide Dec 11 2026 (Cochita Consentida, Mariah, GDEE Alice, Wham!, Boom Clap, Babydoll, Bonito Bonito, Ishqa (Dar-E-Nijaat) new, cinta si sokolil, Fuerza Regida Por Mujeres Cómo Tú new); Dilruba Dilnasheen dropped out",
+  "IBIZA /api/pulse?op=report Dec 11 21:50 UTC: chart heat per lane; crowd plays afrobeats 161, ibiza 78, china 46, hsm 35, india 28; no tune-outs or hooked songs yet",
   "Spotify daily charts via kworb, read Dec 10 via web (Lizzy's Chrome not connected): Nigeria Dec 8 (Kidd Carder & Mavo Big Bum Bum +5 to #4, Abefe Money +14, Double Gee2x Ore Agbako +18, Young Jonn Glass in the Air +16, Asake Wa +18, Rema FUN +11; Zinoleesky Activate/Sisi Eko/Fast Fast falling), US Dec 8 (Christmas top 4, Paul McCartney +7, Noah Kahan Willing and Able +8, The Killers Mr. Brightside), Global Dec 8 (Gigi Perez Sailor Song +11, Ravyn Lenae +7, P!nk, Iris, Treat You Better, DG Resenha 011)",
   "tokchart TikTok worldwide Dec 9-10 2026 (Wham!, Mariah, Cochita Consentida, GDEE Alice, Boom Clap, Bonito Bonito, BbY WOW, cinta si sokolil, Babydoll, Dilruba Dilnasheen)",
   "IBIZA /api/pulse?op=report Dec 10 21:48 UTC: chart heat per lane (adds KAGE Right Now, Zee Nxumalo Ngithathiwe, Ozuna x De La Rose Malas Ideas, TXT Angel Bite, Rey Quinto Increible); crowd plays afrobeats 167, ibiza 79, china 48, hsm 37; no tune-outs or hooked songs yet",
@@ -32,16 +35,6 @@
  "rules": "new=slot early each set, hot=play often, core=steady, cool=rest. Must-plays live in other build steps.",
  "lanes": {
   "afrobeats": [
-   {
-    "a": "Zinoleesky & Kizz Daniel",
-    "t": "Loner",
-    "st": "new"
-   },
-   {
-    "a": "Zinoleesky",
-    "t": "Banku Riddim",
-    "st": "new"
-   },
    {
     "a": "Terry Apala",
     "t": "Mushin",
@@ -73,6 +66,26 @@
     "st": "new"
    },
    {
+    "a": "FOLA",
+    "t": "attention!",
+    "st": "hot"
+   },
+   {
+    "a": "Burna Boy",
+    "t": "23",
+    "st": "hot"
+   },
+   {
+    "a": "Seyi Vibez",
+    "t": "ILOME",
+    "st": "hot"
+   },
+   {
+    "a": "Asake",
+    "t": "MCBH",
+    "st": "hot"
+   },
+   {
     "a": "Kidd Carder & Mavo",
     "t": "Big Bum Bum",
     "st": "hot"
@@ -88,18 +101,18 @@
     "st": "hot"
    },
    {
+    "a": "Zinoleesky & Kizz Daniel",
+    "t": "Loner",
+    "st": "hot"
+   },
+   {
     "a": "Zinoleesky",
-    "t": "Activate",
+    "t": "Banku Riddim",
     "st": "hot"
    },
    {
     "a": "Zaylevelten & Txmmyily",
     "t": "Style",
-    "st": "hot"
-   },
-   {
-    "a": "Zinoleesky & Qing Madi",
-    "t": "Sisi Eko",
     "st": "hot"
    },
    {
@@ -263,9 +276,19 @@
     "st": "hot"
    },
    {
+    "a": "Zinoleesky",
+    "t": "Activate",
+    "st": "core"
+   },
+   {
+    "a": "Zinoleesky & Qing Madi",
+    "t": "Sisi Eko",
+    "st": "core"
+   },
+   {
     "a": "Zinoleesky & Adekunle Gold",
     "t": "Fast Fast",
-    "st": "hot"
+    "st": "core"
    },
    {
     "a": "Shakira & Burna Boy",
@@ -300,11 +323,6 @@
    {
     "a": "Tyla",
     "t": "Is It Love",
-    "st": "core"
-   },
-   {
-    "a": "FOLA",
-    "t": "Attention!",
     "st": "core"
    },
    {
@@ -620,6 +638,11 @@
    },
    {
     "a": "Drake",
+    "t": "Headlines",
+    "st": "hot"
+   },
+   {
+    "a": "Drake",
     "t": "Quebec",
     "st": "hot"
    },
@@ -679,13 +702,38 @@
     "st": "core"
    },
    {
-    "a": "Drake",
-    "t": "Headlines",
+    "a": "J. Cole",
+    "t": "No Role Modelz",
     "st": "core"
    },
    {
-    "a": "J. Cole",
-    "t": "No Role Modelz",
+    "a": "Drake & Majid Jordan",
+    "t": "Hold On, We're Going Home",
+    "st": "core"
+   },
+   {
+    "a": "Drake, Wizkid & Kyla",
+    "t": "One Dance",
+    "st": "core"
+   },
+   {
+    "a": "French Montana & Swae Lee",
+    "t": "Unforgettable",
+    "st": "core"
+   },
+   {
+    "a": "Kanye West & Dwele",
+    "t": "Flashing Lights",
+    "st": "core"
+   },
+   {
+    "a": "J. Cole & Miguel",
+    "t": "Power Trip",
+    "st": "core"
+   },
+   {
+    "a": "A Boogie Wit da Hoodie",
+    "t": "Still Think About You",
     "st": "core"
    }
   ],
@@ -761,6 +809,11 @@
     "st": "hot"
    },
    {
+    "a": "Ravyn Lenae",
+    "t": "Love Me Not",
+    "st": "hot"
+   },
+   {
     "a": "Kehlani",
     "t": "Folded",
     "st": "core"
@@ -833,6 +886,11 @@
     "st": "new"
    },
    {
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
+    "st": "new"
+   },
+   {
     "a": "Steve Lacy",
     "t": "nothing",
     "st": "hot"
@@ -870,11 +928,6 @@
    {
     "a": "Ariana Grande",
     "t": "petal",
-    "st": "hot"
-   },
-   {
-    "a": "Conan Gray",
-    "t": "Heather",
     "st": "hot"
    },
    {
@@ -968,16 +1021,6 @@
     "st": "hot"
    },
    {
-    "a": "Harry Styles",
-    "t": "Coming Up Roses",
-    "st": "hot"
-   },
-   {
-    "a": "Teddy Swims",
-    "t": "What More Can I Say",
-    "st": "hot"
-   },
-   {
     "a": "Charli xcx",
     "t": "Boom Clap",
     "st": "hot"
@@ -1065,6 +1108,46 @@
    {
     "a": "Shawn Mendes",
     "t": "Treat You Better",
+    "st": "core"
+   },
+   {
+    "a": "Conan Gray",
+    "t": "Heather",
+    "st": "core"
+   },
+   {
+    "a": "Harry Styles",
+    "t": "Coming Up Roses",
+    "st": "core"
+   },
+   {
+    "a": "Teddy Swims",
+    "t": "What More Can I Say",
+    "st": "core"
+   },
+   {
+    "a": "Dua Lipa",
+    "t": "Training Season",
+    "st": "core"
+   },
+   {
+    "a": "The Chainsmokers & Halsey",
+    "t": "Closer",
+    "st": "core"
+   },
+   {
+    "a": "OneRepublic",
+    "t": "Counting Stars",
+    "st": "core"
+   },
+   {
+    "a": "Ariana Grande",
+    "t": "Into You",
+    "st": "core"
+   },
+   {
+    "a": "Jennifer Lopez & Pitbull",
+    "t": "On The Floor",
     "st": "core"
    }
   ],
@@ -1180,6 +1263,11 @@
     "st": "hot"
    },
    {
+    "a": "Treaty Oak Revival",
+    "t": "Missed Call",
+    "st": "hot"
+   },
+   {
     "a": "Riley Green",
     "t": "Worst Way",
     "st": "core"
@@ -1222,11 +1310,6 @@
     "st": "new"
    },
    {
-    "a": "Prince Royce",
-    "t": "Rechazame",
-    "st": "new"
-   },
-   {
     "a": "Nico Salas",
     "t": "Cochita Consentida",
     "st": "new"
@@ -1234,6 +1317,11 @@
    {
     "a": "Myke Towers & Rauw Alejandro",
     "t": "Tremendo Desastre",
+    "st": "new"
+   },
+   {
+    "a": "Anuel AA & Haze",
+    "t": "Amanece",
     "st": "new"
    },
    {
@@ -1315,6 +1403,16 @@
     "a": "KAROL G",
     "t": "Si Antes Te Hubiera Conocido",
     "st": "core"
+   },
+   {
+    "a": "Prince Royce",
+    "t": "Rechazame",
+    "st": "core"
+   },
+   {
+    "a": "Danny Ocean",
+    "t": "Me Rehúso",
+    "st": "core"
    }
   ],
   "reggaeton": [
@@ -1331,6 +1429,11 @@
    {
     "a": "Myke Towers & Rauw Alejandro",
     "t": "Tremendo Desastre",
+    "st": "new"
+   },
+   {
+    "a": "Anuel AA & Haze",
+    "t": "Amanece",
     "st": "new"
    },
    {
@@ -1391,11 +1494,6 @@
   ],
   "regional": [
    {
-    "a": "Fuerza Regida & Neton Vega",
-    "t": "La Noche Perfecta",
-    "st": "new"
-   },
-   {
     "a": "Fuerza Regida",
     "t": "Sentimental",
     "st": "new"
@@ -1412,11 +1510,6 @@
    },
    {
     "a": "Fuerza Regida",
-    "t": "Por Mujeres Cómo Tú",
-    "st": "new"
-   },
-   {
-    "a": "Fuerza Regida",
     "t": "Que No Quede Huella",
     "st": "new"
    },
@@ -1429,6 +1522,16 @@
     "a": "Rey Quinto & Tito Double P",
     "t": "Increíble",
     "st": "new"
+   },
+   {
+    "a": "Fuerza Regida & Neton Vega",
+    "t": "La Noche Perfecta",
+    "st": "hot"
+   },
+   {
+    "a": "Fuerza Regida",
+    "t": "Por Mujeres Cómo Tú",
+    "st": "hot"
    },
    {
     "a": "Rey Quinto & Peso Pluma",
@@ -1583,6 +1686,11 @@
     "st": "core"
    },
    {
+    "a": "Jennifer Lopez & Pitbull",
+    "t": "On The Floor",
+    "st": "core"
+   },
+   {
     "a": "Chris Grey, R3BEL & Kryd",
     "t": "Let The Light In",
     "st": "cool"
@@ -1590,8 +1698,8 @@
   ],
   "christmas": [
    {
-    "a": "Vince Guaraldi Trio",
-    "t": "Christmas Time Is Here",
+    "a": "Laufey",
+    "t": "Santa Baby",
     "st": "new"
    },
    {
@@ -1600,23 +1708,23 @@
     "st": "new"
    },
    {
-    "a": "Sabrina Carpenter",
-    "t": "A Nonsense Christmas",
+    "a": "Stevie Wonder",
+    "t": "What Christmas Means To Me",
     "st": "new"
    },
    {
-    "a": "Chris Rea",
-    "t": "Driving Home for Christmas",
+    "a": "Ed Sheeran & Elton John",
+    "t": "Merry Christmas",
     "st": "new"
    },
    {
-    "a": "Shakin' Stevens",
-    "t": "Merry Christmas Everyone",
+    "a": "Gwen Stefani & Blake Shelton",
+    "t": "You Make It Feel Like Christmas",
     "st": "new"
    },
    {
-    "a": "Bleachers",
-    "t": "Merry Christmas, Please Don't Call",
+    "a": "The Jackson 5",
+    "t": "Santa Claus Is Coming To Town",
     "st": "new"
    },
    {
@@ -1627,11 +1735,6 @@
    {
     "a": "Queen",
     "t": "Thank God It's Christmas",
-    "st": "new"
-   },
-   {
-    "a": "Coldplay",
-    "t": "Christmas Lights",
     "st": "new"
    },
    {
@@ -1647,7 +1750,37 @@
    {
     "a": "Frank Sinatra",
     "t": "Have Yourself A Merry Little Christmas",
-    "st": "new"
+    "st": "hot"
+   },
+   {
+    "a": "Vince Guaraldi Trio",
+    "t": "Christmas Time Is Here",
+    "st": "hot"
+   },
+   {
+    "a": "Sabrina Carpenter",
+    "t": "A Nonsense Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Chris Rea",
+    "t": "Driving Home for Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Shakin' Stevens",
+    "t": "Merry Christmas Everyone",
+    "st": "hot"
+   },
+   {
+    "a": "Bleachers",
+    "t": "Merry Christmas, Please Don't Call",
+    "st": "hot"
+   },
+   {
+    "a": "Coldplay",
+    "t": "Christmas Lights",
+    "st": "hot"
    },
    {
     "a": "Chuck Berry",
@@ -1892,19 +2025,14 @@
     "st": "new"
    },
    {
-    "a": "Harry Styles",
-    "t": "Coming Up Roses",
-    "st": "hot"
+    "a": "Nabeel Shaukat Ali, Naveed Nashad & Osaf Fateh Ali Khan",
+    "t": "Ishqa",
+    "st": "new"
    },
    {
-    "a": "Conan Gray",
-    "t": "Heather",
-    "st": "hot"
-   },
-   {
-    "a": "Prince Royce",
-    "t": "Rechazame",
-    "st": "hot"
+    "a": "Fuerza Regida",
+    "t": "Por Mujeres Cómo Tú",
+    "st": "new"
    },
    {
     "a": "Mariah Carey",
@@ -1912,8 +2040,8 @@
     "st": "hot"
    },
    {
-    "a": "Siddhant Kaushal & Rito Riba",
-    "t": "Dilruba Dilnasheen",
+    "a": "Thiago Navarro Music",
+    "t": "Bonito, Bonito",
     "st": "hot"
    },
    {
@@ -1972,14 +2100,34 @@
     "st": "hot"
    },
    {
-    "a": "Teddy Swims",
-    "t": "What More Can I Say",
-    "st": "hot"
-   },
-   {
     "a": "Justice, Tame Impala & SZA",
     "t": "Flower In A Hurricane",
     "st": "hot"
+   },
+   {
+    "a": "Harry Styles",
+    "t": "Coming Up Roses",
+    "st": "core"
+   },
+   {
+    "a": "Conan Gray",
+    "t": "Heather",
+    "st": "core"
+   },
+   {
+    "a": "Prince Royce",
+    "t": "Rechazame",
+    "st": "core"
+   },
+   {
+    "a": "Siddhant Kaushal & Rito Riba",
+    "t": "Dilruba Dilnasheen",
+    "st": "core"
+   },
+   {
+    "a": "Teddy Swims",
+    "t": "What More Can I Say",
+    "st": "core"
    },
    {
     "a": "Jason Derulo",
@@ -1989,11 +2137,6 @@
    {
     "a": "Steve Lacy",
     "t": "The Feeling",
-    "st": "core"
-   },
-   {
-    "a": "Thiago Navarro Music",
-    "t": "Bonito, Bonito",
     "st": "core"
    },
    {
@@ -2325,6 +2468,16 @@
     "st": "new"
    },
    {
+    "a": "Nabeel Shaukat Ali, Naveed Nashad & Osaf Fateh Ali Khan",
+    "t": "Ishqa",
+    "st": "new"
+   },
+   {
+    "a": "Banjaare",
+    "t": "Barsaat",
+    "st": "new"
+   },
+   {
     "a": "Hamza Malik & Zain Zohaib",
     "t": "Alfaaz",
     "st": "hot"
@@ -2432,6 +2585,11 @@
     "st": "hot"
    },
    {
+    "a": "The Jackson 5",
+    "t": "Santa Claus Is Coming To Town",
+    "st": "hot"
+   },
+   {
     "a": "Gene Autry",
     "t": "Frosty the Snowman",
     "st": "core"
@@ -2485,14 +2643,14 @@
     "via": "pop"
    },
    {
-    "a": "Steve Lacy",
-    "t": "nothing",
-    "st": "hot",
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
+    "st": "new",
     "via": "pop"
    },
    {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
+    "a": "Steve Lacy",
+    "t": "nothing",
     "st": "hot",
     "via": "pop"
    },
@@ -2521,8 +2679,8 @@
     "via": "hiphop"
    },
    {
-    "a": "Vince Guaraldi Trio",
-    "t": "Christmas Time Is Here",
+    "a": "Laufey",
+    "t": "Santa Baby",
     "st": "new",
     "via": "christmas"
    },
@@ -2533,20 +2691,20 @@
     "via": "christmas"
    },
    {
-    "a": "Sabrina Carpenter",
-    "t": "A Nonsense Christmas",
+    "a": "Stevie Wonder",
+    "t": "What Christmas Means To Me",
     "st": "new",
     "via": "christmas"
    },
    {
-    "a": "Chris Rea",
-    "t": "Driving Home for Christmas",
+    "a": "Ed Sheeran & Elton John",
+    "t": "Merry Christmas",
     "st": "new",
     "via": "christmas"
    },
    {
-    "a": "Shakin' Stevens",
-    "t": "Merry Christmas Everyone",
+    "a": "Gwen Stefani & Blake Shelton",
+    "t": "You Make It Feel Like Christmas",
     "st": "new",
     "via": "christmas"
    },
@@ -2563,20 +2721,20 @@
     "via": "country"
    },
    {
-    "a": "Zinoleesky & Kizz Daniel",
-    "t": "Loner",
-    "st": "new",
-    "via": "afrobeats"
-   },
-   {
-    "a": "Zinoleesky",
-    "t": "Banku Riddim",
-    "st": "new",
-    "via": "afrobeats"
-   },
-   {
     "a": "Terry Apala",
     "t": "Mushin",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Abefe",
+    "t": "Money",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Double Gee2x",
+    "t": "Ore Agbako",
     "st": "new",
     "via": "afrobeats"
    }
@@ -2655,20 +2813,20 @@
     "via": "tiktok"
    },
    {
-    "a": "Zinoleesky & Kizz Daniel",
-    "t": "Loner",
-    "st": "new",
-    "via": "afrobeats"
-   },
-   {
-    "a": "Zinoleesky",
-    "t": "Banku Riddim",
-    "st": "new",
-    "via": "afrobeats"
-   },
-   {
     "a": "Terry Apala",
     "t": "Mushin",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Abefe",
+    "t": "Money",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Double Gee2x",
+    "t": "Ore Agbako",
     "st": "new",
     "via": "afrobeats"
    }
@@ -2711,6 +2869,12 @@
     "via": "pop"
    },
    {
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
+    "st": "new",
+    "via": "pop"
+   },
+   {
     "a": "Steve Lacy",
     "t": "nothing",
     "st": "hot",
@@ -2725,12 +2889,6 @@
    {
     "a": "Gigi Perez",
     "t": "Sailor Song",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Katy Perry",
-    "t": "The One That Got Away",
     "st": "hot",
     "via": "pop"
    },
@@ -2833,14 +2991,14 @@
     "via": "pop"
    },
    {
-    "a": "Steve Lacy",
-    "t": "nothing",
-    "st": "hot",
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
+    "st": "new",
     "via": "pop"
    },
    {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
+    "a": "Steve Lacy",
+    "t": "nothing",
     "st": "hot",
     "via": "pop"
    },
