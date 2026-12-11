@@ -1,46 +1,46 @@
 {
- "checked": "2026-12-11T01:00:22Z",
+ "checked": "2026-12-11T06:59:42Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 17,
-   "failed": 8,
-   "pending": 107,
+   "published": 20,
+   "failed": 9,
+   "pending": 103,
    "drafts": 0,
    "nets": {
     "youtube": {
-     "published": 8,
+     "published": 9,
      "failed": 0,
-     "pending": 29
+     "pending": 28
     },
     "instagram": {
-     "published": 8,
+     "published": 9,
      "failed": 0,
-     "pending": 29
+     "pending": 28
     },
     "tiktok": {
      "published": 0,
-     "failed": 8,
-     "pending": 29
+     "failed": 9,
+     "pending": 28
     },
     "twitter": {
-     "published": 1,
+     "published": 2,
      "failed": 0,
-     "pending": 20
+     "pending": 19
     }
    },
    "reasons": [
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 8,
-     "last": "2026-12-10T13:05:00"
+     "n": 9,
+     "last": "2026-12-10T19:05:00"
     }
    ],
-   "lastOk": "2026-12-10T13:10:00",
-   "lastFail": "2026-12-10T13:05:00",
+   "lastOk": "2026-12-10T19:10:00",
+   "lastFail": "2026-12-10T19:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -92,6 +92,13 @@
   }
  ],
  "failures": [
+  {
+   "at": "2026-12-10T19:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…"
+  },
   {
    "at": "2026-12-10T13:05:00",
    "brand": "IBIZA",
@@ -150,38 +157,6 @@
   }
  ],
  "next": [
-  {
-   "at": "2026-12-10T19:00:00",
-   "brand": "IBIZA",
-   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-10T19:00:00",
-   "brand": "IBIZA",
-   "text": "Turn your sound ON 🎧 Tyla × Chris Brown: Water on Under The Influence…",
-   "nets": [
-    "twitter"
-   ]
-  },
-  {
-   "at": "2026-12-10T19:05:00",
-   "brand": "IBIZA",
-   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-10T19:10:00",
-   "brand": "IBIZA",
-   "text": "Turn your sound ON 🎧 Sabrina Carpenter's Taste on Kenya Grace's Stran…",
-   "nets": [
-    "instagram"
-   ]
-  },
   {
    "at": "2026-12-11T10:00:00",
    "brand": "IBIZA",
@@ -273,7 +248,7 @@
   {
    "at": "2026-12-12T10:00:00",
    "brand": "IBIZA",
-   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 🎧 Full…",
+   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸",
    "nets": [
     "youtube"
    ]
@@ -281,7 +256,7 @@
   {
    "at": "2026-12-12T10:05:00",
    "brand": "IBIZA",
-   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 💬 Comme…",
+   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸",
    "nets": [
     "tiktok"
    ]
@@ -297,7 +272,7 @@
   {
    "at": "2026-12-12T13:00:00",
    "brand": "IBIZA",
-   "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos or…",
+   "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲",
    "nets": [
     "youtube"
    ]
@@ -305,11 +280,43 @@
   {
    "at": "2026-12-12T13:00:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON 🎧 Doja Cat × Eminem: Kiss Me More on Without Me 🔥…",
+   "text": "Turn your sound ON 🎧",
+   "nets": [
+    "twitter"
+   ]
+  },
+  {
+   "at": "2026-12-12T13:05:00",
+   "brand": "IBIZA",
+   "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲",
+   "nets": [
+    "tiktok"
+   ]
+  },
+  {
+   "at": "2026-12-12T13:10:00",
+   "brand": "IBIZA",
+   "text": "Turn your sound ON 🎧 Wizkid & Drake's Come Closer on Byron Messia's T…",
+   "nets": [
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-12T19:00:00",
+   "brand": "IBIZA",
+   "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺",
+   "nets": [
+    "youtube"
+   ]
+  },
+  {
+   "at": "2026-12-12T19:00:00",
+   "brand": "IBIZA",
+   "text": "Turn your sound ON 🎧",
    "nets": [
     "twitter"
    ]
   }
  ],
- "pendingTotal": 119
+ "pendingTotal": 115
 }
