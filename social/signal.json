@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-11T12:59:35Z",
+ "updated": "2026-12-11T18:59:41Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 11 2026, via linked TikTok account)",
   "Tokchart worldwide TikTok chart, Dec 11 2026 (videos/day + 7-day growth)",
@@ -1247,7 +1247,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-11T12:59:35Z",
+  "updated": "2026-12-11T18:59:41Z",
   "daily": [
    [
     "2026-12-05",
@@ -1919,7 +1919,7 @@
   }
  },
  "autopost": {
-  "checked": "2026-12-11T12:59:35Z",
+  "checked": "2026-12-11T18:59:41Z",
   "brands": [
    {
     "id": "8616056",
@@ -1927,23 +1927,23 @@
     "ibiza": true,
     "published": 20,
     "failed": 9,
-    "pending": 103,
+    "pending": 100,
     "drafts": 0,
     "nets": {
      "youtube": {
       "published": 9,
       "failed": 0,
-      "pending": 28
+      "pending": 27
      },
      "instagram": {
       "published": 9,
       "failed": 0,
-      "pending": 28
+      "pending": 27
      },
      "tiktok": {
       "published": 0,
       "failed": 9,
-      "pending": 28
+      "pending": 27
      },
      "twitter": {
       "published": 2,
@@ -1956,11 +1956,11 @@
       "why": "The post has high spamming risk.",
       "fix": "",
       "n": 9,
-      "last": "2026-12-10T19:05:00"
+      "last": "2026-12-11T10:05:00"
      }
     ],
-    "lastOk": "2026-12-10T19:10:00",
-    "lastFail": "2026-12-10T19:05:00",
+    "lastOk": "2026-12-11T10:10:00",
+    "lastFail": "2026-12-11T10:05:00",
     "status": "ok",
     "blocking": null
    },
@@ -1971,7 +1971,7 @@
     "published": 0,
     "failed": 0,
     "pending": 12,
-    "drafts": 195,
+    "drafts": 185,
     "nets": {
      "bluesky": {
       "published": 0,
@@ -2012,6 +2012,13 @@
    }
   ],
   "failures": [
+   {
+    "at": "2026-12-11T10:05:00",
+    "brand": "IBIZA",
+    "net": "tiktok",
+    "why": "The post has high spamming risk.",
+    "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…"
+   },
    {
     "at": "2026-12-10T19:05:00",
     "brand": "IBIZA",
@@ -2067,40 +2074,9 @@
     "net": "tiktok",
     "why": "The post has high spamming risk.",
     "text": "Wait for the drop 👀 What if Wizkid and Rema made Feel Alright togethe…"
-   },
-   {
-    "at": "2026-12-08T10:05:00",
-    "brand": "IBIZA",
-    "net": "tiktok",
-    "why": "The post has high spamming risk.",
-    "text": "Play this one LOUD 🔊 The #1 and #2 Christmas songs on ONE beat 🎄 Last…"
    }
   ],
   "next": [
-   {
-    "at": "2026-12-11T10:00:00",
-    "brand": "IBIZA",
-    "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…",
-    "nets": [
-     "youtube"
-    ]
-   },
-   {
-    "at": "2026-12-11T10:05:00",
-    "brand": "IBIZA",
-    "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…",
-    "nets": [
-     "tiktok"
-    ]
-   },
-   {
-    "at": "2026-12-11T10:10:00",
-    "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kanye West's Stronger on Dua Lipa's Levitating ✨…",
-    "nets": [
-     "instagram"
-    ]
-   },
    {
     "at": "2026-12-11T13:00:00",
     "brand": "IBIZA",
@@ -2168,7 +2144,7 @@
    {
     "at": "2026-12-12T10:00:00",
     "brand": "IBIZA",
-    "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 🎧 Full…",
+    "text": "IBIZA scheduled post",
     "nets": [
      "youtube"
     ]
@@ -2176,7 +2152,7 @@
    {
     "at": "2026-12-12T10:05:00",
     "brand": "IBIZA",
-    "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 💬 Comme…",
+    "text": "IBIZA scheduled post",
     "nets": [
      "tiktok"
     ]
@@ -2184,7 +2160,7 @@
    {
     "at": "2026-12-12T10:10:00",
     "brand": "IBIZA",
-    "text": "This shouldn't work… but it does 😳 Miley Cyrus's Flowers on Dua Lipa'…",
+    "text": "IBIZA scheduled post",
     "nets": [
      "instagram"
     ]
@@ -2192,23 +2168,16 @@
    {
     "at": "2026-12-12T13:00:00",
     "brand": "IBIZA",
-    "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos or…",
+    "text": "IBIZA scheduled post",
     "nets": [
-     "youtube"
-    ]
-   },
-   {
-    "at": "2026-12-12T13:00:00",
-    "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Doja Cat × Eminem: Kiss Me More on Without Me 🔥…",
-    "nets": [
+     "youtube",
      "twitter"
     ]
    },
    {
     "at": "2026-12-12T13:05:00",
     "brand": "IBIZA",
-    "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos or…",
+    "text": "IBIZA scheduled post",
     "nets": [
      "tiktok"
     ]
@@ -2216,7 +2185,7 @@
    {
     "at": "2026-12-12T13:10:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Wizkid & Drake's Come Closer on Byron Messia's T…",
+    "text": "IBIZA scheduled post",
     "nets": [
      "instagram"
     ]
@@ -2224,20 +2193,53 @@
    {
     "at": "2026-12-12T19:00:00",
     "brand": "IBIZA",
-    "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺 Kendrick or Ushe…",
+    "text": "IBIZA scheduled post",
+    "nets": [
+     "youtube",
+     "twitter"
+    ]
+   },
+   {
+    "at": "2026-12-12T19:05:00",
+    "brand": "IBIZA",
+    "text": "IBIZA scheduled post",
+    "nets": [
+     "tiktok"
+    ]
+   },
+   {
+    "at": "2026-12-12T19:10:00",
+    "brand": "IBIZA",
+    "text": "IBIZA scheduled post",
+    "nets": [
+     "instagram"
+    ]
+   },
+   {
+    "at": "2026-12-13T10:00:00",
+    "brand": "IBIZA",
+    "text": "IBIZA scheduled post",
     "nets": [
      "youtube"
     ]
    },
    {
-    "at": "2026-12-12T19:00:00",
+    "at": "2026-12-13T10:05:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick × Wizkid × Skepta: Not Like Us on Energ…",
+    "text": "IBIZA scheduled post",
     "nets": [
-     "twitter"
+     "tiktok"
+    ]
+   },
+   {
+    "at": "2026-12-13T10:10:00",
+    "brand": "IBIZA",
+    "text": "IBIZA scheduled post",
+    "nets": [
+     "instagram"
     ]
    }
   ],
-  "pendingTotal": 115
+  "pendingTotal": 112
  }
 }
