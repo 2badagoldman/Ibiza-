@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-12T12:59:07Z",
+ "updated": "2026-12-12T18:59:53Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 12 2026, via linked TikTok account)",
   "Tokchart worldwide TikTok chart, Dec 12 2026 (videos/day + 7-day growth)",
@@ -1293,7 +1293,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-12T12:59:07Z",
+  "updated": "2026-12-12T18:59:52Z",
   "daily": [
    [
     "2026-12-05",
@@ -1972,7 +1972,7 @@
   }
  },
  "autopost": {
-  "checked": "2026-12-12T12:59:07Z",
+  "checked": "2026-12-12T18:59:52Z",
   "brands": [
    {
     "id": "8616056",
@@ -1980,23 +1980,23 @@
     "ibiza": true,
     "published": 22,
     "failed": 9,
-    "pending": 92,
+    "pending": 89,
     "drafts": 0,
     "nets": {
      "youtube": {
       "published": 9,
       "failed": 0,
-      "pending": 25
-     },
-     "instagram": {
-      "published": 9,
-      "failed": 0,
-      "pending": 25
+      "pending": 24
      },
      "tiktok": {
       "published": 0,
       "failed": 9,
-      "pending": 25
+      "pending": 24
+     },
+     "instagram": {
+      "published": 9,
+      "failed": 0,
+      "pending": 24
      },
      "twitter": {
       "published": 4,
@@ -2009,11 +2009,11 @@
       "why": "The post has high spamming risk.",
       "fix": "",
       "n": 9,
-      "last": "2026-12-11T19:05:00"
+      "last": "2026-12-12T10:05:00"
      }
     ],
-    "lastOk": "2026-12-11T19:10:00",
-    "lastFail": "2026-12-11T19:05:00",
+    "lastOk": "2026-12-12T10:10:00",
+    "lastFail": "2026-12-12T10:05:00",
     "status": "ok",
     "blocking": null
    },
@@ -2024,7 +2024,7 @@
     "published": 0,
     "failed": 0,
     "pending": 12,
-    "drafts": 179,
+    "drafts": 169,
     "nets": {
      "bluesky": {
       "published": 0,
@@ -2066,98 +2066,74 @@
   ],
   "failures": [
    {
+    "at": "2026-12-12T10:05:00",
+    "brand": "IBIZA",
+    "net": "tiktok",
+    "why": "The post has high spamming risk.",
+    "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini"
+   },
+   {
     "at": "2026-12-11T19:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Doja Cat × Eminem on ONE beat 😮 Kiss Me More meets Without Me Doja or…"
+    "text": "Doja Cat x Eminem: Kiss Me More meets Without Me"
    },
    {
     "at": "2026-12-11T13:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Fireboy DML's Peru on Rema's Calm Down 🇳🇬 Fireboy or Rema, who made t…"
+    "text": "Fireboy DML's Peru on Rema's Calm Down"
    },
    {
     "at": "2026-12-11T10:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Kanye West's Stronger on Dua Lipa's Levitating ✨ Ye or Dua, who carri…"
+    "text": "Kanye West's Stronger on Dua Lipa's Levitating"
    },
    {
     "at": "2026-12-10T19:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ken…"
+    "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers"
    },
    {
     "at": "2026-12-10T13:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Turn your sound ON 🎧 Kendrick's Not Like Us on Skepta & Wizkid's Ener…"
+    "text": "Kendrick's Not Like Us on Skepta & Wizkid's Energy beat"
    },
    {
     "at": "2026-12-10T10:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, doe…"
+    "text": "Taylor Swift's Shake It Off on Djo's End of Beginning"
    },
    {
     "at": "2026-12-09T19:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Turn your sound ON 🎧 Kendrick × Doja Cat on ONE beat 🔴 Not Like Us me…"
+    "text": "Kendrick x Doja Cat: Not Like Us meets Paint The Town Red"
    },
    {
     "at": "2026-12-09T13:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Tyla's Water on Chris Brown's Under The Influence 💧 Tyla or Breezy, w…"
-   },
-   {
-    "at": "2026-12-09T10:05:00",
-    "brand": "IBIZA",
-    "net": "tiktok",
-    "why": "The post has high spamming risk.",
-    "text": "Round 2 because you asked 🔁 Mariah × Feliz Navidad on ONE beat 🎄 the…"
+    "text": "Tyla's Water on Chris Brown's Under The Influence"
    }
   ],
   "next": [
    {
-    "at": "2026-12-12T10:00:00",
-    "brand": "IBIZA",
-    "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 🎧 Full…",
-    "nets": [
-     "youtube"
-    ]
-   },
-   {
-    "at": "2026-12-12T10:05:00",
-    "brand": "IBIZA",
-    "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 💬 Comme…",
-    "nets": [
-     "tiktok"
-    ]
-   },
-   {
-    "at": "2026-12-12T10:10:00",
-    "brand": "IBIZA",
-    "text": "This shouldn't work… but it does 😳 Miley Cyrus's Flowers on Dua Lipa'…",
-    "nets": [
-     "instagram"
-    ]
-   },
-   {
     "at": "2026-12-12T13:00:00",
     "brand": "IBIZA",
-    "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos or…",
+    "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans",
     "nets": [
      "youtube"
     ]
@@ -2165,7 +2141,7 @@
    {
     "at": "2026-12-12T13:00:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Doja Cat × Eminem: Kiss Me More on Without Me 🔥…",
+    "text": "Doja Cat x Eminem: Kiss Me More on Without Me",
     "nets": [
      "twitter"
     ]
@@ -2173,7 +2149,7 @@
    {
     "at": "2026-12-12T13:05:00",
     "brand": "IBIZA",
-    "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos or…",
+    "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans",
     "nets": [
      "tiktok"
     ]
@@ -2181,7 +2157,7 @@
    {
     "at": "2026-12-12T13:10:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Wizkid & Drake's Come Closer on Byron Messia's T…",
+    "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans",
     "nets": [
      "instagram"
     ]
@@ -2189,7 +2165,7 @@
    {
     "at": "2026-12-12T19:00:00",
     "brand": "IBIZA",
-    "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺 Kendrick or Ushe…",
+    "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat",
     "nets": [
      "youtube"
     ]
@@ -2197,7 +2173,7 @@
    {
     "at": "2026-12-12T19:00:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick × Wizkid × Skepta: Not Like Us on Energ…",
+    "text": "Kendrick x Wizkid x Skepta: Not Like Us on Energy",
     "nets": [
      "twitter"
     ]
@@ -2205,7 +2181,7 @@
    {
     "at": "2026-12-12T19:05:00",
     "brand": "IBIZA",
-    "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺 Kendrick or Ushe…",
+    "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat",
     "nets": [
      "tiktok"
     ]
@@ -2213,7 +2189,7 @@
    {
     "at": "2026-12-12T19:10:00",
     "brand": "IBIZA",
-    "text": "Nobody was ready for this one 🔥 Kendrick Lamar's squabble up on Usher…",
+    "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat",
     "nets": [
      "instagram"
     ]
@@ -2221,7 +2197,7 @@
    {
     "at": "2026-12-13T10:00:00",
     "brand": "IBIZA",
-    "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas 💃 Shakira or Ayra, wh…",
+    "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas",
     "nets": [
      "youtube"
     ]
@@ -2229,7 +2205,7 @@
    {
     "at": "2026-12-13T10:05:00",
     "brand": "IBIZA",
-    "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas 💃 Shakira or Ayra, wh…",
+    "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas",
     "nets": [
      "tiktok"
     ]
@@ -2237,7 +2213,7 @@
    {
     "at": "2026-12-13T10:10:00",
     "brand": "IBIZA",
-    "text": "Round 2 because you asked 🔁 Shakira's Hips Don't Lie on Ayra Starr's…",
+    "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas",
     "nets": [
      "instagram"
     ]
@@ -2245,7 +2221,7 @@
    {
     "at": "2026-12-13T13:00:00",
     "brand": "IBIZA",
-    "text": "Rema's FUN on Master KG's Jerusalema 🔥 Afrobeats or Amapiano, who win…",
+    "text": "Rema's FUN on Master KG's Jerusalema",
     "nets": [
      "youtube"
     ]
@@ -2253,7 +2229,7 @@
    {
     "at": "2026-12-13T13:00:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Sabrina Carpenter × Kenya Grace: Taste on Strang…",
+    "text": "Sabrina Carpenter x Kenya Grace: Taste on Strangers",
     "nets": [
      "twitter"
     ]
@@ -2261,7 +2237,7 @@
    {
     "at": "2026-12-13T13:05:00",
     "brand": "IBIZA",
-    "text": "Rema's FUN on Master KG's Jerusalema 🔥 Afrobeats or Amapiano, who win…",
+    "text": "Rema's FUN on Master KG's Jerusalema",
     "nets": [
      "tiktok"
     ]
@@ -2269,7 +2245,7 @@
    {
     "at": "2026-12-13T13:10:00",
     "brand": "IBIZA",
-    "text": "Round 2 because you asked 🔁 Rema's FUN on Master KG's Jerusalema 🔥 Af…",
+    "text": "Rema's FUN on Master KG's Jerusalema",
     "nets": [
      "instagram"
     ]
@@ -2277,7 +2253,7 @@
    {
     "at": "2026-12-13T19:00:00",
     "brand": "IBIZA",
-    "text": "Nobody was ready for this one 🔥 GloRilla's TGIF on Central Cee's Doja…",
+    "text": "GloRilla's TGIF on Central Cee's Doja beat",
     "nets": [
      "youtube"
     ]
@@ -2285,12 +2261,36 @@
    {
     "at": "2026-12-13T19:00:00",
     "brand": "IBIZA",
-    "text": "Turn your sound ON 🎧 Kendrick × Usher: squabble up on Yeah! 🔥 Who win…",
+    "text": "Kendrick x Usher: squabble up on Yeah!",
     "nets": [
      "twitter"
     ]
+   },
+   {
+    "at": "2026-12-13T19:05:00",
+    "brand": "IBIZA",
+    "text": "GloRilla's TGIF on Central Cee's Doja beat",
+    "nets": [
+     "tiktok"
+    ]
+   },
+   {
+    "at": "2026-12-13T19:10:00",
+    "brand": "IBIZA",
+    "text": "GloRilla's TGIF on Central Cee's Doja beat",
+    "nets": [
+     "instagram"
+    ]
+   },
+   {
+    "at": "2026-12-14T10:00:00",
+    "brand": "IBIZA",
+    "text": "Hozier's Too Sweet on Dua Lipa's Houdini",
+    "nets": [
+     "youtube"
+    ]
    }
   ],
-  "pendingTotal": 104
+  "pendingTotal": 101
  }
 }
