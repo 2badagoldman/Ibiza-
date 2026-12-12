@@ -1,8 +1,12 @@
 {
  "v": 1,
- "week": "2026-12-11",
- "next": "2026-12-12",
+ "week": "2026-12-12",
+ "next": "2026-12-13",
  "sources": [
+  "Spotify daily charts via kworb, read Dec 12 via web (Lizzy's Chrome not connected): Nigeria Dec 10 (EF Moon Me Gan Gan #1, Terry Apala Mushin +11 to #9, Kidd Carder Oh My #4, Abefe Ire #7; Zinoleesky Loner #49, Banku Riddim #50 fading), US Dec 10 (Brenda Lee #1, Christmas top 8, Jonas Brothers Like It's Christmas +13, Burl Ives Rudolph +11, Kelly & Ariana +8), Global Dec 10 (Wham! #1, Neton Vega Olimpo +11, Bieber Beauty And A Beat +7, FINNEAS My Moon My Man +22, Rey Quinto ATRAVESAO +10; Ravyn Lenae -17, Gigi Perez -9)",
+  "tokchart TikTok worldwide Dec 12 2026 (Wham!, Mariah, Cochita Consentida, GDEE Alice, Boom Clap, cinta si sokolil, Bonito Bonito, Babydoll, Resenha dos Amigos 2.0, Coming Up Roses); Ishqa dropped out",
+  "New Music Friday Dec 11 2026 (ratingsgamemusic): Jack Harlow & BNYX MOTION, Rich The Kid & Rema When I Go, Chainsmokers I Will Wait For You, Justice GTA VI score",
+  "IBIZA /api/pulse?op=report Dec 12 21:48 UTC: chart heat per lane (adds Kabza Abalele, Alicia Keys, Taylor Swift I Knew It I Knew You, Luke Combs Be By You, Peso Pluma daño, KATSEYE Gabriela, Forrest Frank, Bollywood Aeroplane/Tere Bina/Saiyaara); crowd plays afrobeats 156, ibiza 81, china 45, hsm 34, india 27; no tune-outs or hooked songs yet",
   "Spotify daily charts via kworb, read Dec 11 via web (Lizzy's Chrome not connected): Nigeria Dec 9 (EF Moon Me Gan Gan #1, Seyi Vibez BACK 2 U +3, FOLA attention! +7, Burna Boy 23 +11, Seyi Vibez ILOME +5, Asake MCBH +3; Zinoleesky Loner -11, Banku Riddim -4), US Dec 8 (Christmas top 4, Paul McCartney +7, Bieber Mistletoe +5, Drake Headlines +16, Hold On We're Going Home +43, Laufey Santa Baby +28), Global Dec 8 (Ravyn Lenae +7, Gigi Perez +11, JLo On The Floor +69, Chainsmokers Closer +45, Dua Lipa Training Season +28, Anuel AA Amanece +19, Fuerza Regida La Noche Perfecta debut)",
   "tokchart TikTok worldwide Dec 11 2026 (Cochita Consentida, Mariah, GDEE Alice, Wham!, Boom Clap, Babydoll, Bonito Bonito, Ishqa (Dar-E-Nijaat) new, cinta si sokolil, Fuerza Regida Por Mujeres Cómo Tú new); Dilruba Dilnasheen dropped out",
   "IBIZA /api/pulse?op=report Dec 11 21:50 UTC: chart heat per lane; crowd plays afrobeats 161, ibiza 78, china 46, hsm 35, india 28; no tune-outs or hooked songs yet",
@@ -36,8 +40,8 @@
  "lanes": {
   "afrobeats": [
    {
-    "a": "Terry Apala",
-    "t": "Mushin",
+    "a": "Rich The Kid & Rema",
+    "t": "When I Go",
     "st": "new"
    },
    {
@@ -64,6 +68,11 @@
     "a": "OMAH LAY",
     "t": "Bad Influence",
     "st": "new"
+   },
+   {
+    "a": "Terry Apala",
+    "t": "Mushin",
+    "st": "hot"
    },
    {
     "a": "FOLA",
@@ -98,16 +107,6 @@
    {
     "a": "Rema",
     "t": "FUN",
-    "st": "hot"
-   },
-   {
-    "a": "Zinoleesky & Kizz Daniel",
-    "t": "Loner",
-    "st": "hot"
-   },
-   {
-    "a": "Zinoleesky",
-    "t": "Banku Riddim",
     "st": "hot"
    },
    {
@@ -277,6 +276,16 @@
    },
    {
     "a": "Zinoleesky",
+    "t": "Banku Riddim",
+    "st": "core"
+   },
+   {
+    "a": "Zinoleesky & Kizz Daniel",
+    "t": "Loner",
+    "st": "core"
+   },
+   {
+    "a": "Zinoleesky",
     "t": "Activate",
     "st": "core"
    },
@@ -353,19 +362,9 @@
     "st": "new"
    },
    {
-    "a": "Zinoleesky & Kizz Daniel",
-    "t": "Loner",
-    "st": "new"
-   },
-   {
-    "a": "Zinoleesky",
-    "t": "Banku Riddim",
-    "st": "new"
-   },
-   {
     "a": "Terry Apala",
     "t": "Mushin",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "EF Moon",
@@ -436,6 +435,16 @@
     "a": "Seyi Vibez",
     "t": "ILOME",
     "st": "hot"
+   },
+   {
+    "a": "Zinoleesky",
+    "t": "Banku Riddim",
+    "st": "core"
+   },
+   {
+    "a": "Zinoleesky & Kizz Daniel",
+    "t": "Loner",
+    "st": "core"
    }
   ],
   "amapiano": [
@@ -473,6 +482,11 @@
     "a": "ShakaMan YKTV & Royal MusiQ",
     "t": "Xigubu",
     "st": "new"
+   },
+   {
+    "a": "Kabza De Small",
+    "t": "Abalele",
+    "st": "hot"
    },
    {
     "a": "DJ Maphorisa",
@@ -547,6 +561,16 @@
   ],
   "hiphop": [
    {
+    "a": "Rich The Kid & Rema",
+    "t": "When I Go",
+    "st": "new"
+   },
+   {
+    "a": "Jack Harlow & BNYX",
+    "t": "MOTION",
+    "st": "new"
+   },
+   {
     "a": "Kanye West",
     "t": "Out Of My Mind",
     "st": "new"
@@ -554,21 +578,6 @@
    {
     "a": "Drake, Don Toliver & Yebba",
     "t": "Cold Shoulder",
-    "st": "new"
-   },
-   {
-    "a": "Lil Baby",
-    "t": "Dead Fresh",
-    "st": "new"
-   },
-   {
-    "a": "Cardi B",
-    "t": "AH HA",
-    "st": "new"
-   },
-   {
-    "a": "Travis Scott",
-    "t": "RHYNO",
     "st": "new"
    },
    {
@@ -580,6 +589,21 @@
     "a": "Don Toliver",
     "t": "Are You In Love?",
     "st": "new"
+   },
+   {
+    "a": "Travis Scott",
+    "t": "RHYNO",
+    "st": "hot"
+   },
+   {
+    "a": "Cardi B",
+    "t": "AH HA",
+    "st": "hot"
+   },
+   {
+    "a": "Lil Baby",
+    "t": "Dead Fresh",
+    "st": "hot"
    },
    {
     "a": "Don Toliver, FKA twigs & Tame Impala",
@@ -811,7 +835,17 @@
    {
     "a": "Ravyn Lenae",
     "t": "Love Me Not",
-    "st": "hot"
+    "st": "core"
+   },
+   {
+    "a": "The Weeknd",
+    "t": "Wicked Games",
+    "st": "core"
+   },
+   {
+    "a": "Alicia Keys",
+    "t": "If I Ain't Got You",
+    "st": "core"
    },
    {
     "a": "Kehlani",
@@ -856,13 +890,18 @@
   ],
   "pop": [
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
+    "a": "The Chainsmokers",
+    "t": "I Will Wait For You",
     "st": "new"
    },
    {
-    "a": "FINNEAS",
-    "t": "My Moon My Man",
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "new"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
     "st": "new"
    },
    {
@@ -891,6 +930,16 @@
     "st": "new"
    },
    {
+    "a": "Justin Bieber & Nicki Minaj",
+    "t": "Beauty And A Beat",
+    "st": "hot"
+   },
+   {
+    "a": "FINNEAS",
+    "t": "My Moon My Man",
+    "st": "hot"
+   },
+   {
     "a": "Steve Lacy",
     "t": "nothing",
     "st": "hot"
@@ -898,11 +947,6 @@
    {
     "a": "CODE KUNST & Jung Kook",
     "t": "Love is Blind",
-    "st": "hot"
-   },
-   {
-    "a": "Gigi Perez",
-    "t": "Sailor Song",
     "st": "hot"
    },
    {
@@ -928,11 +972,6 @@
    {
     "a": "Ariana Grande",
     "t": "petal",
-    "st": "hot"
-   },
-   {
-    "a": "Taylor Swift",
-    "t": "I Knew It, I Knew You",
     "st": "hot"
    },
    {
@@ -1036,9 +1075,44 @@
     "st": "hot"
    },
    {
+    "a": "Temper City",
+    "t": "Self Aware",
+    "st": "core"
+   },
+   {
+    "a": "Harry Styles",
+    "t": "Sign of the Times",
+    "st": "core"
+   },
+   {
+    "a": "The Police",
+    "t": "Every Breath You Take",
+    "st": "core"
+   },
+   {
+    "a": "Radiohead",
+    "t": "Creep",
+    "st": "core"
+   },
+   {
+    "a": "Arctic Monkeys",
+    "t": "I Wanna Be Yours",
+    "st": "core"
+   },
+   {
+    "a": "Billie Eilish",
+    "t": "BIRDS OF A FEATHER",
+    "st": "core"
+   },
+   {
     "a": "Ravyn Lenae",
     "t": "Love Me Not",
-    "st": "hot"
+    "st": "core"
+   },
+   {
+    "a": "Gigi Perez",
+    "t": "Sailor Song",
+    "st": "core"
    },
    {
     "a": "Bella Kay",
@@ -1153,6 +1227,11 @@
   ],
   "country": [
    {
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "new"
+   },
+   {
     "a": "Miranda Lambert & Ella Langley",
     "t": "Snakeskin Boots",
     "st": "new"
@@ -1166,6 +1245,11 @@
     "a": "Ella Langley",
     "t": "weren't for the wind",
     "st": "new"
+   },
+   {
+    "a": "Luke Combs",
+    "t": "Be By You",
+    "st": "hot"
    },
    {
     "a": "Ella Langley & Morgan Wallen",
@@ -1266,6 +1350,11 @@
     "a": "Treaty Oak Revival",
     "t": "Missed Call",
     "st": "hot"
+   },
+   {
+    "a": "Ella Langley & Riley Green",
+    "t": "you look like you love me",
+    "st": "core"
    },
    {
     "a": "Riley Green",
@@ -1524,6 +1613,21 @@
     "st": "new"
    },
    {
+    "a": "Natanael Cano",
+    "t": "OLIVIA LA FLAKA",
+    "st": "hot"
+   },
+   {
+    "a": "Grupo Firme",
+    "t": "El Beneficio De La Duda",
+    "st": "hot"
+   },
+   {
+    "a": "Peso Pluma",
+    "t": "daño",
+    "st": "hot"
+   },
+   {
     "a": "Fuerza Regida & Neton Vega",
     "t": "La Noche Perfecta",
     "st": "hot"
@@ -1581,6 +1685,11 @@
   ],
   "house": [
    {
+    "a": "The Chainsmokers",
+    "t": "I Will Wait For You",
+    "st": "new"
+   },
+   {
     "a": "Sonny Fodera & Becky Hill",
     "t": "Say Something",
     "st": "new"
@@ -1614,6 +1723,11 @@
     "a": "LATIN MAFIA",
     "t": "Te Estoy Correteando",
     "st": "new"
+   },
+   {
+    "a": "Justice & The Weeknd",
+    "t": "My Only Vice",
+    "st": "hot"
    },
    {
     "a": "Imael Angel & Cali Bee",
@@ -1698,36 +1812,6 @@
   ],
   "christmas": [
    {
-    "a": "Laufey",
-    "t": "Santa Baby",
-    "st": "new"
-   },
-   {
-    "a": "Laufey",
-    "t": "Winter Wonderland",
-    "st": "new"
-   },
-   {
-    "a": "Stevie Wonder",
-    "t": "What Christmas Means To Me",
-    "st": "new"
-   },
-   {
-    "a": "Ed Sheeran & Elton John",
-    "t": "Merry Christmas",
-    "st": "new"
-   },
-   {
-    "a": "Gwen Stefani & Blake Shelton",
-    "t": "You Make It Feel Like Christmas",
-    "st": "new"
-   },
-   {
-    "a": "The Jackson 5",
-    "t": "Santa Claus Is Coming To Town",
-    "st": "new"
-   },
-   {
     "a": "Elton John & CMAT",
     "t": "Step Into Christmas",
     "st": "new"
@@ -1746,6 +1830,61 @@
     "a": "Lana Del Rey",
     "t": "Calico Christmas",
     "st": "new"
+   },
+   {
+    "a": "Bing Crosby",
+    "t": "White Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Frank Sinatra",
+    "t": "Jingle Bells",
+    "st": "hot"
+   },
+   {
+    "a": "Bing Crosby & The Andrews Sisters",
+    "t": "Mele Kalikimaka",
+    "st": "hot"
+   },
+   {
+    "a": "The Beach Boys",
+    "t": "Little Saint Nick",
+    "st": "hot"
+   },
+   {
+    "a": "The Jackson 5",
+    "t": "Santa Claus Is Coming To Town",
+    "st": "hot"
+   },
+   {
+    "a": "Gwen Stefani & Blake Shelton",
+    "t": "You Make It Feel Like Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Ed Sheeran & Elton John",
+    "t": "Merry Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Stevie Wonder",
+    "t": "What Christmas Means To Me",
+    "st": "hot"
+   },
+   {
+    "a": "Laufey",
+    "t": "Winter Wonderland",
+    "st": "hot"
+   },
+   {
+    "a": "Laufey",
+    "t": "Santa Baby",
+    "st": "hot"
+   },
+   {
+    "a": "Jonas Brothers",
+    "t": "Like It's Christmas",
+    "st": "hot"
    },
    {
     "a": "Frank Sinatra",
@@ -1793,11 +1932,6 @@
     "st": "hot"
    },
    {
-    "a": "Bing Crosby",
-    "t": "White Christmas",
-    "st": "hot"
-   },
-   {
     "a": "Olivia Rodrigo",
     "t": "take me home (4 christmas)",
     "st": "hot"
@@ -1810,11 +1944,6 @@
    {
     "a": "Band Aid",
     "t": "Do They Know It's Christmas?",
-    "st": "hot"
-   },
-   {
-    "a": "Jonas Brothers",
-    "t": "Like It's Christmas",
     "st": "hot"
    },
    {
@@ -1918,13 +2047,23 @@
     "st": "hot"
    },
    {
-    "a": "John Williams",
-    "t": "Carol of the Bells",
+    "a": "The Drifters",
+    "t": "White Christmas",
     "st": "core"
    },
    {
-    "a": "Bing Crosby & The Andrews Sisters",
-    "t": "Mele Kalikimaka",
+    "a": "Frank Sinatra",
+    "t": "Let It Snow! Let It Snow! Let It Snow!",
+    "st": "core"
+   },
+   {
+    "a": "Burl Ives",
+    "t": "Rudolph The Red-Nosed Reindeer",
+    "st": "core"
+   },
+   {
+    "a": "John Williams",
+    "t": "Carol of the Bells",
     "st": "core"
    },
    {
@@ -1935,16 +2074,6 @@
    {
     "a": "Elvis Presley",
     "t": "Blue Christmas",
-    "st": "core"
-   },
-   {
-    "a": "Frank Sinatra",
-    "t": "Jingle Bells",
-    "st": "core"
-   },
-   {
-    "a": "The Beach Boys",
-    "t": "Little Saint Nick",
     "st": "core"
    },
    {
@@ -2022,11 +2151,6 @@
    {
     "a": "Ozuna & De La Rose",
     "t": "Malas Ideas",
-    "st": "new"
-   },
-   {
-    "a": "Nabeel Shaukat Ali, Naveed Nashad & Osaf Fateh Ali Khan",
-    "t": "Ishqa",
     "st": "new"
    },
    {
@@ -2120,11 +2244,6 @@
     "st": "core"
    },
    {
-    "a": "Siddhant Kaushal & Rito Riba",
-    "t": "Dilruba Dilnasheen",
-    "st": "core"
-   },
-   {
     "a": "Teddy Swims",
     "t": "What More Can I Say",
     "st": "core"
@@ -2175,6 +2294,16 @@
     "st": "core"
    },
    {
+    "a": "Nabeel Shaukat Ali, Naveed Nashad & Osaf Fateh Ali Khan",
+    "t": "Ishqa",
+    "st": "cool"
+   },
+   {
+    "a": "Siddhant Kaushal & Rito Riba",
+    "t": "Dilruba Dilnasheen",
+    "st": "cool"
+   },
+   {
     "a": "jikamarie",
     "t": "Yakap 2018",
     "st": "cool"
@@ -2205,6 +2334,21 @@
     "a": "Jon Reddick",
     "t": "Holding On (Praise God)",
     "st": "new"
+   },
+   {
+    "a": "Cochren & Co.",
+    "t": "What Grace Can Do",
+    "st": "hot"
+   },
+   {
+    "a": "Forrest Frank",
+    "t": "OKAY!",
+    "st": "hot"
+   },
+   {
+    "a": "Forrest Frank",
+    "t": "YOUR WAY'S BETTER",
+    "st": "hot"
    },
    {
     "a": "Brandon Lake",
@@ -2282,11 +2426,6 @@
     "st": "hot"
    },
    {
-    "a": "Forrest Frank",
-    "t": "Your Way's Better",
-    "st": "hot"
-   },
-   {
     "a": "Elevation Rhythm",
     "t": "Washed",
     "st": "hot"
@@ -2327,6 +2466,16 @@
     "a": "TOMORROW X TOGETHER",
     "t": "Angel Bite",
     "st": "new"
+   },
+   {
+    "a": "BTS",
+    "t": "Body to Body",
+    "st": "hot"
+   },
+   {
+    "a": "KATSEYE",
+    "t": "Gabriela",
+    "st": "hot"
    },
    {
     "a": "HWASA",
@@ -2433,6 +2582,26 @@
   ],
   "bollywood": [
    {
+    "a": "Maan Panu & Tav",
+    "t": "I Met Her Again",
+    "st": "new"
+   },
+   {
+    "a": "Sai Abhyankkar",
+    "t": "Pavazha Malli",
+    "st": "new"
+   },
+   {
+    "a": "A.R. Rahman",
+    "t": "Tere Bina",
+    "st": "new"
+   },
+   {
+    "a": "Paal Dabba",
+    "t": "Aeroplane",
+    "st": "new"
+   },
+   {
     "a": "Sai Abhyankkar",
     "t": "Veezha Veera",
     "st": "new"
@@ -2468,23 +2637,18 @@
     "st": "new"
    },
    {
-    "a": "Nabeel Shaukat Ali, Naveed Nashad & Osaf Fateh Ali Khan",
-    "t": "Ishqa",
-    "st": "new"
-   },
-   {
     "a": "Banjaare",
     "t": "Barsaat",
     "st": "new"
    },
    {
-    "a": "Hamza Malik & Zain Zohaib",
-    "t": "Alfaaz",
+    "a": "Tanishk Bagchi",
+    "t": "Saiyaara",
     "st": "hot"
    },
    {
-    "a": "Siddhant Kaushal & Rito Riba",
-    "t": "Dilruba Dilnasheen",
+    "a": "Hamza Malik & Zain Zohaib",
+    "t": "Alfaaz",
     "st": "hot"
    },
    {
@@ -2496,9 +2660,29 @@
     "a": "Anuv Jain",
     "t": "Arz Kiya Hai",
     "st": "hot"
+   },
+   {
+    "a": "Kailash Kher",
+    "t": "Teri Deewani",
+    "st": "core"
+   },
+   {
+    "a": "Nabeel Shaukat Ali, Naveed Nashad & Osaf Fateh Ali Khan",
+    "t": "Ishqa",
+    "st": "cool"
+   },
+   {
+    "a": "Siddhant Kaushal & Rito Riba",
+    "t": "Dilruba Dilnasheen",
+    "st": "cool"
    }
   ],
   "kids": [
+   {
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "hot"
+   },
    {
     "a": "HUNTR/X",
     "t": "Golden",
@@ -2607,14 +2791,20 @@
   ],
   "all": [
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
+    "a": "The Chainsmokers",
+    "t": "I Will Wait For You",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "FINNEAS",
-    "t": "My Moon My Man",
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
     "st": "new",
     "via": "pop"
    },
@@ -2649,10 +2839,16 @@
     "via": "pop"
    },
    {
-    "a": "Steve Lacy",
-    "t": "nothing",
-    "st": "hot",
-    "via": "pop"
+    "a": "Rich The Kid & Rema",
+    "t": "When I Go",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Jack Harlow & BNYX",
+    "t": "MOTION",
+    "st": "new",
+    "via": "hiphop"
    },
    {
     "a": "Kanye West",
@@ -2667,45 +2863,33 @@
     "via": "hiphop"
    },
    {
-    "a": "Lil Baby",
-    "t": "Dead Fresh",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Cardi B",
-    "t": "AH HA",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Laufey",
-    "t": "Santa Baby",
+    "a": "Elton John & CMAT",
+    "t": "Step Into Christmas",
     "st": "new",
     "via": "christmas"
    },
    {
-    "a": "Laufey",
-    "t": "Winter Wonderland",
+    "a": "Queen",
+    "t": "Thank God It's Christmas",
     "st": "new",
     "via": "christmas"
    },
    {
-    "a": "Stevie Wonder",
-    "t": "What Christmas Means To Me",
+    "a": "LISA",
+    "t": "Christmas Came Early",
     "st": "new",
     "via": "christmas"
    },
    {
-    "a": "Ed Sheeran & Elton John",
-    "t": "Merry Christmas",
+    "a": "Lana Del Rey",
+    "t": "Calico Christmas",
     "st": "new",
     "via": "christmas"
    },
    {
-    "a": "Gwen Stefani & Blake Shelton",
-    "t": "You Make It Feel Like Christmas",
-    "st": "new",
+    "a": "Bing Crosby",
+    "t": "White Christmas",
+    "st": "hot",
     "via": "christmas"
    },
    {
@@ -2713,18 +2897,6 @@
     "t": "Snakeskin Boots",
     "st": "new",
     "via": "country"
-   },
-   {
-    "a": "Ella Langley",
-    "t": "Loving Life Again",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Terry Apala",
-    "t": "Mushin",
-    "st": "new",
-    "via": "afrobeats"
    },
    {
     "a": "Abefe",
@@ -2741,14 +2913,20 @@
   ],
   "ibiza": [
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
+    "a": "The Chainsmokers",
+    "t": "I Will Wait For You",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "FINNEAS",
-    "t": "My Moon My Man",
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
     "st": "new",
     "via": "pop"
    },
@@ -2767,12 +2945,6 @@
    {
     "a": "Olivia Rodrigo",
     "t": "deja vu",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
     "st": "new",
     "via": "pop"
    },
@@ -2795,12 +2967,6 @@
     "via": "house"
    },
    {
-    "a": "Disco Lines & Tinashe",
-    "t": "No Broke Boys",
-    "st": "new",
-    "via": "house"
-   },
-   {
     "a": "Henrique Raul",
     "t": "cinta si sokolil (Wetan Style)",
     "st": "new",
@@ -2813,8 +2979,8 @@
     "via": "tiktok"
    },
    {
-    "a": "Terry Apala",
-    "t": "Mushin",
+    "a": "Rich The Kid & Rema",
+    "t": "When I Go",
     "st": "new",
     "via": "afrobeats"
    },
@@ -2833,14 +2999,20 @@
   ],
   "y2026": [
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
+    "a": "The Chainsmokers",
+    "t": "I Will Wait For You",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "FINNEAS",
-    "t": "My Moon My Man",
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
     "st": "new",
     "via": "pop"
    },
@@ -2875,132 +3047,28 @@
     "via": "pop"
    },
    {
-    "a": "Steve Lacy",
-    "t": "nothing",
+    "a": "Justin Bieber & Nicki Minaj",
+    "t": "Beauty And A Beat",
     "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Gigi Perez",
-    "t": "Sailor Song",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Kanye West",
-    "t": "Out Of My Mind",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Drake, Don Toliver & Yebba",
-    "t": "Cold Shoulder",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Lil Baby",
-    "t": "Dead Fresh",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Cardi B",
-    "t": "AH HA",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Travis Scott",
-    "t": "RHYNO",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Miranda Lambert & Ella Langley",
-    "t": "Snakeskin Boots",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Ella Langley",
-    "t": "Loving Life Again",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Ella Langley",
-    "t": "weren't for the wind",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Ozuna & De La Rose",
-    "t": "Malas Ideas",
-    "st": "new",
-    "via": "latin"
-   },
-   {
-    "a": "DG & Batidão Stronda",
-    "t": "Resenha 011",
-    "st": "new",
-    "via": "latin"
-   }
-  ],
-  "usa": [
-   {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
-    "st": "new",
     "via": "pop"
    },
    {
     "a": "FINNEAS",
     "t": "My Moon My Man",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "GDEE",
-    "t": "Alice",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Noah Kahan",
-    "t": "Willing and Able",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "deja vu",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Slayyyter",
-    "t": "brand new chanel$",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Steve Lacy",
-    "t": "nothing",
     "st": "hot",
     "via": "pop"
+   },
+   {
+    "a": "Rich The Kid & Rema",
+    "t": "When I Go",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Jack Harlow & BNYX",
+    "t": "MOTION",
+    "st": "new",
+    "via": "hiphop"
    },
    {
     "a": "Kanye West",
@@ -3011,24 +3079,6 @@
    {
     "a": "Drake, Don Toliver & Yebba",
     "t": "Cold Shoulder",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Lil Baby",
-    "t": "Dead Fresh",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Cardi B",
-    "t": "AH HA",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Travis Scott",
-    "t": "RHYNO",
     "st": "new",
     "via": "hiphop"
    },
@@ -3051,20 +3101,124 @@
     "via": "country"
    },
    {
+    "a": "Ozuna & De La Rose",
+    "t": "Malas Ideas",
+    "st": "new",
+    "via": "latin"
+   },
+   {
+    "a": "DG & Batidão Stronda",
+    "t": "Resenha 011",
+    "st": "new",
+    "via": "latin"
+   }
+  ],
+  "usa": [
+   {
+    "a": "The Chainsmokers",
+    "t": "I Will Wait For You",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "GDEE",
+    "t": "Alice",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Noah Kahan",
+    "t": "Willing and Able",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "deja vu",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Rich The Kid & Rema",
+    "t": "When I Go",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Jack Harlow & BNYX",
+    "t": "MOTION",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Kanye West",
+    "t": "Out Of My Mind",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Drake, Don Toliver & Yebba",
+    "t": "Cold Shoulder",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Monaleo",
+    "t": "Parking Lot Pimpin",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "Are You In Love?",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Miranda Lambert & Ella Langley",
+    "t": "Snakeskin Boots",
+    "st": "new",
+    "via": "country"
+   },
+   {
+    "a": "Ella Langley",
+    "t": "Loving Life Again",
+    "st": "new",
+    "via": "country"
+   },
+   {
     "a": "Ella Langley",
     "t": "weren't for the wind",
     "st": "new",
     "via": "country"
    },
    {
-    "a": "Ella Langley & Morgan Wallen",
-    "t": "I Can't Love You Anymore",
-    "st": "hot",
-    "via": "country"
-   },
-   {
-    "a": "Ella Langley",
-    "t": "Choosin' Texas",
+    "a": "Luke Combs",
+    "t": "Be By You",
     "st": "hot",
     "via": "country"
    },
