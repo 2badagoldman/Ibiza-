@@ -1,8 +1,11 @@
 {
  "v": 1,
- "week": "2026-12-12",
- "next": "2026-12-13",
+ "week": "2026-12-13",
+ "next": "2026-12-14",
  "sources": [
+  "Spotify daily charts via kworb, read Dec 13 via web (Lizzy's Chrome not connected): Nigeria Dec 11 (EF Moon Me Gan Gan #1; debuts No Limit Hello #2, FOLA swagged out #4, Tempoe LISTEN TO MY VOICE #11, scottyolorin MANYA #13, Blaqbonez PRESSURE $$$ #18, 30BG Oh Bebe #24, Teni AROMANCIA #44; Zinoleesky Omo Ologo -15, Rema Feel Alright -15), US Dec 11 (Brenda Lee #1, Christmas top 12, Justice Flower In A Hurricane +7, Elton John Step Into Christmas +22, Springsteen Santa Claus Is Comin' to Town +23, Justice My Only Vice debut; Don Toliver MSG -16), Global Dec 11 (Wham! #1, Justice My Only Vice debut #38, Resenha 011 +13, Shakin' Stevens +23, Billie Jean +12; Ravyn Lenae -12)",
+  "tokchart TikTok worldwide Dec 13 2026 (Mariah, Wham!, Cochita Consentida, GDEE Alice, Yasmin Sensação Deixa Eu Te Chamar De Meu Amor new, Boom Clap, cinta si sokolil, BbY WOW, Bonito Bonito)",
+  "IBIZA /api/pulse?op=report Dec 13 21:50 UTC: chart heat per lane (No Limit Hello 100 on Afrobeats, Justice Flower In A Hurricane 96 on pop); crowd plays afrobeats 151, ibiza 78, china 43, hsm 33, india 26; no tune-outs or hooked songs yet",
   "Spotify daily charts via kworb, read Dec 12 via web (Lizzy's Chrome not connected): Nigeria Dec 10 (EF Moon Me Gan Gan #1, Terry Apala Mushin +11 to #9, Kidd Carder Oh My #4, Abefe Ire #7; Zinoleesky Loner #49, Banku Riddim #50 fading), US Dec 10 (Brenda Lee #1, Christmas top 8, Jonas Brothers Like It's Christmas +13, Burl Ives Rudolph +11, Kelly & Ariana +8), Global Dec 10 (Wham! #1, Neton Vega Olimpo +11, Bieber Beauty And A Beat +7, FINNEAS My Moon My Man +22, Rey Quinto ATRAVESAO +10; Ravyn Lenae -17, Gigi Perez -9)",
   "tokchart TikTok worldwide Dec 12 2026 (Wham!, Mariah, Cochita Consentida, GDEE Alice, Boom Clap, cinta si sokolil, Bonito Bonito, Babydoll, Resenha dos Amigos 2.0, Coming Up Roses); Ishqa dropped out",
   "New Music Friday Dec 11 2026 (ratingsgamemusic): Jack Harlow & BNYX MOTION, Rich The Kid & Rema When I Go, Chainsmokers I Will Wait For You, Justice GTA VI score",
@@ -45,29 +48,49 @@
     "st": "new"
    },
    {
-    "a": "Abefe",
-    "t": "Money",
+    "a": "OMAH LAY",
+    "t": "Bad Influence",
+    "st": "new"
+   },
+   {
+    "a": "No Limit",
+    "t": "Hello",
+    "st": "new"
+   },
+   {
+    "a": "FOLA",
+    "t": "swagged out",
+    "st": "new"
+   },
+   {
+    "a": "Tempoe",
+    "t": "LISTEN TO MY VOICE",
+    "st": "new"
+   },
+   {
+    "a": "scottyolorin",
+    "t": "MANYA",
+    "st": "new"
+   },
+   {
+    "a": "Blaqbonez",
+    "t": "PRESSURE $$$",
+    "st": "new"
+   },
+   {
+    "a": "30BG",
+    "t": "Oh Bebe",
+    "st": "new"
+   },
+   {
+    "a": "Teni",
+    "t": "AROMANCIA",
     "st": "new"
    },
    {
     "a": "Double Gee2x",
     "t": "Ore Agbako",
-    "st": "new"
-   },
-   {
-    "a": "Young Jonn",
-    "t": "Glass in the Air",
-    "st": "new"
-   },
-   {
-    "a": "Asake",
-    "t": "Wa",
-    "st": "new"
-   },
-   {
-    "a": "OMAH LAY",
-    "t": "Bad Influence",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Terry Apala",
@@ -117,11 +140,6 @@
    {
     "a": "EF Moon",
     "t": "Me Gan Gan",
-    "st": "hot"
-   },
-   {
-    "a": "Zinoleesky",
-    "t": "Omo Ologo",
     "st": "hot"
    },
    {
@@ -275,28 +293,33 @@
     "st": "hot"
    },
    {
+    "a": "Blaqbonez",
+    "t": "BIG PERFORMER",
+    "st": "hot"
+   },
+   {
+    "a": "Abefe",
+    "t": "Money",
+    "st": "core"
+   },
+   {
+    "a": "Young Jonn",
+    "t": "Glass in the Air",
+    "st": "core"
+   },
+   {
+    "a": "Asake",
+    "t": "Wa",
+    "st": "core"
+   },
+   {
+    "a": "Zinoleesky",
+    "t": "Omo Ologo",
+    "st": "core"
+   },
+   {
     "a": "Zinoleesky",
     "t": "Banku Riddim",
-    "st": "core"
-   },
-   {
-    "a": "Zinoleesky & Kizz Daniel",
-    "t": "Loner",
-    "st": "core"
-   },
-   {
-    "a": "Zinoleesky",
-    "t": "Activate",
-    "st": "core"
-   },
-   {
-    "a": "Zinoleesky & Qing Madi",
-    "t": "Sisi Eko",
-    "st": "core"
-   },
-   {
-    "a": "Zinoleesky & Adekunle Gold",
-    "t": "Fast Fast",
     "st": "core"
    },
    {
@@ -343,23 +366,38 @@
     "a": "2Baba",
     "t": "Permit Me",
     "st": "core"
+   },
+   {
+    "a": "Zinoleesky & Kizz Daniel",
+    "t": "Loner",
+    "st": "cool"
+   },
+   {
+    "a": "Zinoleesky",
+    "t": "Activate",
+    "st": "cool"
+   },
+   {
+    "a": "Zinoleesky & Qing Madi",
+    "t": "Sisi Eko",
+    "st": "cool"
+   },
+   {
+    "a": "Zinoleesky & Adekunle Gold",
+    "t": "Fast Fast",
+    "st": "cool"
    }
   ],
   "yoruba": [
    {
-    "a": "Abefe",
-    "t": "Money",
+    "a": "Teni",
+    "t": "AROMANCIA",
     "st": "new"
    },
    {
     "a": "Double Gee2x",
     "t": "Ore Agbako",
-    "st": "new"
-   },
-   {
-    "a": "Asake",
-    "t": "Wa",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Terry Apala",
@@ -369,21 +407,6 @@
    {
     "a": "EF Moon",
     "t": "Me Gan Gan",
-    "st": "hot"
-   },
-   {
-    "a": "Zinoleesky",
-    "t": "Activate",
-    "st": "hot"
-   },
-   {
-    "a": "Zinoleesky & Qing Madi",
-    "t": "Sisi Eko",
-    "st": "hot"
-   },
-   {
-    "a": "Zinoleesky & Adekunle Gold",
-    "t": "Fast Fast",
     "st": "hot"
    },
    {
@@ -412,11 +435,6 @@
     "st": "hot"
    },
    {
-    "a": "Zinoleesky",
-    "t": "Omo Ologo",
-    "st": "hot"
-   },
-   {
     "a": "Olamide & FOLA",
     "t": "Jaiye",
     "st": "hot"
@@ -437,14 +455,44 @@
     "st": "hot"
    },
    {
+    "a": "Abefe",
+    "t": "Money",
+    "st": "core"
+   },
+   {
+    "a": "Asake",
+    "t": "Wa",
+    "st": "core"
+   },
+   {
+    "a": "Zinoleesky",
+    "t": "Omo Ologo",
+    "st": "core"
+   },
+   {
     "a": "Zinoleesky",
     "t": "Banku Riddim",
     "st": "core"
    },
    {
+    "a": "Zinoleesky",
+    "t": "Activate",
+    "st": "cool"
+   },
+   {
+    "a": "Zinoleesky & Qing Madi",
+    "t": "Sisi Eko",
+    "st": "cool"
+   },
+   {
+    "a": "Zinoleesky & Adekunle Gold",
+    "t": "Fast Fast",
+    "st": "cool"
+   },
+   {
     "a": "Zinoleesky & Kizz Daniel",
     "t": "Loner",
-    "st": "core"
+    "st": "cool"
    }
   ],
   "amapiano": [
@@ -611,11 +659,6 @@
     "st": "hot"
    },
    {
-    "a": "Don Toliver & SZA",
-    "t": "MSG",
-    "st": "hot"
-   },
-   {
     "a": "Don Toliver",
     "t": "CENTERSTAGE",
     "st": "hot"
@@ -694,6 +737,11 @@
     "a": "Dolly Babe & Megan Thee Stallion",
     "t": "Pink Blush",
     "st": "hot"
+   },
+   {
+    "a": "Don Toliver & SZA",
+    "t": "MSG",
+    "st": "core"
    },
    {
     "a": "Don Toliver",
@@ -900,26 +948,6 @@
     "st": "new"
    },
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
-    "st": "new"
-   },
-   {
-    "a": "GDEE",
-    "t": "Alice",
-    "st": "new"
-   },
-   {
-    "a": "Noah Kahan",
-    "t": "Willing and Able",
-    "st": "new"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "deja vu",
-    "st": "new"
-   },
-   {
     "a": "Sienna Spiro",
     "t": "The End of the World",
     "st": "new"
@@ -928,6 +956,31 @@
     "a": "Slayyyter",
     "t": "brand new chanel$",
     "st": "new"
+   },
+   {
+    "a": "Justice & The Weeknd",
+    "t": "My Only Vice",
+    "st": "new"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
+    "st": "hot"
+   },
+   {
+    "a": "GDEE",
+    "t": "Alice",
+    "st": "hot"
+   },
+   {
+    "a": "Noah Kahan",
+    "t": "Willing and Able",
+    "st": "hot"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "deja vu",
+    "st": "hot"
    },
    {
     "a": "Justin Bieber & Nicki Minaj",
@@ -1223,6 +1276,11 @@
     "a": "Jennifer Lopez & Pitbull",
     "t": "On The Floor",
     "st": "core"
+   },
+   {
+    "a": "Michael Jackson",
+    "t": "Billie Jean",
+    "st": "core"
    }
   ],
   "country": [
@@ -1389,18 +1447,8 @@
     "st": "new"
    },
    {
-    "a": "DG & Batidão Stronda",
-    "t": "Resenha 011",
-    "st": "new"
-   },
-   {
     "a": "Anuel AA",
     "t": "Vuelve",
-    "st": "new"
-   },
-   {
-    "a": "Nico Salas",
-    "t": "Cochita Consentida",
     "st": "new"
    },
    {
@@ -1412,6 +1460,16 @@
     "a": "Anuel AA & Haze",
     "t": "Amanece",
     "st": "new"
+   },
+   {
+    "a": "DG & Batidão Stronda",
+    "t": "Resenha 011",
+    "st": "hot"
+   },
+   {
+    "a": "Nico Salas",
+    "t": "Cochita Consentida",
+    "st": "hot"
    },
    {
     "a": "Anuel AA & De La Rose",
@@ -1812,16 +1870,6 @@
   ],
   "christmas": [
    {
-    "a": "Elton John & CMAT",
-    "t": "Step Into Christmas",
-    "st": "new"
-   },
-   {
-    "a": "Queen",
-    "t": "Thank God It's Christmas",
-    "st": "new"
-   },
-   {
     "a": "LISA",
     "t": "Christmas Came Early",
     "st": "new"
@@ -1830,6 +1878,21 @@
     "a": "Lana Del Rey",
     "t": "Calico Christmas",
     "st": "new"
+   },
+   {
+    "a": "Bruce Springsteen",
+    "t": "Santa Claus Is Comin' to Town",
+    "st": "new"
+   },
+   {
+    "a": "Elton John & CMAT",
+    "t": "Step Into Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Queen",
+    "t": "Thank God It's Christmas",
+    "st": "hot"
    },
    {
     "a": "Bing Crosby",
@@ -2047,6 +2110,11 @@
     "st": "hot"
    },
    {
+    "a": "Gene Autry",
+    "t": "Here Comes Santa Claus",
+    "st": "hot"
+   },
+   {
     "a": "The Drifters",
     "t": "White Christmas",
     "st": "core"
@@ -2119,23 +2187,8 @@
   ],
   "tiktok": [
    {
-    "a": "GDEE",
-    "t": "Alice",
-    "st": "new"
-   },
-   {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
-    "st": "new"
-   },
-   {
     "a": "Henrique Raul",
     "t": "cinta si sokolil (Wetan Style)",
-    "st": "new"
-   },
-   {
-    "a": "Nico Salas",
-    "t": "Cochita Consentida",
     "st": "new"
    },
    {
@@ -2157,6 +2210,26 @@
     "a": "Fuerza Regida",
     "t": "Por Mujeres Cómo Tú",
     "st": "new"
+   },
+   {
+    "a": "Yasmin Sensação",
+    "t": "Deixa Eu Te Chamar De Meu Amor",
+    "st": "new"
+   },
+   {
+    "a": "GDEE",
+    "t": "Alice",
+    "st": "hot"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
+    "st": "hot"
+   },
+   {
+    "a": "Nico Salas",
+    "t": "Cochita Consentida",
+    "st": "hot"
    },
    {
     "a": "Mariah Carey",
@@ -2775,12 +2848,12 @@
    },
    {
     "a": "Gene Autry",
-    "t": "Frosty the Snowman",
-    "st": "core"
+    "t": "Here Comes Santa Claus",
+    "st": "hot"
    },
    {
     "a": "Gene Autry",
-    "t": "Here Comes Santa Claus",
+    "t": "Frosty the Snowman",
     "st": "core"
    },
    {
@@ -2803,30 +2876,6 @@
     "via": "pop"
    },
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "GDEE",
-    "t": "Alice",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Noah Kahan",
-    "t": "Willing and Able",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "deja vu",
-    "st": "new",
-    "via": "pop"
-   },
-   {
     "a": "Sienna Spiro",
     "t": "The End of the World",
     "st": "new",
@@ -2836,6 +2885,30 @@
     "a": "Slayyyter",
     "t": "brand new chanel$",
     "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Justice & The Weeknd",
+    "t": "My Only Vice",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "GDEE",
+    "t": "Alice",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Noah Kahan",
+    "t": "Willing and Able",
+    "st": "hot",
     "via": "pop"
    },
    {
@@ -2863,18 +2936,6 @@
     "via": "hiphop"
    },
    {
-    "a": "Elton John & CMAT",
-    "t": "Step Into Christmas",
-    "st": "new",
-    "via": "christmas"
-   },
-   {
-    "a": "Queen",
-    "t": "Thank God It's Christmas",
-    "st": "new",
-    "via": "christmas"
-   },
-   {
     "a": "LISA",
     "t": "Christmas Came Early",
     "st": "new",
@@ -2887,8 +2948,20 @@
     "via": "christmas"
    },
    {
-    "a": "Bing Crosby",
-    "t": "White Christmas",
+    "a": "Bruce Springsteen",
+    "t": "Santa Claus Is Comin' to Town",
+    "st": "new",
+    "via": "christmas"
+   },
+   {
+    "a": "Elton John & CMAT",
+    "t": "Step Into Christmas",
+    "st": "hot",
+    "via": "christmas"
+   },
+   {
+    "a": "Queen",
+    "t": "Thank God It's Christmas",
     "st": "hot",
     "via": "christmas"
    },
@@ -2899,14 +2972,14 @@
     "via": "country"
    },
    {
-    "a": "Abefe",
-    "t": "Money",
+    "a": "OMAH LAY",
+    "t": "Bad Influence",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "Double Gee2x",
-    "t": "Ore Agbako",
+    "a": "No Limit",
+    "t": "Hello",
     "st": "new",
     "via": "afrobeats"
    }
@@ -2925,27 +2998,27 @@
     "via": "pop"
    },
    {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Justice & The Weeknd",
+    "t": "My Only Vice",
+    "st": "new",
+    "via": "pop"
+   },
+   {
     "a": "Carly Rae Jepsen",
     "t": "Run Away With Me",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "GDEE",
-    "t": "Alice",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Noah Kahan",
-    "t": "Willing and Able",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "deja vu",
-    "st": "new",
+    "st": "hot",
     "via": "pop"
    },
    {
@@ -2973,8 +3046,20 @@
     "via": "tiktok"
    },
    {
-    "a": "Nico Salas",
-    "t": "Cochita Consentida",
+    "a": "Masicka",
+    "t": "Peppa Pot",
+    "st": "new",
+    "via": "tiktok"
+   },
+   {
+    "a": "Skillibeng & Skippa",
+    "t": "GTA VI",
+    "st": "new",
+    "via": "tiktok"
+   },
+   {
+    "a": "Ozuna & De La Rose",
+    "t": "Malas Ideas",
     "st": "new",
     "via": "tiktok"
    },
@@ -2985,14 +3070,14 @@
     "via": "afrobeats"
    },
    {
-    "a": "Abefe",
-    "t": "Money",
+    "a": "OMAH LAY",
+    "t": "Bad Influence",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "Double Gee2x",
-    "t": "Ore Agbako",
+    "a": "No Limit",
+    "t": "Hello",
     "st": "new",
     "via": "afrobeats"
    }
@@ -3011,30 +3096,6 @@
     "via": "pop"
    },
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "GDEE",
-    "t": "Alice",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Noah Kahan",
-    "t": "Willing and Able",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "deja vu",
-    "st": "new",
-    "via": "pop"
-   },
-   {
     "a": "Sienna Spiro",
     "t": "The End of the World",
     "st": "new",
@@ -3047,14 +3108,38 @@
     "via": "pop"
    },
    {
-    "a": "Justin Bieber & Nicki Minaj",
-    "t": "Beauty And A Beat",
+    "a": "Justice & The Weeknd",
+    "t": "My Only Vice",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "FINNEAS",
-    "t": "My Moon My Man",
+    "a": "GDEE",
+    "t": "Alice",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Noah Kahan",
+    "t": "Willing and Able",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "deja vu",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Justin Bieber & Nicki Minaj",
+    "t": "Beauty And A Beat",
     "st": "hot",
     "via": "pop"
    },
@@ -3107,8 +3192,8 @@
     "via": "latin"
    },
    {
-    "a": "DG & Batidão Stronda",
-    "t": "Resenha 011",
+    "a": "Anuel AA",
+    "t": "Vuelve",
     "st": "new",
     "via": "latin"
    }
@@ -3127,30 +3212,6 @@
     "via": "pop"
    },
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "GDEE",
-    "t": "Alice",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Noah Kahan",
-    "t": "Willing and Able",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "deja vu",
-    "st": "new",
-    "via": "pop"
-   },
-   {
     "a": "Sienna Spiro",
     "t": "The End of the World",
     "st": "new",
@@ -3160,6 +3221,30 @@
     "a": "Slayyyter",
     "t": "brand new chanel$",
     "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Justice & The Weeknd",
+    "t": "My Only Vice",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "GDEE",
+    "t": "Alice",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Noah Kahan",
+    "t": "Willing and Able",
+    "st": "hot",
     "via": "pop"
    },
    {
