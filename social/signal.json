@@ -1,34 +1,34 @@
 {
  "v": 1,
- "updated": "2026-12-13T06:59:38Z",
+ "updated": "2026-12-13T11:45:20Z",
  "sources": [
-  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 12 2026, via linked TikTok account)",
-  "Tokchart worldwide TikTok chart, Dec 12 2026 (videos/day + 7-day growth)",
+  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 13 2026, via linked TikTok account)",
+  "Tokchart worldwide TikTok chart, Dec 13 2026 (videos/day + 7-day growth)",
   "Billboard Hot 100 dated Dec 12 2026 (via NPR, Dec 10: Mariah back at #1)",
   "SocialPilot trending Instagram Reels audio, week of Dec 2-10 2026",
   "YouTube UK/US/Germany weekly songs charts, week ending Dec 3 2026 (via PPC Land; Dec 10 week not out yet)",
   "TikTok Year on TikTok 2026 top songs (Dec 4 2026)",
-  "IBIZA pulse branch song list (inApp check), Dec 11 2026 refresh",
-  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 5 - Dec 11 2026"
+  "IBIZA pulse branch song list (inApp check), Dec 12 2026 refresh",
+  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 6 - Dec 12 2026"
  ],
  "accounts": {
   "tiktok": {
-   "views": 801,
-   "views7": 697,
+   "views": 802,
+   "views7": 721,
    "followers": 5,
-   "via": "Metricool IBIZA brand (post views sum; TikTok slots Dec 8-11 failed spam-risk)"
+   "via": "Metricool IBIZA brand (post views sum; TikTok slots Dec 8-12 failed spam-risk)"
   },
   "instagram": {
-   "views": 3526,
-   "views7": 3526,
+   "views": 3590,
+   "views7": 3590,
    "followers": 17,
    "via": "Metricool IBIZA brand"
   },
   "youtube": {
-   "views": 1207,
-   "views7": 1207,
+   "views": 1763,
+   "views7": 1763,
    "followers": 6,
-   "via": "Metricool IBIZA brand (Dec 10-11 views not in yet)"
+   "via": "Metricool IBIZA brand (Dec 11-12 views not in yet)"
   },
   "x": {
    "views": 0,
@@ -127,7 +127,7 @@
   {
    "net": "instagram",
    "title": "Asake, Burna Boy, Slick & Victony on Laho (Dec 10, Dan's post: 14 likes)",
-   "views": 151,
+   "views": 152,
    "likes": 14,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgwLsWkO4z_/"
@@ -135,7 +135,7 @@
   {
    "net": "instagram",
    "title": "Taylor Swift's Shake It Off on Djo's End of Beginning",
-   "views": 142,
+   "views": 143,
    "likes": 6,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dgpk4i4ohFN/",
@@ -233,6 +233,24 @@
   },
   {
    "net": "instagram",
+   "title": "Repost: Wizkid & Drake's Come Closer on Byron Messia's Talibans (Dec 12)",
+   "views": 31,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/Dg3BeJeNaYF/",
+   "slug": "come-closer-x-talibans"
+  },
+  {
+   "net": "instagram",
+   "title": "Repost: Miley Cyrus's Flowers on Dua Lipa's Houdini (Dec 12)",
+   "views": 15,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/Dg2s3zZM9w1/",
+   "slug": "flowers-x-houdini"
+  },
+  {
+   "net": "instagram",
    "title": "Doja Cat x Tate McRae: Say So meets Greedy",
    "views": 70,
    "likes": 2,
@@ -324,7 +342,7 @@
   {
    "net": "instagram",
    "title": "Repost: Taylor Swift's Shake It Off on Djo's End of Beginning (Dec 10)",
-   "views": 46,
+   "views": 47,
    "likes": 2,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgxjTuGgeZ5/",
@@ -333,7 +351,7 @@
   {
    "net": "tiktok",
    "title": "Watch Doja Cat turn into a GTA VI character",
-   "views": 46,
+   "views": 47,
    "likes": 1,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716475167353867534",
@@ -360,7 +378,7 @@
   {
    "net": "instagram",
    "title": "Repost: Fireboy DML's Peru on Rema's Calm Down (Dec 11)",
-   "views": 45,
+   "views": 46,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg0crw_hHZ2/",
@@ -378,7 +396,7 @@
   {
    "net": "instagram",
    "title": "Hozier's Too Sweet on Dua Lipa's Houdini",
-   "views": 33,
+   "views": 34,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dgpi46ROTMH/",
@@ -450,7 +468,7 @@
   {
    "net": "instagram",
    "title": "Tyla's Water on Chris Brown's Under The Influence",
-   "views": 29,
+   "views": 32,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpeC0LhgUn/",
@@ -459,7 +477,7 @@
   {
    "net": "instagram",
    "title": "21 Savage's redrum on Eminem's Till I Collapse",
-   "views": 28,
+   "views": 32,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpaluHBNmF/",
@@ -468,7 +486,7 @@
   {
    "net": "instagram",
    "title": "Busta Rhymes x Cardi B: Break Ya Neck meets Up",
-   "views": 27,
+   "views": 32,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpTuIjKsFi/",
@@ -495,7 +513,7 @@
   {
    "net": "tiktok",
    "title": "Doechii's Nissan Altima on Dua Lipa's Houdini beat",
-   "views": 10,
+   "views": 11,
    "likes": 1,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716505439726210317",
@@ -872,7 +890,7 @@
     "spotify",
     "instagram"
    ],
-   "note": "Back to #1 Hot 100 (Dec 12 chart); #2 TikTok worldwide Dec 12 (+41K videos/day, +38% w/w)",
+   "note": "#1 Hot 100 (Dec 12 chart); back to #1 TikTok worldwide Dec 13 (+40K videos/day, +29% w/w); #1 YouTube US",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey"
   },
@@ -885,7 +903,7 @@
     "youtube",
     "spotify"
    ],
-   "note": "#1 Tokchart TikTok worldwide Dec 12 (+88% w/w); top-5 Hot 100",
+   "note": "#2 TikTok worldwide Dec 13 (+77% w/w); top-5 Hot 100; #3 YouTube US",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Last%20Christmas%20Wham!"
   },
@@ -932,7 +950,7 @@
     "youtube",
     "spotify"
    ],
-   "note": "#8 TikTok worldwide (+18K videos/day); #1 YouTube UK",
+   "note": "Out of TikTok top 10 Dec 13; #1 YouTube UK",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Babydoll%20Jamie%20Miller"
   },
@@ -944,7 +962,7 @@
     "instagram",
     "spotify"
    ],
-   "note": "Comeback: #5 TikTok worldwide Dec 12, +55% w/w",
+   "note": "#6 TikTok worldwide Dec 13 (+10K videos/day, +23% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Boom%20Clap%20Charli%20xcx"
   },
@@ -967,7 +985,7 @@
     "tiktok",
     "spotify"
    ],
-   "note": "#10 TikTok worldwide Dec 12 (+31% w/w)",
+   "note": "Fell out of TikTok top 10 Dec 13 (was #10)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Coming%20Up%20Roses%20Harry%20Styles"
   },
@@ -1051,7 +1069,7 @@
     "spotify",
     "tiktok"
    ],
-   "note": "#6 YouTube US",
+   "note": "NEW #8 TikTok worldwide Dec 13 (+45K videos/day, +66% w/w); #6 YouTube US",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=BbY%20WOW%20KAROL%20G,%20Judeline%20%26%20rusowsky"
   },
@@ -1094,7 +1112,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#3 TikTok worldwide Dec 12 (+22K videos/day, +89% w/w)",
+   "note": "#3 TikTok worldwide Dec 13 (+12K videos/day, +39% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Cochita%20Consentida%20Nico%20Salas"
   },
@@ -1105,7 +1123,7 @@
     "tiktok",
     "spotify"
    ],
-   "note": "#4 TikTok worldwide Dec 12 (+21K videos/day)",
+   "note": "#4 TikTok worldwide Dec 13 (+36K videos/day, +21% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Alice%20Gdee"
   },
@@ -1115,7 +1133,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#6 TikTok worldwide Dec 12 (+36K videos/day, +86% w/w)",
+   "note": "#7 TikTok worldwide Dec 13 (+33K videos/day, flat w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=cinta%20si%20sokolil%20(Wetan%20Style)%20Henrique%20Raul"
   },
@@ -1125,30 +1143,29 @@
    "on": [
     "tiktok"
    ],
-   "note": "#7 TikTok worldwide Dec 12 (+38K videos/day, +67% w/w)",
+   "note": "#9 TikTok worldwide Dec 13 (+13K videos/day, +3% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Bonito,%20Bonito%20Thiago%20Navarro%20Music"
   },
   {
-   "t": "Resenha dos Amigos 2.0",
-   "a": "Arapuca Hits",
+   "t": "Mohabbat Si Zamana Si (Female)",
+   "a": "zunro studio",
    "on": [
     "tiktok"
    ],
-   "note": "NEW #9 TikTok worldwide Dec 12 (+60% w/w)",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Resenha%20dos%20Amigos%202.0%20Arapuca%20Hits"
+   "note": "NEW #10 TikTok worldwide Dec 13 (+46K videos/day, +75% w/w)",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=Mohabbat%20Si%20Zamana%20Si"
   },
   {
-   "t": "Ishqa (From Dar-E-Nijaat)",
-   "a": "Nabeel Shaukat Ali, Naveed Nashad & Osaf Fateh Ali Khan",
+   "t": "Deixa Eu Te Chamar De Meu Amor",
+   "a": "Yasmin Sensação",
    "on": [
-    "tiktok",
-    "instagram"
+    "tiktok"
    ],
-   "note": "Fell out of TikTok top 10 after #8 Dec 11; now on IBIZA decks",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Ishqa%20Dar-E-Nijaat"
+   "note": "NEW #5 TikTok worldwide Dec 13 (+68% w/w)",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=Deixa%20Eu%20Te%20Chamar%20De%20Meu%20Amor%20Yasmin%20Sensação"
   },
   {
    "t": "white xmas",
@@ -1226,63 +1243,63 @@
    "inApp": false
   },
   {
-   "rank": 10,
-   "t": "Christmas",
-   "a": "Axby",
-   "inApp": false
-  },
-  {
    "rank": 11,
    "t": "相思種籽",
    "a": "田希仁",
    "inApp": false
   },
   {
-   "rank": 13,
+   "rank": 15,
+   "t": "Christmas",
+   "a": "Axby",
+   "inApp": false
+  },
+  {
+   "rank": 16,
    "t": "Christmas",
    "a": "neozilla",
    "inApp": false
   },
   {
-   "rank": 14,
+   "rank": 17,
    "t": "Double Apple",
    "a": "David Cutter Music",
    "inApp": false
   },
   {
-   "rank": 15,
-   "t": "Bon Bon",
-   "a": "Fcukers",
-   "inApp": false
-  },
-  {
-   "rank": 17,
-   "t": "Afternoon Jazz",
-   "a": "Ember",
-   "inApp": false
-  },
-  {
    "rank": 18,
-   "t": "In My Own Mind",
-   "a": "Atomica Music",
+   "t": "I'm Gonna Do My Thing",
+   "a": "Royal Deluxe",
    "inApp": false
   },
   {
-   "rank": 19,
-   "t": "Dame Tu Querer",
-   "a": "Ramon Chicharron",
-   "inApp": false
-  },
-  {
-   "rank": 23,
+   "rank": 20,
    "t": "Mari-Mari",
    "a": "Benyamin S",
    "inApp": false
   },
   {
-   "rank": 25,
-   "t": "I Think I Love You",
-   "a": "Antonio Thomas",
+   "rank": 21,
+   "t": "Dame Tu Querer",
+   "a": "Ramon Chicharron",
+   "inApp": false
+  },
+  {
+   "rank": 22,
+   "t": "Bon Bon",
+   "a": "Fcukers",
+   "inApp": false
+  },
+  {
+   "rank": 23,
+   "t": "Afternoon Jazz",
+   "a": "Ember",
+   "inApp": false
+  },
+  {
+   "rank": 24,
+   "t": "In My Own Mind",
+   "a": "Atomica Music",
    "inApp": false
   }
  ],
