@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T12:59:37Z",
+ "checked": "2026-12-13T18:58:58Z",
  "brands": [
   {
    "id": "8616056",
@@ -7,23 +7,23 @@
    "ibiza": true,
    "published": 24,
    "failed": 9,
-   "pending": 81,
+   "pending": 78,
    "drafts": 0,
    "nets": {
     "youtube": {
      "published": 9,
      "failed": 0,
-     "pending": 22
-    },
-    "tiktok": {
-     "published": 0,
-     "failed": 9,
-     "pending": 22
+     "pending": 21
     },
     "instagram": {
      "published": 9,
      "failed": 0,
-     "pending": 22
+     "pending": 21
+    },
+    "tiktok": {
+     "published": 0,
+     "failed": 9,
+     "pending": 21
     },
     "twitter": {
      "published": 6,
@@ -36,11 +36,11 @@
      "why": "The post has high spamming risk.",
      "fix": "",
      "n": 9,
-     "last": "2026-12-12T19:05:00"
+     "last": "2026-12-13T10:05:00"
     }
    ],
-   "lastOk": "2026-12-12T19:10:00",
-   "lastFail": "2026-12-12T19:05:00",
+   "lastOk": "2026-12-13T10:10:00",
+   "lastFail": "2026-12-13T10:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -51,7 +51,7 @@
    "published": 0,
    "failed": 0,
    "pending": 12,
-   "drafts": 163,
+   "drafts": 148,
    "nets": {
     "bluesky": {
      "published": 0,
@@ -93,98 +93,74 @@
  ],
  "failures": [
   {
+   "at": "2026-12-13T10:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Hips Dont Lie x Commas"
+  },
+  {
    "at": "2026-12-12T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat"
+   "text": "squabble up x Yeah"
   },
   {
    "at": "2026-12-12T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans"
+   "text": "Come Closer x Talibans"
   },
   {
    "at": "2026-12-12T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini"
+   "text": "Flowers x Houdini"
   },
   {
    "at": "2026-12-11T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Doja Cat × Eminem on ONE beat 😮 Kiss Me More meets Without Me"
+   "text": "Kiss Me More x Without Me"
   },
   {
    "at": "2026-12-11T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Fireboy DML's Peru on Rema's Calm Down"
+   "text": "Peru x Calm Down"
   },
   {
    "at": "2026-12-11T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Kanye West's Stronger on Dua Lipa's Levitating"
+   "text": "Stronger x Levitating"
   },
   {
    "at": "2026-12-10T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Sabrina Carpenter's Taste on Kenya Grace's Strangers"
+   "text": "Taste x Strangers"
   },
   {
    "at": "2026-12-10T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Kendrick's Not Like Us on Skepta & Wizkid's Energy beat"
-  },
-  {
-   "at": "2026-12-10T10:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Taylor Swift's Shake It Off on Djo's End of Beginning"
+   "text": "Not Like Us x Energy"
   }
  ],
  "next": [
   {
-   "at": "2026-12-13T10:00:00",
-   "brand": "IBIZA",
-   "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-13T10:05:00",
-   "brand": "IBIZA",
-   "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-13T10:10:00",
-   "brand": "IBIZA",
-   "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas",
-   "nets": [
-    "instagram"
-   ]
-  },
-  {
    "at": "2026-12-13T13:00:00",
    "brand": "IBIZA",
-   "text": "Rema's FUN on Master KG's Jerusalema",
+   "text": "FUN x Jerusalema",
    "nets": [
     "youtube"
    ]
@@ -192,7 +168,7 @@
   {
    "at": "2026-12-13T13:00:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON 🎧 Sabrina Carpenter × Kenya Grace: Taste on Strang…",
+   "text": "Taste x Strangers",
    "nets": [
     "twitter"
    ]
@@ -200,7 +176,7 @@
   {
    "at": "2026-12-13T13:05:00",
    "brand": "IBIZA",
-   "text": "Rema's FUN on Master KG's Jerusalema",
+   "text": "FUN x Jerusalema",
    "nets": [
     "tiktok"
    ]
@@ -208,7 +184,7 @@
   {
    "at": "2026-12-13T13:10:00",
    "brand": "IBIZA",
-   "text": "Rema's FUN on Master KG's Jerusalema",
+   "text": "FUN x Jerusalema",
    "nets": [
     "instagram"
    ]
@@ -216,7 +192,7 @@
   {
    "at": "2026-12-13T19:00:00",
    "brand": "IBIZA",
-   "text": "GloRilla's TGIF on Central Cee's Doja beat",
+   "text": "TGIF x Doja",
    "nets": [
     "youtube"
    ]
@@ -224,7 +200,7 @@
   {
    "at": "2026-12-13T19:00:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON 🎧 Kendrick × Usher: squabble up on Yeah! 🔥",
+   "text": "squabble up x Yeah",
    "nets": [
     "twitter"
    ]
@@ -232,7 +208,7 @@
   {
    "at": "2026-12-13T19:05:00",
    "brand": "IBIZA",
-   "text": "GloRilla's TGIF on Central Cee's Doja beat",
+   "text": "TGIF x Doja",
    "nets": [
     "tiktok"
    ]
@@ -240,7 +216,7 @@
   {
    "at": "2026-12-13T19:10:00",
    "brand": "IBIZA",
-   "text": "GloRilla's TGIF on Central Cee's Doja beat",
+   "text": "TGIF x Doja",
    "nets": [
     "instagram"
    ]
@@ -248,7 +224,7 @@
   {
    "at": "2026-12-14T10:00:00",
    "brand": "IBIZA",
-   "text": "Hozier's Too Sweet on Dua Lipa's Houdini",
+   "text": "Too Sweet x Houdini",
    "nets": [
     "youtube"
    ]
@@ -256,7 +232,7 @@
   {
    "at": "2026-12-14T10:05:00",
    "brand": "IBIZA",
-   "text": "Hozier's Too Sweet on Dua Lipa's Houdini",
+   "text": "Too Sweet x Houdini",
    "nets": [
     "tiktok"
    ]
@@ -264,7 +240,7 @@
   {
    "at": "2026-12-14T10:10:00",
    "brand": "IBIZA",
-   "text": "Hozier's Too Sweet on Dua Lipa's Houdini",
+   "text": "Too Sweet x Houdini",
    "nets": [
     "instagram"
    ]
@@ -272,7 +248,7 @@
   {
    "at": "2026-12-14T13:00:00",
    "brand": "IBIZA",
-   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu",
+   "text": "Elumelu x SYTM",
    "nets": [
     "youtube"
    ]
@@ -280,7 +256,7 @@
   {
    "at": "2026-12-14T13:00:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON 🎧 Rema × Master KG: FUN on Jerusalema 🔥",
+   "text": "FUN x Jerusalema",
    "nets": [
     "twitter"
    ]
@@ -288,7 +264,7 @@
   {
    "at": "2026-12-14T13:05:00",
    "brand": "IBIZA",
-   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu",
+   "text": "Elumelu x SYTM",
    "nets": [
     "tiktok"
    ]
@@ -296,7 +272,7 @@
   {
    "at": "2026-12-14T13:10:00",
    "brand": "IBIZA",
-   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu",
+   "text": "Elumelu x SYTM",
    "nets": [
     "instagram"
    ]
@@ -304,7 +280,7 @@
   {
    "at": "2026-12-14T19:00:00",
    "brand": "IBIZA",
-   "text": "Megan Thee Stallion's Body on Drake's Nice For What",
+   "text": "Body x Nice For What",
    "nets": [
     "youtube"
    ]
@@ -312,11 +288,35 @@
   {
    "at": "2026-12-14T19:00:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON 🎧 Doechii × The Weeknd: Denial Is A River on Starb…",
+   "text": "Denial x Starboy",
    "nets": [
     "twitter"
    ]
+  },
+  {
+   "at": "2026-12-14T19:05:00",
+   "brand": "IBIZA",
+   "text": "Body x Nice For What",
+   "nets": [
+    "tiktok"
+   ]
+  },
+  {
+   "at": "2026-12-14T19:10:00",
+   "brand": "IBIZA",
+   "text": "Body x Nice For What",
+   "nets": [
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-15T10:00:00",
+   "brand": "IBIZA",
+   "text": "Nobody was ready for this one 🔥 Watch Doja Cat turn into a GTA VI cha…",
+   "nets": [
+    "youtube"
+   ]
   }
  ],
- "pendingTotal": 93
+ "pendingTotal": 90
 }
