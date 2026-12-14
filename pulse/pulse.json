@@ -1,8 +1,11 @@
 {
  "v": 1,
- "week": "2026-12-13",
- "next": "2026-12-14",
+ "week": "2026-12-14",
+ "next": "2026-12-15",
  "sources": [
+  "Spotify daily charts via kworb, read Dec 14 via web (Lizzy's Chrome not connected): Nigeria Dec 12 (EF Moon Me Gan Gan #1, BNXN If You Like #2, Zlatan/Shoday/Peruzzi 9-5 +23, Abefe Money +10, Victony & FOLA TWIN +7, Asake Remember +7; No Limit Hello, FOLA swagged out, Tempoe, MANYA, PRESSURE falling after debut), US Dec 12 (Christmas top 21, Springsteen +15, Elton John +11, Jackson 5 I Saw Mommy Kissing Santa Claus +13, Laufey +17; Olivia Rodrigo the cure -17, Housewife -14, VOGUE -10), Global Dec 12 (Wham! #1, Christmas surge: Chris Rea +33, Eagles +38, Carol of the Bells +37, Deck The Hall +45, Ed Sheeran & Elton +40; Felipe e Rodrigo Pós +20)",
+  "tokchart TikTok worldwide Dec 14 2026 (Mariah, Wham!, GDEE Alice, Cochita Consentida, Boom Clap, Resenha dos Amigos 2.0, Bonito Bonito, SuaveRenzo & Muddy2Oppy BUMPIN new, Yasmin Sensação, Grizzy Bub ULTI AGAD new)",
+  "IBIZA /api/pulse?op=report Dec 14 21:50 UTC: chart heat per lane (adds KAROL G Coleccionando Heridas, Bulin 47 Dame Hombro, Cameron Whitcomb Kingdom of Fear, Anne Wilson Christmas, Josh Wilson, Anirudh One Sun One Moon/Hangova, Wizkid & Drake Come Closer); crowd plays afrobeats 146, ibiza 76, china 42, india 34, hsm 32; no tune-outs or hooked songs yet",
   "Spotify daily charts via kworb, read Dec 13 via web (Lizzy's Chrome not connected): Nigeria Dec 11 (EF Moon Me Gan Gan #1; debuts No Limit Hello #2, FOLA swagged out #4, Tempoe LISTEN TO MY VOICE #11, scottyolorin MANYA #13, Blaqbonez PRESSURE $$$ #18, 30BG Oh Bebe #24, Teni AROMANCIA #44; Zinoleesky Omo Ologo -15, Rema Feel Alright -15), US Dec 11 (Brenda Lee #1, Christmas top 12, Justice Flower In A Hurricane +7, Elton John Step Into Christmas +22, Springsteen Santa Claus Is Comin' to Town +23, Justice My Only Vice debut; Don Toliver MSG -16), Global Dec 11 (Wham! #1, Justice My Only Vice debut #38, Resenha 011 +13, Shakin' Stevens +23, Billie Jean +12; Ravyn Lenae -12)",
   "tokchart TikTok worldwide Dec 13 2026 (Mariah, Wham!, Cochita Consentida, GDEE Alice, Yasmin Sensação Deixa Eu Te Chamar De Meu Amor new, Boom Clap, cinta si sokolil, BbY WOW, Bonito Bonito)",
   "IBIZA /api/pulse?op=report Dec 13 21:50 UTC: chart heat per lane (No Limit Hello 100 on Afrobeats, Justice Flower In A Hurricane 96 on pop); crowd plays afrobeats 151, ibiza 78, china 43, hsm 33, india 26; no tune-outs or hooked songs yet",
@@ -43,41 +46,6 @@
  "lanes": {
   "afrobeats": [
    {
-    "a": "Rich The Kid & Rema",
-    "t": "When I Go",
-    "st": "new"
-   },
-   {
-    "a": "OMAH LAY",
-    "t": "Bad Influence",
-    "st": "new"
-   },
-   {
-    "a": "No Limit",
-    "t": "Hello",
-    "st": "new"
-   },
-   {
-    "a": "FOLA",
-    "t": "swagged out",
-    "st": "new"
-   },
-   {
-    "a": "Tempoe",
-    "t": "LISTEN TO MY VOICE",
-    "st": "new"
-   },
-   {
-    "a": "scottyolorin",
-    "t": "MANYA",
-    "st": "new"
-   },
-   {
-    "a": "Blaqbonez",
-    "t": "PRESSURE $$$",
-    "st": "new"
-   },
-   {
     "a": "30BG",
     "t": "Oh Bebe",
     "st": "new"
@@ -86,6 +54,51 @@
     "a": "Teni",
     "t": "AROMANCIA",
     "st": "new"
+   },
+   {
+    "a": "Zlatan, Shoday & Peruzzi",
+    "t": "9-5",
+    "st": "new"
+   },
+   {
+    "a": "Victony & FOLA",
+    "t": "TWIN",
+    "st": "new"
+   },
+   {
+    "a": "Rich The Kid & Rema",
+    "t": "When I Go",
+    "st": "hot"
+   },
+   {
+    "a": "OMAH LAY",
+    "t": "Bad Influence",
+    "st": "hot"
+   },
+   {
+    "a": "No Limit",
+    "t": "Hello",
+    "st": "hot"
+   },
+   {
+    "a": "FOLA",
+    "t": "swagged out",
+    "st": "hot"
+   },
+   {
+    "a": "Tempoe",
+    "t": "LISTEN TO MY VOICE",
+    "st": "hot"
+   },
+   {
+    "a": "scottyolorin",
+    "t": "MANYA",
+    "st": "hot"
+   },
+   {
+    "a": "Blaqbonez",
+    "t": "PRESSURE $$$",
+    "st": "hot"
    },
    {
     "a": "Double Gee2x",
@@ -300,7 +313,27 @@
    {
     "a": "Abefe",
     "t": "Money",
-    "st": "core"
+    "st": "hot"
+   },
+   {
+    "a": "Wizkid & Asake",
+    "t": "Jogodo",
+    "st": "hot"
+   },
+   {
+    "a": "Asake",
+    "t": "Remember",
+    "st": "hot"
+   },
+   {
+    "a": "BNXN & FOLA",
+    "t": "Very Soon",
+    "st": "hot"
+   },
+   {
+    "a": "Rema",
+    "t": "TEA",
+    "st": "hot"
    },
    {
     "a": "Young Jonn",
@@ -328,11 +361,6 @@
     "st": "core"
    },
    {
-    "a": "Wizkid & Asake",
-    "t": "Jogodo",
-    "st": "core"
-   },
-   {
     "a": "Blaqbonez & Asake",
     "t": "Chanel",
     "st": "core"
@@ -355,11 +383,6 @@
    {
     "a": "Tyla",
     "t": "Is It Love",
-    "st": "core"
-   },
-   {
-    "a": "Asake",
-    "t": "Remember",
     "st": "core"
    },
    {
@@ -392,6 +415,11 @@
    {
     "a": "Teni",
     "t": "AROMANCIA",
+    "st": "new"
+   },
+   {
+    "a": "Zlatan, Shoday & Peruzzi",
+    "t": "9-5",
     "st": "new"
    },
    {
@@ -457,7 +485,7 @@
    {
     "a": "Abefe",
     "t": "Money",
-    "st": "core"
+    "st": "hot"
    },
    {
     "a": "Asake",
@@ -609,11 +637,6 @@
   ],
   "hiphop": [
    {
-    "a": "Rich The Kid & Rema",
-    "t": "When I Go",
-    "st": "new"
-   },
-   {
     "a": "Jack Harlow & BNYX",
     "t": "MOTION",
     "st": "new"
@@ -637,6 +660,11 @@
     "a": "Don Toliver",
     "t": "Are You In Love?",
     "st": "new"
+   },
+   {
+    "a": "Rich The Kid & Rema",
+    "t": "When I Go",
+    "st": "hot"
    },
    {
     "a": "Travis Scott",
@@ -807,33 +835,43 @@
     "a": "A Boogie Wit da Hoodie",
     "t": "Still Think About You",
     "st": "core"
+   },
+   {
+    "a": "Wizkid & Drake",
+    "t": "Come Closer",
+    "st": "core"
    }
   ],
   "rnb": [
    {
+    "a": "OMAH LAY",
+    "t": "Bad Influence",
+    "st": "new"
+   },
+   {
     "a": "Jhené Aiko & Kendrick Lamar",
     "t": "So Good",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Season 25",
     "t": "Shotta's.",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Bruno Mars",
     "t": "I Just Might",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Tems",
     "t": "What You Need",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "KAGE",
     "t": "Right Now",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Olivia Dean",
@@ -943,38 +981,28 @@
     "st": "new"
    },
    {
-    "a": "Taylor Swift",
-    "t": "I Knew It, I Knew You",
-    "st": "new"
-   },
-   {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
-    "st": "new"
-   },
-   {
-    "a": "Slayyyter",
-    "t": "brand new chanel$",
-    "st": "new"
-   },
-   {
     "a": "Justice & The Weeknd",
     "t": "My Only Vice",
     "st": "new"
    },
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "hot"
+   },
+   {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "hot"
+   },
+   {
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
     "st": "hot"
    },
    {
     "a": "GDEE",
     "t": "Alice",
-    "st": "hot"
-   },
-   {
-    "a": "Noah Kahan",
-    "t": "Willing and Able",
     "st": "hot"
    },
    {
@@ -990,16 +1018,6 @@
    {
     "a": "FINNEAS",
     "t": "My Moon My Man",
-    "st": "hot"
-   },
-   {
-    "a": "Steve Lacy",
-    "t": "nothing",
-    "st": "hot"
-   },
-   {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
     "st": "hot"
    },
    {
@@ -1126,6 +1144,26 @@
     "a": "Noah Kahan",
     "t": "Draw You Out",
     "st": "hot"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
+    "st": "core"
+   },
+   {
+    "a": "Noah Kahan",
+    "t": "Willing and Able",
+    "st": "core"
+   },
+   {
+    "a": "Steve Lacy",
+    "t": "nothing",
+    "st": "core"
+   },
+   {
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
+    "st": "core"
    },
    {
     "a": "Temper City",
@@ -1285,11 +1323,6 @@
   ],
   "country": [
    {
-    "a": "Taylor Swift",
-    "t": "I Knew It, I Knew You",
-    "st": "new"
-   },
-   {
     "a": "Miranda Lambert & Ella Langley",
     "t": "Snakeskin Boots",
     "st": "new"
@@ -1303,6 +1336,16 @@
     "a": "Ella Langley",
     "t": "weren't for the wind",
     "st": "new"
+   },
+   {
+    "a": "Cameron Whitcomb",
+    "t": "Kingdom of Fear",
+    "st": "new"
+   },
+   {
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "hot"
    },
    {
     "a": "Luke Combs",
@@ -1442,11 +1485,6 @@
   ],
   "latin": [
    {
-    "a": "Ozuna & De La Rose",
-    "t": "Malas Ideas",
-    "st": "new"
-   },
-   {
     "a": "Anuel AA",
     "t": "Vuelve",
     "st": "new"
@@ -1457,9 +1495,19 @@
     "st": "new"
    },
    {
+    "a": "KAROL G",
+    "t": "Coleccionando Heridas",
+    "st": "new"
+   },
+   {
+    "a": "Ozuna & De La Rose",
+    "t": "Malas Ideas",
+    "st": "hot"
+   },
+   {
     "a": "Anuel AA & Haze",
     "t": "Amanece",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "DG & Batidão Stronda",
@@ -1560,14 +1608,14 @@
     "a": "Danny Ocean",
     "t": "Me Rehúso",
     "st": "core"
+   },
+   {
+    "a": "Grupo Frontera",
+    "t": "un x100to",
+    "st": "core"
    }
   ],
   "reggaeton": [
-   {
-    "a": "Ozuna & De La Rose",
-    "t": "Malas Ideas",
-    "st": "new"
-   },
    {
     "a": "Anuel AA",
     "t": "Vuelve",
@@ -1579,9 +1627,24 @@
     "st": "new"
    },
    {
+    "a": "KAROL G",
+    "t": "Coleccionando Heridas",
+    "st": "new"
+   },
+   {
+    "a": "Bulin 47",
+    "t": "Dame Hombro",
+    "st": "new"
+   },
+   {
+    "a": "Ozuna & De La Rose",
+    "t": "Malas Ideas",
+    "st": "hot"
+   },
+   {
     "a": "Anuel AA & Haze",
     "t": "Amanece",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Anuel AA, Cosculluela & Chris Jedi",
@@ -1647,11 +1710,6 @@
    },
    {
     "a": "Fuerza Regida",
-    "t": "Es De Tejas",
-    "st": "new"
-   },
-   {
-    "a": "Fuerza Regida",
     "t": "El Próximo Viernes",
     "st": "new"
    },
@@ -1661,14 +1719,19 @@
     "st": "new"
    },
    {
-    "a": "Fuerza Regida",
-    "t": "Y Todo Para Qué",
-    "st": "new"
-   },
-   {
     "a": "Rey Quinto & Tito Double P",
     "t": "Increíble",
     "st": "new"
+   },
+   {
+    "a": "Fuerza Regida",
+    "t": "Es De Tejas",
+    "st": "hot"
+   },
+   {
+    "a": "Fuerza Regida",
+    "t": "Y Todo Para Qué",
+    "st": "hot"
    },
    {
     "a": "Natanael Cano",
@@ -1739,6 +1802,16 @@
     "a": "Lenin Ramírez",
     "t": "Todo Lo Fue",
     "st": "hot"
+   },
+   {
+    "a": "Carín León",
+    "t": "Que Vuelvas",
+    "st": "core"
+   },
+   {
+    "a": "Grupo Frontera",
+    "t": "un x100to",
+    "st": "core"
    }
   ],
   "house": [
@@ -1780,6 +1853,11 @@
    {
     "a": "LATIN MAFIA",
     "t": "Te Estoy Correteando",
+    "st": "new"
+   },
+   {
+    "a": "Kolter & FISHER",
+    "t": "Hey Everybody",
     "st": "new"
    },
    {
@@ -1870,19 +1948,34 @@
   ],
   "christmas": [
    {
+    "a": "The Jackson 5",
+    "t": "I Saw Mommy Kissing Santa Claus",
+    "st": "new"
+   },
+   {
+    "a": "Bing Crosby",
+    "t": "Do You Hear What I Hear?",
+    "st": "new"
+   },
+   {
+    "a": "Darlene Love",
+    "t": "All Alone on Christmas",
+    "st": "new"
+   },
+   {
     "a": "LISA",
     "t": "Christmas Came Early",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Lana Del Rey",
     "t": "Calico Christmas",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Bruce Springsteen",
     "t": "Santa Claus Is Comin' to Town",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Elton John & CMAT",
@@ -2115,33 +2208,48 @@
     "st": "hot"
    },
    {
+    "a": "Frank Sinatra",
+    "t": "Let It Snow! Let It Snow! Let It Snow!",
+    "st": "hot"
+   },
+   {
+    "a": "Burl Ives",
+    "t": "Rudolph The Red-Nosed Reindeer",
+    "st": "hot"
+   },
+   {
+    "a": "John Williams",
+    "t": "Carol of the Bells",
+    "st": "hot"
+   },
+   {
+    "a": "Elvis Presley",
+    "t": "Blue Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Donny Hathaway",
+    "t": "This Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Pentatonix",
+    "t": "Hallelujah",
+    "st": "hot"
+   },
+   {
+    "a": "Nat King Cole",
+    "t": "Deck The Hall",
+    "st": "hot"
+   },
+   {
     "a": "The Drifters",
     "t": "White Christmas",
     "st": "core"
    },
    {
-    "a": "Frank Sinatra",
-    "t": "Let It Snow! Let It Snow! Let It Snow!",
-    "st": "core"
-   },
-   {
-    "a": "Burl Ives",
-    "t": "Rudolph The Red-Nosed Reindeer",
-    "st": "core"
-   },
-   {
-    "a": "John Williams",
-    "t": "Carol of the Bells",
-    "st": "core"
-   },
-   {
     "a": "Burl Ives",
     "t": "A Holly Jolly Christmas",
-    "st": "core"
-   },
-   {
-    "a": "Elvis Presley",
-    "t": "Blue Christmas",
     "st": "core"
    },
    {
@@ -2165,21 +2273,6 @@
     "st": "core"
    },
    {
-    "a": "Donny Hathaway",
-    "t": "This Christmas",
-    "st": "core"
-   },
-   {
-    "a": "Pentatonix",
-    "t": "Hallelujah",
-    "st": "core"
-   },
-   {
-    "a": "Nat King Cole",
-    "t": "Deck The Hall",
-    "st": "core"
-   },
-   {
     "a": "Darlene Love",
     "t": "Winter Wonderland",
     "st": "core"
@@ -2192,38 +2285,43 @@
     "st": "new"
    },
    {
-    "a": "Masicka",
-    "t": "Peppa Pot",
-    "st": "new"
-   },
-   {
-    "a": "Skillibeng & Skippa",
-    "t": "GTA VI",
-    "st": "new"
-   },
-   {
-    "a": "Ozuna & De La Rose",
-    "t": "Malas Ideas",
-    "st": "new"
-   },
-   {
-    "a": "Fuerza Regida",
-    "t": "Por Mujeres Cómo Tú",
-    "st": "new"
-   },
-   {
     "a": "Yasmin Sensação",
     "t": "Deixa Eu Te Chamar De Meu Amor",
     "st": "new"
    },
    {
-    "a": "GDEE",
-    "t": "Alice",
+    "a": "SuaveRenzo & Muddy2Oppy",
+    "t": "BUMPIN",
+    "st": "new"
+   },
+   {
+    "a": "Grizzy Bub",
+    "t": "ULTI AGAD",
+    "st": "new"
+   },
+   {
+    "a": "Masicka",
+    "t": "Peppa Pot",
     "st": "hot"
    },
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
+    "a": "Skillibeng & Skippa",
+    "t": "GTA VI",
+    "st": "hot"
+   },
+   {
+    "a": "Ozuna & De La Rose",
+    "t": "Malas Ideas",
+    "st": "hot"
+   },
+   {
+    "a": "Fuerza Regida",
+    "t": "Por Mujeres Cómo Tú",
+    "st": "hot"
+   },
+   {
+    "a": "GDEE",
+    "t": "Alice",
     "st": "hot"
    },
    {
@@ -2300,6 +2398,16 @@
     "a": "Justice, Tame Impala & SZA",
     "t": "Flower In A Hurricane",
     "st": "hot"
+   },
+   {
+    "a": "EF Moon",
+    "t": "Me Gan Gan",
+    "st": "hot"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
+    "st": "core"
    },
    {
     "a": "Harry Styles",
@@ -2399,14 +2507,29 @@
     "st": "new"
    },
    {
+    "a": "Anne Wilson",
+    "t": "I Still Believe In Christmas",
+    "st": "new"
+   },
+   {
+    "a": "Josh Wilson",
+    "t": "How Loved You Are",
+    "st": "new"
+   },
+   {
+    "a": "Anne Wilson & Josh Turner",
+    "t": "The Manger",
+    "st": "new"
+   },
+   {
     "a": "George Paul",
     "t": "Jesus Is Coming",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Jon Reddick",
     "t": "Holding On (Praise God)",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Cochren & Co.",
@@ -2511,11 +2634,6 @@
   ],
   "kpop": [
    {
-    "a": "CODE KUNST & Jung Kook",
-    "t": "Love is Blind",
-    "st": "new"
-   },
-   {
     "a": "NMIXX",
     "t": "Heavy Serenade",
     "st": "new"
@@ -2539,6 +2657,11 @@
     "a": "TOMORROW X TOGETHER",
     "t": "Angel Bite",
     "st": "new"
+   },
+   {
+    "a": "CODE KUNST & Jung Kook",
+    "t": "Love is Blind",
+    "st": "hot"
    },
    {
     "a": "BTS",
@@ -2593,6 +2716,16 @@
    {
     "a": "Crush & j-hope",
     "t": "Rush Hour",
+    "st": "core"
+   },
+   {
+    "a": "ILLIT",
+    "t": "NOT CUTE ANYMORE",
+    "st": "core"
+   },
+   {
+    "a": "RESCENE",
+    "t": "LOVE ATTACK",
     "st": "core"
    }
   ],
@@ -2651,68 +2784,93 @@
     "a": "Marvin Gaye",
     "t": "Mercy Mercy Me (The Ecology)",
     "st": "core"
+   },
+   {
+    "a": "Cameo",
+    "t": "Word Up!",
+    "st": "core"
    }
   ],
   "bollywood": [
    {
-    "a": "Maan Panu & Tav",
-    "t": "I Met Her Again",
-    "st": "new"
-   },
-   {
-    "a": "Sai Abhyankkar",
-    "t": "Pavazha Malli",
-    "st": "new"
-   },
-   {
-    "a": "A.R. Rahman",
-    "t": "Tere Bina",
-    "st": "new"
-   },
-   {
-    "a": "Paal Dabba",
-    "t": "Aeroplane",
-    "st": "new"
-   },
-   {
-    "a": "Sai Abhyankkar",
-    "t": "Veezha Veera",
-    "st": "new"
-   },
-   {
-    "a": "Shashwat Sachdev",
-    "t": "Gehra Hua",
-    "st": "new"
-   },
-   {
-    "a": "Mitta Ror",
-    "t": "Sheesha",
-    "st": "new"
-   },
-   {
-    "a": "Jind Universe",
-    "t": "High On You",
-    "st": "new"
-   },
-   {
-    "a": "Shashwat Sachdev",
-    "t": "Jaiye Sajana",
+    "a": "Anirudh Ravichander",
+    "t": "One Sun One Moon",
     "st": "new"
    },
    {
     "a": "Anirudh Ravichander",
-    "t": "Raga of Revenge",
+    "t": "Hangova",
     "st": "new"
    },
    {
     "a": "Sai Abhyankkar",
-    "t": "Magale",
+    "t": "Radhimaa",
     "st": "new"
+   },
+   {
+    "a": "Yo Yo Honey Singh",
+    "t": "Insomaniac Insomaniac",
+    "st": "new"
+   },
+   {
+    "a": "Maan Panu & Tav",
+    "t": "I Met Her Again",
+    "st": "hot"
+   },
+   {
+    "a": "Sai Abhyankkar",
+    "t": "Pavazha Malli",
+    "st": "hot"
+   },
+   {
+    "a": "A.R. Rahman",
+    "t": "Tere Bina",
+    "st": "hot"
+   },
+   {
+    "a": "Paal Dabba",
+    "t": "Aeroplane",
+    "st": "hot"
+   },
+   {
+    "a": "Sai Abhyankkar",
+    "t": "Veezha Veera",
+    "st": "hot"
+   },
+   {
+    "a": "Shashwat Sachdev",
+    "t": "Gehra Hua",
+    "st": "hot"
+   },
+   {
+    "a": "Mitta Ror",
+    "t": "Sheesha",
+    "st": "hot"
+   },
+   {
+    "a": "Jind Universe",
+    "t": "High On You",
+    "st": "hot"
+   },
+   {
+    "a": "Shashwat Sachdev",
+    "t": "Jaiye Sajana",
+    "st": "hot"
+   },
+   {
+    "a": "Anirudh Ravichander",
+    "t": "Raga of Revenge",
+    "st": "hot"
+   },
+   {
+    "a": "Sai Abhyankkar",
+    "t": "Magale",
+    "st": "hot"
    },
    {
     "a": "Banjaare",
     "t": "Barsaat",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Tanishk Bagchi",
@@ -2852,6 +3010,11 @@
     "st": "hot"
    },
    {
+    "a": "The Jackson 5",
+    "t": "I Saw Mommy Kissing Santa Claus",
+    "st": "hot"
+   },
+   {
     "a": "Gene Autry",
     "t": "Frosty the Snowman",
     "st": "core"
@@ -2870,32 +3033,26 @@
     "via": "pop"
    },
    {
-    "a": "Taylor Swift",
-    "t": "I Knew It, I Knew You",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Slayyyter",
-    "t": "brand new chanel$",
-    "st": "new",
-    "via": "pop"
-   },
-   {
     "a": "Justice & The Weeknd",
     "t": "My Only Vice",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
     "st": "hot",
     "via": "pop"
    },
@@ -2906,16 +3063,16 @@
     "via": "pop"
    },
    {
-    "a": "Noah Kahan",
-    "t": "Willing and Able",
+    "a": "Olivia Rodrigo",
+    "t": "deja vu",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Rich The Kid & Rema",
-    "t": "When I Go",
-    "st": "new",
-    "via": "hiphop"
+    "a": "Justin Bieber & Nicki Minaj",
+    "t": "Beauty And A Beat",
+    "st": "hot",
+    "via": "pop"
    },
    {
     "a": "Jack Harlow & BNYX",
@@ -2936,32 +3093,38 @@
     "via": "hiphop"
    },
    {
+    "a": "Monaleo",
+    "t": "Parking Lot Pimpin",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "The Jackson 5",
+    "t": "I Saw Mommy Kissing Santa Claus",
+    "st": "new",
+    "via": "christmas"
+   },
+   {
+    "a": "Bing Crosby",
+    "t": "Do You Hear What I Hear?",
+    "st": "new",
+    "via": "christmas"
+   },
+   {
+    "a": "Darlene Love",
+    "t": "All Alone on Christmas",
+    "st": "new",
+    "via": "christmas"
+   },
+   {
     "a": "LISA",
     "t": "Christmas Came Early",
-    "st": "new",
+    "st": "hot",
     "via": "christmas"
    },
    {
     "a": "Lana Del Rey",
     "t": "Calico Christmas",
-    "st": "new",
-    "via": "christmas"
-   },
-   {
-    "a": "Bruce Springsteen",
-    "t": "Santa Claus Is Comin' to Town",
-    "st": "new",
-    "via": "christmas"
-   },
-   {
-    "a": "Elton John & CMAT",
-    "t": "Step Into Christmas",
-    "st": "hot",
-    "via": "christmas"
-   },
-   {
-    "a": "Queen",
-    "t": "Thank God It's Christmas",
     "st": "hot",
     "via": "christmas"
    },
@@ -2972,14 +3135,26 @@
     "via": "country"
    },
    {
-    "a": "OMAH LAY",
-    "t": "Bad Influence",
+    "a": "Ella Langley",
+    "t": "Loving Life Again",
+    "st": "new",
+    "via": "country"
+   },
+   {
+    "a": "30BG",
+    "t": "Oh Bebe",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "No Limit",
-    "t": "Hello",
+    "a": "Teni",
+    "t": "AROMANCIA",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Zlatan, Shoday & Peruzzi",
+    "t": "9-5",
     "st": "new",
     "via": "afrobeats"
    }
@@ -2992,32 +3167,32 @@
     "via": "pop"
    },
    {
-    "a": "Taylor Swift",
-    "t": "I Knew It, I Knew You",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Slayyyter",
-    "t": "brand new chanel$",
-    "st": "new",
-    "via": "pop"
-   },
-   {
     "a": "Justice & The Weeknd",
     "t": "My Only Vice",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "GDEE",
+    "t": "Alice",
     "st": "hot",
     "via": "pop"
    },
@@ -3046,38 +3221,38 @@
     "via": "tiktok"
    },
    {
-    "a": "Masicka",
-    "t": "Peppa Pot",
+    "a": "Yasmin Sensação",
+    "t": "Deixa Eu Te Chamar De Meu Amor",
     "st": "new",
     "via": "tiktok"
    },
    {
-    "a": "Skillibeng & Skippa",
-    "t": "GTA VI",
+    "a": "SuaveRenzo & Muddy2Oppy",
+    "t": "BUMPIN",
     "st": "new",
     "via": "tiktok"
    },
    {
-    "a": "Ozuna & De La Rose",
-    "t": "Malas Ideas",
+    "a": "Grizzy Bub",
+    "t": "ULTI AGAD",
     "st": "new",
     "via": "tiktok"
    },
    {
-    "a": "Rich The Kid & Rema",
-    "t": "When I Go",
+    "a": "30BG",
+    "t": "Oh Bebe",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "OMAH LAY",
-    "t": "Bad Influence",
+    "a": "Teni",
+    "t": "AROMANCIA",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "No Limit",
-    "t": "Hello",
+    "a": "Zlatan, Shoday & Peruzzi",
+    "t": "9-5",
     "st": "new",
     "via": "afrobeats"
    }
@@ -3090,44 +3265,32 @@
     "via": "pop"
    },
    {
-    "a": "Taylor Swift",
-    "t": "I Knew It, I Knew You",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Slayyyter",
-    "t": "brand new chanel$",
-    "st": "new",
-    "via": "pop"
-   },
-   {
     "a": "Justice & The Weeknd",
     "t": "My Only Vice",
     "st": "new",
     "via": "pop"
    },
    {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
     "st": "hot",
     "via": "pop"
    },
    {
     "a": "GDEE",
     "t": "Alice",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Noah Kahan",
-    "t": "Willing and Able",
     "st": "hot",
     "via": "pop"
    },
@@ -3144,114 +3307,16 @@
     "via": "pop"
    },
    {
-    "a": "Rich The Kid & Rema",
-    "t": "When I Go",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Jack Harlow & BNYX",
-    "t": "MOTION",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Kanye West",
-    "t": "Out Of My Mind",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Drake, Don Toliver & Yebba",
-    "t": "Cold Shoulder",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Monaleo",
-    "t": "Parking Lot Pimpin",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Miranda Lambert & Ella Langley",
-    "t": "Snakeskin Boots",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Ella Langley",
-    "t": "Loving Life Again",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Ozuna & De La Rose",
-    "t": "Malas Ideas",
-    "st": "new",
-    "via": "latin"
-   },
-   {
-    "a": "Anuel AA",
-    "t": "Vuelve",
-    "st": "new",
-    "via": "latin"
-   }
-  ],
-  "usa": [
-   {
-    "a": "The Chainsmokers",
-    "t": "I Will Wait For You",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Taylor Swift",
-    "t": "I Knew It, I Knew You",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Slayyyter",
-    "t": "brand new chanel$",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Justice & The Weeknd",
-    "t": "My Only Vice",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
+    "a": "FINNEAS",
+    "t": "My Moon My Man",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "GDEE",
-    "t": "Alice",
+    "a": "Katy Perry",
+    "t": "The One That Got Away",
     "st": "hot",
     "via": "pop"
-   },
-   {
-    "a": "Noah Kahan",
-    "t": "Willing and Able",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Rich The Kid & Rema",
-    "t": "When I Go",
-    "st": "new",
-    "via": "hiphop"
    },
    {
     "a": "Jack Harlow & BNYX",
@@ -3302,27 +3367,143 @@
     "via": "country"
    },
    {
-    "a": "Luke Combs",
-    "t": "Be By You",
+    "a": "Anuel AA",
+    "t": "Vuelve",
+    "st": "new",
+    "via": "latin"
+   },
+   {
+    "a": "Myke Towers & Rauw Alejandro",
+    "t": "Tremendo Desastre",
+    "st": "new",
+    "via": "latin"
+   }
+  ],
+  "usa": [
+   {
+    "a": "The Chainsmokers",
+    "t": "I Will Wait For You",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Justice & The Weeknd",
+    "t": "My Only Vice",
+    "st": "new",
+    "via": "pop"
+   },
+   {
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
     "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "GDEE",
+    "t": "Alice",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "deja vu",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Justin Bieber & Nicki Minaj",
+    "t": "Beauty And A Beat",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Jack Harlow & BNYX",
+    "t": "MOTION",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Kanye West",
+    "t": "Out Of My Mind",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Drake, Don Toliver & Yebba",
+    "t": "Cold Shoulder",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Monaleo",
+    "t": "Parking Lot Pimpin",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "Are You In Love?",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Rich The Kid & Rema",
+    "t": "When I Go",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
+    "a": "Miranda Lambert & Ella Langley",
+    "t": "Snakeskin Boots",
+    "st": "new",
     "via": "country"
+   },
+   {
+    "a": "Ella Langley",
+    "t": "Loving Life Again",
+    "st": "new",
+    "via": "country"
+   },
+   {
+    "a": "Ella Langley",
+    "t": "weren't for the wind",
+    "st": "new",
+    "via": "country"
+   },
+   {
+    "a": "Cameron Whitcomb",
+    "t": "Kingdom of Fear",
+    "st": "new",
+    "via": "country"
+   },
+   {
+    "a": "OMAH LAY",
+    "t": "Bad Influence",
+    "st": "new",
+    "via": "rnb"
    },
    {
     "a": "Jhené Aiko & Kendrick Lamar",
     "t": "So Good",
-    "st": "new",
+    "st": "hot",
     "via": "rnb"
    },
    {
     "a": "Season 25",
     "t": "Shotta's.",
-    "st": "new",
-    "via": "rnb"
-   },
-   {
-    "a": "Bruno Mars",
-    "t": "I Just Might",
-    "st": "new",
+    "st": "hot",
     "via": "rnb"
    }
   ],
