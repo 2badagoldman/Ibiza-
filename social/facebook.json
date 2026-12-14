@@ -5,7 +5,7 @@
   "url": "https://www.facebook.com/1468989209635840"
  },
  "via": "Metricool · IBIZA brand",
- "updated": "2026-12-14T06:59:35Z",
+ "updated": "2026-12-14T12:59:24Z",
  "daily": [
   [
    "2026-12-05",
@@ -65,9 +65,9 @@
   ],
   [
    "2026-12-13",
-   null,
+   6,
    0,
-   null,
+   7,
    null
   ]
  ],
@@ -679,11 +679,11 @@
  },
  "totals": {
   "days": 9,
-  "followers": 8,
+  "followers": 7,
   "gained": 9,
-  "lost": 1,
-  "views": 181,
-  "views7": 181,
+  "lost": 2,
+  "views": 187,
+  "views7": 187,
   "reelViews": 165,
   "reelViews7": 165,
   "interactions": 40,
