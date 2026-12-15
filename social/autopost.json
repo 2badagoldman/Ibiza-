@@ -1,46 +1,46 @@
 {
- "checked": "2026-12-14T18:59:04Z",
+ "checked": "2026-12-15T00:59:12Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 24,
-   "failed": 9,
-   "pending": 67,
+   "published": 21,
+   "failed": 8,
+   "pending": 63,
    "drafts": 0,
    "nets": {
     "youtube": {
-     "published": 9,
+     "published": 8,
      "failed": 0,
-     "pending": 18
+     "pending": 17
     },
     "tiktok": {
      "published": 0,
-     "failed": 9,
-     "pending": 18
+     "failed": 8,
+     "pending": 17
     },
     "instagram": {
-     "published": 9,
+     "published": 8,
      "failed": 0,
-     "pending": 18
+     "pending": 17
     },
     "twitter": {
-     "published": 6,
+     "published": 5,
      "failed": 0,
-     "pending": 13
+     "pending": 12
     }
    },
    "reasons": [
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 9,
-     "last": "2026-12-14T10:05:00"
+     "n": 8,
+     "last": "2026-12-14T13:05:00"
     }
    ],
-   "lastOk": "2026-12-14T10:10:00",
-   "lastFail": "2026-12-14T10:05:00",
+   "lastOk": "2026-12-14T13:10:00",
+   "lastFail": "2026-12-14T13:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -51,7 +51,7 @@
    "published": 0,
    "failed": 0,
    "pending": 12,
-   "drafts": 126,
+   "drafts": 119,
    "nets": {
     "bluesky": {
      "published": 0,
@@ -93,106 +93,67 @@
  ],
  "failures": [
   {
+   "at": "2026-12-14T13:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Elumelu x Show You the Money ibizadj.app/viral/elumelu-x-show-you-the…"
+  },
+  {
    "at": "2026-12-14T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Hozier's Too Sweet on Dua Lipa's Houdini"
+   "text": "Too Sweet x Houdini ibizadj.app/viral/too-sweet-x-houdini"
   },
   {
    "at": "2026-12-13T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "GloRilla's TGIF on Central Cee's Doja beat"
+   "text": "TGIF x Doja ibizadj.app/viral/tgif-x-doja"
   },
   {
    "at": "2026-12-13T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Rema's FUN on Master KG's Jerusalema"
+   "text": "FUN x Jerusalema ibizadj.app/viral/fun-x-jerusalema"
   },
   {
    "at": "2026-12-13T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Shakira's Hips Don't Lie on Ayra Starr's Commas"
+   "text": "Hips Don't Lie x Commas ibizadj.app/viral/hips-dont-lie-x-commas"
   },
   {
    "at": "2026-12-12T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Kendrick Lamar's squabble up on Usher's Yeah! beat"
+   "text": "squabble up x Yeah! ibizadj.app/viral/squabble-up-x-yeah"
   },
   {
    "at": "2026-12-12T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Wizkid & Drake's Come Closer on Byron Messia's Talibans"
+   "text": "Come Closer x Talibans ibizadj.app/viral/come-closer-x-talibans"
   },
   {
    "at": "2026-12-12T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Miley Cyrus's Flowers on Dua Lipa's Houdini"
-  },
-  {
-   "at": "2026-12-11T19:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Doja Cat x Eminem Kiss Me More meets Without Me"
-  },
-  {
-   "at": "2026-12-11T13:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Fireboy DML's Peru on Rema's Calm Down"
+   "text": "Flowers x Houdini ibizadj.app/viral/flowers-x-houdini"
   }
  ],
  "next": [
   {
-   "at": "2026-12-14T13:00:00",
-   "brand": "IBIZA",
-   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-14T13:00:00",
-   "brand": "IBIZA",
-   "text": "Rema x Master KG: FUN on Jerusalema",
-   "nets": [
-    "twitter"
-   ]
-  },
-  {
-   "at": "2026-12-14T13:05:00",
-   "brand": "IBIZA",
-   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-14T13:10:00",
-   "brand": "IBIZA",
-   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu",
-   "nets": [
-    "instagram"
-   ]
-  },
-  {
    "at": "2026-12-14T19:00:00",
    "brand": "IBIZA",
-   "text": "Megan Thee Stallion's Body on Drake's Nice For What",
+   "text": "Body x Nice For What ibizadj.app/viral/body-x-nice-for-what",
    "nets": [
     "youtube"
    ]
@@ -200,7 +161,7 @@
   {
    "at": "2026-12-14T19:00:00",
    "brand": "IBIZA",
-   "text": "Doechii x The Weeknd: Denial Is A River on Starboy",
+   "text": "Denial Is A River x Starboy ibizadj.app/viral/denial-is-a-river-x-sta…",
    "nets": [
     "twitter"
    ]
@@ -208,7 +169,7 @@
   {
    "at": "2026-12-14T19:05:00",
    "brand": "IBIZA",
-   "text": "Megan Thee Stallion's Body on Drake's Nice For What",
+   "text": "Body x Nice For What ibizadj.app/viral/body-x-nice-for-what",
    "nets": [
     "tiktok"
    ]
@@ -216,7 +177,7 @@
   {
    "at": "2026-12-14T19:10:00",
    "brand": "IBIZA",
-   "text": "Megan Thee Stallion's Body on Drake's Nice For What",
+   "text": "Body x Nice For What ibizadj.app/viral/body-x-nice-for-what",
    "nets": [
     "instagram"
    ]
@@ -224,7 +185,7 @@
   {
    "at": "2026-12-15T10:00:00",
    "brand": "IBIZA",
-   "text": "Nobody was ready for this one 🔥 Watch Doja Cat turn into a GTA VI cha…",
+   "text": "Watch Doja turn into GTA VI ibizadj.app/viral/watch-her-turn-into-gta…",
    "nets": [
     "youtube"
    ]
@@ -232,7 +193,7 @@
   {
    "at": "2026-12-15T10:05:00",
    "brand": "IBIZA",
-   "text": "Nobody was ready for this one 🔥 Watch Doja Cat turn into a GTA VI cha…",
+   "text": "Watch Doja turn into GTA VI ibizadj.app/viral/watch-her-turn-into-gta…",
    "nets": [
     "tiktok"
    ]
@@ -240,7 +201,7 @@
   {
    "at": "2026-12-15T10:10:00",
    "brand": "IBIZA",
-   "text": "Nobody was ready for this one 🔥 Watch Doja Cat turn into a GTA VI cha…",
+   "text": "Watch Doja turn into GTA VI ibizadj.app/viral/watch-her-turn-into-gta…",
    "nets": [
     "instagram"
    ]
@@ -248,7 +209,7 @@
   {
    "at": "2026-12-15T13:00:00",
    "brand": "IBIZA",
-   "text": "This shouldn't work… but it does 😳 L.A.X × Wizkid Go Low 🔥 the one th…",
+   "text": "Go Low ibizadj.app/viral/go-low",
    "nets": [
     "youtube"
    ]
@@ -256,7 +217,7 @@
   {
    "at": "2026-12-15T13:00:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON 🎧 Megan Thee Stallion × Drake: Body on Nice For Wh…",
+   "text": "Body x Nice For What ibizadj.app/viral/body-x-nice-for-what",
    "nets": [
     "twitter"
    ]
@@ -264,7 +225,7 @@
   {
    "at": "2026-12-15T13:05:00",
    "brand": "IBIZA",
-   "text": "This shouldn't work… but it does 😳 L.A.X × Wizkid Go Low 🔥 the one th…",
+   "text": "Go Low ibizadj.app/viral/go-low",
    "nets": [
     "tiktok"
    ]
@@ -272,7 +233,7 @@
   {
    "at": "2026-12-15T13:10:00",
    "brand": "IBIZA",
-   "text": "This shouldn't work… but it does 😳 L.A.X × Wizkid Go Low 🔥 the one th…",
+   "text": "Go Low ibizadj.app/viral/go-low",
    "nets": [
     "instagram"
    ]
@@ -280,7 +241,7 @@
   {
    "at": "2026-12-15T19:00:00",
    "brand": "IBIZA",
-   "text": "Play this one LOUD 🔊 Doechii's Nissan Altima on Dua Lipa's Houdini be…",
+   "text": "Nissan Altima x Houdini ibizadj.app/viral/nissan-altima-x-houdini",
    "nets": [
     "youtube"
    ]
@@ -288,7 +249,7 @@
   {
    "at": "2026-12-15T19:00:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON 🎧 Wizkid × Byron Messia: Come Closer on Talibans 🔥…",
+   "text": "Come Closer x Talibans ibizadj.app/viral/come-closer-x-talibans",
    "nets": [
     "twitter"
    ]
@@ -296,7 +257,7 @@
   {
    "at": "2026-12-15T19:05:00",
    "brand": "IBIZA",
-   "text": "Play this one LOUD 🔊 Doechii's Nissan Altima on Dua Lipa's Houdini be…",
+   "text": "Nissan Altima x Houdini ibizadj.app/viral/nissan-altima-x-houdini",
    "nets": [
     "tiktok"
    ]
@@ -304,7 +265,7 @@
   {
    "at": "2026-12-15T19:10:00",
    "brand": "IBIZA",
-   "text": "Play this one LOUD 🔊 Doechii's Nissan Altima on Dua Lipa's Houdini be…",
+   "text": "Nissan Altima x Houdini ibizadj.app/viral/nissan-altima-x-houdini",
    "nets": [
     "instagram"
    ]
@@ -312,11 +273,43 @@
   {
    "at": "2026-12-16T10:00:00",
    "brand": "IBIZA",
-   "text": "This shouldn't work… but it does 😳 Doja Cat × Tate McRae on ONE beat…",
+   "text": "Say So x Greedy ibizadj.app/viral/say-so-x-greedy",
    "nets": [
     "youtube"
    ]
+  },
+  {
+   "at": "2026-12-16T10:05:00",
+   "brand": "IBIZA",
+   "text": "Say So x Greedy ibizadj.app/viral/say-so-x-greedy",
+   "nets": [
+    "tiktok"
+   ]
+  },
+  {
+   "at": "2026-12-16T10:10:00",
+   "brand": "IBIZA",
+   "text": "Say So x Greedy ibizadj.app/viral/say-so-x-greedy",
+   "nets": [
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-16T13:00:00",
+   "brand": "IBIZA",
+   "text": "Denial Is A River x Starboy ibizadj.app/viral/denial-is-a-river-x-sta…",
+   "nets": [
+    "youtube"
+   ]
+  },
+  {
+   "at": "2026-12-16T13:00:00",
+   "brand": "IBIZA",
+   "text": "In Da Club x Big Dawgs ibizadj.app/viral/in-da-club-x-big-dawgs",
+   "nets": [
+    "twitter"
+   ]
   }
  ],
- "pendingTotal": 79
+ "pendingTotal": 75
 }
