@@ -1,46 +1,46 @@
 {
- "checked": "2026-12-15T00:59:12Z",
+ "checked": "2026-12-15T06:58:51Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 21,
-   "failed": 8,
-   "pending": 63,
+   "published": 24,
+   "failed": 9,
+   "pending": 59,
    "drafts": 0,
    "nets": {
     "youtube": {
-     "published": 8,
+     "published": 9,
      "failed": 0,
-     "pending": 17
+     "pending": 16
     },
     "tiktok": {
      "published": 0,
-     "failed": 8,
-     "pending": 17
+     "failed": 9,
+     "pending": 16
     },
     "instagram": {
-     "published": 8,
+     "published": 9,
      "failed": 0,
-     "pending": 17
+     "pending": 16
     },
     "twitter": {
-     "published": 5,
+     "published": 6,
      "failed": 0,
-     "pending": 12
+     "pending": 11
     }
    },
    "reasons": [
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 8,
-     "last": "2026-12-14T13:05:00"
+     "n": 9,
+     "last": "2026-12-14T19:05:00"
     }
    ],
-   "lastOk": "2026-12-14T13:10:00",
-   "lastFail": "2026-12-14T13:05:00",
+   "lastOk": "2026-12-14T19:10:00",
+   "lastFail": "2026-12-14T19:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -93,99 +93,74 @@
  ],
  "failures": [
   {
+   "at": "2026-12-14T19:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Body x Nice For What"
+  },
+  {
    "at": "2026-12-14T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Elumelu x Show You the Money ibizadj.app/viral/elumelu-x-show-you-the…"
+   "text": "Elumelu x Show You the Money"
   },
   {
    "at": "2026-12-14T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Too Sweet x Houdini ibizadj.app/viral/too-sweet-x-houdini"
+   "text": "Too Sweet x Houdini"
   },
   {
    "at": "2026-12-13T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "TGIF x Doja ibizadj.app/viral/tgif-x-doja"
+   "text": "TGIF x Doja"
   },
   {
    "at": "2026-12-13T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "FUN x Jerusalema ibizadj.app/viral/fun-x-jerusalema"
+   "text": "FUN x Jerusalema"
   },
   {
    "at": "2026-12-13T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Hips Don't Lie x Commas ibizadj.app/viral/hips-dont-lie-x-commas"
+   "text": "Hips Don't Lie x Commas"
   },
   {
    "at": "2026-12-12T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "squabble up x Yeah! ibizadj.app/viral/squabble-up-x-yeah"
+   "text": "squabble up x Yeah!"
   },
   {
    "at": "2026-12-12T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Come Closer x Talibans ibizadj.app/viral/come-closer-x-talibans"
+   "text": "Come Closer x Talibans"
   },
   {
    "at": "2026-12-12T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Flowers x Houdini ibizadj.app/viral/flowers-x-houdini"
+   "text": "Flowers x Houdini"
   }
  ],
  "next": [
   {
-   "at": "2026-12-14T19:00:00",
-   "brand": "IBIZA",
-   "text": "Body x Nice For What ibizadj.app/viral/body-x-nice-for-what",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-14T19:00:00",
-   "brand": "IBIZA",
-   "text": "Denial Is A River x Starboy ibizadj.app/viral/denial-is-a-river-x-sta…",
-   "nets": [
-    "twitter"
-   ]
-  },
-  {
-   "at": "2026-12-14T19:05:00",
-   "brand": "IBIZA",
-   "text": "Body x Nice For What ibizadj.app/viral/body-x-nice-for-what",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-14T19:10:00",
-   "brand": "IBIZA",
-   "text": "Body x Nice For What ibizadj.app/viral/body-x-nice-for-what",
-   "nets": [
-    "instagram"
-   ]
-  },
-  {
    "at": "2026-12-15T10:00:00",
    "brand": "IBIZA",
-   "text": "Watch Doja turn into GTA VI ibizadj.app/viral/watch-her-turn-into-gta…",
+   "text": "Doja turns into GTA VI",
    "nets": [
     "youtube"
    ]
@@ -193,7 +168,7 @@
   {
    "at": "2026-12-15T10:05:00",
    "brand": "IBIZA",
-   "text": "Watch Doja turn into GTA VI ibizadj.app/viral/watch-her-turn-into-gta…",
+   "text": "Doja turns into GTA VI",
    "nets": [
     "tiktok"
    ]
@@ -201,7 +176,7 @@
   {
    "at": "2026-12-15T10:10:00",
    "brand": "IBIZA",
-   "text": "Watch Doja turn into GTA VI ibizadj.app/viral/watch-her-turn-into-gta…",
+   "text": "Doja turns into GTA VI",
    "nets": [
     "instagram"
    ]
@@ -209,7 +184,7 @@
   {
    "at": "2026-12-15T13:00:00",
    "brand": "IBIZA",
-   "text": "Go Low ibizadj.app/viral/go-low",
+   "text": "Go Low",
    "nets": [
     "youtube"
    ]
@@ -217,7 +192,7 @@
   {
    "at": "2026-12-15T13:00:00",
    "brand": "IBIZA",
-   "text": "Body x Nice For What ibizadj.app/viral/body-x-nice-for-what",
+   "text": "Body x Nice For What",
    "nets": [
     "twitter"
    ]
@@ -225,7 +200,7 @@
   {
    "at": "2026-12-15T13:05:00",
    "brand": "IBIZA",
-   "text": "Go Low ibizadj.app/viral/go-low",
+   "text": "Go Low",
    "nets": [
     "tiktok"
    ]
@@ -233,7 +208,7 @@
   {
    "at": "2026-12-15T13:10:00",
    "brand": "IBIZA",
-   "text": "Go Low ibizadj.app/viral/go-low",
+   "text": "Go Low",
    "nets": [
     "instagram"
    ]
@@ -241,7 +216,7 @@
   {
    "at": "2026-12-15T19:00:00",
    "brand": "IBIZA",
-   "text": "Nissan Altima x Houdini ibizadj.app/viral/nissan-altima-x-houdini",
+   "text": "Nissan Altima x Houdini",
    "nets": [
     "youtube"
    ]
@@ -249,7 +224,7 @@
   {
    "at": "2026-12-15T19:00:00",
    "brand": "IBIZA",
-   "text": "Come Closer x Talibans ibizadj.app/viral/come-closer-x-talibans",
+   "text": "Come Closer x Talibans",
    "nets": [
     "twitter"
    ]
@@ -257,7 +232,7 @@
   {
    "at": "2026-12-15T19:05:00",
    "brand": "IBIZA",
-   "text": "Nissan Altima x Houdini ibizadj.app/viral/nissan-altima-x-houdini",
+   "text": "Nissan Altima x Houdini",
    "nets": [
     "tiktok"
    ]
@@ -265,7 +240,7 @@
   {
    "at": "2026-12-15T19:10:00",
    "brand": "IBIZA",
-   "text": "Nissan Altima x Houdini ibizadj.app/viral/nissan-altima-x-houdini",
+   "text": "Nissan Altima x Houdini",
    "nets": [
     "instagram"
    ]
@@ -273,7 +248,7 @@
   {
    "at": "2026-12-16T10:00:00",
    "brand": "IBIZA",
-   "text": "Say So x Greedy ibizadj.app/viral/say-so-x-greedy",
+   "text": "Say So x Greedy",
    "nets": [
     "youtube"
    ]
@@ -281,7 +256,7 @@
   {
    "at": "2026-12-16T10:05:00",
    "brand": "IBIZA",
-   "text": "Say So x Greedy ibizadj.app/viral/say-so-x-greedy",
+   "text": "Say So x Greedy",
    "nets": [
     "tiktok"
    ]
@@ -289,7 +264,7 @@
   {
    "at": "2026-12-16T10:10:00",
    "brand": "IBIZA",
-   "text": "Say So x Greedy ibizadj.app/viral/say-so-x-greedy",
+   "text": "Say So x Greedy",
    "nets": [
     "instagram"
    ]
@@ -297,7 +272,7 @@
   {
    "at": "2026-12-16T13:00:00",
    "brand": "IBIZA",
-   "text": "Denial Is A River x Starboy ibizadj.app/viral/denial-is-a-river-x-sta…",
+   "text": "Denial Is A River x Starboy",
    "nets": [
     "youtube"
    ]
@@ -305,11 +280,43 @@
   {
    "at": "2026-12-16T13:00:00",
    "brand": "IBIZA",
-   "text": "In Da Club x Big Dawgs ibizadj.app/viral/in-da-club-x-big-dawgs",
+   "text": "In Da Club x Big Dawgs",
+   "nets": [
+    "twitter"
+   ]
+  },
+  {
+   "at": "2026-12-16T13:05:00",
+   "brand": "IBIZA",
+   "text": "Denial Is A River x Starboy",
+   "nets": [
+    "tiktok"
+   ]
+  },
+  {
+   "at": "2026-12-16T13:10:00",
+   "brand": "IBIZA",
+   "text": "Denial Is A River x Starboy",
+   "nets": [
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-16T19:00:00",
+   "brand": "IBIZA",
+   "text": "Mamushi x Like That",
+   "nets": [
+    "youtube"
+   ]
+  },
+  {
+   "at": "2026-12-16T19:00:00",
+   "brand": "IBIZA",
+   "text": "Nissan Altima x Houdini",
    "nets": [
     "twitter"
    ]
   }
  ],
- "pendingTotal": 75
+ "pendingTotal": 71
 }
