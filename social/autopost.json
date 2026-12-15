@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T06:58:51Z",
+ "checked": "2026-12-15T12:58:45Z",
  "brands": [
   {
    "id": "8616056",
@@ -97,70 +97,70 @@
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Body x Nice For What"
+   "text": ""
   },
   {
    "at": "2026-12-14T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Elumelu x Show You the Money"
+   "text": ""
   },
   {
    "at": "2026-12-14T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Too Sweet x Houdini"
+   "text": ""
   },
   {
    "at": "2026-12-13T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "TGIF x Doja"
+   "text": ""
   },
   {
    "at": "2026-12-13T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "FUN x Jerusalema"
+   "text": ""
   },
   {
    "at": "2026-12-13T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Hips Don't Lie x Commas"
+   "text": ""
   },
   {
    "at": "2026-12-12T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "squabble up x Yeah!"
+   "text": ""
   },
   {
    "at": "2026-12-12T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Come Closer x Talibans"
+   "text": ""
   },
   {
    "at": "2026-12-12T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Flowers x Houdini"
+   "text": ""
   }
  ],
  "next": [
   {
    "at": "2026-12-15T10:00:00",
    "brand": "IBIZA",
-   "text": "Doja turns into GTA VI",
+   "text": "",
    "nets": [
     "youtube"
    ]
@@ -168,7 +168,7 @@
   {
    "at": "2026-12-15T10:05:00",
    "brand": "IBIZA",
-   "text": "Doja turns into GTA VI",
+   "text": "",
    "nets": [
     "tiktok"
    ]
@@ -176,7 +176,7 @@
   {
    "at": "2026-12-15T10:10:00",
    "brand": "IBIZA",
-   "text": "Doja turns into GTA VI",
+   "text": "",
    "nets": [
     "instagram"
    ]
@@ -184,23 +184,16 @@
   {
    "at": "2026-12-15T13:00:00",
    "brand": "IBIZA",
-   "text": "Go Low",
+   "text": "",
    "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-15T13:00:00",
-   "brand": "IBIZA",
-   "text": "Body x Nice For What",
-   "nets": [
+    "youtube",
     "twitter"
    ]
   },
   {
    "at": "2026-12-15T13:05:00",
    "brand": "IBIZA",
-   "text": "Go Low",
+   "text": "",
    "nets": [
     "tiktok"
    ]
@@ -208,7 +201,7 @@
   {
    "at": "2026-12-15T13:10:00",
    "brand": "IBIZA",
-   "text": "Go Low",
+   "text": "",
    "nets": [
     "instagram"
    ]
@@ -216,23 +209,16 @@
   {
    "at": "2026-12-15T19:00:00",
    "brand": "IBIZA",
-   "text": "Nissan Altima x Houdini",
+   "text": "",
    "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-15T19:00:00",
-   "brand": "IBIZA",
-   "text": "Come Closer x Talibans",
-   "nets": [
+    "youtube",
     "twitter"
    ]
   },
   {
    "at": "2026-12-15T19:05:00",
    "brand": "IBIZA",
-   "text": "Nissan Altima x Houdini",
+   "text": "",
    "nets": [
     "tiktok"
    ]
@@ -240,7 +226,7 @@
   {
    "at": "2026-12-15T19:10:00",
    "brand": "IBIZA",
-   "text": "Nissan Altima x Houdini",
+   "text": "",
    "nets": [
     "instagram"
    ]
@@ -248,7 +234,7 @@
   {
    "at": "2026-12-16T10:00:00",
    "brand": "IBIZA",
-   "text": "Say So x Greedy",
+   "text": "",
    "nets": [
     "youtube"
    ]
@@ -256,7 +242,7 @@
   {
    "at": "2026-12-16T10:05:00",
    "brand": "IBIZA",
-   "text": "Say So x Greedy",
+   "text": "",
    "nets": [
     "tiktok"
    ]
@@ -264,7 +250,7 @@
   {
    "at": "2026-12-16T10:10:00",
    "brand": "IBIZA",
-   "text": "Say So x Greedy",
+   "text": "",
    "nets": [
     "instagram"
    ]
@@ -272,23 +258,16 @@
   {
    "at": "2026-12-16T13:00:00",
    "brand": "IBIZA",
-   "text": "Denial Is A River x Starboy",
+   "text": "",
    "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-16T13:00:00",
-   "brand": "IBIZA",
-   "text": "In Da Club x Big Dawgs",
-   "nets": [
+    "youtube",
     "twitter"
    ]
   },
   {
    "at": "2026-12-16T13:05:00",
    "brand": "IBIZA",
-   "text": "Denial Is A River x Starboy",
+   "text": "",
    "nets": [
     "tiktok"
    ]
@@ -296,7 +275,7 @@
   {
    "at": "2026-12-16T13:10:00",
    "brand": "IBIZA",
-   "text": "Denial Is A River x Starboy",
+   "text": "",
    "nets": [
     "instagram"
    ]
@@ -304,17 +283,42 @@
   {
    "at": "2026-12-16T19:00:00",
    "brand": "IBIZA",
-   "text": "Mamushi x Like That",
+   "text": "",
+   "nets": [
+    "youtube",
+    "twitter"
+   ]
+  },
+  {
+   "at": "2026-12-16T19:05:00",
+   "brand": "IBIZA",
+   "text": "",
+   "nets": [
+    "tiktok"
+   ]
+  },
+  {
+   "at": "2026-12-16T19:10:00",
+   "brand": "IBIZA",
+   "text": "",
+   "nets": [
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-17T10:00:00",
+   "brand": "IBIZA",
+   "text": "",
    "nets": [
     "youtube"
    ]
   },
   {
-   "at": "2026-12-16T19:00:00",
+   "at": "2026-12-17T10:05:00",
    "brand": "IBIZA",
-   "text": "Nissan Altima x Houdini",
+   "text": "",
    "nets": [
-    "twitter"
+    "tiktok"
    ]
   }
  ],
