@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T00:58:38Z",
+ "checked": "2026-12-16T06:58:47Z",
  "brands": [
   {
    "id": "8616056",
@@ -7,28 +7,28 @@
    "ibiza": true,
    "published": 24,
    "failed": 9,
-   "pending": 52,
+   "pending": 48,
    "drafts": 0,
    "nets": {
     "youtube": {
      "published": 9,
      "failed": 0,
-     "pending": 14
+     "pending": 13
     },
     "tiktok": {
      "published": 0,
      "failed": 9,
-     "pending": 14
+     "pending": 13
     },
     "instagram": {
      "published": 9,
      "failed": 0,
-     "pending": 14
+     "pending": 13
     },
     "twitter": {
      "published": 6,
      "failed": 0,
-     "pending": 10
+     "pending": 9
     }
    },
    "reasons": [
@@ -36,11 +36,11 @@
      "why": "The post has high spamming risk.",
      "fix": "",
      "n": 9,
-     "last": "2026-12-15T13:05:00"
+     "last": "2026-12-15T19:05:00"
     }
    ],
-   "lastOk": "2026-12-15T13:10:00",
-   "lastFail": "2026-12-15T13:05:00",
+   "lastOk": "2026-12-15T19:10:00",
+   "lastFail": "2026-12-15T19:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -93,99 +93,74 @@
  ],
  "failures": [
   {
+   "at": "2026-12-15T19:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Nissan Altima x Houdini"
+  },
+  {
    "at": "2026-12-15T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Go Low"
   },
   {
    "at": "2026-12-15T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Doja Cat GTA VI"
   },
   {
    "at": "2026-12-14T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Body x Nice For What"
   },
   {
    "at": "2026-12-14T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Elumelu x Show You the Money"
   },
   {
    "at": "2026-12-14T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Too Sweet x Houdini"
   },
   {
    "at": "2026-12-13T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "TGIF x Doja"
   },
   {
    "at": "2026-12-13T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "FUN x Jerusalema"
   },
   {
    "at": "2026-12-13T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
-  },
-  {
-   "at": "2026-12-12T19:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Hips Don't Lie x Commas"
   }
  ],
  "next": [
   {
-   "at": "2026-12-15T19:00:00",
-   "brand": "IBIZA",
-   "text": "",
-   "nets": [
-    "youtube",
-    "twitter"
-   ]
-  },
-  {
-   "at": "2026-12-15T19:05:00",
-   "brand": "IBIZA",
-   "text": "",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-15T19:10:00",
-   "brand": "IBIZA",
-   "text": "",
-   "nets": [
-    "instagram"
-   ]
-  },
-  {
    "at": "2026-12-16T10:00:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "This shouldn't work… but it does 😳 Doja Cat × Tate McRae on ONE beat…",
    "nets": [
     "youtube"
    ]
@@ -193,7 +168,7 @@
   {
    "at": "2026-12-16T10:05:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "This shouldn't work… but it does 😳 Doja Cat × Tate McRae on ONE beat…",
    "nets": [
     "tiktok"
    ]
@@ -201,7 +176,7 @@
   {
    "at": "2026-12-16T10:10:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "This shouldn't work… but it does 😳 Doja Cat × Tate McRae on ONE beat…",
    "nets": [
     "instagram"
    ]
@@ -209,16 +184,23 @@
   {
    "at": "2026-12-16T13:00:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Round 2 because you asked 🔁 Doechii's DENIAL IS A RIVER on The Weeknd…",
    "nets": [
-    "youtube",
+    "youtube"
+   ]
+  },
+  {
+   "at": "2026-12-16T13:00:00",
+   "brand": "IBIZA",
+   "text": "Turn your sound ON 🎧 50 Cent × Hanumankind: In Da Club on Big Dawgs 🔥…",
+   "nets": [
     "twitter"
    ]
   },
   {
    "at": "2026-12-16T13:05:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat 🌊 Doechii or…",
    "nets": [
     "tiktok"
    ]
@@ -226,7 +208,7 @@
   {
    "at": "2026-12-16T13:10:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Round 2 because you asked 🔁 Doechii's DENIAL IS A RIVER on The Weeknd…",
    "nets": [
     "instagram"
    ]
@@ -234,16 +216,23 @@
   {
    "at": "2026-12-16T19:00:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Megan Thee Stallion's Mamushi on Future's Like That beat 🐍 Megan or F…",
    "nets": [
-    "youtube",
+    "youtube"
+   ]
+  },
+  {
+   "at": "2026-12-16T19:00:00",
+   "brand": "IBIZA",
+   "text": "Turn your sound ON 🎧 Doechii × Dua Lipa: Nissan Altima on Houdini 🔥 W…",
+   "nets": [
     "twitter"
    ]
   },
   {
    "at": "2026-12-16T19:05:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Megan Thee Stallion's Mamushi on Future's Like That beat 🐍 Megan or F…",
    "nets": [
     "tiktok"
    ]
@@ -251,7 +240,7 @@
   {
    "at": "2026-12-16T19:10:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "This shouldn't work… but it does 😳 Megan Thee Stallion's Mamushi on F…",
    "nets": [
     "instagram"
    ]
@@ -259,7 +248,7 @@
   {
    "at": "2026-12-17T10:00:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "21 Savage's redrum on Eminem's Till I Collapse 💀 Gym playlist or car…",
    "nets": [
     "youtube"
    ]
@@ -267,7 +256,7 @@
   {
    "at": "2026-12-17T10:05:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "21 Savage's redrum on Eminem's Till I Collapse 💀 Gym playlist or car…",
    "nets": [
     "tiktok"
    ]
@@ -275,7 +264,7 @@
   {
    "at": "2026-12-17T10:10:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Wait for the drop 👀 21 Savage's redrum on Eminem's Till I Collapse 💀…",
    "nets": [
     "instagram"
    ]
@@ -283,16 +272,23 @@
   {
    "at": "2026-12-17T13:00:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Play this one LOUD 🔊 50 Cent's In Da Club on Hanumankind's Big Dawgs…",
    "nets": [
-    "youtube",
+    "youtube"
+   ]
+  },
+  {
+   "at": "2026-12-17T13:00:00",
+   "brand": "IBIZA",
+   "text": "Turn your sound ON 🎧 GloRilla × Central Cee: TGIF on Doja 🔥 Who wins…",
+   "nets": [
     "twitter"
    ]
   },
   {
    "at": "2026-12-17T13:05:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat 🐕 Classic or rem…",
    "nets": [
     "tiktok"
    ]
@@ -300,7 +296,7 @@
   {
    "at": "2026-12-17T13:10:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Play this one LOUD 🔊 50 Cent's In Da Club on Hanumankind's Big Dawgs…",
    "nets": [
     "instagram"
    ]
@@ -308,20 +304,19 @@
   {
    "at": "2026-12-17T19:00:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Wait for the drop 👀 Doja Cat's Say So on J Hus's Militerian beat 🇬🇧 s…",
    "nets": [
-    "youtube",
-    "twitter"
+    "youtube"
    ]
   },
   {
-   "at": "2026-12-17T19:05:00",
+   "at": "2026-12-17T19:00:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Turn your sound ON 🎧 Young Jonn × Wizkid: Elumelu on Show You The Mon…",
    "nets": [
-    "tiktok"
+    "twitter"
    ]
   }
  ],
- "pendingTotal": 64
+ "pendingTotal": 60
 }
