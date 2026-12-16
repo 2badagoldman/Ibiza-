@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T12:58:53Z",
+ "checked": "2026-12-16T18:58:59Z",
  "brands": [
   {
    "id": "8616056",
@@ -7,23 +7,23 @@
    "ibiza": true,
    "published": 24,
    "failed": 9,
-   "pending": 48,
+   "pending": 45,
    "drafts": 0,
    "nets": {
     "youtube": {
      "published": 9,
      "failed": 0,
-     "pending": 13
+     "pending": 12
     },
     "tiktok": {
      "published": 0,
      "failed": 9,
-     "pending": 13
+     "pending": 12
     },
     "instagram": {
      "published": 9,
      "failed": 0,
-     "pending": 13
+     "pending": 12
     },
     "twitter": {
      "published": 6,
@@ -36,11 +36,11 @@
      "why": "The post has high spamming risk.",
      "fix": "",
      "n": 9,
-     "last": "2026-12-15T19:05:00"
+     "last": "2026-12-16T10:05:00"
     }
    ],
-   "lastOk": "2026-12-15T19:10:00",
-   "lastFail": "2026-12-15T19:05:00",
+   "lastOk": "2026-12-16T10:10:00",
+   "lastFail": "2026-12-16T10:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -51,7 +51,7 @@
    "published": 0,
    "failed": 0,
    "pending": 12,
-   "drafts": 105,
+   "drafts": 98,
    "nets": {
     "bluesky": {
      "published": 0,
@@ -93,94 +93,70 @@
  ],
  "failures": [
   {
+   "at": "2026-12-16T10:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Doja Cat × Tate McRae on ONE beat Say So meets Greedy"
+  },
+  {
    "at": "2026-12-15T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Doechii's Nissan Altima on Dua Lipa's Houdini beat"
   },
   {
    "at": "2026-12-15T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "L.A.X × Wizkid Go Low"
   },
   {
    "at": "2026-12-15T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Watch Doja Cat turn into a GTA VI character"
   },
   {
    "at": "2026-12-14T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Megan Thee Stallion's Body on Drake's Nice For What"
   },
   {
    "at": "2026-12-14T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Wizkid's Show You the Money beat under Young Jonn's Elumelu"
   },
   {
    "at": "2026-12-14T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Hozier's Too Sweet on Dua Lipa's Houdini"
   },
   {
    "at": "2026-12-13T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "GloRilla's TGIF on Central Cee's Doja beat"
   },
   {
    "at": "2026-12-13T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
-  },
-  {
-   "at": "2026-12-13T10:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Rema's FUN on Master KG's Jerusalema"
   }
  ],
  "next": [
-  {
-   "at": "2026-12-16T10:00:00",
-   "brand": "IBIZA",
-   "text": "This shouldn't work… but it does 😳 Doja Cat × Tate McRae on ONE beat…",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-16T10:05:00",
-   "brand": "IBIZA",
-   "text": "This shouldn't work… but it does 😳 Doja Cat × Tate McRae on ONE beat…",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-16T10:10:00",
-   "brand": "IBIZA",
-   "text": "This shouldn't work… but it does 😳 Doja Cat × Tate McRae on ONE beat…",
-   "nets": [
-    "instagram"
-   ]
-  },
   {
    "at": "2026-12-16T13:00:00",
    "brand": "IBIZA",
@@ -316,7 +292,31 @@
    "nets": [
     "twitter"
    ]
+  },
+  {
+   "at": "2026-12-17T19:05:00",
+   "brand": "IBIZA",
+   "text": "Wait for the drop 👀 Doja Cat's Say So on J Hus's Militerian beat 🇬🇧 s…",
+   "nets": [
+    "tiktok"
+   ]
+  },
+  {
+   "at": "2026-12-17T19:10:00",
+   "brand": "IBIZA",
+   "text": "Wait for the drop 👀 Doja Cat's Say So on J Hus's Militerian beat 🇬🇧 s…",
+   "nets": [
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-18T10:00:00",
+   "brand": "IBIZA",
+   "text": "Wait for the drop 👀 Busta Rhymes × Cardi B on ONE beat 🔥 Break Ya Nec…",
+   "nets": [
+    "youtube"
+   ]
   }
  ],
- "pendingTotal": 60
+ "pendingTotal": 57
 }
