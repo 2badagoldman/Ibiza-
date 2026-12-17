@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-17T11:44:22Z",
+ "updated": "2026-12-17T12:58:53Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 17 2026, via linked TikTok account)",
   "Tokchart worldwide TikTok chart, Dec 17 2026 (videos/day + 7-day growth)",
@@ -1525,7 +1525,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-17T06:58:48Z",
+  "updated": "2026-12-17T12:58:53Z",
   "daily": [
    [
     "2026-12-05",
@@ -2239,7 +2239,7 @@
   }
  },
  "autopost": {
-  "checked": "2026-12-17T06:58:48Z",
+  "checked": "2026-12-17T12:58:53Z",
   "brands": [
    {
     "id": "8616056",
@@ -2342,70 +2342,70 @@
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": ""
+    "text": "ibizadj.app/viral/mamushi-x-like-that"
    },
    {
     "at": "2026-12-16T13:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": ""
+    "text": "ibizadj.app/viral/denial-is-a-river-x-starboy"
    },
    {
     "at": "2026-12-16T10:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": ""
+    "text": "ibizadj.app/viral/say-so-x-greedy"
    },
    {
     "at": "2026-12-15T19:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": ""
+    "text": "ibizadj.app/viral/nissan-altima-x-houdini"
    },
    {
     "at": "2026-12-15T13:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": ""
+    "text": "ibizadj.app/viral/go-low"
    },
    {
     "at": "2026-12-15T10:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": ""
+    "text": "ibizadj.app/viral/watch-her-turn-into-gta-vi"
    },
    {
     "at": "2026-12-14T19:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": ""
+    "text": "ibizadj.app/viral/body-x-nice-for-what"
    },
    {
     "at": "2026-12-14T13:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": ""
+    "text": "ibizadj.app/viral/elumelu-x-show-you-the-money"
    },
    {
     "at": "2026-12-14T10:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": ""
+    "text": "ibizadj.app/viral/too-sweet-x-houdini"
    }
   ],
   "next": [
    {
     "at": "2026-12-17T10:00:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/redrum-x-till-i-collapse",
     "nets": [
      "youtube"
     ]
@@ -2413,7 +2413,7 @@
    {
     "at": "2026-12-17T10:05:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/redrum-x-till-i-collapse",
     "nets": [
      "tiktok"
     ]
@@ -2421,7 +2421,7 @@
    {
     "at": "2026-12-17T10:10:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/redrum-x-till-i-collapse",
     "nets": [
      "instagram"
     ]
@@ -2429,16 +2429,23 @@
    {
     "at": "2026-12-17T13:00:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/in-da-club-x-big-dawgs",
     "nets": [
-     "youtube",
+     "youtube"
+    ]
+   },
+   {
+    "at": "2026-12-17T13:00:00",
+    "brand": "IBIZA",
+    "text": "ibizadj.app/viral/tgif-x-doja",
+    "nets": [
      "twitter"
     ]
    },
    {
     "at": "2026-12-17T13:05:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/in-da-club-x-big-dawgs",
     "nets": [
      "tiktok"
     ]
@@ -2446,7 +2453,7 @@
    {
     "at": "2026-12-17T13:10:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/in-da-club-x-big-dawgs",
     "nets": [
      "instagram"
     ]
@@ -2454,16 +2461,23 @@
    {
     "at": "2026-12-17T19:00:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/say-so-x-militerian",
     "nets": [
-     "youtube",
+     "youtube"
+    ]
+   },
+   {
+    "at": "2026-12-17T19:00:00",
+    "brand": "IBIZA",
+    "text": "ibizadj.app/viral/elumelu-x-show-you-the-money",
+    "nets": [
      "twitter"
     ]
    },
    {
     "at": "2026-12-17T19:05:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/say-so-x-militerian",
     "nets": [
      "tiktok"
     ]
@@ -2471,7 +2485,7 @@
    {
     "at": "2026-12-17T19:10:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/say-so-x-militerian",
     "nets": [
      "instagram"
     ]
@@ -2479,7 +2493,7 @@
    {
     "at": "2026-12-18T10:00:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/break-ya-neck-x-up",
     "nets": [
      "youtube"
     ]
@@ -2487,7 +2501,7 @@
    {
     "at": "2026-12-18T10:05:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/break-ya-neck-x-up",
     "nets": [
      "tiktok"
     ]
@@ -2495,7 +2509,7 @@
    {
     "at": "2026-12-18T10:10:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/break-ya-neck-x-up",
     "nets": [
      "instagram"
     ]
@@ -2503,16 +2517,23 @@
    {
     "at": "2026-12-18T13:00:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/what-more-can-i-say-x-paint-the-town-red",
     "nets": [
-     "youtube",
+     "youtube"
+    ]
+   },
+   {
+    "at": "2026-12-18T13:00:00",
+    "brand": "IBIZA",
+    "text": "ibizadj.app/viral/say-so-x-militerian",
+    "nets": [
      "twitter"
     ]
    },
    {
     "at": "2026-12-18T13:05:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/what-more-can-i-say-x-paint-the-town-red",
     "nets": [
      "tiktok"
     ]
@@ -2520,7 +2541,7 @@
    {
     "at": "2026-12-18T13:10:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/what-more-can-i-say-x-paint-the-town-red",
     "nets": [
      "instagram"
     ]
@@ -2528,42 +2549,17 @@
    {
     "at": "2026-12-18T19:00:00",
     "brand": "IBIZA",
-    "text": "",
-    "nets": [
-     "youtube",
-     "twitter"
-    ]
-   },
-   {
-    "at": "2026-12-18T19:05:00",
-    "brand": "IBIZA",
-    "text": "",
-    "nets": [
-     "tiktok"
-    ]
-   },
-   {
-    "at": "2026-12-18T19:10:00",
-    "brand": "IBIZA",
-    "text": "",
-    "nets": [
-     "instagram"
-    ]
-   },
-   {
-    "at": "2026-12-19T10:00:00",
-    "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/gta-vi-vs-real-life",
     "nets": [
      "youtube"
     ]
    },
    {
-    "at": "2026-12-19T10:05:00",
+    "at": "2026-12-18T19:00:00",
     "brand": "IBIZA",
-    "text": "",
+    "text": "ibizadj.app/viral/what-more-can-i-say-x-paint-the-town-red",
     "nets": [
-     "tiktok"
+     "twitter"
     ]
    }
   ],
