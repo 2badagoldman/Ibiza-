@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T00:58:49Z",
+ "checked": "2026-12-17T06:58:48Z",
  "brands": [
   {
    "id": "8616056",
@@ -7,28 +7,28 @@
    "ibiza": true,
    "published": 24,
    "failed": 9,
-   "pending": 41,
+   "pending": 37,
    "drafts": 0,
    "nets": {
     "youtube": {
      "published": 9,
      "failed": 0,
-     "pending": 11
+     "pending": 10
     },
     "tiktok": {
      "published": 0,
      "failed": 9,
-     "pending": 11
+     "pending": 10
     },
     "instagram": {
      "published": 9,
      "failed": 0,
-     "pending": 11
+     "pending": 10
     },
     "twitter": {
      "published": 6,
      "failed": 0,
-     "pending": 8
+     "pending": 7
     }
    },
    "reasons": [
@@ -36,11 +36,11 @@
      "why": "The post has high spamming risk.",
      "fix": "",
      "n": 9,
-     "last": "2026-12-16T13:05:00"
+     "last": "2026-12-16T19:05:00"
     }
    ],
-   "lastOk": "2026-12-16T13:10:00",
-   "lastFail": "2026-12-16T13:05:00",
+   "lastOk": "2026-12-16T19:10:00",
+   "lastFail": "2026-12-16T19:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -50,9 +50,14 @@
    "ibiza": false,
    "published": 0,
    "failed": 0,
-   "pending": 12,
+   "pending": 17,
    "drafts": 91,
    "nets": {
+    "twitter": {
+     "published": 0,
+     "failed": 0,
+     "pending": 5
+    },
     "bluesky": {
      "published": 0,
      "failed": 0,
@@ -92,6 +97,13 @@
   }
  ],
  "failures": [
+  {
+   "at": "2026-12-16T19:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": ""
+  },
   {
    "at": "2026-12-16T13:05:00",
    "brand": "IBIZA",
@@ -147,41 +159,9 @@
    "net": "tiktok",
    "why": "The post has high spamming risk.",
    "text": ""
-  },
-  {
-   "at": "2026-12-13T19:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": ""
   }
  ],
  "next": [
-  {
-   "at": "2026-12-16T19:00:00",
-   "brand": "IBIZA",
-   "text": "",
-   "nets": [
-    "youtube",
-    "twitter"
-   ]
-  },
-  {
-   "at": "2026-12-16T19:05:00",
-   "brand": "IBIZA",
-   "text": "",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-16T19:10:00",
-   "brand": "IBIZA",
-   "text": "",
-   "nets": [
-    "instagram"
-   ]
-  },
   {
    "at": "2026-12-17T10:00:00",
    "brand": "IBIZA",
@@ -321,7 +301,31 @@
    "nets": [
     "tiktok"
    ]
+  },
+  {
+   "at": "2026-12-18T19:10:00",
+   "brand": "IBIZA",
+   "text": "",
+   "nets": [
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-19T10:00:00",
+   "brand": "IBIZA",
+   "text": "",
+   "nets": [
+    "youtube"
+   ]
+  },
+  {
+   "at": "2026-12-19T10:05:00",
+   "brand": "IBIZA",
+   "text": "",
+   "nets": [
+    "tiktok"
+   ]
   }
  ],
- "pendingTotal": 53
+ "pendingTotal": 54
 }
