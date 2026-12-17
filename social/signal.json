@@ -1,34 +1,34 @@
 {
  "v": 1,
- "updated": "2026-12-17T06:58:48Z",
+ "updated": "2026-12-17T11:44:22Z",
  "sources": [
-  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 16 2026, via linked TikTok account)",
-  "Tokchart worldwide TikTok chart, Dec 16 2026 (videos/day + 7-day growth)",
+  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 17 2026, via linked TikTok account)",
+  "Tokchart worldwide TikTok chart, Dec 17 2026 (videos/day + 7-day growth)",
   "Billboard Hot 100 dated Dec 12 2026 (via NPR, Dec 10: Mariah back at #1; next chart recap not published yet)",
   "SocialPilot trending Instagram Reels audio, week of Dec 2-10 2026",
   "YouTube UK/US/Germany weekly songs charts, week ending Dec 3 2026 (via PPC Land)",
   "TikTok Year on TikTok 2026 top songs (Dec 4 2026)",
-  "IBIZA pulse branch song list (inApp check), Dec 16 2026",
-  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 9 - Dec 15 2026"
+  "IBIZA pulse branch song list (inApp check), Dec 17 2026",
+  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 10 - Dec 16 2026"
  ],
  "accounts": {
   "tiktok": {
-   "views": 826,
-   "views7": 93,
+   "views": 836,
+   "views7": 70,
    "followers": 5,
    "via": "Metricool IBIZA brand (views = post sum; TikTok slots since Dec 8 fail spam-risk)"
   },
   "instagram": {
    "views": 3795,
-   "views7": 1067,
+   "views7": 1058,
    "followers": 19,
    "via": "Metricool IBIZA brand"
   },
   "youtube": {
    "views": 2008,
-   "views7": 1424,
+   "views7": 911,
    "followers": 6,
-   "via": "Metricool IBIZA brand (Dec 14-15 views not in yet)"
+   "via": "Metricool IBIZA brand (Dec 15-16 views not in yet)"
   },
   "x": {
    "views": 0,
@@ -46,8 +46,89 @@
  "posts": [
   {
    "net": "instagram",
+   "title": "Round 2: Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat (Dec 16)",
+   "views": 51,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DhBUsPOAdj9/",
+   "slug": "denial-is-a-river-x-starboy"
+  },
+  {
+   "net": "instagram",
+   "title": "Repost: Doja Cat x Tate McRae, Say So meets Greedy (Dec 16)",
+   "views": 51,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DhBAHR-OZnw/",
+   "slug": "say-so-x-greedy"
+  },
+  {
+   "net": "instagram",
+   "title": "Repost: Doechii's Nissan Altima on Dua Lipa's Houdini beat (Dec 16)",
+   "views": 1,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/Dg_ZDkWOMaF/",
+   "slug": "nissan-altima-x-houdini"
+  },
+  {
+   "net": "instagram",
+   "title": "Repost: Kanye West's Stronger on Dua Lipa's Levitating (Dec 11)",
+   "views": 5,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/Dg0IGCQC2E7/",
+   "slug": "stronger-x-levitating"
+  },
+  {
+   "net": "tiktok",
+   "title": "Kendrick x Doja Cat: Not Like Us meets Paint The Town Red",
+   "views": 8,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716497699624717582",
+   "slug": "not-like-us-x-paint-the-town-red"
+  },
+  {
+   "net": "tiktok",
+   "title": "Doja Cat's Say So on J Hus's Militerian beat",
+   "views": 8,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716487590982978830",
+   "slug": "say-so-x-militerian"
+  },
+  {
+   "net": "tiktok",
+   "title": "GTA VI vs real life: can you tell which is which?",
+   "views": 7,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716493277205138701",
+   "slug": "gta-vi-vs-real-life"
+  },
+  {
+   "net": "tiktok",
+   "title": "GloRilla's TGIF on Central Cee's Doja beat",
+   "views": 4,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716495115505847566",
+   "slug": "tgif-x-doja"
+  },
+  {
+   "net": "tiktok",
+   "title": "L.A.X x Wizkid Go Low",
+   "views": 4,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.tiktok.com/@ibizagta6/video/7716492604740783374",
+   "slug": "go-low"
+  },
+  {
+   "net": "instagram",
    "title": "Repost: Watch Doja Cat turn into a GTA VI character (Dec 15)",
-   "views": 48,
+   "views": 53,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg-bVB_gWQx/",
@@ -56,7 +137,7 @@
   {
    "net": "instagram",
    "title": "Repost: L.A.X x Wizkid Go Low (Dec 15)",
-   "views": 7,
+   "views": 8,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg-v3GSgbJQ/",
@@ -65,7 +146,7 @@
   {
    "net": "instagram",
    "title": "Round 2: Doja Cat x Eminem, Kiss Me More meets Without Me (Dec 12)",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg1F37sB79z/",
@@ -74,7 +155,7 @@
   {
    "net": "instagram",
    "title": "Round 2: Rema's FUN on Master KG's Jerusalema (Dec 13)",
-   "views": 120,
+   "views": 122,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg5mUS1hDxz/",
@@ -83,7 +164,7 @@
   {
    "net": "instagram",
    "title": "Repost: GloRilla's TGIF on Central Cee's Doja beat (Dec 14)",
-   "views": 22,
+   "views": 23,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg6PeYdBZjm/",
@@ -92,7 +173,7 @@
   {
    "net": "instagram",
    "title": "Repost: Wizkid's Show You the Money beat under Young Jonn's Elumelu (Dec 14)",
-   "views": 13,
+   "views": 15,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg8LEJxMmMr/",
@@ -101,7 +182,7 @@
   {
    "net": "instagram",
    "title": "Repost: Kendrick Lamar's squabble up on Usher's Yeah! beat (Dec 13)",
-   "views": 5,
+   "views": 8,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg3qw2AKjA3/",
@@ -110,7 +191,7 @@
   {
    "net": "instagram",
    "title": "Repost: Megan Thee Stallion's Body on Drake's Nice For What (Dec 15)",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg80RFZBCCG/",
@@ -119,7 +200,7 @@
   {
    "net": "instagram",
    "title": "Repost: Hozier's Too Sweet on Dua Lipa's Houdini (Dec 14)",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg72lTkBlIj/",
@@ -128,7 +209,7 @@
   {
    "net": "instagram",
    "title": "Round 2: Shakira's Hips Don't Lie on Ayra Starr's Commas (Dec 13)",
-   "views": 117,
+   "views": 120,
    "likes": 3,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg5RrBkBDzq/",
@@ -369,7 +450,7 @@
   {
    "net": "instagram",
    "title": "Repost: Wizkid & Drake's Come Closer on Byron Messia's Talibans (Dec 12)",
-   "views": 37,
+   "views": 38,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg3BeJeNaYF/",
@@ -414,7 +495,7 @@
   {
    "net": "tiktok",
    "title": "Mariah x Feliz Navidad on ONE beat",
-   "views": 56,
+   "views": 57,
    "likes": 2,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716480387446213901",
@@ -513,7 +594,7 @@
   {
    "net": "instagram",
    "title": "Repost: Fireboy DML's Peru on Rema's Calm Down (Dec 11)",
-   "views": 46,
+   "views": 47,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg0crw_hHZ2/",
@@ -522,7 +603,7 @@
   {
    "net": "tiktok",
    "title": "Wizkid's Go Low verse on repeat for 60 seconds",
-   "views": 42,
+   "views": 44,
    "likes": 1,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716472029234416910",
@@ -594,7 +675,7 @@
   {
    "net": "instagram",
    "title": "Repost: Sabrina Carpenter's Taste on Kenya Grace's Strangers (Dec 11)",
-   "views": 29,
+   "views": 30,
    "likes": 2,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgyhFQihIHV/",
@@ -639,7 +720,7 @@
   {
    "net": "tiktok",
    "title": "Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say",
-   "views": 14,
+   "views": 15,
    "likes": 1,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716502683372309774",
@@ -648,7 +729,7 @@
   {
    "net": "tiktok",
    "title": "Doechii's Nissan Altima on Dua Lipa's Houdini beat",
-   "views": 19,
+   "views": 25,
    "likes": 1,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716505439726210317",
@@ -1025,7 +1106,7 @@
     "spotify",
     "instagram"
    ],
-   "note": "#1 Hot 100 (Dec 12 chart); #2 TikTok worldwide Dec 16 (+10K videos/day, +21% w/w); #1 YouTube US",
+   "note": "#1 Hot 100 (Dec 12 chart); #2 TikTok worldwide Dec 17 (+40K videos/day, +70% w/w); #1 YouTube US",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey"
   },
@@ -1038,7 +1119,7 @@
     "youtube",
     "spotify"
    ],
-   "note": "NEW #1 TikTok worldwide Dec 16 (+19K videos/day, +40% w/w); top-5 Hot 100; #3 YouTube US",
+   "note": "#1 TikTok worldwide Dec 17 for a 2nd day (+23K videos/day, +39% w/w); top-5 Hot 100; #3 YouTube US",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Last%20Christmas%20Wham!"
   },
@@ -1097,7 +1178,7 @@
     "instagram",
     "spotify"
    ],
-   "note": "#6 TikTok worldwide Dec 16 (+45K videos/day, +36% w/w)",
+   "note": "#8 TikTok worldwide Dec 17 (+24K videos/day, +9% w/w): cooling",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Boom%20Clap%20Charli%20xcx"
   },
@@ -1236,7 +1317,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#3 TikTok worldwide Dec 16 (+36K videos/day, +66% w/w)",
+   "note": "#3 TikTok worldwide Dec 17 (+43K videos/day, +51% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Cochita%20Consentida%20Nico%20Salas"
   },
@@ -1247,29 +1328,9 @@
     "tiktok",
     "spotify"
    ],
-   "note": "#4 TikTok worldwide Dec 16 (+47K videos/day, +56% w/w): most new videos/day in the top 10",
+   "note": "#4 TikTok worldwide Dec 17 (+49K videos/day, +45% w/w): most new videos/day in the top 10",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Alice%20Gdee"
-  },
-  {
-   "t": "Bonito, Bonito",
-   "a": "Thiago Navarro Music",
-   "on": [
-    "tiktok"
-   ],
-   "note": "#10 TikTok worldwide Dec 16 (+3K videos/day, +29% w/w)",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Bonito,%20Bonito%20Thiago%20Navarro%20Music"
-  },
-  {
-   "t": "Deixa Eu Te Chamar De Meu Amor",
-   "a": "Yasmin Sensação",
-   "on": [
-    "tiktok"
-   ],
-   "note": "Out of TikTok top 10 Dec 16 (was #10)",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Deixa%20Eu%20Te%20Chamar%20De%20Meu%20Amor%20Yasmin%20Sensação"
   },
   {
    "t": "Me Gan Gan",
@@ -1277,7 +1338,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "Up to #5 TikTok worldwide Dec 16 (+5K videos/day, +18% w/w)",
+   "note": "#5 TikTok worldwide Dec 17 (+25K videos/day, +57% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Me%20Gan%20Gan%20EF%20Moon"
   },
@@ -1287,8 +1348,8 @@
    "on": [
     "tiktok"
    ],
-   "note": "Up to #7 TikTok worldwide Dec 16 (+46K videos/day, +58% w/w)",
-   "inApp": false,
+   "note": "Out of TikTok top 10 Dec 17 (was #7); now on IBIZA decks",
+   "inApp": true,
    "url": "https://www.tiktok.com/search?q=Mohabbat%20Si%20Zamana%20Si"
   },
   {
@@ -1297,7 +1358,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "Back in at #9 TikTok worldwide Dec 16 (+39K videos/day, +82% w/w): fastest grower in the top 10",
+   "note": "#10 TikTok worldwide Dec 17 (+26K videos/day, +68% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Ishqa%20Dar-E-Nijaat"
   },
@@ -1307,9 +1368,19 @@
    "on": [
     "tiktok"
    ],
-   "note": "#8 TikTok worldwide Dec 16 (+15K videos/day, +82% w/w)",
+   "note": "#7 TikTok worldwide Dec 17 (+27K videos/day, +40% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=ULTI%20AGAD%20Grizzy%20Bub"
+  },
+  {
+   "t": "Demasiado Fanfarrón",
+   "a": "Prieto Gang",
+   "on": [
+    "tiktok"
+   ],
+   "note": "NEW #9 TikTok worldwide Dec 17 (+3K videos/day, +86% w/w): fastest grower in the top 10",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=Demasiado%20Fanfarron%20Prieto%20Gang"
   },
   {
    "t": "white xmas",
@@ -1370,12 +1441,6 @@
   },
   {
    "rank": 5,
-   "t": "Take Me (To The Moon)",
-   "a": "Ian Asher & D A N N Y",
-   "inApp": false
-  },
-  {
-   "rank": 6,
    "t": "I Think I Love You",
    "a": "Antonio Thomas",
    "inApp": false
@@ -1387,63 +1452,69 @@
    "inApp": false
   },
   {
-   "rank": 9,
-   "t": "AKON'S BEAUTIFUL DAY",
-   "a": "Akon",
+   "rank": 8,
+   "t": "Take Me (To The Moon)",
+   "a": "Ian Asher & D A N N Y",
    "inApp": false
   },
   {
    "rank": 10,
-   "t": "Red Room",
-   "a": "Hiatus Kaiyote",
-   "inApp": false
-  },
-  {
-   "rank": 11,
    "t": "相思種籽",
    "a": "田希仁",
    "inApp": false
   },
   {
-   "rank": 16,
-   "t": "Dame Tu Querer",
-   "a": "Ramon Chicharron",
+   "rank": 11,
+   "t": "AKON'S BEAUTIFUL DAY",
+   "a": "Akon",
+   "inApp": false
+  },
+  {
+   "rank": 12,
+   "t": "Red Room",
+   "a": "Hiatus Kaiyote",
    "inApp": false
   },
   {
    "rank": 17,
-   "t": "Double Apple",
-   "a": "David Cutter Music",
-   "inApp": false
-  },
-  {
-   "rank": 20,
    "t": "All Yours - Instrumental",
    "a": "Tyler Herwig",
    "inApp": false
   },
   {
-   "rank": 25,
+   "rank": 19,
+   "t": "Dame Tu Querer",
+   "a": "Ramon Chicharron",
+   "inApp": false
+  },
+  {
+   "rank": 21,
    "t": "Afternoon Jazz",
    "a": "Ember",
    "inApp": false
   },
   {
-   "rank": 26,
+   "rank": 23,
+   "t": "Double Apple",
+   "a": "David Cutter Music",
+   "inApp": false
+  },
+  {
+   "rank": 24,
    "t": "Mari-Mari",
    "a": "Benyamin S",
    "inApp": false
   },
   {
-   "rank": 27,
-   "t": "Christmas",
-   "a": "neozilla",
+   "rank": 26,
+   "t": "Jazz Blue",
+   "a": "Wallvas",
    "inApp": false
   },
   {
-   "rank": 30,
-   "t": "In My Own Mind",
-   "a": "Atomica Music",
+   "rank": 28,
+   "t": "Arise (Take 1)",
+   "a": "Neo Soul Acid Jazz Collective",
    "inApp": false
   }
  ],
