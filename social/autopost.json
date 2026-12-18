@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T00:59:06Z",
+ "checked": "2026-12-18T06:58:44Z",
  "brands": [
   {
    "id": "8616056",
@@ -7,28 +7,28 @@
    "ibiza": true,
    "published": 24,
    "failed": 9,
-   "pending": 30,
+   "pending": 26,
    "drafts": 0,
    "nets": {
     "youtube": {
      "published": 9,
      "failed": 0,
-     "pending": 8
+     "pending": 7
     },
     "tiktok": {
      "published": 0,
      "failed": 9,
-     "pending": 8
+     "pending": 7
     },
     "instagram": {
      "published": 9,
      "failed": 0,
-     "pending": 8
+     "pending": 7
     },
     "twitter": {
      "published": 6,
      "failed": 0,
-     "pending": 6
+     "pending": 5
     }
    },
    "reasons": [
@@ -36,11 +36,11 @@
      "why": "The post has high spamming risk.",
      "fix": "",
      "n": 9,
-     "last": "2026-12-17T13:05:00"
+     "last": "2026-12-17T19:05:00"
     }
    ],
-   "lastOk": "2026-12-17T13:10:00",
-   "lastFail": "2026-12-17T13:05:00",
+   "lastOk": "2026-12-17T19:10:00",
+   "lastFail": "2026-12-17T19:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -98,106 +98,74 @@
  ],
  "failures": [
   {
+   "at": "2026-12-17T19:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": ""
+  },
+  {
    "at": "2026-12-17T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "50 Cent's In Da Club on Big Dawgs"
+   "text": ""
   },
   {
    "at": "2026-12-17T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "21 Savage's redrum on Eminem's Till I Collapse"
+   "text": ""
   },
   {
    "at": "2026-12-16T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Megan Thee Stallion's Mamushi on Future's Like That"
+   "text": ""
   },
   {
    "at": "2026-12-16T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Doechii's DENIAL IS A RIVER on Starboy"
+   "text": ""
   },
   {
    "at": "2026-12-16T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Doja Cat x Tate McRae Say So meets Greedy"
+   "text": ""
   },
   {
    "at": "2026-12-15T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Doechii's Nissan Altima on Dua Lipa's Houdini beat"
+   "text": ""
   },
   {
    "at": "2026-12-15T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "L.A.X x Wizkid Go Low"
+   "text": ""
   },
   {
    "at": "2026-12-15T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Watch Doja Cat turn into a GTA VI character"
-  },
-  {
-   "at": "2026-12-14T19:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Megan Thee Stallion's Body on Drake's Nice For What"
+   "text": ""
   }
  ],
  "next": [
   {
-   "at": "2026-12-17T19:00:00",
-   "brand": "IBIZA",
-   "text": "Doja Cat's Say So on J Hus's Militerian ibizadj.app/viral/say-so-x-mi…",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-17T19:00:00",
-   "brand": "IBIZA",
-   "text": "Young Jonn x Wizkid: Elumelu on Show You The Money",
-   "nets": [
-    "twitter"
-   ]
-  },
-  {
-   "at": "2026-12-17T19:05:00",
-   "brand": "IBIZA",
-   "text": "Doja Cat's Say So on J Hus's Militerian",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-17T19:10:00",
-   "brand": "IBIZA",
-   "text": "Say So on Militerian ibizadj.app/viral/say-so-x-militerian",
-   "nets": [
-    "instagram"
-   ]
-  },
-  {
    "at": "2026-12-18T10:00:00",
    "brand": "IBIZA",
-   "text": "Busta Rhymes x Cardi B Break Ya Neck meets Up",
+   "text": "",
    "nets": [
     "youtube"
    ]
@@ -205,7 +173,7 @@
   {
    "at": "2026-12-18T10:05:00",
    "brand": "IBIZA",
-   "text": "Busta Rhymes x Cardi B Break Ya Neck meets Up",
+   "text": "",
    "nets": [
     "tiktok"
    ]
@@ -213,7 +181,7 @@
   {
    "at": "2026-12-18T10:10:00",
    "brand": "IBIZA",
-   "text": "Busta Rhymes x Cardi B Break Ya Neck meets Up",
+   "text": "",
    "nets": [
     "instagram"
    ]
@@ -221,23 +189,16 @@
   {
    "at": "2026-12-18T13:00:00",
    "brand": "IBIZA",
-   "text": "Doja Cat Paint The Town Red on What More Can I Say",
+   "text": "",
    "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-18T13:00:00",
-   "brand": "IBIZA",
-   "text": "Say So on Militerian",
-   "nets": [
+    "youtube",
     "twitter"
    ]
   },
   {
    "at": "2026-12-18T13:05:00",
    "brand": "IBIZA",
-   "text": "Doja Cat Paint The Town Red on What More Can I Say",
+   "text": "",
    "nets": [
     "tiktok"
    ]
@@ -245,7 +206,7 @@
   {
    "at": "2026-12-18T13:10:00",
    "brand": "IBIZA",
-   "text": "Doja Cat Paint The Town Red on What More Can I Say",
+   "text": "",
    "nets": [
     "instagram"
    ]
@@ -253,23 +214,16 @@
   {
    "at": "2026-12-18T19:00:00",
    "brand": "IBIZA",
-   "text": "GTA VI vs real life",
+   "text": "",
    "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-18T19:00:00",
-   "brand": "IBIZA",
-   "text": "Paint The Town Red on What More Can I Say",
-   "nets": [
+    "youtube",
     "twitter"
    ]
   },
   {
    "at": "2026-12-18T19:05:00",
    "brand": "IBIZA",
-   "text": "GTA VI vs real life",
+   "text": "",
    "nets": [
     "tiktok"
    ]
@@ -277,7 +231,7 @@
   {
    "at": "2026-12-18T19:10:00",
    "brand": "IBIZA",
-   "text": "GTA VI vs real life",
+   "text": "",
    "nets": [
     "instagram"
    ]
@@ -285,7 +239,7 @@
   {
    "at": "2026-12-19T10:00:00",
    "brand": "IBIZA",
-   "text": "Lil Wayne and 2Pac on Gangsta B*tch beat",
+   "text": "",
    "nets": [
     "youtube"
    ]
@@ -293,7 +247,7 @@
   {
    "at": "2026-12-19T10:05:00",
    "brand": "IBIZA",
-   "text": "Lil Wayne and 2Pac on Gangsta B*tch beat",
+   "text": "",
    "nets": [
     "tiktok"
    ]
@@ -301,7 +255,7 @@
   {
    "at": "2026-12-19T10:10:00",
    "brand": "IBIZA",
-   "text": "Lil Wayne and 2Pac on Gangsta B*tch beat",
+   "text": "",
    "nets": [
     "instagram"
    ]
@@ -309,19 +263,69 @@
   {
    "at": "2026-12-19T13:00:00",
    "brand": "IBIZA",
-   "text": "What if Doja Cat was in GTA VI?",
+   "text": "",
+   "nets": [
+    "youtube",
+    "twitter"
+   ]
+  },
+  {
+   "at": "2026-12-19T13:05:00",
+   "brand": "IBIZA",
+   "text": "",
+   "nets": [
+    "tiktok"
+   ]
+  },
+  {
+   "at": "2026-12-19T13:10:00",
+   "brand": "IBIZA",
+   "text": "",
+   "nets": [
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-19T19:00:00",
+   "brand": "IBIZA",
+   "text": "",
+   "nets": [
+    "youtube",
+    "twitter"
+   ]
+  },
+  {
+   "at": "2026-12-19T19:05:00",
+   "brand": "IBIZA",
+   "text": "",
+   "nets": [
+    "tiktok"
+   ]
+  },
+  {
+   "at": "2026-12-19T19:10:00",
+   "brand": "IBIZA",
+   "text": "",
+   "nets": [
+    "instagram"
+   ]
+  },
+  {
+   "at": "2026-12-20T10:00:00",
+   "brand": "IBIZA",
+   "text": "",
    "nets": [
     "youtube"
    ]
   },
   {
-   "at": "2026-12-19T13:00:00",
+   "at": "2026-12-20T10:05:00",
    "brand": "IBIZA",
-   "text": "Paint The Town Red x Not Like Us",
+   "text": "",
    "nets": [
-    "twitter"
+    "tiktok"
    ]
   }
  ],
- "pendingTotal": 47
+ "pendingTotal": 43
 }
