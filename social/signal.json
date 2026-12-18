@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-18T12:58:50Z",
+ "updated": "2026-12-18T18:58:42Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 18 2026, via linked TikTok account)",
   "Tokchart worldwide TikTok chart, Dec 18 2026 (videos/day + 7-day growth)",
@@ -1560,7 +1560,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-18T12:58:50Z",
+  "updated": "2026-12-18T18:58:42Z",
   "daily": [
    [
     "2026-12-05",
@@ -2281,7 +2281,7 @@
   }
  },
  "autopost": {
-  "checked": "2026-12-18T12:58:50Z",
+  "checked": "2026-12-18T18:58:42Z",
   "brands": [
    {
     "id": "8616056",
@@ -2289,23 +2289,23 @@
     "ibiza": true,
     "published": 24,
     "failed": 9,
-    "pending": 26,
+    "pending": 23,
     "drafts": 0,
     "nets": {
      "youtube": {
       "published": 9,
       "failed": 0,
-      "pending": 7
+      "pending": 6
      },
      "tiktok": {
       "published": 0,
       "failed": 9,
-      "pending": 7
+      "pending": 6
      },
      "instagram": {
       "published": 9,
       "failed": 0,
-      "pending": 7
+      "pending": 6
      },
      "twitter": {
       "published": 6,
@@ -2318,11 +2318,11 @@
       "why": "The post has high spamming risk.",
       "fix": "",
       "n": 9,
-      "last": "2026-12-17T19:05:00"
+      "last": "2026-12-18T10:05:00"
      }
     ],
-    "lastOk": "2026-12-17T19:10:00",
-    "lastFail": "2026-12-17T19:05:00",
+    "lastOk": "2026-12-18T10:10:00",
+    "lastFail": "2026-12-18T10:05:00",
     "status": "ok",
     "blocking": null
    },
@@ -2333,7 +2333,7 @@
     "published": 0,
     "failed": 0,
     "pending": 17,
-    "drafts": 77,
+    "drafts": 70,
     "nets": {
      "twitter": {
       "published": 0,
@@ -2380,6 +2380,13 @@
   ],
   "failures": [
    {
+    "at": "2026-12-18T10:05:00",
+    "brand": "IBIZA",
+    "net": "tiktok",
+    "why": "The post has high spamming risk.",
+    "text": "Break Ya Neck x Up"
+   },
+   {
     "at": "2026-12-17T19:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
@@ -2412,7 +2419,7 @@
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Denial x Starboy"
+    "text": "Denial Is A River x Starboy"
    },
    {
     "at": "2026-12-16T10:05:00",
@@ -2433,41 +2440,10 @@
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Go Low"
-   },
-   {
-    "at": "2026-12-15T10:05:00",
-    "brand": "IBIZA",
-    "net": "tiktok",
-    "why": "The post has high spamming risk.",
-    "text": "Doja GTA VI"
+    "text": "L.A.X × Wizkid Go Low"
    }
   ],
   "next": [
-   {
-    "at": "2026-12-18T10:00:00",
-    "brand": "IBIZA",
-    "text": "Break Ya Neck x Up",
-    "nets": [
-     "youtube"
-    ]
-   },
-   {
-    "at": "2026-12-18T10:05:00",
-    "brand": "IBIZA",
-    "text": "Break Ya Neck x Up",
-    "nets": [
-     "tiktok"
-    ]
-   },
-   {
-    "at": "2026-12-18T10:10:00",
-    "brand": "IBIZA",
-    "text": "Break Ya Neck x Up",
-    "nets": [
-     "instagram"
-    ]
-   },
    {
     "at": "2026-12-18T13:00:00",
     "brand": "IBIZA",
@@ -2535,7 +2511,7 @@
    {
     "at": "2026-12-19T10:00:00",
     "brand": "IBIZA",
-    "text": "Wayne x 2Pac",
+    "text": "Gangsta x Wayne x 2Pac",
     "nets": [
      "youtube"
     ]
@@ -2543,7 +2519,7 @@
    {
     "at": "2026-12-19T10:05:00",
     "brand": "IBIZA",
-    "text": "Wayne x 2Pac",
+    "text": "Gangsta x Wayne x 2Pac",
     "nets": [
      "tiktok"
     ]
@@ -2551,7 +2527,7 @@
    {
     "at": "2026-12-19T10:10:00",
     "brand": "IBIZA",
-    "text": "Wayne x 2Pac",
+    "text": "Gangsta x Wayne x 2Pac",
     "nets": [
      "instagram"
     ]
@@ -2605,8 +2581,32 @@
     "nets": [
      "instagram"
     ]
+   },
+   {
+    "at": "2026-12-20T10:00:00",
+    "brand": "IBIZA",
+    "text": "Go Low Wizkid v3",
+    "nets": [
+     "youtube"
+    ]
+   },
+   {
+    "at": "2026-12-20T10:05:00",
+    "brand": "IBIZA",
+    "text": "Go Low Wizkid v3",
+    "nets": [
+     "tiktok"
+    ]
+   },
+   {
+    "at": "2026-12-20T10:10:00",
+    "brand": "IBIZA",
+    "text": "Go Low Wizkid v3",
+    "nets": [
+     "instagram"
+    ]
    }
   ],
-  "pendingTotal": 43
+  "pendingTotal": 40
  }
 }
