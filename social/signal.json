@@ -1,34 +1,34 @@
 {
  "v": 1,
- "updated": "2026-12-18T06:58:44Z",
+ "updated": "2026-12-18T11:45:26Z",
  "sources": [
-  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 17 2026, via linked TikTok account)",
-  "Tokchart worldwide TikTok chart, Dec 17 2026 (videos/day + 7-day growth)",
-  "Billboard Hot 100 dated Dec 12 2026 (via NPR, Dec 10: Mariah back at #1; next chart recap not published yet)",
+  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 18 2026, via linked TikTok account)",
+  "Tokchart worldwide TikTok chart, Dec 18 2026 (videos/day + 7-day growth)",
+  "Billboard Hot 100 dated Dec 12 2026 (via NPR, Dec 10: Mariah back at #1; no newer recap found Dec 18)",
   "SocialPilot trending Instagram Reels audio, week of Dec 2-10 2026",
   "YouTube UK/US/Germany weekly songs charts, week ending Dec 3 2026 (via PPC Land)",
   "TikTok Year on TikTok 2026 top songs (Dec 4 2026)",
-  "IBIZA pulse branch song list (inApp check), Dec 17 2026",
-  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 10 - Dec 16 2026"
+  "IBIZA pulse branch song list (inApp check), Dec 18 2026 (pulse commit 708d685)",
+  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 11 - Dec 17 2026"
  ],
  "accounts": {
   "tiktok": {
-   "views": 836,
-   "views7": 70,
+   "views": 845,
+   "views7": 71,
    "followers": 5,
    "via": "Metricool IBIZA brand (views = post sum; TikTok slots since Dec 8 fail spam-risk)"
   },
   "instagram": {
    "views": 3795,
-   "views7": 1058,
+   "views7": 834,
    "followers": 19,
    "via": "Metricool IBIZA brand"
   },
   "youtube": {
    "views": 2008,
-   "views7": 911,
+   "views7": 346,
    "followers": 6,
-   "via": "Metricool IBIZA brand (Dec 15-16 views not in yet)"
+   "via": "Metricool IBIZA brand (Dec 16-17 views not in yet)"
   },
   "x": {
    "views": 0,
@@ -46,8 +46,44 @@
  "posts": [
   {
    "net": "instagram",
-   "title": "Round 2: Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat (Dec 16)",
+   "title": "Repost: Doja Cat's Say So on J Hus's Militerian beat (Dec 17)",
+   "views": 25,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DhEipNoR-Hq/",
+   "slug": "say-so-x-militerian"
+  },
+  {
+   "net": "instagram",
+   "title": "Repost: 21 Savage's redrum on Eminem's Till I Collapse (Dec 17)",
    "views": 51,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DhDk87ft3TI/",
+   "slug": "redrum-x-till-i-collapse"
+  },
+  {
+   "net": "instagram",
+   "title": "Repost: 50 Cent's In Da Club on Hanumankind's Big Dawgs beat (Dec 17)",
+   "views": 4,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DhD5c-LSiFg/",
+   "slug": "in-da-club-x-big-dawgs"
+  },
+  {
+   "net": "instagram",
+   "title": "Repost: Megan Thee Stallion's Mamushi on Future's Like That beat (Dec 16)",
+   "views": 31,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DhB92e9q_j1/",
+   "slug": "mamushi-x-like-that"
+  },
+  {
+   "net": "instagram",
+   "title": "Round 2: Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat (Dec 16)",
+   "views": 52,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DhBUsPOAdj9/",
@@ -56,7 +92,7 @@
   {
    "net": "instagram",
    "title": "Repost: Doja Cat x Tate McRae, Say So meets Greedy (Dec 16)",
-   "views": 51,
+   "views": 53,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DhBAHR-OZnw/",
@@ -65,7 +101,7 @@
   {
    "net": "instagram",
    "title": "Repost: Doechii's Nissan Altima on Dua Lipa's Houdini beat (Dec 16)",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg_ZDkWOMaF/",
@@ -128,7 +164,7 @@
   {
    "net": "instagram",
    "title": "Repost: Watch Doja Cat turn into a GTA VI character (Dec 15)",
-   "views": 53,
+   "views": 54,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg-bVB_gWQx/",
@@ -137,7 +173,7 @@
   {
    "net": "instagram",
    "title": "Repost: L.A.X x Wizkid Go Low (Dec 15)",
-   "views": 8,
+   "views": 9,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg-v3GSgbJQ/",
@@ -155,7 +191,7 @@
   {
    "net": "instagram",
    "title": "Round 2: Rema's FUN on Master KG's Jerusalema (Dec 13)",
-   "views": 122,
+   "views": 123,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg5mUS1hDxz/",
@@ -164,7 +200,7 @@
   {
    "net": "instagram",
    "title": "Repost: GloRilla's TGIF on Central Cee's Doja beat (Dec 14)",
-   "views": 23,
+   "views": 24,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg6PeYdBZjm/",
@@ -173,7 +209,7 @@
   {
    "net": "instagram",
    "title": "Repost: Wizkid's Show You the Money beat under Young Jonn's Elumelu (Dec 14)",
-   "views": 15,
+   "views": 16,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg8LEJxMmMr/",
@@ -191,7 +227,7 @@
   {
    "net": "instagram",
    "title": "Repost: Megan Thee Stallion's Body on Drake's Nice For What (Dec 15)",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg80RFZBCCG/",
@@ -200,7 +236,7 @@
   {
    "net": "instagram",
    "title": "Repost: Hozier's Too Sweet on Dua Lipa's Houdini (Dec 14)",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg72lTkBlIj/",
@@ -272,7 +308,7 @@
   {
    "net": "instagram",
    "title": "IBIZA x GTA VI loading screen: GloRilla x Central Cee on one beat",
-   "views": 226,
+   "views": 232,
    "likes": 7,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dgf6-bnO1vJ/",
@@ -423,7 +459,7 @@
   {
    "net": "instagram",
    "title": "Doja Cat x Eminem: Kiss Me More meets Without Me",
-   "views": 114,
+   "views": 115,
    "likes": 7,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpZcBtBJoM/",
@@ -432,7 +468,7 @@
   {
    "net": "tiktok",
    "title": "Last Christmas x All I Want For Christmas Is You on ONE beat",
-   "views": 113,
+   "views": 114,
    "likes": 1,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716470103881059597",
@@ -441,7 +477,7 @@
   {
    "net": "instagram",
    "title": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat",
-   "views": 110,
+   "views": 114,
    "likes": 4,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpVEbsta-X/",
@@ -486,7 +522,7 @@
   {
    "net": "instagram",
    "title": "What if Wizkid and Rema made Feel Alright together?",
-   "views": 57,
+   "views": 58,
    "likes": 3,
    "shares": 1,
    "url": "https://www.instagram.com/reel/Dgo8UVioYL6/",
@@ -603,7 +639,7 @@
   {
    "net": "tiktok",
    "title": "Wizkid's Go Low verse on repeat for 60 seconds",
-   "views": 44,
+   "views": 46,
    "likes": 1,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716472029234416910",
@@ -684,8 +720,8 @@
   {
    "net": "instagram",
    "title": "Tyla's Water on Chris Brown's Under The Influence",
-   "views": 32,
-   "likes": 1,
+   "views": 33,
+   "likes": 2,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpeC0LhgUn/",
    "slug": "water-x-under-the-influence"
@@ -729,7 +765,7 @@
   {
    "net": "tiktok",
    "title": "Doechii's Nissan Altima on Dua Lipa's Houdini beat",
-   "views": 25,
+   "views": 30,
    "likes": 1,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716505439726210317",
@@ -1106,7 +1142,7 @@
     "spotify",
     "instagram"
    ],
-   "note": "#1 Hot 100 (Dec 12 chart); #2 TikTok worldwide Dec 17 (+40K videos/day, +70% w/w); #1 YouTube US",
+   "note": "#1 Hot 100 (Dec 12 chart); #2 TikTok worldwide Dec 18 (+27K videos/day, +55% w/w); #1 YouTube US",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey"
   },
@@ -1119,9 +1155,20 @@
     "youtube",
     "spotify"
    ],
-   "note": "#1 TikTok worldwide Dec 17 for a 2nd day (+23K videos/day, +39% w/w); top-5 Hot 100; #3 YouTube US",
+   "note": "#1 TikTok worldwide Dec 18 for a 3rd day (+11K videos/day, +8% w/w); top-5 Hot 100; #3 YouTube US",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Last%20Christmas%20Wham!"
+  },
+  {
+   "t": "God's Plan",
+   "a": "Drake",
+   "on": [
+    "tiktok",
+    "spotify"
+   ],
+   "note": "NEW #8 TikTok worldwide Dec 18 (+30K videos/day, +66% w/w): 2018 classic back in a trend; not in the pulse list yet",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=Gods%20Plan%20Drake"
   },
   {
    "t": "Jingle Bell Rock",
@@ -1169,18 +1216,6 @@
    "note": "Out of TikTok top 10; #1 YouTube UK",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Babydoll%20Jamie%20Miller"
-  },
-  {
-   "t": "Boom Clap",
-   "a": "Charli xcx",
-   "on": [
-    "tiktok",
-    "instagram",
-    "spotify"
-   ],
-   "note": "#8 TikTok worldwide Dec 17 (+24K videos/day, +9% w/w): cooling",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Boom%20Clap%20Charli%20xcx"
   },
   {
    "t": "Choosin' Texas",
@@ -1317,7 +1352,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#3 TikTok worldwide Dec 17 (+43K videos/day, +51% w/w)",
+   "note": "#4 TikTok worldwide Dec 18 (+34K videos/day, +81% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Cochita%20Consentida%20Nico%20Salas"
   },
@@ -1328,7 +1363,7 @@
     "tiktok",
     "spotify"
    ],
-   "note": "#4 TikTok worldwide Dec 17 (+49K videos/day, +45% w/w): most new videos/day in the top 10",
+   "note": "#3 TikTok worldwide Dec 18 (+25K videos/day, +20% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Alice%20Gdee"
   },
@@ -1338,7 +1373,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#5 TikTok worldwide Dec 17 (+25K videos/day, +57% w/w)",
+   "note": "#6 TikTok worldwide Dec 18 (+13K videos/day, +60% w/w); new on Spotify chart",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Me%20Gan%20Gan%20EF%20Moon"
   },
@@ -1348,7 +1383,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "Out of TikTok top 10 Dec 17 (was #7); now on IBIZA decks",
+   "note": "Out of TikTok top 10 since Dec 17; on IBIZA decks",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Mohabbat%20Si%20Zamana%20Si"
   },
@@ -1358,7 +1393,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#10 TikTok worldwide Dec 17 (+26K videos/day, +68% w/w)",
+   "note": "#10 TikTok worldwide Dec 18 (+34K videos/day, +50% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Ishqa%20Dar-E-Nijaat"
   },
@@ -1368,19 +1403,19 @@
    "on": [
     "tiktok"
    ],
-   "note": "#7 TikTok worldwide Dec 17 (+27K videos/day, +40% w/w)",
+   "note": "#7 TikTok worldwide Dec 18 (+18K videos/day, +67% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=ULTI%20AGAD%20Grizzy%20Bub"
   },
   {
-   "t": "Demasiado Fanfarrón",
-   "a": "Prieto Gang",
+   "t": "BUMPIN",
+   "a": "SuaveRenzo & Muddy2Oppy",
    "on": [
     "tiktok"
    ],
-   "note": "NEW #9 TikTok worldwide Dec 17 (+3K videos/day, +86% w/w): fastest grower in the top 10",
-   "inApp": false,
-   "url": "https://www.tiktok.com/search?q=Demasiado%20Fanfarron%20Prieto%20Gang"
+   "note": "Back at #9 TikTok worldwide Dec 18 (+29K videos/day, +52% w/w)",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=BUMPIN%20SuaveRenzo%20%26%20Muddy2Oppy"
   },
   {
    "t": "white xmas",
@@ -1421,7 +1456,7 @@
     "instagram",
     "youtube"
    ],
-   "note": "IBIZA's teaser: 50 TikTok + 69 IG views; a top Facebook reel",
+   "note": "IBIZA's teaser: 50 TikTok + 70 IG views; a top Facebook reel",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Feel%20Alright%20Rema%20%26%20Wizkid"
   }
@@ -1441,78 +1476,78 @@
   },
   {
    "rank": 5,
-   "t": "I Think I Love You",
-   "a": "Antonio Thomas",
-   "inApp": false
-  },
-  {
-   "rank": 7,
-   "t": "I'm Gonna Do My Thing",
-   "a": "Royal Deluxe",
-   "inApp": false
-  },
-  {
-   "rank": 8,
    "t": "Take Me (To The Moon)",
    "a": "Ian Asher & D A N N Y",
    "inApp": false
   },
   {
-   "rank": 10,
-   "t": "相思種籽",
-   "a": "田希仁",
-   "inApp": false
-  },
-  {
-   "rank": 11,
-   "t": "AKON'S BEAUTIFUL DAY",
-   "a": "Akon",
-   "inApp": false
-  },
-  {
-   "rank": 12,
+   "rank": 8,
    "t": "Red Room",
    "a": "Hiatus Kaiyote",
    "inApp": false
   },
   {
-   "rank": 17,
+   "rank": 9,
+   "t": "AKON'S BEAUTIFUL DAY",
+   "a": "Akon",
+   "inApp": false
+  },
+  {
+   "rank": 11,
+   "t": "相思種籽",
+   "a": "田希仁",
+   "inApp": false
+  },
+  {
+   "rank": 12,
+   "t": "I'm Gonna Do My Thing",
+   "a": "Royal Deluxe",
+   "inApp": false
+  },
+  {
+   "rank": 14,
+   "t": "I Think I Love You",
+   "a": "Antonio Thomas",
+   "inApp": false
+  },
+  {
+   "rank": 16,
    "t": "All Yours - Instrumental",
    "a": "Tyler Herwig",
    "inApp": false
   },
   {
-   "rank": 19,
-   "t": "Dame Tu Querer",
-   "a": "Ramon Chicharron",
-   "inApp": false
-  },
-  {
-   "rank": 21,
+   "rank": 18,
    "t": "Afternoon Jazz",
    "a": "Ember",
    "inApp": false
   },
   {
    "rank": 23,
+   "t": "Dame Tu Querer",
+   "a": "Ramon Chicharron",
+   "inApp": false
+  },
+  {
+   "rank": 24,
    "t": "Double Apple",
    "a": "David Cutter Music",
    "inApp": false
   },
   {
-   "rank": 24,
-   "t": "Mari-Mari",
-   "a": "Benyamin S",
-   "inApp": false
-  },
-  {
-   "rank": 26,
+   "rank": 25,
    "t": "Jazz Blue",
    "a": "Wallvas",
    "inApp": false
   },
   {
-   "rank": 28,
+   "rank": 26,
+   "t": "Mari-Mari",
+   "a": "Benyamin S",
+   "inApp": false
+  },
+  {
+   "rank": 27,
    "t": "Arise (Take 1)",
    "a": "Neo Soul Acid Jazz Collective",
    "inApp": false
