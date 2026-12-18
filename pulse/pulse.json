@@ -1,8 +1,11 @@
 {
  "v": 1,
- "week": "2026-12-17",
- "next": "2026-12-18",
+ "week": "2026-12-18",
+ "next": "2026-12-19",
  "sources": [
+  "Spotify daily charts via kworb, read Dec 18 via web: Nigeria Dec 17 (EF Moon Me Gan Gan #1, BNXN If You Like #2, Terry Apala Mushin #3, Olamide Jaiye #4, Asake Gratitude #5; Mr Eazi Sugar Daddy +13, Blaqbonez PRESSURE $$$ +5, Seyi Vibez VOLUME +5; Zinoleesky Loner -12, Tempoe -6), US Dec 16 (Christmas top 21, Nat King Cole Deck The Hall +9, Eartha Kitt +4, Pentatonix +4; VOGUE #22, Choosin' Texas #23, the cure +1), Global Dec 16 (Wham! #1; Sia Snowman #5, BbY WOW #9, Bruno Mars Locked out of Heaven +29, Anuel AA Vuelve +16, Arctic Monkeys +10, Malcolm Todd +8, SIENNA SPIRO +8, Shawn Mendes +7, Olivia Dean Man I Need +6, Dominic Fike Babydoll +5; Djo -25, Katy Perry -12)",
+  "tokchart TikTok worldwide Dec 18 2026 (Wham!, Mariah +55%, GDEE Alice, Cochita Consentida +80%, Hridoy Amar Bangladesh (skipped: Victory Day seasonal), EF Moon Me Gan Gan +60%, Grizzy Bub ULTI AGAD +67%, Drake God's Plan +66% (added), SuaveRenzo & Muddy2Oppy BUMPIN +52%, Ishqa)",
+  "IBIZA /api/pulse?op=report Dec 18 21:50 UTC: chart heat per lane (adds Drake Marvins Room, Squash Shame On You, Post Malone I Had Some Help, Herencia De Grandes Ya Borracho, Moy Bobadilla Tus Mentiras, Ozuna Se Preparó, Siri Xander Pesamale, Stray Kids Irreplaceable); crowd plays afrobeats 162, ibiza 66, china 37, india 30, hsm 28; no tune-outs or hooked songs yet. Lizzy's Chrome was connected but not needed (kworb/tokchart read via web; Billboard Dec 19 chart already in)",
   "Spotify daily charts via kworb, read Dec 17 via web (Lizzy's Chrome not connected): Nigeria Dec 15 (EF Moon Me Gan Gan #1, BNXN If You Like #2, Terry Apala Mushin #3, INFERNO #4; Hotkeed & Zlatan Baba +40, Mr Eazi Sugar Daddy +35, BNXN/Kizz Daniel/Seyi Vibez GWAGWALADA +35, ODUMODUBLVCK & Victony PITY THIS BOY +30, 30BG Oh Bebe +27, Asake Nzaza +10; Asake Remember -10, Burna Boy 23 -7, FOLA attention! -7), US Dec 15 (Christmas top 18; VOGUE #19, the cure, stupid song +4, Housewife +4, Mr. Brightside +5; climbers sombr My Body Isn't Ready +9, Drake Headlines +15, J. Cole No Role Modelz +8, Olivia Dean The Christmas Song +9), Global Dec 15 (Wham! #1; Ashe #5, BbY WOW #9, Jamie Miller Babydoll +3 to #12, Neton Vega Olimpo +6, Fuerza Regida Suzuki +6; Anuel AA Vuelve +30, Es de Tejas +35, KAROL G Si Antes +31, Sean Paul No Lie +20, Danny Ocean Me Rehúso +14)",
   "tokchart TikTok worldwide Dec 17 2026 (Wham!, Mariah, Cochita Consentida, GDEE Alice, EF Moon Me Gan Gan, Hridoy Amar Bangladesh (skipped: Victory Day seasonal), Grizzy Bub ULTI AGAD, Boom Clap, Prieto Gang Demasiado Fanfarrón +86% new, Ishqa back in top 10 (still unresolved on Deezer, kept cool))",
   "IBIZA /api/pulse?op=report Dec 17 21:50 UTC: chart heat per lane (adds Banjaare Bairan, Aditya Rikhari Sahiba, for KING & COUNTRY what if i told you?); crowd plays afrobeats 167, ibiza 69, china 38, india 31, hsm 29; no tune-outs or hooked songs yet; Jack Harlow MOTION still unresolved -> cool",
@@ -61,16 +64,6 @@
     "st": "new"
    },
    {
-    "a": "TxC, Davido & Zlatan",
-    "t": "Nakupenda",
-    "st": "new"
-   },
-   {
-    "a": "BNXN",
-    "t": "Online",
-    "st": "new"
-   },
-   {
     "a": "Hotkeed & Zlatan",
     "t": "Baba",
     "st": "new"
@@ -84,6 +77,16 @@
     "a": "ODUMODUBLVCK & Victony",
     "t": "PITY THIS BOY",
     "st": "new"
+   },
+   {
+    "a": "TxC, Davido & Zlatan",
+    "t": "Nakupenda",
+    "st": "hot"
+   },
+   {
+    "a": "BNXN",
+    "t": "Online",
+    "st": "hot"
    },
    {
     "a": "Zlatan, Shoday & Peruzzi",
@@ -113,11 +116,6 @@
    {
     "a": "FOLA",
     "t": "swagged out",
-    "st": "hot"
-   },
-   {
-    "a": "Tempoe",
-    "t": "LISTEN TO MY VOICE",
     "st": "hot"
    },
    {
@@ -369,6 +367,11 @@
     "a": "30BG",
     "t": "Oh Bebe",
     "st": "hot"
+   },
+   {
+    "a": "Tempoe",
+    "t": "LISTEN TO MY VOICE",
+    "st": "core"
    },
    {
     "a": "FOLA",
@@ -692,29 +695,14 @@
   ],
   "hiphop": [
    {
-    "a": "Don Toliver",
-    "t": "Are You In Love?",
+    "a": "Drake",
+    "t": "God's Plan",
     "st": "new"
    },
    {
-    "a": "Don Toliver & Ye",
-    "t": "New Life",
-    "st": "new"
-   },
-   {
-    "a": "Don Toliver & The-Dream",
-    "t": "2 Much $",
-    "st": "new"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "Donchella",
-    "st": "new"
-   },
-   {
-    "a": "Don Toliver & YoungBoy Never Broke Again",
-    "t": "Creme Brulee",
-    "st": "new"
+    "a": "Drake",
+    "t": "Marvins Room",
+    "st": "hot"
    },
    {
     "a": "Drake, Don Toliver & Yebba",
@@ -847,6 +835,31 @@
     "st": "hot"
    },
    {
+    "a": "Don Toliver",
+    "t": "Are You In Love?",
+    "st": "core"
+   },
+   {
+    "a": "Don Toliver & Ye",
+    "t": "New Life",
+    "st": "core"
+   },
+   {
+    "a": "Don Toliver & The-Dream",
+    "t": "2 Much $",
+    "st": "core"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "Donchella",
+    "st": "core"
+   },
+   {
+    "a": "Don Toliver & YoungBoy Never Broke Again",
+    "t": "Creme Brulee",
+    "st": "core"
+   },
+   {
     "a": "Kanye West",
     "t": "Out Of My Mind",
     "st": "core"
@@ -918,16 +931,6 @@
    }
   ],
   "rnb": [
-   {
-    "a": "Don Toliver & Usher",
-    "t": "Company, Pt. 4",
-    "st": "new"
-   },
-   {
-    "a": "Don Toliver & SAILORR",
-    "t": "Surreal",
-    "st": "new"
-   },
    {
     "a": "OMAH LAY",
     "t": "Bad Influence",
@@ -1004,6 +1007,26 @@
     "st": "hot"
    },
    {
+    "a": "Bill Withers",
+    "t": "Lovely Day",
+    "st": "core"
+   },
+   {
+    "a": "Whitney Houston",
+    "t": "I Wanna Dance with Somebody (Who Loves Me)",
+    "st": "core"
+   },
+   {
+    "a": "Don Toliver & Usher",
+    "t": "Company, Pt. 4",
+    "st": "core"
+   },
+   {
+    "a": "Don Toliver & SAILORR",
+    "t": "Surreal",
+    "st": "core"
+   },
+   {
     "a": "Ravyn Lenae",
     "t": "Love Me Not",
     "st": "core"
@@ -1060,6 +1083,11 @@
    }
   ],
   "pop": [
+   {
+    "a": "Bruno Mars",
+    "t": "Locked out of Heaven",
+    "st": "new"
+   },
    {
     "a": "sombr",
     "t": "My Body Isn't Ready",
@@ -1123,11 +1151,6 @@
    {
     "a": "FINNEAS",
     "t": "My Moon My Man",
-    "st": "hot"
-   },
-   {
-    "a": "Katy Perry",
-    "t": "The One That Got Away",
     "st": "hot"
    },
    {
@@ -1286,6 +1309,21 @@
     "st": "hot"
    },
    {
+    "a": "Arctic Monkeys",
+    "t": "I Wanna Be Yours",
+    "st": "hot"
+   },
+   {
+    "a": "Dominic Fike",
+    "t": "Babydoll",
+    "st": "hot"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "The One That Got Away",
+    "st": "core"
+   },
+   {
     "a": "Carly Rae Jepsen",
     "t": "Run Away With Me",
     "st": "core"
@@ -1311,11 +1349,6 @@
     "st": "core"
    },
    {
-    "a": "Arctic Monkeys",
-    "t": "I Wanna Be Yours",
-    "st": "core"
-   },
-   {
     "a": "Billie Eilish",
     "t": "BIRDS OF A FEATHER",
     "st": "core"
@@ -1338,11 +1371,6 @@
    {
     "a": "Taylor Swift",
     "t": "The Fate of Ophelia",
-    "st": "core"
-   },
-   {
-    "a": "Dominic Fike",
-    "t": "Babydoll",
     "st": "core"
    },
    {
@@ -1568,6 +1596,11 @@
     "st": "hot"
    },
    {
+    "a": "Post Malone & Morgan Wallen",
+    "t": "I Had Some Help",
+    "st": "core"
+   },
+   {
     "a": "Ella Langley & Riley Green",
     "t": "you look like you love me",
     "st": "core"
@@ -1602,17 +1635,17 @@
    {
     "a": "Anuel AA",
     "t": "Vuelve",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Myke Towers & Rauw Alejandro",
     "t": "Tremendo Desastre",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "KAROL G",
     "t": "Coleccionando Heridas",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Ozuna & De La Rose",
@@ -1732,11 +1765,6 @@
   ],
   "reggaeton": [
    {
-    "a": "Anuel AA",
-    "t": "Vuelve",
-    "st": "new"
-   },
-   {
     "a": "Myke Towers & Rauw Alejandro",
     "t": "Tremendo Desastre",
     "st": "new"
@@ -1750,6 +1778,11 @@
     "a": "Bulin 47",
     "t": "Dame Hombro",
     "st": "new"
+   },
+   {
+    "a": "Anuel AA",
+    "t": "Vuelve",
+    "st": "hot"
    },
    {
     "a": "Ozuna & De La Rose",
@@ -1815,9 +1848,24 @@
     "a": "El Bogueto, Anuel AA, Fuerza Regida & Yung Beef",
     "t": "Cuando No Era Cantante RMX",
     "st": "hot"
+   },
+   {
+    "a": "Ozuna",
+    "t": "Se Preparó",
+    "st": "core"
    }
   ],
   "regional": [
+   {
+    "a": "Moy Bobadilla",
+    "t": "Tus Mentiras",
+    "st": "new"
+   },
+   {
+    "a": "Herencia De Grandes",
+    "t": "Ya Borracho",
+    "st": "new"
+   },
    {
     "a": "Fuerza Regida",
     "t": "Sentimental",
@@ -2070,22 +2118,22 @@
    {
     "a": "Andy Williams",
     "t": "Happy Holiday / The Holiday Season",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Dean Martin",
     "t": "Silver Bells",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Olivia Dean",
     "t": "The Christmas Song",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "John Legend",
     "t": "What Christmas Means to Me",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "The Jackson 5",
@@ -2419,6 +2467,16 @@
    }
   ],
   "tiktok": [
+   {
+    "a": "Squash",
+    "t": "Shame On You",
+    "st": "new"
+   },
+   {
+    "a": "Drake",
+    "t": "God's Plan",
+    "st": "new"
+   },
    {
     "a": "Mr Eazi",
     "t": "Sugar Daddy",
@@ -2799,6 +2857,11 @@
   ],
   "kpop": [
    {
+    "a": "Stray Kids",
+    "t": "Irreplaceable",
+    "st": "new"
+   },
+   {
     "a": "ILLIT",
     "t": "You're Under Arrest",
     "st": "new"
@@ -2962,6 +3025,11 @@
    }
   ],
   "bollywood": [
+   {
+    "a": "Siri Xander",
+    "t": "Pesamale",
+    "st": "new"
+   },
    {
     "a": "Anirudh Ravichander",
     "t": "One Sun One Moon",
@@ -3232,6 +3300,12 @@
   ],
   "all": [
    {
+    "a": "Bruno Mars",
+    "t": "Locked out of Heaven",
+    "st": "new",
+    "via": "pop"
+   },
+   {
     "a": "sombr",
     "t": "My Body Isn't Ready",
     "st": "new",
@@ -3274,57 +3348,51 @@
     "via": "pop"
    },
    {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
+    "a": "Drake",
+    "t": "God's Plan",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Drake",
+    "t": "Marvins Room",
     "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "Are You In Love?",
-    "st": "new",
     "via": "hiphop"
    },
    {
-    "a": "Don Toliver & Ye",
-    "t": "New Life",
-    "st": "new",
+    "a": "Drake, Don Toliver & Yebba",
+    "t": "Cold Shoulder",
+    "st": "hot",
     "via": "hiphop"
    },
    {
-    "a": "Don Toliver & The-Dream",
-    "t": "2 Much $",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "Donchella",
-    "st": "new",
+    "a": "Monaleo",
+    "t": "Parking Lot Pimpin",
+    "st": "hot",
     "via": "hiphop"
    },
    {
     "a": "Andy Williams",
     "t": "Happy Holiday / The Holiday Season",
-    "st": "new",
+    "st": "hot",
     "via": "christmas"
    },
    {
     "a": "Dean Martin",
     "t": "Silver Bells",
-    "st": "new",
+    "st": "hot",
     "via": "christmas"
    },
    {
     "a": "Olivia Dean",
     "t": "The Christmas Song",
-    "st": "new",
+    "st": "hot",
     "via": "christmas"
    },
    {
     "a": "John Legend",
     "t": "What Christmas Means to Me",
-    "st": "new",
+    "st": "hot",
     "via": "christmas"
    },
    {
@@ -3352,19 +3420,25 @@
     "via": "afrobeats"
    },
    {
-    "a": "TxC, Davido & Zlatan",
-    "t": "Nakupenda",
+    "a": "Hotkeed & Zlatan",
+    "t": "Baba",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "BNXN",
-    "t": "Online",
+    "a": "BNXN, Kizz Daniel & Seyi Vibez",
+    "t": "GWAGWALADA",
     "st": "new",
     "via": "afrobeats"
    }
   ],
   "ibiza": [
+   {
+    "a": "Bruno Mars",
+    "t": "Locked out of Heaven",
+    "st": "new",
+    "via": "pop"
+   },
    {
     "a": "sombr",
     "t": "My Body Isn't Ready",
@@ -3396,12 +3470,6 @@
     "via": "pop"
    },
    {
-    "a": "Justice & The Weeknd",
-    "t": "My Only Vice",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
     "a": "Sonny Fodera & Becky Hill",
     "t": "Say Something",
     "st": "new",
@@ -3426,6 +3494,18 @@
     "via": "house"
    },
    {
+    "a": "Squash",
+    "t": "Shame On You",
+    "st": "new",
+    "via": "tiktok"
+   },
+   {
+    "a": "Drake",
+    "t": "God's Plan",
+    "st": "new",
+    "via": "tiktok"
+   },
+   {
     "a": "Mr Eazi",
     "t": "Sugar Daddy",
     "st": "new",
@@ -3438,31 +3518,25 @@
     "via": "tiktok"
    },
    {
-    "a": "Yasmin Sensação",
-    "t": "Deixa Eu Te Chamar De Meu Amor",
-    "st": "hot",
-    "via": "tiktok"
-   },
-   {
-    "a": "SuaveRenzo & Muddy2Oppy",
-    "t": "BUMPIN",
-    "st": "hot",
-    "via": "tiktok"
-   },
-   {
-    "a": "TxC, Davido & Zlatan",
-    "t": "Nakupenda",
+    "a": "Hotkeed & Zlatan",
+    "t": "Baba",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "BNXN",
-    "t": "Online",
+    "a": "BNXN, Kizz Daniel & Seyi Vibez",
+    "t": "GWAGWALADA",
     "st": "new",
     "via": "afrobeats"
    }
   ],
   "y2026": [
+   {
+    "a": "Bruno Mars",
+    "t": "Locked out of Heaven",
+    "st": "new",
+    "via": "pop"
+   },
    {
     "a": "sombr",
     "t": "My Body Isn't Ready",
@@ -3518,39 +3592,33 @@
     "via": "pop"
    },
    {
-    "a": "GDEE",
-    "t": "Alice",
+    "a": "Drake",
+    "t": "God's Plan",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Drake",
+    "t": "Marvins Room",
     "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "Are You In Love?",
-    "st": "new",
     "via": "hiphop"
    },
    {
-    "a": "Don Toliver & Ye",
-    "t": "New Life",
-    "st": "new",
+    "a": "Drake, Don Toliver & Yebba",
+    "t": "Cold Shoulder",
+    "st": "hot",
     "via": "hiphop"
    },
    {
-    "a": "Don Toliver & The-Dream",
-    "t": "2 Much $",
-    "st": "new",
+    "a": "Monaleo",
+    "t": "Parking Lot Pimpin",
+    "st": "hot",
     "via": "hiphop"
    },
    {
-    "a": "Don Toliver",
-    "t": "Donchella",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Don Toliver & YoungBoy Never Broke Again",
-    "t": "Creme Brulee",
-    "st": "new",
+    "a": "Rich The Kid & Rema",
+    "t": "When I Go",
+    "st": "hot",
     "via": "hiphop"
    },
    {
@@ -3574,17 +3642,23 @@
    {
     "a": "Anuel AA",
     "t": "Vuelve",
-    "st": "new",
+    "st": "hot",
     "via": "latin"
    },
    {
     "a": "Myke Towers & Rauw Alejandro",
     "t": "Tremendo Desastre",
-    "st": "new",
+    "st": "hot",
     "via": "latin"
    }
   ],
   "usa": [
+   {
+    "a": "Bruno Mars",
+    "t": "Locked out of Heaven",
+    "st": "new",
+    "via": "pop"
+   },
    {
     "a": "sombr",
     "t": "My Body Isn't Ready",
@@ -3628,44 +3702,38 @@
     "via": "pop"
    },
    {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
+    "a": "Drake",
+    "t": "God's Plan",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Drake",
+    "t": "Marvins Room",
     "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "Are You In Love?",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Don Toliver & Ye",
-    "t": "New Life",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Don Toliver & The-Dream",
-    "t": "2 Much $",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "Donchella",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Don Toliver & YoungBoy Never Broke Again",
-    "t": "Creme Brulee",
-    "st": "new",
     "via": "hiphop"
    },
    {
     "a": "Drake, Don Toliver & Yebba",
     "t": "Cold Shoulder",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
+    "a": "Monaleo",
+    "t": "Parking Lot Pimpin",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
+    "a": "Rich The Kid & Rema",
+    "t": "When I Go",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
+    "a": "Travis Scott",
+    "t": "RHYNO",
     "st": "hot",
     "via": "hiphop"
    },
@@ -3700,20 +3768,20 @@
     "via": "country"
    },
    {
-    "a": "Don Toliver & Usher",
-    "t": "Company, Pt. 4",
-    "st": "new",
-    "via": "rnb"
-   },
-   {
-    "a": "Don Toliver & SAILORR",
-    "t": "Surreal",
-    "st": "new",
-    "via": "rnb"
-   },
-   {
     "a": "OMAH LAY",
     "t": "Bad Influence",
+    "st": "hot",
+    "via": "rnb"
+   },
+   {
+    "a": "Jhené Aiko & Kendrick Lamar",
+    "t": "So Good",
+    "st": "hot",
+    "via": "rnb"
+   },
+   {
+    "a": "Season 25",
+    "t": "Shotta's.",
     "st": "hot",
     "via": "rnb"
    }
