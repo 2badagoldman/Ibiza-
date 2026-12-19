@@ -1,29 +1,29 @@
 {
- "checked": "2026-12-19T12:58:34Z",
+ "checked": "2026-12-19T18:58:36Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 24,
-   "failed": 9,
-   "pending": 15,
+   "published": 26,
+   "failed": 10,
+   "pending": 12,
    "drafts": 0,
    "nets": {
     "youtube": {
-     "published": 9,
+     "published": 10,
      "failed": 0,
-     "pending": 4
+     "pending": 3
     },
     "tiktok": {
      "published": 0,
-     "failed": 9,
-     "pending": 4
+     "failed": 10,
+     "pending": 3
     },
     "instagram": {
-     "published": 9,
+     "published": 10,
      "failed": 0,
-     "pending": 4
+     "pending": 3
     },
     "twitter": {
      "published": 6,
@@ -35,12 +35,12 @@
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 9,
-     "last": "2026-12-18T19:05:00"
+     "n": 10,
+     "last": "2026-12-19T10:05:00"
     }
    ],
-   "lastOk": "2026-12-18T19:10:00",
-   "lastFail": "2026-12-18T19:05:00",
+   "lastOk": "2026-12-19T10:10:00",
+   "lastFail": "2026-12-19T10:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -98,107 +98,97 @@
  ],
  "failures": [
   {
+   "at": "2026-12-19T10:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Lil Wayne and 2Pac on Additup's Gangsta B*tch beat"
+  },
+  {
    "at": "2026-12-18T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "GTA VI vs real life"
   },
   {
    "at": "2026-12-18T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say"
   },
   {
    "at": "2026-12-18T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Busta Rhymes × Cardi B: Break Ya Neck meets Up"
   },
   {
    "at": "2026-12-17T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Doja Cat's Say So on J Hus's Militerian beat"
   },
   {
    "at": "2026-12-17T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat"
   },
   {
    "at": "2026-12-17T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "21 Savage's redrum on Eminem's Till I Collapse"
   },
   {
    "at": "2026-12-16T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Megan Thee Stallion's Mamushi on Future's Like That beat"
   },
   {
    "at": "2026-12-16T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat"
   },
   {
    "at": "2026-12-16T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": ""
+   "text": "Doja Cat × Tate McRae: Say So meets Greedy"
   }
  ],
  "next": [
   {
-   "at": "2026-12-19T10:00:00",
+   "at": "2026-12-19T13:00:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "What if Doja Cat was in GTA VI?",
    "nets": [
     "youtube"
    ]
   },
   {
-   "at": "2026-12-19T10:05:00",
-   "brand": "IBIZA",
-   "text": "",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-19T10:10:00",
-   "brand": "IBIZA",
-   "text": "",
-   "nets": [
-    "instagram"
-   ]
-  },
-  {
    "at": "2026-12-19T13:00:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Doja Cat: Paint The Town Red × Not Like Us",
    "nets": [
-    "youtube",
     "twitter"
    ]
   },
   {
    "at": "2026-12-19T13:05:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "What if Doja Cat was in GTA VI?",
    "nets": [
     "tiktok"
    ]
@@ -206,7 +196,7 @@
   {
    "at": "2026-12-19T13:10:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "What if Doja Cat was in GTA VI?",
    "nets": [
     "instagram"
    ]
@@ -214,7 +204,7 @@
   {
    "at": "2026-12-19T19:00:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Central Cee × GloRilla in GTA VI",
    "nets": [
     "youtube",
     "twitter"
@@ -223,7 +213,7 @@
   {
    "at": "2026-12-19T19:05:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Central Cee × GloRilla in GTA VI",
    "nets": [
     "tiktok"
    ]
@@ -231,7 +221,7 @@
   {
    "at": "2026-12-19T19:10:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Central Cee × GloRilla in GTA VI",
    "nets": [
     "instagram"
    ]
@@ -239,7 +229,7 @@
   {
    "at": "2026-12-20T10:00:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Wizkid's Go Low verse on repeat for 60 seconds",
    "nets": [
     "youtube"
    ]
@@ -247,7 +237,7 @@
   {
    "at": "2026-12-20T10:05:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Wizkid's Go Low verse on repeat for 60 seconds",
    "nets": [
     "tiktok"
    ]
@@ -255,7 +245,7 @@
   {
    "at": "2026-12-20T10:10:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Wizkid's Go Low verse on repeat for 60 seconds",
    "nets": [
     "instagram"
    ]
@@ -263,7 +253,7 @@
   {
    "at": "2026-12-20T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "",
+   "text": "Astra built me 5 New Year apps tonight, free",
    "nets": [
     "twitter"
    ]
@@ -271,7 +261,7 @@
   {
    "at": "2026-12-20T13:00:00",
    "brand": "IBIZA",
-   "text": "",
+   "text": "Wizkid × L.A.X: Go Low",
    "nets": [
     "twitter"
    ]
@@ -279,7 +269,7 @@
   {
    "at": "2026-12-21T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "",
+   "text": "Every year I write the same 3 resolutions.",
    "nets": [
     "twitter"
    ]
@@ -287,7 +277,7 @@
   {
    "at": "2026-12-23T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "",
+   "text": "Write a letter to who you'll be on Dec 31, 2027.",
    "nets": [
     "twitter"
    ]
@@ -295,9 +285,16 @@
   {
    "at": "2026-12-26T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "",
+   "text": "Kim had $310 in holiday returns",
    "nets": [
-    "bluesky",
+    "bluesky"
+   ]
+  },
+  {
+   "at": "2026-12-26T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "Kim had $310 in holiday returns. The deadlines passed.",
+   "nets": [
     "facebook",
     "instagram",
     "tiktok",
@@ -308,7 +305,7 @@
   {
    "at": "2026-12-27T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "",
+   "text": "Every January: I'll save more this year.",
    "nets": [
     "twitter"
    ]
@@ -316,7 +313,7 @@
   {
    "at": "2026-12-29T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "",
+   "text": "2027: couch to half marathon.",
    "nets": [
     "twitter"
    ]
@@ -324,7 +321,7 @@
   {
    "at": "2026-12-30T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "",
+   "text": "Rachel's reset lasted 6 days.",
    "nets": [
     "facebook",
     "instagram",
@@ -335,5 +332,5 @@
    ]
   }
  ],
- "pendingTotal": 32
+ "pendingTotal": 29
 }
