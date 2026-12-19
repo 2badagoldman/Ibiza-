@@ -1,8 +1,11 @@
 {
  "v": 1,
- "week": "2026-12-18",
- "next": "2026-12-19",
+ "week": "2026-12-19",
+ "next": "2026-12-20",
  "sources": [
+  "Spotify daily charts via kworb, read Dec 19 via web: Nigeria Dec 17 (EF Moon Me Gan Gan #1, BNXN If You Like #2, Terry Apala Mushin #3, Olamide Jaiye #4, Asake Gratitude #5; Mr Eazi Sugar Daddy +13, Blaqbonez PRESSURE $$$ +5, Seyi Vibez VOLUME +5 / DIAMONDS +4; Zinoleesky Loner -12 (3rd straight fall -> cool), FOLA swagged out -5), US Dec 17 (Christmas top 26, Elvis Blue Christmas +6, John Lennon +5; Choosin' Texas -4, VOGUE -6, Justice Flower In A Hurricane -7), Global Dec 17 (Wham! #1; SIENNA SPIRO The End Of The World +30, Chuck Berry Run Rudolph Run +17, Shakin' Stevens +8, Band Aid +9; Justice -5, VOGUE -5)",
+  "tokchart TikTok worldwide Dec 19 2026 (Mariah, Wham!, GDEE Alice, Cochita Consentida, Grizzy Bub ULTI AGAD +66%, EF Moon Me Gan Gan +89%, P.M. Dawn Set Adrift On Memory Bliss +19% (added), Prieto Gang Demasiado Fanfarron +87%, DJ fidel Sayangku Cintaku Manisku (skipped: regional Indonesian), SuaveRenzo & Muddy2Oppy BUMPIN)",
+  "IBIZA /api/pulse?op=report Dec 19 21:50 UTC: chart heat per lane (Seyi Vibez Akpan Akpari Remix on Afrobeats, BTS Into the Sun on K-pop, FA FA FA 100 on Bollywood); crowd plays afrobeats 157, ibiza 64, china 36, india 29, hsm 27; no tune-outs or hooked songs yet. Lizzy's Chrome not checked (kworb/tokchart read via web)",
   "Spotify daily charts via kworb, read Dec 18 via web: Nigeria Dec 17 (EF Moon Me Gan Gan #1, BNXN If You Like #2, Terry Apala Mushin #3, Olamide Jaiye #4, Asake Gratitude #5; Mr Eazi Sugar Daddy +13, Blaqbonez PRESSURE $$$ +5, Seyi Vibez VOLUME +5; Zinoleesky Loner -12, Tempoe -6), US Dec 16 (Christmas top 21, Nat King Cole Deck The Hall +9, Eartha Kitt +4, Pentatonix +4; VOGUE #22, Choosin' Texas #23, the cure +1), Global Dec 16 (Wham! #1; Sia Snowman #5, BbY WOW #9, Bruno Mars Locked out of Heaven +29, Anuel AA Vuelve +16, Arctic Monkeys +10, Malcolm Todd +8, SIENNA SPIRO +8, Shawn Mendes +7, Olivia Dean Man I Need +6, Dominic Fike Babydoll +5; Djo -25, Katy Perry -12)",
   "tokchart TikTok worldwide Dec 18 2026 (Wham!, Mariah +55%, GDEE Alice, Cochita Consentida +80%, Hridoy Amar Bangladesh (skipped: Victory Day seasonal), EF Moon Me Gan Gan +60%, Grizzy Bub ULTI AGAD +67%, Drake God's Plan +66% (added), SuaveRenzo & Muddy2Oppy BUMPIN +52%, Ishqa)",
   "IBIZA /api/pulse?op=report Dec 18 21:50 UTC: chart heat per lane (adds Drake Marvins Room, Squash Shame On You, Post Malone I Had Some Help, Herencia De Grandes Ya Borracho, Moy Bobadilla Tus Mentiras, Ozuna Se Preparó, Siri Xander Pesamale, Stray Kids Irreplaceable); crowd plays afrobeats 162, ibiza 66, china 37, india 30, hsm 28; no tune-outs or hooked songs yet. Lizzy's Chrome was connected but not needed (kworb/tokchart read via web; Billboard Dec 19 chart already in)",
@@ -64,19 +67,29 @@
     "st": "new"
    },
    {
+    "a": "Seyi Vibez",
+    "t": "DIAMONDS",
+    "st": "new"
+   },
+   {
+    "a": "Seyi Vibez",
+    "t": "Akpan Akpari (Remix)",
+    "st": "new"
+   },
+   {
     "a": "Hotkeed & Zlatan",
     "t": "Baba",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "BNXN, Kizz Daniel & Seyi Vibez",
     "t": "GWAGWALADA",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "ODUMODUBLVCK & Victony",
     "t": "PITY THIS BOY",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "TxC, Davido & Zlatan",
@@ -111,11 +124,6 @@
    {
     "a": "No Limit",
     "t": "Hello",
-    "st": "hot"
-   },
-   {
-    "a": "FOLA",
-    "t": "swagged out",
     "st": "hot"
    },
    {
@@ -369,6 +377,11 @@
     "st": "hot"
    },
    {
+    "a": "FOLA",
+    "t": "swagged out",
+    "st": "core"
+   },
+   {
     "a": "Tempoe",
     "t": "LISTEN TO MY VOICE",
     "st": "core"
@@ -441,7 +454,7 @@
    {
     "a": "Zinoleesky & Kizz Daniel",
     "t": "Loner",
-    "st": "core"
+    "st": "cool"
    },
    {
     "a": "Zinoleesky",
@@ -461,9 +474,14 @@
   ],
   "yoruba": [
    {
+    "a": "Seyi Vibez",
+    "t": "DIAMONDS",
+    "st": "new"
+   },
+   {
     "a": "Hotkeed & Zlatan",
     "t": "Baba",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "Zlatan, Shoday & Peruzzi",
@@ -563,7 +581,7 @@
    {
     "a": "Zinoleesky & Kizz Daniel",
     "t": "Loner",
-    "st": "core"
+    "st": "cool"
    },
    {
     "a": "Zinoleesky",
@@ -932,6 +950,11 @@
   ],
   "rnb": [
    {
+    "a": "P.M. Dawn",
+    "t": "Set Adrift On Memory Bliss",
+    "st": "new"
+   },
+   {
     "a": "OMAH LAY",
     "t": "Bad Influence",
     "st": "hot"
@@ -1184,11 +1207,6 @@
     "st": "hot"
    },
    {
-    "a": "Justice, Tame Impala & SZA",
-    "t": "Flower In A Hurricane",
-    "st": "hot"
-   },
-   {
     "a": "Olivia Rodrigo",
     "t": "the cure",
     "st": "hot"
@@ -1317,6 +1335,11 @@
     "a": "Dominic Fike",
     "t": "Babydoll",
     "st": "hot"
+   },
+   {
+    "a": "Justice, Tame Impala & SZA",
+    "t": "Flower In A Hurricane",
+    "st": "core"
    },
    {
     "a": "Katy Perry",
@@ -2488,6 +2511,11 @@
     "st": "new"
    },
    {
+    "a": "P.M. Dawn",
+    "t": "Set Adrift On Memory Bliss",
+    "st": "new"
+   },
+   {
     "a": "Yasmin Sensação",
     "t": "Deixa Eu Te Chamar De Meu Amor",
     "st": "hot"
@@ -2598,11 +2626,6 @@
     "st": "hot"
    },
    {
-    "a": "Justice, Tame Impala & SZA",
-    "t": "Flower In A Hurricane",
-    "st": "hot"
-   },
-   {
     "a": "EF Moon",
     "t": "Me Gan Gan",
     "st": "hot"
@@ -2611,6 +2634,11 @@
     "a": "Fuerza Regida",
     "t": "Suzuki",
     "st": "hot"
+   },
+   {
+    "a": "Justice, Tame Impala & SZA",
+    "t": "Flower In A Hurricane",
+    "st": "core"
    },
    {
     "a": "Carly Rae Jepsen",
@@ -2864,17 +2892,17 @@
    {
     "a": "ILLIT",
     "t": "You're Under Arrest",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "IVE",
     "t": "Looks Can Kill",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "ENHYPEN",
     "t": "I Want You",
-    "st": "new"
+    "st": "hot"
    },
    {
     "a": "NMIXX",
@@ -2934,6 +2962,11 @@
    {
     "a": "Hearts2Hearts",
     "t": "RUDE!",
+    "st": "hot"
+   },
+   {
+    "a": "BTS",
+    "t": "Into the Sun",
     "st": "hot"
    },
    {
@@ -3031,44 +3064,44 @@
     "st": "new"
    },
    {
-    "a": "Anirudh Ravichander",
-    "t": "One Sun One Moon",
-    "st": "new"
-   },
-   {
-    "a": "Sai Abhyankkar",
-    "t": "Radhimaa",
-    "st": "new"
-   },
-   {
-    "a": "Yo Yo Honey Singh",
-    "t": "Insomaniac Insomaniac",
-    "st": "new"
-   },
-   {
-    "a": "Sushin Shyam & Yung Raja",
-    "t": "Killin' 'em",
-    "st": "new"
-   },
-   {
-    "a": "Tony Kakkar",
-    "t": "Akhiyan Unplugged",
-    "st": "new"
-   },
-   {
     "a": "Navjot Ahuja",
     "t": "Khat",
-    "st": "new"
-   },
-   {
-    "a": "Sai Abhyankkar",
-    "t": "FA FA FA",
     "st": "new"
    },
    {
     "a": "Banjaare",
     "t": "Bairan",
     "st": "new"
+   },
+   {
+    "a": "Anirudh Ravichander",
+    "t": "One Sun One Moon",
+    "st": "hot"
+   },
+   {
+    "a": "Sai Abhyankkar",
+    "t": "Radhimaa",
+    "st": "hot"
+   },
+   {
+    "a": "Yo Yo Honey Singh",
+    "t": "Insomaniac Insomaniac",
+    "st": "hot"
+   },
+   {
+    "a": "Sushin Shyam & Yung Raja",
+    "t": "Killin' 'em",
+    "st": "hot"
+   },
+   {
+    "a": "Tony Kakkar",
+    "t": "Akhiyan Unplugged",
+    "st": "hot"
+   },
+   {
+    "a": "Sai Abhyankkar",
+    "t": "FA FA FA",
+    "st": "hot"
    },
    {
     "a": "Anirudh Ravichander",
@@ -3420,14 +3453,14 @@
     "via": "afrobeats"
    },
    {
-    "a": "Hotkeed & Zlatan",
-    "t": "Baba",
+    "a": "Seyi Vibez",
+    "t": "DIAMONDS",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "BNXN, Kizz Daniel & Seyi Vibez",
-    "t": "GWAGWALADA",
+    "a": "Seyi Vibez",
+    "t": "Akpan Akpari (Remix)",
     "st": "new",
     "via": "afrobeats"
    }
@@ -3518,14 +3551,14 @@
     "via": "tiktok"
    },
    {
-    "a": "Hotkeed & Zlatan",
-    "t": "Baba",
+    "a": "Seyi Vibez",
+    "t": "DIAMONDS",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "BNXN, Kizz Daniel & Seyi Vibez",
-    "t": "GWAGWALADA",
+    "a": "Seyi Vibez",
+    "t": "Akpan Akpari (Remix)",
     "st": "new",
     "via": "afrobeats"
    }
@@ -3768,6 +3801,12 @@
     "via": "country"
    },
    {
+    "a": "P.M. Dawn",
+    "t": "Set Adrift On Memory Bliss",
+    "st": "new",
+    "via": "rnb"
+   },
+   {
     "a": "OMAH LAY",
     "t": "Bad Influence",
     "st": "hot",
@@ -3776,12 +3815,6 @@
    {
     "a": "Jhené Aiko & Kendrick Lamar",
     "t": "So Good",
-    "st": "hot",
-    "via": "rnb"
-   },
-   {
-    "a": "Season 25",
-    "t": "Shotta's.",
     "st": "hot",
     "via": "rnb"
    }
