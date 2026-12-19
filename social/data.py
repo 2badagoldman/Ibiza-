@@ -14,29 +14,31 @@ Fields:
 import json, datetime
 NOW = datetime.datetime.utcnow().replace(microsecond=0).isoformat() + "Z"
 SOURCES = [
-  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 18 2026, via linked TikTok account)",
-  "Tokchart worldwide TikTok chart, Dec 18 2026 (videos/day + 7-day growth)",
-  "Billboard Hot 100 dated Dec 12 2026 (via NPR, Dec 10: Mariah back at #1; no newer recap found Dec 18)",
+  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 19 2026, via linked TikTok account)",
+  "Tokchart worldwide TikTok chart, Dec 19 2026 (videos/day + 7-day growth)",
+  "Billboard Hot 100 dated Dec 12 2026 (via NPR, Dec 10: Mariah back at #1; no newer recap found Dec 19)",
   "SocialPilot trending Instagram Reels audio, week of Dec 2-10 2026",
   "YouTube UK/US/Germany weekly songs charts, week ending Dec 3 2026 (via PPC Land)",
   "TikTok Year on TikTok 2026 top songs (Dec 4 2026)",
-  "IBIZA pulse branch song list (inApp check), Dec 18 2026 (pulse commit 708d685)",
-  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 11 - Dec 17 2026",
+  "IBIZA pulse branch song list (inApp check), Dec 19 2026 (pulse commit bf54e97)",
+  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 12 - Dec 18 2026",
 ]
-ACCOUNTS = {   # IBIZA's own accounts, Metricool brand "IBIZA" (8616056); views7 = Dec 11 - Dec 17 2026, views = best total seen
-  "tiktok": {"views": 845, "views7": 71, "followers": 5, "via": "Metricool IBIZA brand (views = post sum; TikTok slots since Dec 8 fail spam-risk)"},
-  "instagram": {"views": 3795, "views7": 834, "followers": 19, "via": "Metricool IBIZA brand"},
-  "youtube": {"views": 2008, "views7": 346, "followers": 6, "via": "Metricool IBIZA brand (Dec 16-17 views not in yet)"},
+ACCOUNTS = {   # IBIZA's own accounts, Metricool brand "IBIZA" (8616056); views7 = Dec 12 - Dec 18 2026, views = best total seen
+  "tiktok": {"views": 845, "views7": 64, "followers": 6, "via": "Metricool IBIZA brand (views = post sum; TikTok slots since Dec 8 fail spam-risk)"},
+  "instagram": {"views": 3795, "views7": 764, "followers": 20, "via": "Metricool IBIZA brand"},
+  "youtube": {"views": 2008, "views7": 120, "followers": 6, "via": "Metricool IBIZA brand (Dec 17-18 views not in yet)"},
   "x": {"views": 0, "views7": 0, "followers": 2, "via": "Metricool IBIZA brand"},
 }
 _TT = "https://www.tiktok.com/@ibizagta6/video/"
 _IG = "https://www.instagram.com/reel/"
 P = lambda net, title, views, likes, shares, url, slug=None: dict({"net": net, "title": title, "views": views, "likes": likes, "shares": shares, "url": url}, **({"slug": slug} if slug else {}))
 POSTS = [
-  P('instagram', "Repost: Doja Cat's Say So on J Hus's Militerian beat (Dec 17)", 25, 1, 0, _IG + 'DhEipNoR-Hq/', 'say-so-x-militerian'),
-  P('instagram', "Repost: 21 Savage's redrum on Eminem's Till I Collapse (Dec 17)", 51, 1, 0, _IG + 'DhDk87ft3TI/', 'redrum-x-till-i-collapse'),
-  P('instagram', "Repost: 50 Cent's In Da Club on Hanumankind's Big Dawgs beat (Dec 17)", 4, 0, 0, _IG + 'DhD5c-LSiFg/', 'in-da-club-x-big-dawgs'),
-  P('instagram', "Repost: Megan Thee Stallion's Mamushi on Future's Like That beat (Dec 16)", 31, 0, 0, _IG + 'DhB92e9q_j1/', 'mamushi-x-like-that'),
+  P('instagram', "Repost: Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say (Dec 18)", 50, 1, 0, _IG + 'DhGePsBxCjM/', 'what-more-can-i-say-x-paint-the-town-red'),
+  P('instagram', "Repost: Busta Rhymes x Cardi B, Break Ya Neck meets Up (Dec 18)", 11, 0, 0, _IG + 'DhGJpnPAORR/', 'break-ya-neck-x-up'),
+  P('instagram', "Repost: Doja Cat's Say So on J Hus's Militerian beat (Dec 17)", 31, 1, 0, _IG + 'DhEipNoR-Hq/', 'say-so-x-militerian'),
+  P('instagram', "Repost: 21 Savage's redrum on Eminem's Till I Collapse (Dec 17)", 52, 1, 0, _IG + 'DhDk87ft3TI/', 'redrum-x-till-i-collapse'),
+  P('instagram', "Repost: 50 Cent's In Da Club on Hanumankind's Big Dawgs beat (Dec 17)", 8, 1, 0, _IG + 'DhD5c-LSiFg/', 'in-da-club-x-big-dawgs'),
+  P('instagram', "Repost: Megan Thee Stallion's Mamushi on Future's Like That beat (Dec 16)", 32, 0, 0, _IG + 'DhB92e9q_j1/', 'mamushi-x-like-that'),
   P('instagram', "Round 2: Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat (Dec 16)", 52, 0, 0, _IG + 'DhBUsPOAdj9/', 'denial-is-a-river-x-starboy'),
   P('instagram', "Repost: Doja Cat x Tate McRae, Say So meets Greedy (Dec 16)", 53, 1, 0, _IG + 'DhBAHR-OZnw/', 'say-so-x-greedy'),
   P('instagram', "Repost: Doechii's Nissan Altima on Dua Lipa's Houdini beat (Dec 16)", 2, 0, 0, _IG + 'Dg_ZDkWOMaF/', 'nissan-altima-x-houdini'),
@@ -118,9 +120,10 @@ POSTS = [
 S = lambda t, a, on, note, inApp, q=None: {"t": t, "a": a, "on": on, "note": note, "inApp": inApp,
   "url": "https://www.tiktok.com/search?q=" + (q or (t + " " + a)).replace(" ", "%20").replace("&", "%26")}
 SONGS = [
-  S('All I Want for Christmas Is You', 'Mariah Carey', ["tiktok", "youtube", "spotify", "instagram"], '#1 Hot 100 (Dec 12 chart); #2 TikTok worldwide Dec 18 (+27K videos/day, +55% w/w); #1 YouTube US', True),
-  S('Last Christmas', 'Wham!', ["tiktok", "instagram", "youtube", "spotify"], '#1 TikTok worldwide Dec 18 for a 3rd day (+11K videos/day, +8% w/w); top-5 Hot 100; #3 YouTube US', True),
-  S("God's Plan", 'Drake', ["tiktok", "spotify"], 'NEW #8 TikTok worldwide Dec 18 (+30K videos/day, +66% w/w): 2018 classic back in a trend; not in the pulse list yet', False, 'Gods Plan Drake'),
+  S('All I Want for Christmas Is You', 'Mariah Carey', ["tiktok", "youtube", "spotify", "instagram"], '#1 Hot 100 (Dec 12 chart); back to #1 TikTok worldwide Dec 19 (+60% w/w); #1 YouTube US', True),
+  S('Last Christmas', 'Wham!', ["tiktok", "instagram", "youtube", "spotify"], '#2 TikTok worldwide Dec 19 (+45K videos/day, +23% w/w) after 3 days at #1; top-5 Hot 100; #3 YouTube US', True),
+  S('Set Adrift On Memory Bliss', 'P.M. Dawn', ["tiktok"], 'NEW #7 TikTok worldwide Dec 19 (+49K videos/day, +19% w/w): 1991 classic back in a trend; not on IBIZA decks yet', False),
+  S("God's Plan", 'Drake', ["tiktok", "spotify"], 'Hit #8 TikTok worldwide Dec 18 (+66% w/w), out of top 10 Dec 19; now on IBIZA decks', True, 'Gods Plan Drake'),
   S('Jingle Bell Rock', 'Bobby Helms', ["tiktok", "youtube", "spotify"], 'Up to #2 Hot 100 (Dec 12 chart)', True),
   S("Rockin' Around The Christmas Tree", 'Brenda Lee', ["youtube", "tiktok", "spotify"], 'Top-5 Hot 100; #5 YouTube US', True),
   S("It's the Most Wonderful Time of the Year", 'Andy Williams', ["youtube", "spotify"], 'Ties all-time peak at #5 Hot 100', True, 'Most Wonderful Time of the Year Andy Williams'),
@@ -136,19 +139,18 @@ SONGS = [
   S('hate that i made you love me', 'Ariana Grande', ["tiktok", "spotify"], '#1 TikTok song of 2026', True),
   S('Raindance', 'Dave & Tems', ["tiktok", "spotify"], '#2 TikTok song of 2026', True),
   S('Golden', 'HUNTR/X (KPop Demon Hunters)', ["youtube", "spotify"], '#8 YouTube US', True, 'Golden KPop Demon Hunters'),
-  S('Cochita Consentida', 'Nico Salas', ["tiktok"], '#4 TikTok worldwide Dec 18 (+34K videos/day, +81% w/w)', True),
-  S('Alice', 'Gdee', ["tiktok", "spotify"], '#3 TikTok worldwide Dec 18 (+25K videos/day, +20% w/w)', True),
-  S('Me Gan Gan', 'EF Moon', ["tiktok"], '#6 TikTok worldwide Dec 18 (+13K videos/day, +60% w/w); new on Spotify chart', True),
-  S('Mohabbat Si Zamana Si (Female)', 'zunro studio', ["tiktok"], 'Out of TikTok top 10 since Dec 17; on IBIZA decks', True, 'Mohabbat Si Zamana Si'),
-  S('Ishqa (From Dar-E-Nijaat)', 'Nabeel Shaukat Ali, Naveed Nashad & Osaf Fateh Ali Khan', ["tiktok"], '#10 TikTok worldwide Dec 18 (+34K videos/day, +50% w/w)', True, 'Ishqa Dar-E-Nijaat'),
-  S('ULTI AGAD', 'Grizzy Bub', ["tiktok"], '#7 TikTok worldwide Dec 18 (+18K videos/day, +67% w/w)', True),
-  S('BUMPIN', 'SuaveRenzo & Muddy2Oppy', ["tiktok"], 'Back at #9 TikTok worldwide Dec 18 (+29K videos/day, +52% w/w)', True),
+  S('Cochita Consentida', 'Nico Salas', ["tiktok"], '#4 TikTok worldwide Dec 19 (+5K videos/day, +9% w/w): cooling', True),
+  S('Alice', 'Gdee', ["tiktok", "spotify"], '#3 TikTok worldwide Dec 19 (+17K videos/day, +61% w/w)', True),
+  S('Me Gan Gan', 'EF Moon', ["tiktok"], '#6 TikTok worldwide Dec 19 (+25K videos/day, +89% w/w); new on Spotify chart', True),
+  S('Demasiado Fanfarrón', 'Prieto Gang', ["tiktok"], 'Back at #8 TikTok worldwide Dec 19 (+26K videos/day, +87% w/w); on IBIZA decks', True),
+  S('ULTI AGAD', 'Grizzy Bub', ["tiktok"], 'Up to #5 TikTok worldwide Dec 19 (+48K videos/day, +66% w/w)', True),
+  S('BUMPIN', 'SuaveRenzo & Muddy2Oppy', ["tiktok"], '#10 TikTok worldwide Dec 19 (+38K videos/day, +35% w/w)', True),
   S('white xmas', 'Sabrina Carpenter', ["instagram", "tiktok"], 'Peak Reels audio (~145K Reels): holiday sales + giveaways', False, 'white xmas Sabrina Carpenter'),
   S('You Make My Dreams (Come True)', 'Daryl Hall & John Oates', ["instagram"], 'Peak Reels audio (~984K Reels): celebrations + openings', False),
   S('Vogue', 'Madonna', ["instagram"], 'Rising Reels audio (~113K Reels): outfit + salon posts', False, 'Vogue Madonna'),
   S('Feel Alright', 'Rema & Wizkid', ["tiktok", "instagram", "youtube"], "IBIZA's teaser: 50 TikTok + 70 IG views; a top Facebook reel", True),
 ]
-_SND = [(1, 'Sunset in Girona', 'Noah Preminger & Max Light'), (3, 'final wish', 'dreem'), (5, 'Take Me (To The Moon)', 'Ian Asher & D A N N Y'), (8, 'Red Room', 'Hiatus Kaiyote'), (9, "AKON'S BEAUTIFUL DAY", 'Akon'), (11, '相思種籽', '田希仁'), (12, "I'm Gonna Do My Thing", 'Royal Deluxe'), (14, 'I Think I Love You', 'Antonio Thomas'), (16, 'All Yours - Instrumental', 'Tyler Herwig'), (18, 'Afternoon Jazz', 'Ember'), (23, 'Dame Tu Querer', 'Ramon Chicharron'), (24, 'Double Apple', 'David Cutter Music'), (25, 'Jazz Blue', 'Wallvas'), (26, 'Mari-Mari', 'Benyamin S'), (27, 'Arise (Take 1)', 'Neo Soul Acid Jazz Collective')]
+_SND = [(1, 'Sunset in Girona', 'Noah Preminger & Max Light'), (4, 'final wish', 'dreem'), (8, '相思種籽', '田希仁'), (9, 'Take Me (To The Moon)', 'Ian Asher & D A N N Y'), (12, "AKON'S BEAUTIFUL DAY", 'Akon'), (13, 'Red Room', 'Hiatus Kaiyote'), (14, "I'm Gonna Do My Thing", 'Royal Deluxe'), (16, 'All Yours - Instrumental', 'Tyler Herwig'), (17, 'Afternoon Jazz', 'Ember'), (18, 'I Think I Love You', 'Antonio Thomas'), (19, 'Dame Tu Querer', 'Ramon Chicharron'), (20, 'Double Apple', 'David Cutter Music'), (25, 'Arise (Take 1)', 'Neo Soul Acid Jazz Collective'), (26, 'Jazz Blue', 'Wallvas'), (27, 'Mari-Mari', 'Benyamin S')]
 SOUNDS = [{"rank": r, "t": t, "a": a, "inApp": False} for r, t, a in _SND]   # top 15 music tracks (sound effects/stock jingles skipped)
 # Facebook page (Ibizadj) + auto-post health from Metricool: social/mc_build.py writes facebook.json + autopost.json
 import os
