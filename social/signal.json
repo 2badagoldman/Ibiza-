@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-18T18:58:42Z",
+ "updated": "2026-12-19T00:59:03Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 18 2026, via linked TikTok account)",
   "Tokchart worldwide TikTok chart, Dec 18 2026 (videos/day + 7-day growth)",
@@ -1560,7 +1560,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-18T18:58:42Z",
+  "updated": "2026-12-19T00:59:03Z",
   "daily": [
    [
     "2026-12-05",
@@ -2281,7 +2281,7 @@
   }
  },
  "autopost": {
-  "checked": "2026-12-18T18:58:42Z",
+  "checked": "2026-12-19T00:59:03Z",
   "brands": [
    {
     "id": "8616056",
@@ -2289,28 +2289,28 @@
     "ibiza": true,
     "published": 24,
     "failed": 9,
-    "pending": 23,
+    "pending": 19,
     "drafts": 0,
     "nets": {
      "youtube": {
       "published": 9,
       "failed": 0,
-      "pending": 6
+      "pending": 5
      },
      "tiktok": {
       "published": 0,
       "failed": 9,
-      "pending": 6
+      "pending": 5
      },
      "instagram": {
       "published": 9,
       "failed": 0,
-      "pending": 6
+      "pending": 5
      },
      "twitter": {
       "published": 6,
       "failed": 0,
-      "pending": 5
+      "pending": 4
      }
     },
     "reasons": [
@@ -2318,11 +2318,11 @@
       "why": "The post has high spamming risk.",
       "fix": "",
       "n": 9,
-      "last": "2026-12-18T10:05:00"
+      "last": "2026-12-18T13:05:00"
      }
     ],
-    "lastOk": "2026-12-18T10:10:00",
-    "lastFail": "2026-12-18T10:05:00",
+    "lastOk": "2026-12-18T13:10:00",
+    "lastFail": "2026-12-18T13:05:00",
     "status": "ok",
     "blocking": null
    },
@@ -2333,7 +2333,7 @@
     "published": 0,
     "failed": 0,
     "pending": 17,
-    "drafts": 70,
+    "drafts": 63,
     "nets": {
      "twitter": {
       "published": 0,
@@ -2380,6 +2380,13 @@
   ],
   "failures": [
    {
+    "at": "2026-12-18T13:05:00",
+    "brand": "IBIZA",
+    "net": "tiktok",
+    "why": "The post has high spamming risk.",
+    "text": "Paint The Town Red x What More Can I Say"
+   },
+   {
     "at": "2026-12-18T10:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
@@ -2419,7 +2426,7 @@
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Denial Is A River x Starboy"
+    "text": "Denial x Starboy"
    },
    {
     "at": "2026-12-16T10:05:00",
@@ -2434,48 +2441,9 @@
     "net": "tiktok",
     "why": "The post has high spamming risk.",
     "text": "Nissan Altima x Houdini"
-   },
-   {
-    "at": "2026-12-15T13:05:00",
-    "brand": "IBIZA",
-    "net": "tiktok",
-    "why": "The post has high spamming risk.",
-    "text": "L.A.X × Wizkid Go Low"
    }
   ],
   "next": [
-   {
-    "at": "2026-12-18T13:00:00",
-    "brand": "IBIZA",
-    "text": "Paint The Town Red x What More Can I Say",
-    "nets": [
-     "youtube"
-    ]
-   },
-   {
-    "at": "2026-12-18T13:00:00",
-    "brand": "IBIZA",
-    "text": "Say So x Militerian",
-    "nets": [
-     "twitter"
-    ]
-   },
-   {
-    "at": "2026-12-18T13:05:00",
-    "brand": "IBIZA",
-    "text": "Paint The Town Red x What More Can I Say",
-    "nets": [
-     "tiktok"
-    ]
-   },
-   {
-    "at": "2026-12-18T13:10:00",
-    "brand": "IBIZA",
-    "text": "Paint The Town Red x What More Can I Say",
-    "nets": [
-     "instagram"
-    ]
-   },
    {
     "at": "2026-12-18T19:00:00",
     "brand": "IBIZA",
@@ -2605,8 +2573,40 @@
     "nets": [
      "instagram"
     ]
+   },
+   {
+    "at": "2026-12-20T12:00:00",
+    "brand": "Daniel Cognitive Ai",
+    "text": "Astra 5 New Year apps",
+    "nets": [
+     "twitter"
+    ]
+   },
+   {
+    "at": "2026-12-20T13:00:00",
+    "brand": "IBIZA",
+    "text": "Go Low",
+    "nets": [
+     "twitter"
+    ]
+   },
+   {
+    "at": "2026-12-21T12:00:00",
+    "brand": "Daniel Cognitive Ai",
+    "text": "Astra resolutions",
+    "nets": [
+     "twitter"
+    ]
+   },
+   {
+    "at": "2026-12-23T12:00:00",
+    "brand": "Daniel Cognitive Ai",
+    "text": "Astra letter to future me",
+    "nets": [
+     "twitter"
+    ]
    }
   ],
-  "pendingTotal": 40
+  "pendingTotal": 36
  }
 }
