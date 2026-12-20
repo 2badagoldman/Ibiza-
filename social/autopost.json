@@ -1,46 +1,46 @@
 {
- "checked": "2026-12-19T18:58:36Z",
+ "checked": "2026-12-20T00:58:41Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 26,
-   "failed": 10,
-   "pending": 12,
+   "published": 24,
+   "failed": 9,
+   "pending": 8,
    "drafts": 0,
    "nets": {
     "youtube": {
-     "published": 10,
+     "published": 9,
      "failed": 0,
-     "pending": 3
+     "pending": 2
     },
     "tiktok": {
      "published": 0,
-     "failed": 10,
-     "pending": 3
+     "failed": 9,
+     "pending": 2
     },
     "instagram": {
-     "published": 10,
+     "published": 9,
      "failed": 0,
-     "pending": 3
+     "pending": 2
     },
     "twitter": {
      "published": 6,
      "failed": 0,
-     "pending": 3
+     "pending": 2
     }
    },
    "reasons": [
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 10,
-     "last": "2026-12-19T10:05:00"
+     "n": 9,
+     "last": "2026-12-19T13:05:00"
     }
    ],
-   "lastOk": "2026-12-19T10:10:00",
-   "lastFail": "2026-12-19T10:05:00",
+   "lastOk": "2026-12-19T13:10:00",
+   "lastFail": "2026-12-19T13:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -51,7 +51,7 @@
    "published": 0,
    "failed": 0,
    "pending": 17,
-   "drafts": 63,
+   "drafts": 49,
    "nets": {
     "twitter": {
      "published": 0,
@@ -98,6 +98,13 @@
  ],
  "failures": [
   {
+   "at": "2026-12-19T13:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "What if Doja Cat was in GTA VI?"
+  },
+  {
    "at": "2026-12-19T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
@@ -109,7 +116,7 @@
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "GTA VI vs real life"
+   "text": "GTA VI vs real life 🎮 can you tell which is which?"
   },
   {
    "at": "2026-12-18T13:05:00",
@@ -123,7 +130,7 @@
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Busta Rhymes × Cardi B: Break Ya Neck meets Up"
+   "text": "Busta Rhymes × Cardi B on ONE beat"
   },
   {
    "at": "2026-12-17T19:05:00",
@@ -152,61 +159,22 @@
    "net": "tiktok",
    "why": "The post has high spamming risk.",
    "text": "Megan Thee Stallion's Mamushi on Future's Like That beat"
-  },
-  {
-   "at": "2026-12-16T13:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Doechii's DENIAL IS A RIVER on The Weeknd's Starboy beat"
-  },
-  {
-   "at": "2026-12-16T10:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Doja Cat × Tate McRae: Say So meets Greedy"
   }
  ],
  "next": [
-  {
-   "at": "2026-12-19T13:00:00",
-   "brand": "IBIZA",
-   "text": "What if Doja Cat was in GTA VI?",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-19T13:00:00",
-   "brand": "IBIZA",
-   "text": "Doja Cat: Paint The Town Red × Not Like Us",
-   "nets": [
-    "twitter"
-   ]
-  },
-  {
-   "at": "2026-12-19T13:05:00",
-   "brand": "IBIZA",
-   "text": "What if Doja Cat was in GTA VI?",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-19T13:10:00",
-   "brand": "IBIZA",
-   "text": "What if Doja Cat was in GTA VI?",
-   "nets": [
-    "instagram"
-   ]
-  },
   {
    "at": "2026-12-19T19:00:00",
    "brand": "IBIZA",
    "text": "Central Cee × GloRilla in GTA VI",
    "nets": [
-    "youtube",
+    "youtube"
+   ]
+  },
+  {
+   "at": "2026-12-19T19:00:00",
+   "brand": "IBIZA",
+   "text": "",
+   "nets": [
     "twitter"
    ]
   },
@@ -229,7 +197,7 @@
   {
    "at": "2026-12-20T10:00:00",
    "brand": "IBIZA",
-   "text": "Wizkid's Go Low verse on repeat for 60 seconds",
+   "text": "Wizkid's Go Low verse on repeat",
    "nets": [
     "youtube"
    ]
@@ -237,7 +205,7 @@
   {
    "at": "2026-12-20T10:05:00",
    "brand": "IBIZA",
-   "text": "Wizkid's Go Low verse on repeat for 60 seconds",
+   "text": "Wizkid's Go Low verse on repeat",
    "nets": [
     "tiktok"
    ]
@@ -245,7 +213,7 @@
   {
    "at": "2026-12-20T10:10:00",
    "brand": "IBIZA",
-   "text": "Wizkid's Go Low verse on repeat for 60 seconds",
+   "text": "Wizkid's Go Low verse on repeat",
    "nets": [
     "instagram"
    ]
@@ -253,7 +221,7 @@
   {
    "at": "2026-12-20T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Astra built me 5 New Year apps tonight, free",
+   "text": "",
    "nets": [
     "twitter"
    ]
@@ -261,7 +229,7 @@
   {
    "at": "2026-12-20T13:00:00",
    "brand": "IBIZA",
-   "text": "Wizkid × L.A.X: Go Low",
+   "text": "",
    "nets": [
     "twitter"
    ]
@@ -269,7 +237,7 @@
   {
    "at": "2026-12-21T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Every year I write the same 3 resolutions.",
+   "text": "",
    "nets": [
     "twitter"
    ]
@@ -277,7 +245,7 @@
   {
    "at": "2026-12-23T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Write a letter to who you'll be on Dec 31, 2027.",
+   "text": "",
    "nets": [
     "twitter"
    ]
@@ -285,16 +253,9 @@
   {
    "at": "2026-12-26T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Kim had $310 in holiday returns",
+   "text": "",
    "nets": [
-    "bluesky"
-   ]
-  },
-  {
-   "at": "2026-12-26T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Kim had $310 in holiday returns. The deadlines passed.",
-   "nets": [
+    "bluesky",
     "facebook",
     "instagram",
     "tiktok",
@@ -305,7 +266,7 @@
   {
    "at": "2026-12-27T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Every January: I'll save more this year.",
+   "text": "",
    "nets": [
     "twitter"
    ]
@@ -313,7 +274,7 @@
   {
    "at": "2026-12-29T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "2027: couch to half marathon.",
+   "text": "",
    "nets": [
     "twitter"
    ]
@@ -321,7 +282,7 @@
   {
    "at": "2026-12-30T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Rachel's reset lasted 6 days.",
+   "text": "",
    "nets": [
     "facebook",
     "instagram",
@@ -332,5 +293,5 @@
    ]
   }
  ],
- "pendingTotal": 29
+ "pendingTotal": 25
 }
