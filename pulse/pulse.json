@@ -1,8 +1,11 @@
 {
  "v": 1,
- "week": "2026-12-19",
- "next": "2026-12-20",
+ "week": "2026-12-20",
+ "next": "2026-12-21",
  "sources": [
+  "Spotify daily charts via kworb, read Dec 20 via web: Nigeria Dec 18 (Seyi Vibez album week: Korin w/ Burna Boy debuts #1, Aza mi w/ Burna Boy #3, Akpan Akpari w/ Burna Boy #4, Carpe Diem w/ Rick Ross #5, Yolo #10; GOD +40, VOLUME +29, PANSA +24, DIAMONDS +22; Peruzzi LOYAL w/ Davido debuts #9; EF Moon Me Gan Gan #2; Davido B4 B4 -12, 9-5 fading), US Dec 17 (Christmas top 26; Elvis Blue Christmas +6, John Lennon +5; Choosin' Texas -4, VOGUE -6), Global Dec 18 (Wham! #1; SIENNA SPIRO The End Of The World +15, Chris Rea +24, Elton John Step Into Christmas +17, Band Aid +15, Kelly & Ariana +11; BbY WOW -4, the cure -5)",
+  "tokchart TikTok worldwide Dec 20 2026 (Mariah, Wham! +49%, GDEE Alice +47%, Grizzy Bub ULTI AGAD, Cochita Consentida (skipped: reported AI project), EF Moon Me Gan Gan +80%, DJ fidel Sayangku Cintaku Manisku (skipped: regional Indonesian), Prieto Gang Demasiado Fanfarron +76%, Ishqa (still not on Deezer), SuaveRenzo BUMPIN)",
+  "IBIZA /api/pulse?op=report Dec 20 21:50 UTC: chart heat per lane (Seyi Vibez Korin on Afrobeats, Jailer 2 Theme 94 on Bollywood, Mr Eazi Sugar Daddy 95 on TikTok); crowd plays afrobeats 152, ibiza 62, china 34, india 28, hsm 26; no tune-outs or hooked songs yet. Lizzy's Chrome not needed (kworb/tokchart read via web)",
   "Spotify daily charts via kworb, read Dec 19 via web: Nigeria Dec 17 (EF Moon Me Gan Gan #1, BNXN If You Like #2, Terry Apala Mushin #3, Olamide Jaiye #4, Asake Gratitude #5; Mr Eazi Sugar Daddy +13, Blaqbonez PRESSURE $$$ +5, Seyi Vibez VOLUME +5 / DIAMONDS +4; Zinoleesky Loner -12 (3rd straight fall -> cool), FOLA swagged out -5), US Dec 17 (Christmas top 26, Elvis Blue Christmas +6, John Lennon +5; Choosin' Texas -4, VOGUE -6, Justice Flower In A Hurricane -7), Global Dec 17 (Wham! #1; SIENNA SPIRO The End Of The World +30, Chuck Berry Run Rudolph Run +17, Shakin' Stevens +8, Band Aid +9; Justice -5, VOGUE -5)",
   "tokchart TikTok worldwide Dec 19 2026 (Mariah, Wham!, GDEE Alice, Cochita Consentida, Grizzy Bub ULTI AGAD +66%, EF Moon Me Gan Gan +89%, P.M. Dawn Set Adrift On Memory Bliss +19% (added), Prieto Gang Demasiado Fanfarron +87%, DJ fidel Sayangku Cintaku Manisku (skipped: regional Indonesian), SuaveRenzo & Muddy2Oppy BUMPIN)",
   "IBIZA /api/pulse?op=report Dec 19 21:50 UTC: chart heat per lane (Seyi Vibez Akpan Akpari Remix on Afrobeats, BTS Into the Sun on K-pop, FA FA FA 100 on Bollywood); crowd plays afrobeats 157, ibiza 64, china 36, india 29, hsm 27; no tune-outs or hooked songs yet. Lizzy's Chrome not checked (kworb/tokchart read via web)",
@@ -62,13 +65,28 @@
  "lanes": {
   "afrobeats": [
    {
-    "a": "Mr Eazi",
-    "t": "Sugar Daddy",
+    "a": "Seyi Vibez",
+    "t": "GOD",
     "st": "new"
    },
    {
-    "a": "Seyi Vibez",
-    "t": "DIAMONDS",
+    "a": "Peruzzi, Zlatan, Shoday, Kidd Carder & Davido",
+    "t": "LOYAL",
+    "st": "new"
+   },
+   {
+    "a": "Seyi Vibez & Rick Ross",
+    "t": "Carpe Diem",
+    "st": "new"
+   },
+   {
+    "a": "Seyi Vibez & Burna Boy",
+    "t": "Aza mi",
+    "st": "new"
+   },
+   {
+    "a": "Seyi Vibez & Burna Boy",
+    "t": "Korin",
     "st": "new"
    },
    {
@@ -99,11 +117,6 @@
    {
     "a": "BNXN",
     "t": "Online",
-    "st": "hot"
-   },
-   {
-    "a": "Zlatan, Shoday & Peruzzi",
-    "t": "9-5",
     "st": "hot"
    },
    {
@@ -282,11 +295,6 @@
     "st": "hot"
    },
    {
-    "a": "Davido, Mayorkun & FOLA",
-    "t": "B4 B4",
-    "st": "hot"
-   },
-   {
     "a": "Asake",
     "t": "Forgiveness",
     "st": "hot"
@@ -377,6 +385,16 @@
     "st": "hot"
    },
    {
+    "a": "Mr Eazi",
+    "t": "Sugar Daddy",
+    "st": "hot"
+   },
+   {
+    "a": "Seyi Vibez",
+    "t": "DIAMONDS",
+    "st": "hot"
+   },
+   {
     "a": "FOLA",
     "t": "swagged out",
     "st": "core"
@@ -452,6 +470,16 @@
     "st": "core"
    },
    {
+    "a": "Davido, Mayorkun & FOLA",
+    "t": "B4 B4",
+    "st": "core"
+   },
+   {
+    "a": "Zlatan, Shoday & Peruzzi",
+    "t": "9-5",
+    "st": "core"
+   },
+   {
     "a": "Zinoleesky & Kizz Daniel",
     "t": "Loner",
     "st": "cool"
@@ -475,17 +503,27 @@
   "yoruba": [
    {
     "a": "Seyi Vibez",
-    "t": "DIAMONDS",
+    "t": "PANSA",
+    "st": "new"
+   },
+   {
+    "a": "Seyi Vibez",
+    "t": "GOD",
+    "st": "new"
+   },
+   {
+    "a": "Seyi Vibez & Burna Boy",
+    "t": "Aza mi",
+    "st": "new"
+   },
+   {
+    "a": "Seyi Vibez & Burna Boy",
+    "t": "Korin",
     "st": "new"
    },
    {
     "a": "Hotkeed & Zlatan",
     "t": "Baba",
-    "st": "hot"
-   },
-   {
-    "a": "Zlatan, Shoday & Peruzzi",
-    "t": "9-5",
     "st": "hot"
    },
    {
@@ -564,6 +602,11 @@
     "st": "hot"
    },
    {
+    "a": "Seyi Vibez",
+    "t": "DIAMONDS",
+    "st": "hot"
+   },
+   {
     "a": "Teni",
     "t": "AROMANCIA",
     "st": "core"
@@ -576,6 +619,11 @@
    {
     "a": "Zinoleesky",
     "t": "Banku Riddim",
+    "st": "core"
+   },
+   {
+    "a": "Zlatan, Shoday & Peruzzi",
+    "t": "9-5",
     "st": "core"
    },
    {
@@ -1107,16 +1155,6 @@
   ],
   "pop": [
    {
-    "a": "Bruno Mars",
-    "t": "Locked out of Heaven",
-    "st": "new"
-   },
-   {
-    "a": "sombr",
-    "t": "My Body Isn't Ready",
-    "st": "new"
-   },
-   {
     "a": "ENHYPEN",
     "t": "I Want You",
     "st": "hot"
@@ -1334,6 +1372,16 @@
    {
     "a": "Dominic Fike",
     "t": "Babydoll",
+    "st": "hot"
+   },
+   {
+    "a": "Bruno Mars",
+    "t": "Locked out of Heaven",
+    "st": "hot"
+   },
+   {
+    "a": "sombr",
+    "t": "My Body Isn't Ready",
     "st": "hot"
    },
    {
@@ -1880,11 +1928,6 @@
   ],
   "regional": [
    {
-    "a": "Moy Bobadilla",
-    "t": "Tus Mentiras",
-    "st": "new"
-   },
-   {
     "a": "Herencia De Grandes",
     "t": "Ya Borracho",
     "st": "new"
@@ -1902,11 +1945,6 @@
    {
     "a": "Fuerza Regida",
     "t": "Que No Quede Huella",
-    "st": "new"
-   },
-   {
-    "a": "Prieto Gang",
-    "t": "Demasiado Fanfarrón",
     "st": "new"
    },
    {
@@ -1992,6 +2030,16 @@
    {
     "a": "Lenin Ramírez",
     "t": "Todo Lo Fue",
+    "st": "hot"
+   },
+   {
+    "a": "Moy Bobadilla",
+    "t": "Tus Mentiras",
+    "st": "hot"
+   },
+   {
+    "a": "Prieto Gang",
+    "t": "Demasiado Fanfarrón",
     "st": "hot"
    },
    {
@@ -2501,16 +2549,6 @@
     "st": "new"
    },
    {
-    "a": "Mr Eazi",
-    "t": "Sugar Daddy",
-    "st": "new"
-   },
-   {
-    "a": "Prieto Gang",
-    "t": "Demasiado Fanfarrón",
-    "st": "new"
-   },
-   {
     "a": "P.M. Dawn",
     "t": "Set Adrift On Memory Bliss",
     "st": "new"
@@ -2633,6 +2671,16 @@
    {
     "a": "Fuerza Regida",
     "t": "Suzuki",
+    "st": "hot"
+   },
+   {
+    "a": "Mr Eazi",
+    "t": "Sugar Daddy",
+    "st": "hot"
+   },
+   {
+    "a": "Prieto Gang",
+    "t": "Demasiado Fanfarrón",
     "st": "hot"
    },
    {
@@ -3059,13 +3107,13 @@
   ],
   "bollywood": [
    {
-    "a": "Siri Xander",
-    "t": "Pesamale",
+    "a": "Anirudh Ravichander, M.S Krsna & Super Subu",
+    "t": "Jailer 2 Theme",
     "st": "new"
    },
    {
-    "a": "Navjot Ahuja",
-    "t": "Khat",
+    "a": "Siri Xander",
+    "t": "Pesamale",
     "st": "new"
    },
    {
@@ -3192,6 +3240,16 @@
     "a": "Aditya Rikhari",
     "t": "Sahiba",
     "st": "hot"
+   },
+   {
+    "a": "Navjot Ahuja",
+    "t": "Khat",
+    "st": "hot"
+   },
+   {
+    "a": "Gajendra Verma",
+    "t": "Mann Mera",
+    "st": "core"
    },
    {
     "a": "Kailash Kher",
@@ -3333,250 +3391,6 @@
   ],
   "all": [
    {
-    "a": "Bruno Mars",
-    "t": "Locked out of Heaven",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "sombr",
-    "t": "My Body Isn't Ready",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "ENHYPEN",
-    "t": "I Want You",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Dean",
-    "t": "So Easy (To Fall In Love)",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Steve Lacy",
-    "t": "the feeling",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "The Chainsmokers",
-    "t": "I Will Wait For You",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Justice & The Weeknd",
-    "t": "My Only Vice",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Taylor Swift",
-    "t": "I Knew It, I Knew You",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Drake",
-    "t": "God's Plan",
-    "st": "new",
-    "via": "hiphop"
-   },
-   {
-    "a": "Drake",
-    "t": "Marvins Room",
-    "st": "hot",
-    "via": "hiphop"
-   },
-   {
-    "a": "Drake, Don Toliver & Yebba",
-    "t": "Cold Shoulder",
-    "st": "hot",
-    "via": "hiphop"
-   },
-   {
-    "a": "Monaleo",
-    "t": "Parking Lot Pimpin",
-    "st": "hot",
-    "via": "hiphop"
-   },
-   {
-    "a": "Andy Williams",
-    "t": "Happy Holiday / The Holiday Season",
-    "st": "hot",
-    "via": "christmas"
-   },
-   {
-    "a": "Dean Martin",
-    "t": "Silver Bells",
-    "st": "hot",
-    "via": "christmas"
-   },
-   {
-    "a": "Olivia Dean",
-    "t": "The Christmas Song",
-    "st": "hot",
-    "via": "christmas"
-   },
-   {
-    "a": "John Legend",
-    "t": "What Christmas Means to Me",
-    "st": "hot",
-    "via": "christmas"
-   },
-   {
-    "a": "The Jackson 5",
-    "t": "I Saw Mommy Kissing Santa Claus",
-    "st": "hot",
-    "via": "christmas"
-   },
-   {
-    "a": "Miranda Lambert & Ella Langley",
-    "t": "Snakeskin Boots",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Ella Langley",
-    "t": "Loving Life Again",
-    "st": "new",
-    "via": "country"
-   },
-   {
-    "a": "Mr Eazi",
-    "t": "Sugar Daddy",
-    "st": "new",
-    "via": "afrobeats"
-   },
-   {
-    "a": "Seyi Vibez",
-    "t": "DIAMONDS",
-    "st": "new",
-    "via": "afrobeats"
-   },
-   {
-    "a": "Seyi Vibez",
-    "t": "Akpan Akpari (Remix)",
-    "st": "new",
-    "via": "afrobeats"
-   }
-  ],
-  "ibiza": [
-   {
-    "a": "Bruno Mars",
-    "t": "Locked out of Heaven",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "sombr",
-    "t": "My Body Isn't Ready",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "ENHYPEN",
-    "t": "I Want You",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Dean",
-    "t": "So Easy (To Fall In Love)",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Steve Lacy",
-    "t": "the feeling",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "The Chainsmokers",
-    "t": "I Will Wait For You",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Sonny Fodera & Becky Hill",
-    "t": "Say Something",
-    "st": "new",
-    "via": "house"
-   },
-   {
-    "a": "Prospa",
-    "t": "Free Your Mind",
-    "st": "new",
-    "via": "house"
-   },
-   {
-    "a": "Bebe Rexha & Faithless",
-    "t": "New Religion",
-    "st": "new",
-    "via": "house"
-   },
-   {
-    "a": "Disco Lines & Tinashe",
-    "t": "No Broke Boys",
-    "st": "new",
-    "via": "house"
-   },
-   {
-    "a": "Squash",
-    "t": "Shame On You",
-    "st": "new",
-    "via": "tiktok"
-   },
-   {
-    "a": "Drake",
-    "t": "God's Plan",
-    "st": "new",
-    "via": "tiktok"
-   },
-   {
-    "a": "Mr Eazi",
-    "t": "Sugar Daddy",
-    "st": "new",
-    "via": "tiktok"
-   },
-   {
-    "a": "Prieto Gang",
-    "t": "Demasiado Fanfarrón",
-    "st": "new",
-    "via": "tiktok"
-   },
-   {
-    "a": "Seyi Vibez",
-    "t": "DIAMONDS",
-    "st": "new",
-    "via": "afrobeats"
-   },
-   {
-    "a": "Seyi Vibez",
-    "t": "Akpan Akpari (Remix)",
-    "st": "new",
-    "via": "afrobeats"
-   }
-  ],
-  "y2026": [
-   {
-    "a": "Bruno Mars",
-    "t": "Locked out of Heaven",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "sombr",
-    "t": "My Body Isn't Ready",
-    "st": "new",
-    "via": "pop"
-   },
-   {
     "a": "ENHYPEN",
     "t": "I Want You",
     "st": "hot",
@@ -3649,6 +3463,256 @@
     "via": "hiphop"
    },
    {
+    "a": "Andy Williams",
+    "t": "Happy Holiday / The Holiday Season",
+    "st": "hot",
+    "via": "christmas"
+   },
+   {
+    "a": "Dean Martin",
+    "t": "Silver Bells",
+    "st": "hot",
+    "via": "christmas"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "The Christmas Song",
+    "st": "hot",
+    "via": "christmas"
+   },
+   {
+    "a": "John Legend",
+    "t": "What Christmas Means to Me",
+    "st": "hot",
+    "via": "christmas"
+   },
+   {
+    "a": "The Jackson 5",
+    "t": "I Saw Mommy Kissing Santa Claus",
+    "st": "hot",
+    "via": "christmas"
+   },
+   {
+    "a": "Miranda Lambert & Ella Langley",
+    "t": "Snakeskin Boots",
+    "st": "new",
+    "via": "country"
+   },
+   {
+    "a": "Ella Langley",
+    "t": "Loving Life Again",
+    "st": "new",
+    "via": "country"
+   },
+   {
+    "a": "Seyi Vibez",
+    "t": "GOD",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Peruzzi, Zlatan, Shoday, Kidd Carder & Davido",
+    "t": "LOYAL",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Seyi Vibez & Rick Ross",
+    "t": "Carpe Diem",
+    "st": "new",
+    "via": "afrobeats"
+   }
+  ],
+  "ibiza": [
+   {
+    "a": "ENHYPEN",
+    "t": "I Want You",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "So Easy (To Fall In Love)",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Steve Lacy",
+    "t": "the feeling",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "The Chainsmokers",
+    "t": "I Will Wait For You",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Justice & The Weeknd",
+    "t": "My Only Vice",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Sonny Fodera & Becky Hill",
+    "t": "Say Something",
+    "st": "new",
+    "via": "house"
+   },
+   {
+    "a": "Prospa",
+    "t": "Free Your Mind",
+    "st": "new",
+    "via": "house"
+   },
+   {
+    "a": "Bebe Rexha & Faithless",
+    "t": "New Religion",
+    "st": "new",
+    "via": "house"
+   },
+   {
+    "a": "Disco Lines & Tinashe",
+    "t": "No Broke Boys",
+    "st": "new",
+    "via": "house"
+   },
+   {
+    "a": "Squash",
+    "t": "Shame On You",
+    "st": "new",
+    "via": "tiktok"
+   },
+   {
+    "a": "Drake",
+    "t": "God's Plan",
+    "st": "new",
+    "via": "tiktok"
+   },
+   {
+    "a": "P.M. Dawn",
+    "t": "Set Adrift On Memory Bliss",
+    "st": "new",
+    "via": "tiktok"
+   },
+   {
+    "a": "Yasmin Sensação",
+    "t": "Deixa Eu Te Chamar De Meu Amor",
+    "st": "hot",
+    "via": "tiktok"
+   },
+   {
+    "a": "Seyi Vibez",
+    "t": "GOD",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Peruzzi, Zlatan, Shoday, Kidd Carder & Davido",
+    "t": "LOYAL",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Seyi Vibez & Rick Ross",
+    "t": "Carpe Diem",
+    "st": "new",
+    "via": "afrobeats"
+   }
+  ],
+  "y2026": [
+   {
+    "a": "ENHYPEN",
+    "t": "I Want You",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "So Easy (To Fall In Love)",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Steve Lacy",
+    "t": "the feeling",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "The Chainsmokers",
+    "t": "I Will Wait For You",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Justice & The Weeknd",
+    "t": "My Only Vice",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Taylor Swift",
+    "t": "I Knew It, I Knew You",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "GDEE",
+    "t": "Alice",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "deja vu",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Drake",
+    "t": "God's Plan",
+    "st": "new",
+    "via": "hiphop"
+   },
+   {
+    "a": "Drake",
+    "t": "Marvins Room",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
+    "a": "Drake, Don Toliver & Yebba",
+    "t": "Cold Shoulder",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
+    "a": "Monaleo",
+    "t": "Parking Lot Pimpin",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
     "a": "Rich The Kid & Rema",
     "t": "When I Go",
     "st": "hot",
@@ -3687,18 +3751,6 @@
   ],
   "usa": [
    {
-    "a": "Bruno Mars",
-    "t": "Locked out of Heaven",
-    "st": "new",
-    "via": "pop"
-   },
-   {
-    "a": "sombr",
-    "t": "My Body Isn't Ready",
-    "st": "new",
-    "via": "pop"
-   },
-   {
     "a": "ENHYPEN",
     "t": "I Want You",
     "st": "hot",
@@ -3731,6 +3783,18 @@
    {
     "a": "Taylor Swift",
     "t": "I Knew It, I Knew You",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
     "st": "hot",
     "via": "pop"
    },
