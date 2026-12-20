@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T12:58:58Z",
+ "checked": "2026-12-20T18:59:22Z",
  "brands": [
   {
    "id": "8616056",
@@ -7,23 +7,23 @@
    "ibiza": true,
    "published": 24,
    "failed": 9,
-   "pending": 4,
+   "pending": 1,
    "drafts": 0,
    "nets": {
     "youtube": {
      "published": 9,
      "failed": 0,
-     "pending": 1
+     "pending": 0
     },
     "tiktok": {
      "published": 0,
      "failed": 9,
-     "pending": 1
+     "pending": 0
     },
     "instagram": {
      "published": 9,
      "failed": 0,
-     "pending": 1
+     "pending": 0
     },
     "twitter": {
      "published": 6,
@@ -36,11 +36,11 @@
      "why": "The post has high spamming risk.",
      "fix": "",
      "n": 9,
-     "last": "2026-12-19T19:05:00"
+     "last": "2026-12-20T10:05:00"
     }
    ],
-   "lastOk": "2026-12-19T19:10:00",
-   "lastFail": "2026-12-19T19:05:00",
+   "lastOk": "2026-12-20T10:10:00",
+   "lastFail": "2026-12-20T10:05:00",
    "status": "ok",
    "blocking": null
   },
@@ -49,14 +49,14 @@
    "name": "Daniel Cognitive Ai",
    "ibiza": false,
    "published": 0,
-   "failed": 0,
-   "pending": 17,
-   "drafts": 49,
+   "failed": 1,
+   "pending": 16,
+   "drafts": 42,
    "nets": {
     "twitter": {
      "published": 0,
-     "failed": 0,
-     "pending": 5
+     "failed": 1,
+     "pending": 4
     },
     "bluesky": {
      "published": 0,
@@ -89,115 +89,102 @@
      "pending": 2
     }
    },
-   "reasons": [],
+   "reasons": [
+    {
+     "why": "Unauthorized twitter connection",
+     "fix": "",
+     "n": 1,
+     "last": "2026-12-20T12:00:00"
+    }
+   ],
    "lastOk": null,
-   "lastFail": null,
-   "status": "idle",
-   "blocking": null
+   "lastFail": "2026-12-20T12:00:00",
+   "status": "fail",
+   "blocking": {
+    "why": "Unauthorized twitter connection",
+    "fix": "",
+    "n": 1,
+    "last": "2026-12-20T12:00:00"
+   }
   }
  ],
  "failures": [
+  {
+   "at": "2026-12-20T12:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "twitter",
+   "why": "Unauthorized twitter connection",
+   "text": "Astra built me 5 New Year apps tonight, free"
+  },
+  {
+   "at": "2026-12-20T10:05:00",
+   "brand": "IBIZA",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Go Low Wizkid v3"
+  },
   {
    "at": "2026-12-19T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Central Cee × GloRilla in GTA VI 🎮 Which rapper belongs in GTA VI? 👇…"
+   "text": "Central Cee x GloRilla in GTA VI"
   },
   {
    "at": "2026-12-19T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Round 2 because you asked 🔁 What if Doja Cat was in GTA VI? 🎮 Which s…"
+   "text": "Rebel Doja GTA VI"
   },
   {
    "at": "2026-12-19T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Lil Wayne and 2Pac on Additup's Gangsta B*tch beat 🐐🐐 Wayne or Pac? O…"
+   "text": "Gangsta x Wayne x 2Pac"
   },
   {
    "at": "2026-12-18T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Play this one LOUD 🔊 GTA VI vs real life 🎮 can you tell which is whic…"
+   "text": "GTA VI vs real life"
   },
   {
    "at": "2026-12-18T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Wait for the drop 👀 Doja Cat's Paint The Town Red on Teddy Swims' Wha…"
+   "text": "What More Can I Say x Paint The Town Red"
   },
   {
    "at": "2026-12-18T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Busta Rhymes × Cardi B on ONE beat 🔥 Break Ya Neck meets Up Old schoo…"
+   "text": "Break Ya Neck x Up"
   },
   {
    "at": "2026-12-17T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Wait for the drop 👀 Doja Cat's Say So on J Hus's Militerian beat 🇬🇧 s…"
+   "text": "Say So x Militerian"
   },
   {
    "at": "2026-12-17T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat 🐕 Classic or rem…"
-  },
-  {
-   "at": "2026-12-17T10:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "21 Savage's redrum on Eminem's Till I Collapse 💀 Gym playlist or car…"
+   "text": "In Da Club x Big Dawgs"
   }
  ],
  "next": [
   {
-   "at": "2026-12-20T10:00:00",
-   "brand": "IBIZA",
-   "text": "This shouldn't work… but it does 😳 Wizkid's Go Low verse on repeat fo…",
-   "nets": [
-    "youtube"
-   ]
-  },
-  {
-   "at": "2026-12-20T10:05:00",
-   "brand": "IBIZA",
-   "text": "This shouldn't work… but it does 😳 Wizkid's Go Low verse on repeat fo…",
-   "nets": [
-    "tiktok"
-   ]
-  },
-  {
-   "at": "2026-12-20T10:10:00",
-   "brand": "IBIZA",
-   "text": "This shouldn't work… but it does 😳 Wizkid's Go Low verse on repeat fo…",
-   "nets": [
-    "instagram"
-   ]
-  },
-  {
-   "at": "2026-12-20T12:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Astra built me 5 New Year apps tonight, free: 5. Christmas gift list…",
-   "nets": [
-    "twitter"
-   ]
-  },
-  {
    "at": "2026-12-20T13:00:00",
    "brand": "IBIZA",
-   "text": "Turn your sound ON 🎧 Wizkid × L.A.X: Go Low 🔥 Original or this versio…",
+   "text": "Go Low",
    "nets": [
     "twitter"
    ]
@@ -205,7 +192,7 @@
   {
    "at": "2026-12-21T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Every year I write the same 3 resolutions. By January 17th, they're g…",
+   "text": "Every year I write the same 3 resolutions",
    "nets": [
     "twitter"
    ]
@@ -213,7 +200,7 @@
   {
    "at": "2026-12-23T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Write a letter to who you'll be on Dec 31, 2027. It stays sealed unti…",
+   "text": "Write a letter to who you'll be on Dec 31, 2027",
    "nets": [
     "twitter"
    ]
@@ -221,16 +208,9 @@
   {
    "at": "2026-12-26T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Kim had $310 in holiday returns and the deadlines passed. 🎁",
+   "text": "Kim had $310 in holiday returns",
    "nets": [
-    "bluesky"
-   ]
-  },
-  {
-   "at": "2026-12-26T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Kim had $310 in holiday returns. The deadlines passed. 🎁",
-   "nets": [
+    "bluesky",
     "facebook",
     "instagram",
     "tiktok",
@@ -241,7 +221,7 @@
   {
    "at": "2026-12-27T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Every January: \"I'll save more this year.\"",
+   "text": "Every January: I'll save more this year",
    "nets": [
     "twitter"
    ]
@@ -249,7 +229,7 @@
   {
    "at": "2026-12-29T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "2027: couch to half marathon.",
+   "text": "2027: couch to half marathon",
    "nets": [
     "twitter"
    ]
@@ -257,7 +237,7 @@
   {
    "at": "2026-12-30T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Rachel's reset lasted 6 days. 🥗",
+   "text": "Rachel's reset lasted 6 days",
    "nets": [
     "facebook",
     "instagram",
@@ -268,5 +248,5 @@
    ]
   }
  ],
- "pendingTotal": 21
+ "pendingTotal": 17
 }
