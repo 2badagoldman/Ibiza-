@@ -1,15 +1,15 @@
 {
  "v": 1,
- "updated": "2026-12-20T07:00:22Z",
+ "updated": "2026-12-20T11:44:37Z",
  "sources": [
-  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 19 2026, via linked TikTok account)",
-  "Tokchart worldwide TikTok chart, Dec 19 2026 (videos/day + 7-day growth)",
-  "Billboard Hot 100 dated Dec 12 2026 (via NPR, Dec 10: Mariah back at #1; no newer recap found Dec 19)",
+  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 20 2026, via linked TikTok account)",
+  "Tokchart worldwide TikTok chart, Dec 20 2026 (videos/day + 7-day growth)",
+  "Billboard Hot 100 dated Dec 12 2026 (via NPR, Dec 10: Mariah back at #1; no newer recap found Dec 20)",
   "SocialPilot trending Instagram Reels audio, week of Dec 2-10 2026",
   "YouTube UK/US/Germany weekly songs charts, week ending Dec 3 2026 (via PPC Land)",
   "TikTok Year on TikTok 2026 top songs (Dec 4 2026)",
-  "IBIZA pulse branch song list (inApp check), Dec 19 2026 (pulse commit bf54e97)",
-  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 12 - Dec 18 2026"
+  "IBIZA pulse branch song list (inApp check), Dec 20 2026 (pulse commit be91143)",
+  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 13 - Dec 19 2026"
  ],
  "accounts": {
   "tiktok": {
@@ -20,15 +20,15 @@
   },
   "instagram": {
    "views": 3795,
-   "views7": 764,
-   "followers": 20,
+   "views7": 787,
+   "followers": 19,
    "via": "Metricool IBIZA brand"
   },
   "youtube": {
    "views": 2008,
-   "views7": 120,
+   "views7": 166,
    "followers": 6,
-   "via": "Metricool IBIZA brand (Dec 17-18 views not in yet)"
+   "via": "Metricool IBIZA brand (Dec 18-19 views not in yet)"
   },
   "x": {
    "views": 0,
@@ -46,8 +46,35 @@
  "posts": [
   {
    "net": "instagram",
+   "title": "Round 2: What if Doja Cat was in GTA VI? (Dec 19)",
+   "views": 54,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DhJDCYEhlm2/",
+   "slug": "rebel-doja-gta-vi"
+  },
+  {
+   "net": "instagram",
+   "title": "Repost: Lil Wayne and 2Pac on Additup's Gangsta B*tch beat (Dec 19)",
+   "views": 10,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DhIucCcxFbO/",
+   "slug": "gangsta-x-wayne-x-2pac"
+  },
+  {
+   "net": "instagram",
+   "title": "Repost: GTA VI vs real life (Dec 19)",
+   "views": 5,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DhHHb-dBOiH/",
+   "slug": "gta-vi-vs-real-life"
+  },
+  {
+   "net": "instagram",
    "title": "Repost: Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say (Dec 18)",
-   "views": 50,
+   "views": 51,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DhGePsBxCjM/",
@@ -218,7 +245,7 @@
   {
    "net": "instagram",
    "title": "Repost: GloRilla's TGIF on Central Cee's Doja beat (Dec 14)",
-   "views": 24,
+   "views": 25,
    "likes": 1,
    "shares": 0,
    "url": "https://www.instagram.com/reel/Dg6PeYdBZjm/",
@@ -1160,7 +1187,7 @@
     "spotify",
     "instagram"
    ],
-   "note": "#1 Hot 100 (Dec 12 chart); back to #1 TikTok worldwide Dec 19 (+60% w/w); #1 YouTube US",
+   "note": "#1 TikTok worldwide again Dec 20 (+37K videos/day, +13% w/w); #1 Hot 100 (Dec 12 chart); #1 YouTube US",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey"
   },
@@ -1173,7 +1200,7 @@
     "youtube",
     "spotify"
    ],
-   "note": "#2 TikTok worldwide Dec 19 (+45K videos/day, +23% w/w) after 3 days at #1; top-5 Hot 100; #3 YouTube US",
+   "note": "#2 TikTok worldwide Dec 20 (+24K videos/day, +49% w/w); top-5 Hot 100; #3 YouTube US",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Last%20Christmas%20Wham!"
   },
@@ -1183,8 +1210,8 @@
    "on": [
     "tiktok"
    ],
-   "note": "NEW #7 TikTok worldwide Dec 19 (+49K videos/day, +19% w/w): 1991 classic back in a trend; not on IBIZA decks yet",
-   "inApp": false,
+   "note": "Hit #7 TikTok worldwide Dec 19, out of top 10 Dec 20; 1991 classic now on IBIZA decks",
+   "inApp": true,
    "url": "https://www.tiktok.com/search?q=Set%20Adrift%20On%20Memory%20Bliss%20P.M.%20Dawn"
   },
   {
@@ -1194,7 +1221,7 @@
     "tiktok",
     "spotify"
    ],
-   "note": "Hit #8 TikTok worldwide Dec 18 (+66% w/w), out of top 10 Dec 19; now on IBIZA decks",
+   "note": "Hit #8 TikTok worldwide Dec 18, out of top 10 since Dec 19; on IBIZA decks",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Gods%20Plan%20Drake"
   },
@@ -1380,7 +1407,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#4 TikTok worldwide Dec 19 (+5K videos/day, +9% w/w): cooling",
+   "note": "#5 TikTok worldwide Dec 20 (+22K videos/day, +7% w/w): cooling",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Cochita%20Consentida%20Nico%20Salas"
   },
@@ -1391,7 +1418,7 @@
     "tiktok",
     "spotify"
    ],
-   "note": "#3 TikTok worldwide Dec 19 (+17K videos/day, +61% w/w)",
+   "note": "Holds #3 TikTok worldwide Dec 20 (+22K videos/day, +47% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Alice%20Gdee"
   },
@@ -1401,7 +1428,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#6 TikTok worldwide Dec 19 (+25K videos/day, +89% w/w); new on Spotify chart",
+   "note": "#6 TikTok worldwide Dec 20 (+80% w/w); on Spotify chart",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Me%20Gan%20Gan%20EF%20Moon"
   },
@@ -1411,7 +1438,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "Back at #8 TikTok worldwide Dec 19 (+26K videos/day, +87% w/w); on IBIZA decks",
+   "note": "#8 TikTok worldwide Dec 20 (+47K videos/day, +76% w/w); on IBIZA decks",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Demasiado%20Fanfarrón%20Prieto%20Gang"
   },
@@ -1421,7 +1448,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "Up to #5 TikTok worldwide Dec 19 (+48K videos/day, +66% w/w)",
+   "note": "Up to #4 TikTok worldwide Dec 20 (+22K videos/day, +24% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=ULTI%20AGAD%20Grizzy%20Bub"
   },
@@ -1431,7 +1458,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#10 TikTok worldwide Dec 19 (+38K videos/day, +35% w/w)",
+   "note": "Holds #10 TikTok worldwide Dec 20 (+71% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=BUMPIN%20SuaveRenzo%20%26%20Muddy2Oppy"
   },
@@ -1457,14 +1484,14 @@
    "url": "https://www.tiktok.com/search?q=You%20Make%20My%20Dreams%20(Come%20True)%20Daryl%20Hall%20%26%20John%20Oates"
   },
   {
-   "t": "Vogue",
-   "a": "Madonna",
+   "t": "Ishqa (From \"Dar-E-Nijaat\")",
+   "a": "Nabeel Shaukat Ali, Naveed Nashad & Osaf Fateh Ali Khan",
    "on": [
-    "instagram"
+    "tiktok"
    ],
-   "note": "Rising Reels audio (~113K Reels): outfit + salon posts",
-   "inApp": false,
-   "url": "https://www.tiktok.com/search?q=Vogue%20Madonna"
+   "note": "Back at #9 TikTok worldwide Dec 20 (+46K videos/day, +77% w/w); on IBIZA decks",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Ishqa%20Dar-E-Nijaat"
   },
   {
    "t": "Feel Alright",
@@ -1487,13 +1514,13 @@
    "inApp": false
   },
   {
-   "rank": 4,
+   "rank": 3,
    "t": "final wish",
    "a": "dreem",
    "inApp": false
   },
   {
-   "rank": 8,
+   "rank": 7,
    "t": "相思種籽",
    "a": "田希仁",
    "inApp": false
@@ -1518,56 +1545,56 @@
   },
   {
    "rank": 14,
-   "t": "I'm Gonna Do My Thing",
-   "a": "Royal Deluxe",
+   "t": "Double Apple",
+   "a": "David Cutter Music",
+   "inApp": false
+  },
+  {
+   "rank": 15,
+   "t": "Dame Tu Querer",
+   "a": "Ramon Chicharron",
    "inApp": false
   },
   {
    "rank": 16,
-   "t": "All Yours - Instrumental",
-   "a": "Tyler Herwig",
-   "inApp": false
-  },
-  {
-   "rank": 17,
    "t": "Afternoon Jazz",
    "a": "Ember",
    "inApp": false
   },
   {
    "rank": 18,
+   "t": "All Yours - Instrumental",
+   "a": "Tyler Herwig",
+   "inApp": false
+  },
+  {
+   "rank": 19,
    "t": "I Think I Love You",
    "a": "Antonio Thomas",
    "inApp": false
   },
   {
-   "rank": 19,
-   "t": "Dame Tu Querer",
-   "a": "Ramon Chicharron",
-   "inApp": false
-  },
-  {
-   "rank": 20,
-   "t": "Double Apple",
-   "a": "David Cutter Music",
-   "inApp": false
-  },
-  {
-   "rank": 25,
-   "t": "Arise (Take 1)",
-   "a": "Neo Soul Acid Jazz Collective",
-   "inApp": false
-  },
-  {
-   "rank": 26,
+   "rank": 21,
    "t": "Jazz Blue",
    "a": "Wallvas",
    "inApp": false
   },
   {
+   "rank": 22,
+   "t": "Zamba Tuya",
+   "a": "Daniel Frascoli",
+   "inApp": false
+  },
+  {
+   "rank": 26,
+   "t": "Tid Lee Red",
+   "a": "The Baker's Basement",
+   "inApp": false
+  },
+  {
    "rank": 27,
-   "t": "Mari-Mari",
-   "a": "Benyamin S",
+   "t": "Esa Niña",
+   "a": "Grupo Los Muchachos",
    "inApp": false
   }
  ],
