@@ -1,32 +1,32 @@
 {
- "checked": "2026-12-21T00:59:36Z",
+ "checked": "2026-12-21T07:00:05Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 22,
-   "failed": 8,
+   "published": 19,
+   "failed": 7,
    "pending": 0,
    "drafts": 0,
    "nets": {
     "youtube": {
-     "published": 8,
+     "published": 7,
      "failed": 0,
      "pending": 0
     },
     "tiktok": {
      "published": 0,
-     "failed": 8,
+     "failed": 7,
      "pending": 0
     },
     "instagram": {
-     "published": 8,
+     "published": 7,
      "failed": 0,
      "pending": 0
     },
     "twitter": {
-     "published": 6,
+     "published": 5,
      "failed": 0,
      "pending": 0
     }
@@ -35,7 +35,7 @@
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 8,
+     "n": 7,
      "last": "2026-12-20T10:05:00"
     }
    ],
@@ -121,7 +121,7 @@
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Wizkid's Go Low verse on repeat"
+   "text": "Wizkid Go Low verse on repeat"
   },
   {
    "at": "2026-12-19T19:05:00",
@@ -135,14 +135,14 @@
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "What if Doja Cat was in GTA VI?"
+   "text": "What if Doja Cat was in GTA VI? Round 2"
   },
   {
    "at": "2026-12-19T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Lil Wayne and 2Pac on Gangsta B*tch"
+   "text": "Lil Wayne × 2Pac Gangsta"
   },
   {
    "at": "2026-12-18T19:05:00",
@@ -156,28 +156,21 @@
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Paint The Town Red on What More Can I Say"
+   "text": "Paint The Town Red × What More Can I Say"
   },
   {
    "at": "2026-12-18T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Busta Rhymes × Cardi B Break Ya Neck meets Up"
-  },
-  {
-   "at": "2026-12-17T19:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Doja Cat's Say So on J Hus's Militerian beat"
+   "text": "Busta Rhymes × Cardi B"
   }
  ],
  "next": [
   {
    "at": "2026-12-21T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Every year I write the same 3 resolutions",
+   "text": "Every year I write the same 3 resolutions.",
    "nets": [
     "twitter"
    ]
@@ -185,7 +178,7 @@
   {
    "at": "2026-12-23T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Write a letter to who you'll be on Dec 31, 2027",
+   "text": "Write a letter to who you'll be on Dec 31, 2027.",
    "nets": [
     "twitter"
    ]
@@ -206,7 +199,7 @@
   {
    "at": "2026-12-27T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Every January: I'll save more this year",
+   "text": "Every January: I'll save more this year.",
    "nets": [
     "twitter"
    ]
@@ -214,7 +207,7 @@
   {
    "at": "2026-12-29T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "2027: couch to half marathon",
+   "text": "2027: couch to half marathon.",
    "nets": [
     "twitter"
    ]
@@ -222,7 +215,7 @@
   {
    "at": "2026-12-30T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Rachel's reset lasted 6 days",
+   "text": "Rachel's reset lasted 6 days.",
    "nets": [
     "facebook",
     "instagram",
