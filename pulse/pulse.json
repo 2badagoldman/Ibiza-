@@ -79,8 +79,8 @@
     "st": "new"
    },
    {
-    "a": "Ayra Starr & Obongjayar",
-    "t": "Something Good",
+    "a": "Obongjayar & Ayra Starr",
+    "t": "Something Good (From Children of Blood and Bone)",
     "st": "new"
    },
    {
@@ -444,8 +444,8 @@
     "st": "core"
    },
    {
-    "a": "DJ Snake & Asake",
-    "t": "WORSHIP",
+    "a": "Asake & DJ Snake",
+    "t": "Worship",
     "st": "core"
    },
    {
@@ -1788,7 +1788,7 @@
   ],
   "latin": [
    {
-    "a": "Grupo Frontera & Grupo Firme",
+    "a": "Edgar Barrera, Keityn, Grupo Frontera & Grupo Firme",
     "t": "Pregúntale",
     "st": "new"
    },
@@ -2042,7 +2042,7 @@
     "st": "new"
    },
    {
-    "a": "Grupo Frontera & Grupo Firme",
+    "a": "Edgar Barrera, Keityn, Grupo Frontera & Grupo Firme",
     "t": "Pregúntale",
     "st": "new"
    },
@@ -2396,11 +2396,6 @@
     "st": "hot"
    },
    {
-    "a": "Freya Skye",
-    "t": "2000 Miles",
-    "st": "hot"
-   },
-   {
     "a": "Leona Lewis",
     "t": "One More Sleep",
     "st": "hot"
@@ -2427,7 +2422,7 @@
    },
    {
     "a": "Trans-Siberian Orchestra",
-    "t": "Christmas Eve / Sarajevo 12/24",
+    "t": "Christmas Eve / Sarajevo 12/24 (Instrumental)",
     "st": "hot"
    },
    {
@@ -3766,8 +3761,8 @@
     "via": "afrobeats"
    },
    {
-    "a": "Ayra Starr & Obongjayar",
-    "t": "Something Good",
+    "a": "Obongjayar & Ayra Starr",
+    "t": "Something Good (From Children of Blood and Bone)",
     "st": "new",
     "via": "afrobeats"
    }
@@ -3864,8 +3859,8 @@
     "via": "afrobeats"
    },
    {
-    "a": "Ayra Starr & Obongjayar",
-    "t": "Something Good",
+    "a": "Obongjayar & Ayra Starr",
+    "t": "Something Good (From Children of Blood and Bone)",
     "st": "new",
     "via": "afrobeats"
    }
@@ -3980,7 +3975,7 @@
     "via": "country"
    },
    {
-    "a": "Grupo Frontera & Grupo Firme",
+    "a": "Edgar Barrera, Keityn, Grupo Frontera & Grupo Firme",
     "t": "Pregúntale",
     "st": "new",
     "via": "latin"
