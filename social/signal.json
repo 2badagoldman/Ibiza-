@@ -1,34 +1,34 @@
 {
  "v": 1,
- "updated": "2026-12-21T07:00:05Z",
+ "updated": "2026-12-21T11:44:37Z",
  "sources": [
-  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 20 2026, via linked TikTok account)",
-  "Tokchart worldwide TikTok chart, Dec 20 2026 (videos/day + 7-day growth)",
-  "Billboard Hot 100 dated Dec 12 2026 (via NPR, Dec 10: Mariah back at #1; no newer recap found Dec 20)",
+  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 21 2026, via linked TikTok account)",
+  "Tokchart worldwide TikTok chart, Dec 21 2026 (videos/day + 7-day growth)",
+  "Billboard Hot 100 dated Dec 12 2026 (via NPR, Dec 10: Mariah back at #1; no newer recap found Dec 21)",
   "SocialPilot trending Instagram Reels audio, week of Dec 2-10 2026",
   "YouTube UK/US/Germany weekly songs charts, week ending Dec 3 2026 (via PPC Land)",
   "TikTok Year on TikTok 2026 top songs (Dec 4 2026)",
-  "IBIZA pulse branch song list (inApp check), Dec 20 2026 (pulse commit be91143)",
-  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 13 - Dec 19 2026"
+  "IBIZA pulse branch song list (inApp check), Dec 21 2026",
+  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 14 - Dec 20 2026"
  ],
  "accounts": {
   "tiktok": {
    "views": 845,
-   "views7": 64,
+   "views7": 66,
    "followers": 6,
    "via": "Metricool IBIZA brand (views = post sum; TikTok slots since Dec 8 fail spam-risk)"
   },
   "instagram": {
    "views": 3795,
-   "views7": 787,
-   "followers": 19,
+   "views7": 589,
+   "followers": 20,
    "via": "Metricool IBIZA brand"
   },
   "youtube": {
    "views": 2008,
-   "views7": 166,
+   "views7": 280,
    "followers": 6,
-   "via": "Metricool IBIZA brand (Dec 18-19 views not in yet)"
+   "via": "Metricool IBIZA brand (Dec 19-20 views not in yet)"
   },
   "x": {
    "views": 0,
@@ -44,6 +44,24 @@
   }
  },
  "posts": [
+  {
+   "net": "instagram",
+   "title": "Central Cee x GloRilla in GTA VI (Dec 20)",
+   "views": 18,
+   "likes": 0,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DhJsOr8PWIT/",
+   "slug": "tgif-x-doja-gta-vi"
+  },
+  {
+   "net": "instagram",
+   "title": "Repost: Wizkid's Go Low verse on repeat (Dec 20)",
+   "views": 9,
+   "likes": 1,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DhLTO_zhreu/",
+   "slug": "go-low-wizkid-v3"
+  },
   {
    "net": "instagram",
    "title": "Round 2: What if Doja Cat was in GTA VI? (Dec 19)",
@@ -65,7 +83,7 @@
   {
    "net": "instagram",
    "title": "Repost: GTA VI vs real life (Dec 19)",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DhHHb-dBOiH/",
@@ -1187,7 +1205,7 @@
     "spotify",
     "instagram"
    ],
-   "note": "#1 TikTok worldwide again Dec 20 (+37K videos/day, +13% w/w); #1 Hot 100 (Dec 12 chart); #1 YouTube US",
+   "note": "#1 TikTok worldwide Dec 21 (+45K videos/day, +57% w/w); #1 Hot 100 (Dec 12 chart); #1 YouTube US",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey"
   },
@@ -1200,9 +1218,30 @@
     "youtube",
     "spotify"
    ],
-   "note": "#2 TikTok worldwide Dec 20 (+24K videos/day, +49% w/w); top-5 Hot 100; #3 YouTube US",
+   "note": "#2 TikTok worldwide Dec 21 (+86% w/w); top-5 Hot 100; #3 YouTube US",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Last%20Christmas%20Wham!"
+  },
+  {
+   "t": "ULTI AGAD",
+   "a": "Grizzy Bub",
+   "on": [
+    "tiktok"
+   ],
+   "note": "Up to #3 TikTok worldwide Dec 21 (+21K videos/day, +11% w/w)",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=ULTI%20AGAD%20Grizzy%20Bub"
+  },
+  {
+   "t": "Alice",
+   "a": "Gdee",
+   "on": [
+    "tiktok",
+    "spotify"
+   ],
+   "note": "#4 TikTok worldwide Dec 21 (+24K videos/day, +24% w/w)",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Alice%20Gdee"
   },
   {
    "t": "Set Adrift On Memory Bliss",
@@ -1407,20 +1446,9 @@
    "on": [
     "tiktok"
    ],
-   "note": "#5 TikTok worldwide Dec 20 (+22K videos/day, +7% w/w): cooling",
+   "note": "#7 TikTok worldwide Dec 21 (+24K videos/day, +33% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Cochita%20Consentida%20Nico%20Salas"
-  },
-  {
-   "t": "Alice",
-   "a": "Gdee",
-   "on": [
-    "tiktok",
-    "spotify"
-   ],
-   "note": "Holds #3 TikTok worldwide Dec 20 (+22K videos/day, +47% w/w)",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Alice%20Gdee"
   },
   {
    "t": "Me Gan Gan",
@@ -1428,7 +1456,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#6 TikTok worldwide Dec 20 (+80% w/w); on Spotify chart",
+   "note": "Holds #6 TikTok worldwide Dec 21 (+90% w/w); top-2 Spotify Nigeria",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Me%20Gan%20Gan%20EF%20Moon"
   },
@@ -1438,19 +1466,9 @@
    "on": [
     "tiktok"
    ],
-   "note": "#8 TikTok worldwide Dec 20 (+47K videos/day, +76% w/w); on IBIZA decks",
+   "note": "#9 TikTok worldwide Dec 21 (+34K videos/day, +70% w/w); on IBIZA decks",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Demasiado%20Fanfarrón%20Prieto%20Gang"
-  },
-  {
-   "t": "ULTI AGAD",
-   "a": "Grizzy Bub",
-   "on": [
-    "tiktok"
-   ],
-   "note": "Up to #4 TikTok worldwide Dec 20 (+22K videos/day, +24% w/w)",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=ULTI%20AGAD%20Grizzy%20Bub"
   },
   {
    "t": "BUMPIN",
@@ -1458,7 +1476,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "Holds #10 TikTok worldwide Dec 20 (+71% w/w)",
+   "note": "Out of TikTok top 10 Dec 21 (was #10 Dec 20)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=BUMPIN%20SuaveRenzo%20%26%20Muddy2Oppy"
   },
@@ -1489,7 +1507,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "Back at #9 TikTok worldwide Dec 20 (+46K videos/day, +77% w/w); on IBIZA decks",
+   "note": "#10 TikTok worldwide Dec 21 (+27K videos/day, +62% w/w); on IBIZA decks",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Ishqa%20Dar-E-Nijaat"
   },
@@ -1515,38 +1533,56 @@
   },
   {
    "rank": 3,
+   "t": "禁止区",
+   "a": "shimtone",
+   "inApp": false
+  },
+  {
+   "rank": 4,
    "t": "final wish",
    "a": "dreem",
    "inApp": false
   },
   {
-   "rank": 7,
+   "rank": 5,
    "t": "相思種籽",
    "a": "田希仁",
    "inApp": false
   },
   {
+   "rank": 8,
+   "t": "Double Apple",
+   "a": "David Cutter Music",
+   "inApp": false
+  },
+  {
    "rank": 9,
+   "t": "Flutter",
+   "a": "かずち",
+   "inApp": false
+  },
+  {
+   "rank": 10,
+   "t": "AKON'S BEAUTIFUL DAY",
+   "a": "Akon",
+   "inApp": false
+  },
+  {
+   "rank": 11,
    "t": "Take Me (To The Moon)",
    "a": "Ian Asher & D A N N Y",
    "inApp": false
   },
   {
    "rank": 12,
-   "t": "AKON'S BEAUTIFUL DAY",
-   "a": "Akon",
-   "inApp": false
-  },
-  {
-   "rank": 13,
    "t": "Red Room",
    "a": "Hiatus Kaiyote",
    "inApp": false
   },
   {
    "rank": 14,
-   "t": "Double Apple",
-   "a": "David Cutter Music",
+   "t": "Afternoon Jazz",
+   "a": "Ember",
    "inApp": false
   },
   {
@@ -1557,14 +1593,14 @@
   },
   {
    "rank": 16,
-   "t": "Afternoon Jazz",
-   "a": "Ember",
+   "t": "All Yours - Instrumental",
+   "a": "Tyler Herwig",
    "inApp": false
   },
   {
    "rank": 18,
-   "t": "All Yours - Instrumental",
-   "a": "Tyler Herwig",
+   "t": "Zamba Tuya",
+   "a": "Daniel Frascoli",
    "inApp": false
   },
   {
@@ -1577,24 +1613,6 @@
    "rank": 21,
    "t": "Jazz Blue",
    "a": "Wallvas",
-   "inApp": false
-  },
-  {
-   "rank": 22,
-   "t": "Zamba Tuya",
-   "a": "Daniel Frascoli",
-   "inApp": false
-  },
-  {
-   "rank": 26,
-   "t": "Tid Lee Red",
-   "a": "The Baker's Basement",
-   "inApp": false
-  },
-  {
-   "rank": 27,
-   "t": "Esa Niña",
-   "a": "Grupo Los Muchachos",
    "inApp": false
   }
  ],
