@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-20T18:59:22Z",
+ "updated": "2026-12-21T00:59:36Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 20 2026, via linked TikTok account)",
   "Tokchart worldwide TikTok chart, Dec 20 2026 (videos/day + 7-day growth)",
@@ -1605,7 +1605,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-20T18:59:22Z",
+  "updated": "2026-12-21T00:59:36Z",
   "daily": [
    [
     "2026-12-05",
@@ -2340,47 +2340,47 @@
   }
  },
  "autopost": {
-  "checked": "2026-12-20T18:59:22Z",
+  "checked": "2026-12-21T00:59:36Z",
   "brands": [
    {
     "id": "8616056",
     "name": "IBIZA",
     "ibiza": true,
-    "published": 24,
-    "failed": 9,
-    "pending": 1,
+    "published": 22,
+    "failed": 8,
+    "pending": 0,
     "drafts": 0,
     "nets": {
      "youtube": {
-      "published": 9,
+      "published": 8,
       "failed": 0,
       "pending": 0
      },
      "tiktok": {
       "published": 0,
-      "failed": 9,
+      "failed": 8,
       "pending": 0
      },
      "instagram": {
-      "published": 9,
+      "published": 8,
       "failed": 0,
       "pending": 0
      },
      "twitter": {
       "published": 6,
       "failed": 0,
-      "pending": 1
+      "pending": 0
      }
     },
     "reasons": [
      {
       "why": "The post has high spamming risk.",
       "fix": "",
-      "n": 9,
+      "n": 8,
       "last": "2026-12-20T10:05:00"
      }
     ],
-    "lastOk": "2026-12-20T10:10:00",
+    "lastOk": "2026-12-20T13:00:00",
     "lastFail": "2026-12-20T10:05:00",
     "status": "ok",
     "blocking": null
@@ -2392,7 +2392,7 @@
     "published": 0,
     "failed": 1,
     "pending": 16,
-    "drafts": 42,
+    "drafts": 35,
     "nets": {
      "twitter": {
       "published": 0,
@@ -2462,28 +2462,28 @@
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Go Low Wizkid v3"
+    "text": "Wizkid's Go Low verse on repeat"
    },
    {
     "at": "2026-12-19T19:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Central Cee x GloRilla in GTA VI"
+    "text": "Central Cee × GloRilla in GTA VI"
    },
    {
     "at": "2026-12-19T13:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Rebel Doja GTA VI"
+    "text": "What if Doja Cat was in GTA VI?"
    },
    {
     "at": "2026-12-19T10:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Gangsta x Wayne x 2Pac"
+    "text": "Lil Wayne and 2Pac on Gangsta B*tch"
    },
    {
     "at": "2026-12-18T19:05:00",
@@ -2497,39 +2497,24 @@
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "What More Can I Say x Paint The Town Red"
+    "text": "Paint The Town Red on What More Can I Say"
    },
    {
     "at": "2026-12-18T10:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Break Ya Neck x Up"
+    "text": "Busta Rhymes × Cardi B Break Ya Neck meets Up"
    },
    {
     "at": "2026-12-17T19:05:00",
     "brand": "IBIZA",
     "net": "tiktok",
     "why": "The post has high spamming risk.",
-    "text": "Say So x Militerian"
-   },
-   {
-    "at": "2026-12-17T13:05:00",
-    "brand": "IBIZA",
-    "net": "tiktok",
-    "why": "The post has high spamming risk.",
-    "text": "In Da Club x Big Dawgs"
+    "text": "Doja Cat's Say So on J Hus's Militerian beat"
    }
   ],
   "next": [
-   {
-    "at": "2026-12-20T13:00:00",
-    "brand": "IBIZA",
-    "text": "Go Low",
-    "nets": [
-     "twitter"
-    ]
-   },
    {
     "at": "2026-12-21T12:00:00",
     "brand": "Daniel Cognitive Ai",
@@ -2589,6 +2574,6 @@
     ]
    }
   ],
-  "pendingTotal": 17
+  "pendingTotal": 16
  }
 }
