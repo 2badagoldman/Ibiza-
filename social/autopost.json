@@ -1,27 +1,27 @@
 {
- "checked": "2026-12-21T12:59:10Z",
+ "checked": "2026-12-21T18:59:08Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 19,
-   "failed": 7,
+   "published": 17,
+   "failed": 6,
    "pending": 0,
    "drafts": 0,
    "nets": {
     "youtube": {
-     "published": 7,
+     "published": 6,
      "failed": 0,
      "pending": 0
     },
     "tiktok": {
      "published": 0,
-     "failed": 7,
+     "failed": 6,
      "pending": 0
     },
     "instagram": {
-     "published": 7,
+     "published": 6,
      "failed": 0,
      "pending": 0
     },
@@ -35,7 +35,7 @@
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 7,
+     "n": 6,
      "last": "2026-12-20T10:05:00"
     }
    ],
@@ -49,14 +49,14 @@
    "name": "Daniel Cognitive Ai",
    "ibiza": false,
    "published": 0,
-   "failed": 1,
-   "pending": 16,
-   "drafts": 35,
+   "failed": 2,
+   "pending": 15,
+   "drafts": 28,
    "nets": {
     "twitter": {
      "published": 0,
-     "failed": 1,
-     "pending": 4
+     "failed": 2,
+     "pending": 3
     },
     "bluesky": {
      "published": 0,
@@ -93,22 +93,29 @@
     {
      "why": "Unauthorized twitter connection",
      "fix": "",
-     "n": 1,
-     "last": "2026-12-20T12:00:00"
+     "n": 2,
+     "last": "2026-12-21T12:00:00"
     }
    ],
    "lastOk": null,
-   "lastFail": "2026-12-20T12:00:00",
+   "lastFail": "2026-12-21T12:00:00",
    "status": "fail",
    "blocking": {
     "why": "Unauthorized twitter connection",
     "fix": "",
-    "n": 1,
-    "last": "2026-12-20T12:00:00"
+    "n": 2,
+    "last": "2026-12-21T12:00:00"
    }
   }
  ],
  "failures": [
+  {
+   "at": "2026-12-21T12:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "twitter",
+   "why": "Unauthorized twitter connection",
+   "text": "Every year I write the same 3 resolutions. By January 17th, they're g…"
+  },
   {
    "at": "2026-12-20T12:00:00",
    "brand": "Daniel Cognitive Ai",
@@ -121,14 +128,14 @@
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Wizkid's Go Low verse on repeat for 60 seconds"
+   "text": "Wizkid's Go Low verse on repeat"
   },
   {
    "at": "2026-12-19T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Central Cee x GloRilla in GTA VI"
+   "text": "Central Cee × GloRilla in GTA VI"
   },
   {
    "at": "2026-12-19T13:05:00",
@@ -157,28 +164,13 @@
    "net": "tiktok",
    "why": "The post has high spamming risk.",
    "text": "Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say"
-  },
-  {
-   "at": "2026-12-18T10:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Busta Rhymes x Cardi B on ONE beat: Break Ya Neck meets Up"
   }
  ],
  "next": [
   {
-   "at": "2026-12-21T12:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Every year I write the same 3 resolutions",
-   "nets": [
-    "twitter"
-   ]
-  },
-  {
    "at": "2026-12-23T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Write a letter to who you'll be on Dec 31, 2027",
+   "text": "Write a letter to who you'll be on Dec 31, 2027.",
    "nets": [
     "twitter"
    ]
@@ -186,9 +178,16 @@
   {
    "at": "2026-12-26T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Kim had $310 in holiday returns",
+   "text": "Kim had $310 in holiday returns and the deadlines passed.",
    "nets": [
-    "bluesky",
+    "bluesky"
+   ]
+  },
+  {
+   "at": "2026-12-26T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "text": "Kim had $310 in holiday returns. The deadlines passed.",
+   "nets": [
     "facebook",
     "instagram",
     "tiktok",
@@ -199,7 +198,7 @@
   {
    "at": "2026-12-27T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Every January: I'll save more this year",
+   "text": "Every January: \"I'll save more this year.\"",
    "nets": [
     "twitter"
    ]
@@ -207,7 +206,7 @@
   {
    "at": "2026-12-29T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "2027: couch to half marathon",
+   "text": "2027: couch to half marathon.",
    "nets": [
     "twitter"
    ]
@@ -215,7 +214,7 @@
   {
    "at": "2026-12-30T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Rachel's reset lasted 6 days",
+   "text": "Rachel's reset lasted 6 days.",
    "nets": [
     "facebook",
     "instagram",
@@ -226,5 +225,5 @@
    ]
   }
  ],
- "pendingTotal": 16
+ "pendingTotal": 15
 }
