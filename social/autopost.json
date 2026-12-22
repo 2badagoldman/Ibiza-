@@ -1,27 +1,27 @@
 {
- "checked": "2026-12-22T12:58:45Z",
+ "checked": "2026-12-22T18:58:40Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 11,
-   "failed": 4,
+   "published": 9,
+   "failed": 3,
    "pending": 0,
    "drafts": 2,
    "nets": {
     "youtube": {
-     "published": 4,
+     "published": 3,
      "failed": 0,
      "pending": 0
     },
     "tiktok": {
      "published": 0,
-     "failed": 4,
+     "failed": 3,
      "pending": 0
     },
     "instagram": {
-     "published": 4,
+     "published": 3,
      "failed": 0,
      "pending": 0
     },
@@ -35,7 +35,7 @@
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 4,
+     "n": 3,
      "last": "2026-12-20T10:05:00"
     }
    ],
@@ -51,7 +51,7 @@
    "published": 0,
    "failed": 2,
    "pending": 15,
-   "drafts": 21,
+   "drafts": 14,
    "nets": {
     "twitter": {
      "published": 0,
@@ -121,35 +121,28 @@
    "brand": "Daniel Cognitive Ai",
    "net": "twitter",
    "why": "Unauthorized twitter connection",
-   "text": "Astra built me 5 New Year apps tonight, free"
+   "text": "Astra built me 5 New Year apps tonight, free: 5. Christmas gift list…"
   },
   {
    "at": "2026-12-20T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Wizkid's Go Low verse on repeat for 60 seconds 🔁 zero skips"
+   "text": "This shouldn't work… but it does 😳 Wizkid's Go Low verse on repeat fo…"
   },
   {
    "at": "2026-12-19T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Central Cee × GloRilla in GTA VI 🎮"
+   "text": "Central Cee × GloRilla in GTA VI 🎮 Which rapper belongs in GTA VI? 👇"
   },
   {
    "at": "2026-12-19T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "What if Doja Cat was in GTA VI? 🎮"
-  },
-  {
-   "at": "2026-12-19T10:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Lil Wayne and 2Pac on Additup's Gangsta B*tch beat 🐐🐐"
+   "text": "Round 2 because you asked 🔁 What if Doja Cat was in GTA VI? 🎮"
   }
  ],
  "next": [
