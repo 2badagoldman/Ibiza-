@@ -1,32 +1,32 @@
 {
- "checked": "2026-12-22T00:58:50Z",
+ "checked": "2026-12-22T06:59:40Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 14,
-   "failed": 5,
+   "published": 11,
+   "failed": 4,
    "pending": 0,
    "drafts": 2,
    "nets": {
     "youtube": {
-     "published": 5,
+     "published": 4,
      "failed": 0,
      "pending": 0
     },
     "tiktok": {
      "published": 0,
-     "failed": 5,
+     "failed": 4,
      "pending": 0
     },
     "instagram": {
-     "published": 5,
+     "published": 4,
      "failed": 0,
      "pending": 0
     },
     "twitter": {
-     "published": 4,
+     "published": 3,
      "failed": 0,
      "pending": 0
     }
@@ -35,7 +35,7 @@
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 5,
+     "n": 4,
      "last": "2026-12-20T10:05:00"
     }
    ],
@@ -150,13 +150,6 @@
    "net": "tiktok",
    "why": "The post has high spamming risk.",
    "text": "Lil Wayne and 2Pac on Additup's Gangsta B*tch beat 🐐🐐"
-  },
-  {
-   "at": "2026-12-18T19:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "GTA VI vs real life 🎮 can you tell which is which?"
   }
  ],
  "next": [
