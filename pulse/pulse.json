@@ -1,8 +1,12 @@
 {
  "v": 1,
- "week": "2026-12-21",
- "next": "2026-12-22",
+ "week": "2026-12-22",
+ "next": "2026-12-23",
  "sources": [
+  "Billboard Hot 100 dated Dec 26 2026, read Dec 22 on Lizzy's Chrome: Mariah #1 (25th week at #1), Bobby Helms #2, Christmas fills the top 29; Stella Lefty Boston #30 is the top non-holiday song; debuts Olivia Rodrigo Miss This Christmas #77, Justice & The Weeknd My Only Vice #81, BigXthaPlug Give It All #99; re-entries Olivia Rodrigo Cigarette Smoke, Bruno Mars Dance With Me, Jason Aldean Anytime Soon, Shaboozey Cowgirl, Faouzia Unethical; Don Toliver falling after album week (VOGUE 15->51, CENTERSTAGE 45->89, $100,000,000 51->86)",
+  "Spotify daily charts via kworb dated Dec 21, read Dec 22 on Lizzy's Chrome: Nigeria (EF Moon Me Gan Gan back to #1, Korin #2; 255 & Khaid Sobobo +79, Flavour Igwe +33, Kizz Daniel December +35, Jamie Black & Mavo OGBA II +24, Toye & OMAH LAY MOKOLE debut; Carpe Diem -12, Akpan Akpari -9, TWIN -12), US (Brenda Lee #1; SIENNA SPIRO The End Of The World +10, Noah Kahan Orbiter +12, Faouzia +24), Global (Wham! #1, Ashe #12, SIENNA SPIRO +7 to #14; Myke Towers Te Imagino debut, Arctic Monkeys Do I Wanna Know? +30, Finn Askew +33, sombr My Body Isn't Ready +14). South Africa Dec 20 via web (DJ Zinhle Nayvee's Prayer #1)",
+  "tokchart TikTok worldwide Dec 22 2026 (Wham! +85%, Mariah, EF Moon Me Gan Gan +67% to #3, Grizzy Bub ULTI AGAD, GDEE Alice, Cochita Consentida, Prieto Gang Demasiado Fanfarron +62%, Ishqa (not on Deezer); skipped regional Indonesian: DJ fidel, Laila Ayu)",
+  "IBIZA /api/pulse?op=report Dec 22 21:50 UTC: chart heat per lane; crowd plays afrobeats 142, ibiza 58, china 32, india 26, hsm 25; no tune-outs or hooked songs yet. Billboard genre chart pages showed no rows, so only the Hot 100 was used",
   "Spotify daily charts via kworb, read Dec 21 via web (all dated Dec 19): Nigeria (EF Moon Me Gan Gan back to #1, Seyi Vibez & Burna Boy Korin #2, BNXN If You Like #3; Asake Gratitude +7, Olamide Jaiye +7, Young Jonn Glass in the Air +11, Davido B4 B4 +5, Zinoleesky Loner +36, DJ 2EFFECTS Party Takeover +15; album-week drops Yolo -29, LOYAL -17), US (Brenda Lee #1, Christmas top 32; Frank Sinatra Santa Claus +32, Freya Skye 2000 Miles +21, Linus And Lucy +16; Choosin' Texas #33, VOGUE -11), UK (Wham! #1, Jamie Miller Babydoll #20), Global (Wham! #1, Ashe #14, BbY WOW #15, Run Rudolph Run +20), South Africa (DJ Zinhle Nayvee's Prayer #1, Sorry Batswadi Baka #4, Sam Deep Thandaza +7)",
   "tokchart TikTok worldwide Dec 21 2026 (Mariah +57%, Wham! +86%, Grizzy Bub ULTI AGAD, GDEE Alice, EF Moon Me Gan Gan +90%, Cochita Consentida, Prieto Gang Demasiado Fanfarron +70%, Ishqa (still not on Deezer); skipped regional Indonesian: DJ fidel, Laila Ayu)",
   "New Music Friday Dec 18 2026 (ratingsgamemusic, officialcharts, hola): Jeezy & Metro Boomin ABOMINABLE, Grupo Frontera & Grupo Firme Preguntale, Natanael Cano DMX, Feid & Alvaro Diaz, Chainsmokers & Crankdat The Middle, Madonna School (Kaytranada Remix), Uncle Waffles & Skillibeng Baddie, Ayra Starr & Obongjayar Something Good",
@@ -84,8 +88,28 @@
     "st": "new"
    },
    {
-    "a": "DJ 2EFFECTS",
-    "t": "Party Takeover",
+    "a": "255 & Khaid",
+    "t": "Sobobo",
+    "st": "new"
+   },
+   {
+    "a": "Peruzzi, Zlatan & Shoday",
+    "t": "TIGHT SETTINGS",
+    "st": "new"
+   },
+   {
+    "a": "Kizz Daniel",
+    "t": "December",
+    "st": "new"
+   },
+   {
+    "a": "Jamie Black & Mavo",
+    "t": "OGBA II",
+    "st": "new"
+   },
+   {
+    "a": "Toyé & OMAH LAY",
+    "t": "MOKOLE",
     "st": "new"
    },
    {
@@ -161,11 +185,6 @@
    {
     "a": "BNXN",
     "t": "Online",
-    "st": "hot"
-   },
-   {
-    "a": "Victony & FOLA",
-    "t": "TWIN",
     "st": "hot"
    },
    {
@@ -276,11 +295,6 @@
    {
     "a": "Rema",
     "t": "TANZANIA",
-    "st": "hot"
-   },
-   {
-    "a": "Rema",
-    "t": "SUGA",
     "st": "hot"
    },
    {
@@ -429,13 +443,33 @@
     "st": "hot"
    },
    {
-    "a": "Olamide",
-    "t": "Alujon",
-    "st": "core"
+    "a": "Double Gee2x & Zlatan",
+    "t": "Ore Agbako II",
+    "st": "hot"
    },
    {
-    "a": "Shoday",
-    "t": "WHITE LAMBO",
+    "a": "Flavour",
+    "t": "Igwe",
+    "st": "hot"
+   },
+   {
+    "a": "Kizz Daniel, Young Jonn & Krizbeatz",
+    "t": "Owo Oluwa",
+    "st": "hot"
+   },
+   {
+    "a": "Zaylevelten",
+    "t": "Guap Up",
+    "st": "hot"
+   },
+   {
+    "a": "DJ 2EFFECTS",
+    "t": "Party Takeover",
+    "st": "hot"
+   },
+   {
+    "a": "Olamide",
+    "t": "Alujon",
     "st": "core"
    },
    {
@@ -509,6 +543,21 @@
     "st": "core"
    },
    {
+    "a": "Victony & FOLA",
+    "t": "TWIN",
+    "st": "core"
+   },
+   {
+    "a": "Rema",
+    "t": "SUGA",
+    "st": "core"
+   },
+   {
+    "a": "Zinoleesky & Qing Madi",
+    "t": "Sisi Eko",
+    "st": "core"
+   },
+   {
     "a": "Zlatan, Shoday & Peruzzi",
     "t": "9-5",
     "st": "cool"
@@ -524,13 +573,13 @@
     "st": "cool"
    },
    {
-    "a": "Zinoleesky & Qing Madi",
-    "t": "Sisi Eko",
+    "a": "Zinoleesky & Adekunle Gold",
+    "t": "Fast Fast",
     "st": "cool"
    },
    {
-    "a": "Zinoleesky & Adekunle Gold",
-    "t": "Fast Fast",
+    "a": "Shoday",
+    "t": "WHITE LAMBO",
     "st": "cool"
    }
   ],
@@ -543,6 +592,11 @@
    {
     "a": "Seyi Vibez & Burna Boy",
     "t": "Korin",
+    "st": "new"
+   },
+   {
+    "a": "Peruzzi, Zlatan & Shoday",
+    "t": "TIGHT SETTINGS",
     "st": "new"
    },
    {
@@ -636,6 +690,11 @@
     "st": "hot"
    },
    {
+    "a": "Double Gee2x & Zlatan",
+    "t": "Ore Agbako II",
+    "st": "hot"
+   },
+   {
     "a": "Olamide",
     "t": "Alujon",
     "st": "core"
@@ -656,6 +715,11 @@
     "st": "core"
    },
    {
+    "a": "Zinoleesky & Qing Madi",
+    "t": "Sisi Eko",
+    "st": "core"
+   },
+   {
     "a": "Zlatan, Shoday & Peruzzi",
     "t": "9-5",
     "st": "cool"
@@ -668,11 +732,6 @@
    {
     "a": "Zinoleesky",
     "t": "Activate",
-    "st": "cool"
-   },
-   {
-    "a": "Zinoleesky & Qing Madi",
-    "t": "Sisi Eko",
     "st": "cool"
    },
    {
@@ -793,6 +852,11 @@
     "st": "hot"
    },
    {
+    "a": "Darque",
+    "t": "uMoya 2.0 (Tycoon Remix)",
+    "st": "hot"
+   },
+   {
     "a": "Kabza De Small & Msaki",
     "t": "Vukani",
     "st": "core"
@@ -820,18 +884,23 @@
     "st": "new"
    },
    {
+    "a": "Drake",
+    "t": "Janice STFU",
+    "st": "hot"
+   },
+   {
     "a": "Don Toliver, FKA twigs & Tame Impala",
     "t": "VOGUE",
     "st": "hot"
    },
    {
     "a": "Drake",
-    "t": "Janice STFU",
+    "t": "God's Plan",
     "st": "hot"
    },
    {
-    "a": "Drake",
-    "t": "God's Plan",
+    "a": "BigXthaPlug",
+    "t": "Give It All",
     "st": "hot"
    },
    {
@@ -877,16 +946,6 @@
    {
     "a": "Lil Baby",
     "t": "Dead Fresh",
-    "st": "hot"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "CENTERSTAGE",
-    "st": "hot"
-   },
-   {
-    "a": "Don Toliver",
-    "t": "$100,000,000",
     "st": "hot"
    },
    {
@@ -937,11 +996,6 @@
    {
     "a": "Megan Thee Stallion",
     "t": "Thin Ice",
-    "st": "hot"
-   },
-   {
-    "a": "BigXthaPlug",
-    "t": "Give It All",
     "st": "hot"
    },
    {
@@ -1060,12 +1114,42 @@
     "st": "core"
    },
    {
+    "a": "Jeezy & Ne-Yo",
+    "t": "Leave You Alone",
+    "st": "core"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "CENTERSTAGE",
+    "st": "core"
+   },
+   {
+    "a": "Don Toliver",
+    "t": "$100,000,000",
+    "st": "core"
+   },
+   {
     "a": "Jack Harlow & BNYX",
     "t": "MOTION",
     "st": "cool"
    }
   ],
   "rnb": [
+   {
+    "a": "Jhené Aiko & Kendrick Lamar",
+    "t": "So Good",
+    "st": "hot"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "Man I Need",
+    "st": "hot"
+   },
+   {
+    "a": "Steve Lacy",
+    "t": "nothing",
+    "st": "hot"
+   },
    {
     "a": "P.M. Dawn",
     "t": "Set Adrift On Memory Bliss",
@@ -1074,11 +1158,6 @@
    {
     "a": "OMAH LAY",
     "t": "Bad Influence",
-    "st": "hot"
-   },
-   {
-    "a": "Jhené Aiko & Kendrick Lamar",
-    "t": "So Good",
     "st": "hot"
    },
    {
@@ -1099,16 +1178,6 @@
    {
     "a": "KAGE",
     "t": "Right Now",
-    "st": "hot"
-   },
-   {
-    "a": "Olivia Dean",
-    "t": "Man I Need",
-    "st": "hot"
-   },
-   {
-    "a": "Steve Lacy",
-    "t": "nothing",
     "st": "hot"
    },
    {
@@ -1144,6 +1213,21 @@
    {
     "a": "Victony, Don Toliver & Summer Walker",
     "t": "Slick",
+    "st": "hot"
+   },
+   {
+    "a": "Bruno Mars",
+    "t": "Dance With Me",
+    "st": "hot"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "A Couple Minutes",
+    "st": "hot"
+   },
+   {
+    "a": "Odeal",
+    "t": "Soh-Soh",
     "st": "hot"
    },
    {
@@ -1229,13 +1313,13 @@
     "st": "hot"
    },
    {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
     "st": "hot"
    },
    {
-    "a": "Jamie Miller",
-    "t": "Babydoll",
+    "a": "Olivia Rodrigo",
+    "t": "the cure",
     "st": "hot"
    },
    {
@@ -1244,18 +1328,18 @@
     "st": "hot"
    },
    {
-    "a": "Olivia Dean",
-    "t": "Man I Need",
-    "st": "hot"
-   },
-   {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
+    "a": "Jamie Miller",
+    "t": "Babydoll",
     "st": "hot"
    },
    {
     "a": "Olivia Rodrigo",
     "t": "stupid song",
+    "st": "hot"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "Man I Need",
     "st": "hot"
    },
    {
@@ -1374,11 +1458,6 @@
     "st": "hot"
    },
    {
-    "a": "Charli xcx",
-    "t": "Boom Clap",
-    "st": "hot"
-   },
-   {
     "a": "ADÉLA",
     "t": "Ain't In LA",
     "st": "hot"
@@ -1439,9 +1518,59 @@
     "st": "hot"
    },
    {
+    "a": "SIENNA SPIRO",
+    "t": "Die On This Hill",
+    "st": "hot"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "cigarette smoke",
+    "st": "hot"
+   },
+   {
+    "a": "Noah Kahan",
+    "t": "Orbiter",
+    "st": "hot"
+   },
+   {
+    "a": "Tame Impala",
+    "t": "Loser",
+    "st": "hot"
+   },
+   {
+    "a": "Alyssa Grace",
+    "t": "bloodstream",
+    "st": "hot"
+   },
+   {
+    "a": "Arctic Monkeys",
+    "t": "Do I Wanna Know?",
+    "st": "hot"
+   },
+   {
+    "a": "Finn Askew",
+    "t": "Music All Over Her Body",
+    "st": "hot"
+   },
+   {
+    "a": "Faouzia",
+    "t": "UNETHICAL",
+    "st": "hot"
+   },
+   {
     "a": "sombr",
     "t": "My Body Isn't Ready",
-    "st": "core"
+    "st": "hot"
+   },
+   {
+    "a": "Noah Kahan",
+    "t": "Willing and Able",
+    "st": "hot"
+   },
+   {
+    "a": "Justice, Tame Impala & SZA",
+    "t": "Flower In A Hurricane",
+    "st": "hot"
    },
    {
     "a": "Slayyyter",
@@ -1451,11 +1580,6 @@
    {
     "a": "ENHYPEN",
     "t": "I Want You",
-    "st": "core"
-   },
-   {
-    "a": "Faouzia",
-    "t": "UNETHICAL",
     "st": "core"
    },
    {
@@ -1469,11 +1593,6 @@
     "st": "core"
    },
    {
-    "a": "Justice, Tame Impala & SZA",
-    "t": "Flower In A Hurricane",
-    "st": "core"
-   },
-   {
     "a": "Katy Perry",
     "t": "The One That Got Away",
     "st": "core"
@@ -1481,11 +1600,6 @@
    {
     "a": "Carly Rae Jepsen",
     "t": "Run Away With Me",
-    "st": "core"
-   },
-   {
-    "a": "Noah Kahan",
-    "t": "Willing and Able",
     "st": "core"
    },
    {
@@ -1599,6 +1713,21 @@
     "st": "core"
    },
    {
+    "a": "Evanescence",
+    "t": "Bring Me To Life",
+    "st": "core"
+   },
+   {
+    "a": "The Cranberries",
+    "t": "Linger",
+    "st": "core"
+   },
+   {
+    "a": "Charli xcx",
+    "t": "Boom Clap",
+    "st": "core"
+   },
+   {
     "a": "JADE",
     "t": "Angel of My Dreams",
     "st": "cool"
@@ -1616,13 +1745,18 @@
   ],
   "country": [
    {
-    "a": "Stephen Wilson Jr. & Chris Stapleton",
-    "t": "I'm a Song",
-    "st": "new"
-   },
-   {
     "a": "Ella Langley",
     "t": "Choosin' Texas",
+    "st": "hot"
+   },
+   {
+    "a": "Stella Lefty",
+    "t": "Boston",
+    "st": "hot"
+   },
+   {
+    "a": "Morgan Wallen",
+    "t": "Last Thing You Need",
     "st": "hot"
    },
    {
@@ -1631,8 +1765,8 @@
     "st": "hot"
    },
    {
-    "a": "Stella Lefty",
-    "t": "Boston",
+    "a": "Zach Bryan",
+    "t": "Lies",
     "st": "hot"
    },
    {
@@ -1687,17 +1821,7 @@
    },
    {
     "a": "Morgan Wallen",
-    "t": "Last Thing You Need",
-    "st": "hot"
-   },
-   {
-    "a": "Morgan Wallen",
     "t": "Been By Now",
-    "st": "hot"
-   },
-   {
-    "a": "Zach Bryan",
-    "t": "Lies",
     "st": "hot"
    },
    {
@@ -1751,6 +1875,26 @@
     "st": "hot"
    },
    {
+    "a": "Jason Aldean",
+    "t": "Anytime Soon",
+    "st": "hot"
+   },
+   {
+    "a": "Zach John King",
+    "t": "Get To Drinkin'",
+    "st": "hot"
+   },
+   {
+    "a": "Stephen Wilson Jr. & Chris Stapleton",
+    "t": "I'm a Song",
+    "st": "hot"
+   },
+   {
+    "a": "Shaboozey",
+    "t": "Cowgirl",
+    "st": "hot"
+   },
+   {
     "a": "Post Malone & Morgan Wallen",
     "t": "I Had Some Help",
     "st": "core"
@@ -1771,11 +1915,6 @@
     "st": "core"
    },
    {
-    "a": "Shaboozey",
-    "t": "Cowgirl",
-    "st": "core"
-   },
-   {
     "a": "Jelly Roll",
     "t": "Hands Up",
     "st": "core"
@@ -1788,8 +1927,8 @@
   ],
   "latin": [
    {
-    "a": "Edgar Barrera, Keityn, Grupo Frontera & Grupo Firme",
-    "t": "Pregúntale",
+    "a": "Myke Towers",
+    "t": "Te Imagino",
     "st": "new"
    },
    {
@@ -1810,11 +1949,6 @@
    {
     "a": "Fuerza Regida",
     "t": "Suzuki",
-    "st": "hot"
-   },
-   {
-    "a": "Felipe e Rodrigo",
-    "t": "Pós",
     "st": "hot"
    },
    {
@@ -1918,6 +2052,16 @@
     "st": "hot"
    },
    {
+    "a": "DG & Batidão Stronda",
+    "t": "Resenha 062",
+    "st": "hot"
+   },
+   {
+    "a": "Edgar Barrera, Keityn, Grupo Frontera & Grupo Firme",
+    "t": "Pregúntale",
+    "st": "hot"
+   },
+   {
     "a": "Bad Bunny",
     "t": "NUEVAYoL",
     "st": "core"
@@ -1931,6 +2075,11 @@
     "a": "Grupo Frontera",
     "t": "un x100to",
     "st": "core"
+   },
+   {
+    "a": "Felipe e Rodrigo",
+    "t": "Pós",
+    "st": "core"
    }
   ],
   "reggaeton": [
@@ -1942,6 +2091,11 @@
    {
     "a": "Luar La L & Myke Towers",
     "t": "No La Merece",
+    "st": "new"
+   },
+   {
+    "a": "Myke Towers",
+    "t": "Te Imagino",
     "st": "new"
    },
    {
@@ -2162,6 +2316,16 @@
     "st": "hot"
    },
    {
+    "a": "Julión Álvarez y su Norteño Banda",
+    "t": "Regalo De Dios",
+    "st": "hot"
+   },
+   {
+    "a": "Fuerza Regida",
+    "t": "Ya Fue",
+    "st": "hot"
+   },
+   {
     "a": "Carín León",
     "t": "Que Vuelvas",
     "st": "core"
@@ -2169,6 +2333,11 @@
    {
     "a": "Grupo Frontera",
     "t": "un x100to",
+    "st": "core"
+   },
+   {
+    "a": "Fuerza Regida & Grupo Frontera",
+    "t": "COQUETA",
     "st": "core"
    }
   ],
@@ -2294,6 +2463,11 @@
     "st": "hot"
    },
    {
+    "a": "Delerium, Sarah McLachlan & John Summit",
+    "t": "Silence (John Summit Remix)",
+    "st": "hot"
+   },
+   {
     "a": "Daft Punk",
     "t": "One More Time",
     "st": "core"
@@ -2306,6 +2480,11 @@
    {
     "a": "Jennifer Lopez & Pitbull",
     "t": "On The Floor",
+    "st": "core"
+   },
+   {
+    "a": "DJ Snake & Justin Bieber",
+    "t": "Let Me Love You",
     "st": "core"
    },
    {
@@ -2696,13 +2875,108 @@
     "st": "hot"
    },
    {
-    "a": "The Drifters",
-    "t": "White Christmas",
-    "st": "core"
+    "a": "Olivia Rodrigo",
+    "t": "Miss This Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Nat King Cole",
+    "t": "Joy To The World",
+    "st": "hot"
+   },
+   {
+    "a": "Gayla Peevey",
+    "t": "I Want a Hippopotamus for Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Thurl Ravenscroft",
+    "t": "You're A Mean One, Mr. Grinch",
+    "st": "hot"
+   },
+   {
+    "a": "Gene Autry",
+    "t": "Rudolph the Red-Nosed Reindeer",
+    "st": "hot"
+   },
+   {
+    "a": "Idina Menzel & Michael Bublé",
+    "t": "Baby It's Cold Outside",
+    "st": "hot"
+   },
+   {
+    "a": "Ella Fitzgerald",
+    "t": "Frosty The Snowman",
+    "st": "hot"
+   },
+   {
+    "a": "Vince Guaraldi Trio",
+    "t": "O Tannenbaum",
+    "st": "hot"
+   },
+   {
+    "a": "Kay Starr",
+    "t": "The Man with the Bag",
+    "st": "hot"
+   },
+   {
+    "a": "Elvis Presley",
+    "t": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+    "st": "hot"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "Cozy Little Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Sia",
+    "t": "Candy Cane Lane",
+    "st": "hot"
+   },
+   {
+    "a": "Cher",
+    "t": "DJ Play A Christmas Song",
+    "st": "hot"
+   },
+   {
+    "a": "Daryl Hall & John Oates",
+    "t": "Jingle Bell Rock",
+    "st": "hot"
+   },
+   {
+    "a": "Carpenters",
+    "t": "Merry Christmas Darling",
+    "st": "hot"
+   },
+   {
+    "a": "Stevie Wonder",
+    "t": "Someday At Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Louis Armstrong",
+    "t": "Cool Yule",
+    "st": "hot"
+   },
+   {
+    "a": "Run-D.M.C.",
+    "t": "Christmas In Hollis",
+    "st": "hot"
+   },
+   {
+    "a": "Sabrina Carpenter",
+    "t": "santa doesn't know you like i do",
+    "st": "hot"
    },
    {
     "a": "Darlene Love",
     "t": "Winter Wonderland",
+    "st": "hot"
+   },
+   {
+    "a": "The Drifters",
+    "t": "White Christmas",
     "st": "core"
    }
   ],
@@ -2716,6 +2990,31 @@
     "a": "Natanael Cano, Tito Double P, Victor Mendivil & Ovi",
     "t": "DMX (OLIVIA LA FLAKA 2)",
     "st": "new"
+   },
+   {
+    "a": "Wham!",
+    "t": "Last Christmas",
+    "st": "hot"
+   },
+   {
+    "a": "Mariah Carey",
+    "t": "All I Want for Christmas Is You",
+    "st": "hot"
+   },
+   {
+    "a": "EF Moon",
+    "t": "Me Gan Gan",
+    "st": "hot"
+   },
+   {
+    "a": "Grizzy Bub",
+    "t": "ULTI AGAD",
+    "st": "hot"
+   },
+   {
+    "a": "GDEE",
+    "t": "Alice",
+    "st": "hot"
    },
    {
     "a": "P.M. Dawn",
@@ -2753,11 +3052,6 @@
     "st": "hot"
    },
    {
-    "a": "Grizzy Bub",
-    "t": "ULTI AGAD",
-    "st": "hot"
-   },
-   {
     "a": "Masicka",
     "t": "Peppa Pot",
     "st": "hot"
@@ -2778,18 +3072,8 @@
     "st": "hot"
    },
    {
-    "a": "GDEE",
-    "t": "Alice",
-    "st": "hot"
-   },
-   {
     "a": "Nico Salas",
     "t": "Cochita Consentida",
-    "st": "hot"
-   },
-   {
-    "a": "Mariah Carey",
-    "t": "All I Want for Christmas Is You",
     "st": "hot"
    },
    {
@@ -2823,11 +3107,6 @@
     "st": "hot"
    },
    {
-    "a": "Wham!",
-    "t": "Last Christmas",
-    "st": "hot"
-   },
-   {
     "a": "Tate McRae",
     "t": "Housewife",
     "st": "hot"
@@ -2853,11 +3132,6 @@
     "st": "hot"
    },
    {
-    "a": "EF Moon",
-    "t": "Me Gan Gan",
-    "st": "hot"
-   },
-   {
     "a": "Fuerza Regida",
     "t": "Suzuki",
     "st": "hot"
@@ -2870,6 +3144,16 @@
    {
     "a": "Prieto Gang",
     "t": "Demasiado Fanfarrón",
+    "st": "hot"
+   },
+   {
+    "a": "Romeo Santos & Prince Royce",
+    "t": "La Última Bachata",
+    "st": "hot"
+   },
+   {
+    "a": "Fuerza Regida",
+    "t": "Ya Fue",
     "st": "hot"
    },
    {
@@ -2974,11 +3258,6 @@
    }
   ],
   "gospel": [
-   {
-    "a": "Elevation Worship & Chris Brown",
-    "t": "Trust In God",
-    "st": "new"
-   },
    {
     "a": "Anne Wilson & Josh Turner",
     "t": "The Manger",
@@ -3128,6 +3407,16 @@
     "a": "for KING & COUNTRY",
     "t": "what if i told you?",
     "st": "hot"
+   },
+   {
+    "a": "Elevation Worship & Chris Brown",
+    "t": "Trust In God",
+    "st": "hot"
+   },
+   {
+    "a": "MercyMe",
+    "t": "Even If",
+    "st": "core"
    }
   ],
   "kpop": [
@@ -3222,6 +3511,16 @@
     "st": "hot"
    },
    {
+    "a": "Hearts2Hearts",
+    "t": "ICONIC HEART",
+    "st": "hot"
+   },
+   {
+    "a": "HAN",
+    "t": "VOLCANO",
+    "st": "hot"
+   },
+   {
     "a": "BTS",
     "t": "Run BTS",
     "st": "core"
@@ -3249,6 +3548,11 @@
    {
     "a": "RESCENE",
     "t": "LOVE ATTACK",
+    "st": "core"
+   },
+   {
+    "a": "BABYMONSTER",
+    "t": "BATTER UP",
     "st": "core"
    }
   ],
@@ -3332,22 +3636,27 @@
     "a": "Cameo",
     "t": "Word Up!",
     "st": "core"
+   },
+   {
+    "a": "Parliament",
+    "t": "Give Up the Funk (Tear the Roof Off the Sucker)",
+    "st": "core"
+   },
+   {
+    "a": "Tamia",
+    "t": "So Into You",
+    "st": "core"
+   },
+   {
+    "a": "New Edition",
+    "t": "Can You Stand The Rain",
+    "st": "core"
    }
   ],
   "bollywood": [
    {
     "a": "Anirudh Ravichander, M.S Krsna & Super Subu",
     "t": "Jailer 2 Theme",
-    "st": "new"
-   },
-   {
-    "a": "Siri Xander",
-    "t": "Pesamale",
-    "st": "new"
-   },
-   {
-    "a": "Banjaare",
-    "t": "Bairan",
     "st": "new"
    },
    {
@@ -3481,6 +3790,26 @@
     "st": "hot"
    },
    {
+    "a": "Darshan Raval",
+    "t": "Nafrat",
+    "st": "hot"
+   },
+   {
+    "a": "Sai Abhyankkar",
+    "t": "Senjudare",
+    "st": "hot"
+   },
+   {
+    "a": "Siri Xander",
+    "t": "Pesamale",
+    "st": "hot"
+   },
+   {
+    "a": "Banjaare",
+    "t": "Bairan",
+    "st": "hot"
+   },
+   {
     "a": "Jasleen Royal & Arijit Singh",
     "t": "Heeriye",
     "st": "core"
@@ -3507,11 +3836,6 @@
    }
   ],
   "kids": [
-   {
-    "a": "*NSYNC",
-    "t": "Merry Christmas, Happy Holidays",
-    "st": "new"
-   },
    {
     "a": "Andy Williams",
     "t": "Happy Holiday / The Holiday Season",
@@ -3623,6 +3947,26 @@
     "st": "hot"
    },
    {
+    "a": "Ella Fitzgerald",
+    "t": "Frosty The Snowman",
+    "st": "hot"
+   },
+   {
+    "a": "Nat King Cole",
+    "t": "Joy To The World",
+    "st": "hot"
+   },
+   {
+    "a": "Dean Martin",
+    "t": "Let It Snow! Let It Snow! Let It Snow!",
+    "st": "hot"
+   },
+   {
+    "a": "*NSYNC",
+    "t": "Merry Christmas, Happy Holidays",
+    "st": "hot"
+   },
+   {
     "a": "Gene Autry",
     "t": "Frosty the Snowman",
     "st": "core"
@@ -3641,14 +3985,14 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Jamie Miller",
-    "t": "Babydoll",
+    "a": "Olivia Rodrigo",
+    "t": "the cure",
     "st": "hot",
     "via": "pop"
    },
@@ -3659,20 +4003,20 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Dean",
-    "t": "Man I Need",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
+    "a": "Jamie Miller",
+    "t": "Babydoll",
     "st": "hot",
     "via": "pop"
    },
    {
     "a": "Olivia Rodrigo",
     "t": "stupid song",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "Man I Need",
     "st": "hot",
     "via": "pop"
    },
@@ -3689,14 +4033,14 @@
     "via": "hiphop"
    },
    {
-    "a": "Don Toliver, FKA twigs & Tame Impala",
-    "t": "VOGUE",
+    "a": "Drake",
+    "t": "Janice STFU",
     "st": "hot",
     "via": "hiphop"
    },
    {
-    "a": "Drake",
-    "t": "Janice STFU",
+    "a": "Don Toliver, FKA twigs & Tame Impala",
+    "t": "VOGUE",
     "st": "hot",
     "via": "hiphop"
    },
@@ -3737,14 +4081,14 @@
     "via": "christmas"
    },
    {
-    "a": "Stephen Wilson Jr. & Chris Stapleton",
-    "t": "I'm a Song",
-    "st": "new",
+    "a": "Ella Langley",
+    "t": "Choosin' Texas",
+    "st": "hot",
     "via": "country"
    },
    {
-    "a": "Ella Langley",
-    "t": "Choosin' Texas",
+    "a": "Stella Lefty",
+    "t": "Boston",
     "st": "hot",
     "via": "country"
    },
@@ -3775,14 +4119,14 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Jamie Miller",
-    "t": "Babydoll",
+    "a": "Olivia Rodrigo",
+    "t": "the cure",
     "st": "hot",
     "via": "pop"
    },
@@ -3793,14 +4137,14 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Dean",
-    "t": "Man I Need",
+    "a": "Jamie Miller",
+    "t": "Babydoll",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
+    "a": "Olivia Rodrigo",
+    "t": "stupid song",
     "st": "hot",
     "via": "pop"
    },
@@ -3841,14 +4185,14 @@
     "via": "tiktok"
    },
    {
-    "a": "P.M. Dawn",
-    "t": "Set Adrift On Memory Bliss",
+    "a": "Wham!",
+    "t": "Last Christmas",
     "st": "hot",
     "via": "tiktok"
    },
    {
-    "a": "Drake",
-    "t": "God's Plan",
+    "a": "Mariah Carey",
+    "t": "All I Want for Christmas Is You",
     "st": "hot",
     "via": "tiktok"
    },
@@ -3873,14 +4217,14 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Jamie Miller",
-    "t": "Babydoll",
+    "a": "Olivia Rodrigo",
+    "t": "the cure",
     "st": "hot",
     "via": "pop"
    },
@@ -3891,20 +4235,20 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Dean",
-    "t": "Man I Need",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
+    "a": "Jamie Miller",
+    "t": "Babydoll",
     "st": "hot",
     "via": "pop"
    },
    {
     "a": "Olivia Rodrigo",
     "t": "stupid song",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "Man I Need",
     "st": "hot",
     "via": "pop"
    },
@@ -3933,14 +4277,14 @@
     "via": "hiphop"
    },
    {
-    "a": "Don Toliver, FKA twigs & Tame Impala",
-    "t": "VOGUE",
+    "a": "Drake",
+    "t": "Janice STFU",
     "st": "hot",
     "via": "hiphop"
    },
    {
-    "a": "Drake",
-    "t": "Janice STFU",
+    "a": "Don Toliver, FKA twigs & Tame Impala",
+    "t": "VOGUE",
     "st": "hot",
     "via": "hiphop"
    },
@@ -3951,16 +4295,10 @@
     "via": "hiphop"
    },
    {
-    "a": "Drake",
-    "t": "Marvins Room",
+    "a": "BigXthaPlug",
+    "t": "Give It All",
     "st": "hot",
     "via": "hiphop"
-   },
-   {
-    "a": "Stephen Wilson Jr. & Chris Stapleton",
-    "t": "I'm a Song",
-    "st": "new",
-    "via": "country"
    },
    {
     "a": "Ella Langley",
@@ -3969,14 +4307,20 @@
     "via": "country"
    },
    {
-    "a": "Ella Langley",
-    "t": "Be Her",
+    "a": "Stella Lefty",
+    "t": "Boston",
     "st": "hot",
     "via": "country"
    },
    {
-    "a": "Edgar Barrera, Keityn, Grupo Frontera & Grupo Firme",
-    "t": "Pregúntale",
+    "a": "Morgan Wallen",
+    "t": "Last Thing You Need",
+    "st": "hot",
+    "via": "country"
+   },
+   {
+    "a": "Myke Towers",
+    "t": "Te Imagino",
     "st": "new",
     "via": "latin"
    },
@@ -3995,14 +4339,14 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Jamie Miller",
-    "t": "Babydoll",
+    "a": "Olivia Rodrigo",
+    "t": "the cure",
     "st": "hot",
     "via": "pop"
    },
@@ -4013,20 +4357,20 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Dean",
-    "t": "Man I Need",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
+    "a": "Jamie Miller",
+    "t": "Babydoll",
     "st": "hot",
     "via": "pop"
    },
    {
     "a": "Olivia Rodrigo",
     "t": "stupid song",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "Man I Need",
     "st": "hot",
     "via": "pop"
    },
@@ -4043,14 +4387,14 @@
     "via": "hiphop"
    },
    {
-    "a": "Don Toliver, FKA twigs & Tame Impala",
-    "t": "VOGUE",
+    "a": "Drake",
+    "t": "Janice STFU",
     "st": "hot",
     "via": "hiphop"
    },
    {
-    "a": "Drake",
-    "t": "Janice STFU",
+    "a": "Don Toliver, FKA twigs & Tame Impala",
+    "t": "VOGUE",
     "st": "hot",
     "via": "hiphop"
    },
@@ -4061,32 +4405,20 @@
     "via": "hiphop"
    },
    {
+    "a": "BigXthaPlug",
+    "t": "Give It All",
+    "st": "hot",
+    "via": "hiphop"
+   },
+   {
     "a": "Drake",
     "t": "Marvins Room",
     "st": "hot",
     "via": "hiphop"
    },
    {
-    "a": "Don Toliver & SZA",
-    "t": "MSG",
-    "st": "hot",
-    "via": "hiphop"
-   },
-   {
-    "a": "Stephen Wilson Jr. & Chris Stapleton",
-    "t": "I'm a Song",
-    "st": "new",
-    "via": "country"
-   },
-   {
     "a": "Ella Langley",
     "t": "Choosin' Texas",
-    "st": "hot",
-    "via": "country"
-   },
-   {
-    "a": "Ella Langley",
-    "t": "Be Her",
     "st": "hot",
     "via": "country"
    },
@@ -4097,26 +4429,32 @@
     "via": "country"
    },
    {
-    "a": "Ella Langley",
-    "t": "weren't for the wind",
+    "a": "Morgan Wallen",
+    "t": "Last Thing You Need",
     "st": "hot",
     "via": "country"
    },
    {
-    "a": "P.M. Dawn",
-    "t": "Set Adrift On Memory Bliss",
+    "a": "Ella Langley",
+    "t": "Be Her",
     "st": "hot",
-    "via": "rnb"
+    "via": "country"
    },
    {
-    "a": "OMAH LAY",
-    "t": "Bad Influence",
+    "a": "Zach Bryan",
+    "t": "Lies",
     "st": "hot",
-    "via": "rnb"
+    "via": "country"
    },
    {
     "a": "Jhené Aiko & Kendrick Lamar",
     "t": "So Good",
+    "st": "hot",
+    "via": "rnb"
+   },
+   {
+    "a": "Steve Lacy",
+    "t": "nothing",
     "st": "hot",
     "via": "rnb"
    }
