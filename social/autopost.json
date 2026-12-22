@@ -1,32 +1,32 @@
 {
- "checked": "2026-12-21T18:59:08Z",
+ "checked": "2026-12-22T00:58:50Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 17,
-   "failed": 6,
+   "published": 14,
+   "failed": 5,
    "pending": 0,
-   "drafts": 0,
+   "drafts": 2,
    "nets": {
     "youtube": {
-     "published": 6,
+     "published": 5,
      "failed": 0,
      "pending": 0
     },
     "tiktok": {
      "published": 0,
-     "failed": 6,
+     "failed": 5,
      "pending": 0
     },
     "instagram": {
-     "published": 6,
+     "published": 5,
      "failed": 0,
      "pending": 0
     },
     "twitter": {
-     "published": 5,
+     "published": 4,
      "failed": 0,
      "pending": 0
     }
@@ -35,7 +35,7 @@
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 6,
+     "n": 5,
      "last": "2026-12-20T10:05:00"
     }
    ],
@@ -51,7 +51,7 @@
    "published": 0,
    "failed": 2,
    "pending": 15,
-   "drafts": 28,
+   "drafts": 21,
    "nets": {
     "twitter": {
      "published": 0,
@@ -128,49 +128,42 @@
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Wizkid's Go Low verse on repeat"
+   "text": "Wizkid's Go Low verse on repeat for 60 seconds 🔁 zero skips"
   },
   {
    "at": "2026-12-19T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Central Cee × GloRilla in GTA VI"
+   "text": "Central Cee × GloRilla in GTA VI 🎮"
   },
   {
    "at": "2026-12-19T13:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "What if Doja Cat was in GTA VI?"
+   "text": "What if Doja Cat was in GTA VI? 🎮"
   },
   {
    "at": "2026-12-19T10:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "Lil Wayne and 2Pac on Additup's Gangsta B*tch beat"
+   "text": "Lil Wayne and 2Pac on Additup's Gangsta B*tch beat 🐐🐐"
   },
   {
    "at": "2026-12-18T19:05:00",
    "brand": "IBIZA",
    "net": "tiktok",
    "why": "The post has high spamming risk.",
-   "text": "GTA VI vs real life"
-  },
-  {
-   "at": "2026-12-18T13:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say"
+   "text": "GTA VI vs real life 🎮 can you tell which is which?"
   }
  ],
  "next": [
   {
    "at": "2026-12-23T12:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Write a letter to who you'll be on Dec 31, 2027.",
+   "text": "Write a letter to who you'll be on Dec 31, 2027. It stays sealed unti…",
    "nets": [
     "twitter"
    ]
@@ -178,7 +171,7 @@
   {
    "at": "2026-12-26T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Kim had $310 in holiday returns and the deadlines passed.",
+   "text": "Kim had $310 in holiday returns and the deadlines passed. 🎁",
    "nets": [
     "bluesky"
    ]
@@ -186,7 +179,7 @@
   {
    "at": "2026-12-26T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Kim had $310 in holiday returns. The deadlines passed.",
+   "text": "Kim had $310 in holiday returns. The deadlines passed. 🎁",
    "nets": [
     "facebook",
     "instagram",
@@ -214,7 +207,7 @@
   {
    "at": "2026-12-30T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "text": "Rachel's reset lasted 6 days.",
+   "text": "Rachel's reset lasted 6 days. 🥗",
    "nets": [
     "facebook",
     "instagram",
