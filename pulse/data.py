@@ -17,8 +17,9 @@ Aliases: "@pop:8" pulls the top 8 non-cool songs of lane pop (new first, then ho
 """
 import json, os, re, sys, datetime
 
-WEEK = "2026-12-22"
+WEEK = "2026-12-23"
 SOURCES = [
+    "Dan Dec 23 2026 (latest hot songs into every DJ): new lanes for Igbo, Urhobo, Habesha, East Africa, Sudan, Japan and KATSEYE from Deezer release dates (Sep-Dec 2026), IBIZA /api/hot per-country heat (KE, UG, TZ, JP) built Dec 23 00:17 UTC and OkayAfrica East African lists; Nigeria kworb Dec 21",
     "Billboard Hot 100 dated Dec 26 2026, read Dec 22 on Lizzy's Chrome: Mariah #1 (25th week at #1), Bobby Helms #2, Christmas fills the top 29; Stella Lefty Boston #30 is the top non-holiday song; debuts Olivia Rodrigo Miss This Christmas #77, Justice & The Weeknd My Only Vice #81, BigXthaPlug Give It All #99; re-entries Olivia Rodrigo Cigarette Smoke, Bruno Mars Dance With Me, Jason Aldean Anytime Soon, Shaboozey Cowgirl, Faouzia Unethical; Don Toliver falling after album week (VOGUE 15->51, CENTERSTAGE 45->89, $100,000,000 51->86)",
     "Spotify daily charts via kworb dated Dec 21, read Dec 22 on Lizzy's Chrome: Nigeria (EF Moon Me Gan Gan back to #1, Korin #2; 255 & Khaid Sobobo +79, Flavour Igwe +33, Kizz Daniel December +35, Jamie Black & Mavo OGBA II +24, Toye & OMAH LAY MOKOLE debut; Carpe Diem -12, Akpan Akpari -9, TWIN -12), US (Brenda Lee #1; SIENNA SPIRO The End Of The World +10, Noah Kahan Orbiter +12, Faouzia +24), Global (Wham! #1, Ashe #12, SIENNA SPIRO +7 to #14; Myke Towers Te Imagino debut, Arctic Monkeys Do I Wanna Know? +30, Finn Askew +33, sombr My Body Isn't Ready +14). South Africa Dec 20 via web (DJ Zinhle Nayvee's Prayer #1)",
     "tokchart TikTok worldwide Dec 22 2026 (Wham! +85%, Mariah, EF Moon Me Gan Gan +67% to #3, Grizzy Bub ULTI AGAD, GDEE Alice, Cochita Consentida, Prieto Gang Demasiado Fanfarron +62%, Ishqa (not on Deezer); skipped regional Indonesian: DJ fidel, Laila Ayu)",
@@ -159,6 +160,31 @@ LANES = {
     + L("hot", ("Satinder Sartaaj", "Guzarish"), ("Anirudh Ravichander", "One Sun One Moon"), ("Sai Abhyankkar", "Radhimaa"), ("Yo Yo Honey Singh", "Insomaniac Insomaniac"), ("Sushin Shyam & Yung Raja", "Killin' 'em"), ("Tony Kakkar", "Akhiyan Unplugged"), ("Sai Abhyankkar", "FA FA FA"), ("Anirudh Ravichander", "Hangova"), ("Maan Panu & Tav", "I Met Her Again"), ("Sai Abhyankkar", "Pavazha Malli"), ("A.R. Rahman", "Tere Bina"), ("Paal Dabba", "Aeroplane"), ("Sai Abhyankkar", "Veezha Veera"), ("Shashwat Sachdev", "Gehra Hua"), ("Mitta Ror", "Sheesha"), ("Jind Universe", "High On You"), ("Shashwat Sachdev", "Jaiye Sajana"), ("Anirudh Ravichander", "Raga of Revenge"), ("Sai Abhyankkar", "Magale"), ("Banjaare", "Barsaat"), ("Tanishk Bagchi", "Saiyaara"), ("Hamza Malik & Zain Zohaib", "Alfaaz"), ("Anirudh Ravichander", "One Name"), ("Anuv Jain", "Arz Kiya Hai"), ("Aditya Rikhari", "Sahiba"), ("Navjot Ahuja", "Khat"), ("Darshan Raval", "Nafrat"), ("Sai Abhyankkar", "Senjudare"), ("Siri Xander", "Pesamale"), ("Banjaare", "Bairan"))
     + L("core", ("Jasleen Royal & Arijit Singh", "Heeriye"), ("Gajendra Verma", "Mann Mera"), ("Kailash Kher", "Teri Deewani"))
     + L("cool", ("Nabeel Shaukat Ali, Naveed Nashad & Osaf Fateh Ali Khan", "Ishqa"), ("Siddhant Kaushal & Rito Riba", "Dilruba Dilnasheen")),
+  "igbo":
+    L("new", ("Flavour", "Igwe"), ("Flavour", "MMỤỌ"), ("Ejyk Nwamba", "Ogene Culture Praise"), ("Highstar Lavista", "IWA"))
+    + L("hot", ("Umu Obiligbo", "Sina Chukwu"), ("Umu Obiligbo", "Udoka"), ("Umu Obiligbo", "Trust"), ("Phyno", "Ndewo"), ("Phyno", "Ije Enu"), ("Kcee", "Festival"), ("Jeriq", "KONGASO"), ("The Cavemen", "Chinyere"), ("The Cavemen", "Waka"), ("Flavour", "Odogwu Commander"), ("Flavour", "Burst My Brain"), ("Aguero Banks", "Free Man"), ("Highstar Lavista", "Undertaking"), ("Ejyk Nwamba", "Asa Nwa"), ("Jeriq", "Flexing"))
+    + L("core", ("Kcee", "Celebration"), ("Phyno", "Beautiful"), ("The Cavemen", "Obi"), ("Kcee", "Idi Bad"), ("Umu Obiligbo", "Ife Nwoke"), ("Aguero Banks", "Asawana")),
+  "urhobo":
+    L("new", ("Erigga", "Bad choices"), ("Harrysong", "Idinlala"), ("Victor AD", "OKO"))
+    + L("core", ("Erigga", "Mgbidi"), ("Victor AD", "Level")),
+  "habesha":
+    L("new", ("Esubalew Yetayew", "Tihut"), ("Esubalew Yetayew", "Mogn Honkugn"))
+    + L("hot", ("Veronica Adane", "Bironica"), ("Veronica Adane", "Nepe Hara"), ("Veronica Adane", "Lemaleleh"), ("Veronica Adane", "Abay Mado"), ("Betty G", "Yeselam Sew Negn"), ("Esubalew Yetayew", "Yichatna Lijit"), ("Esubalew Yetayew", "Man Wedo"))
+    + L("core", ("Rahel Getu", "Yagere Sew"), ("Rahel Getu", "Nana"), ("Dawit Tsige", "Aman Yihun"), ("Betty G", "Ene Negn Derash"), ("Selamawit Yohannes", "nafkot"), ("Esubalew Yetayew", "Zefen Mamokiya Aydelem")),
+  "eastafrica":
+    L("new", ("D Voice & Diamond Platnumz", "Wewe"), ("Mbosso", "IZO"), ("Alikiba", "Kagawa"), ("Nyashinski & Njerae", "Satisfy"), ("Ibraah", "Tumeachana II"), ("Marioo", "Nampenda"), ("Harmonize", "UA"), ("Jux", "Usinywe"), ("Rayvanny", "You"))
+    + L("hot", ("Bien", "I'll Be Okay"), ("Diamond Platnumz & Zuchu", "Mvua Ya Baraka"), ("Jux, Tiwa Savage & Shoday", "TENSION"), ("Ibraah", "Uhakika"), ("Diamond Platnumz, Xduppy & DJ Maphorisa", "Tse Monate"), ("Bien", "Kaumbete"), ("Marioo & Harmonize", "TUKUNYWE"), ("Harmonize", "Big Banker"), ("Mr Eazi", "Sugar Daddy"), ("TxC, Davido & Zlatan", "Nakupenda"), ("Zuchu", "Kucheza Unajua"), ("Alikiba", "Oleh Oleh"), ("Joshua Baraka", "Call On Me / Jowo"), ("Diamond Platnumz", "SHU!"), ("Bruce Melodie", "You"), ("Rayvanny", "Kana Sifa"), ("Mbosso", "Ozalima"), ("Diez Dola", "ONIVA"))
+    + L("core", ("Bien & Alikiba", "Finale"), ("Element EleéeH", "AYAYAAH"), ("Joshua Baraka", "Morocco"), ("Bien", "Omoka"), ("Alikiba & Harmonize", "Utanionea"), ("Savara", "Sele"), ("Sheebah", "Nsi Namba"), ("Marioo", "Tangazo"), ("Rema", "TANZANIA"), ("Azawi", "Pretty Bad")),
+  "sudan":
+    L("new", ("Emmanuel Jal", "Mombasa"))
+    + L("hot", ("Emmanuel Jal", "Shawang"), ("Emmanuel Jal & DESIREE", "Macho"), ("Emmanuel Jal", "Ethukur"))
+    + L("core", ("Gawaher", "Shala"), ("Emmanuel Jal", "Zonga"), ("Emmanuel Jal", "Watcha")),
+  "japan":
+    L("new", ("EBiDAN", "Yes! 東京"), ("MADEINBEN10", "Venus -RAPSTAR 2026-"), ("Number_i", "A.T.W"), ("BE:FIRST", "Dance on Christmas"))
+    + L("hot", ("Mrs. GREEN APPLE", "Brand New"), ("Mrs. GREEN APPLE", "lulu."), ("HANA", "Blue Jeans"), ("HANA", "ROSE"), ("King Gnu", "AIZO"), ("back number", "HAPPY BIRTHDAY"), ("SEKAI NO OWARI", "silent"), ("Kvi Baba", "BPM"), ("ILLIT", "It's Me"), ("Fujii Kaze", "Seishun Sick"))
+    + L("core", ("Mrs. GREEN APPLE", "Soranji"), ("Mrs. GREEN APPLE", "GOOD DAY"), ("HANA", "Slidin"), ("ONE OK ROCK", "Wherever you are"), ("ILLIT", "Magnetic")),
+  "katseye":
+    L("hot", ("KATSEYE", "Hootie Frutti"), ("KATSEYE", "That Way"), ("KATSEYE", "Unloveu"), ("KATSEYE", "Bel Air"), ("KATSEYE", "PINKY UP"), ("KATSEYE", "Animal")),
   # Kids: kid-safe, recognisable, seasonal. Nothing is ever collected on Kids; this list only steers the order.
   "kids":
     L("hot", ("Andy Williams", "Happy Holiday / The Holiday Season"), ("Taylor Swift", "I Knew It, I Knew You"), ("HUNTR/X", "Golden"), ("Saja Boys", "Soda Pop"), ("HUNTR/X", "How It's Done"), ("Gene Autry", "Rudolph the Red-Nosed Reindeer"), ("Bobby Helms", "Jingle Bell Rock"), ("Brenda Lee", "Rockin' Around The Christmas Tree"), ("Burl Ives", "A Holly Jolly Christmas"), ("Gayla Peevey", "I Want a Hippopotamus for Christmas"), ("The Beach Boys", "Little Saint Nick"), ("Mariah Carey", "All I Want for Christmas Is You"), ("Sia", "Snowman"), ("Thurl Ravenscroft", "You're A Mean One, Mr. Grinch"), ("Vince Guaraldi Trio", "Linus And Lucy"), ("Burl Ives", "Rudolph The Red-Nosed Reindeer"), ("Vince Guaraldi Trio", "Christmas Time Is Here"), ("Taylor Swift", "Christmas Tree Farm"), ("Jonas Brothers", "Like It's Christmas"), ("The Jackson 5", "Santa Claus Is Coming To Town"), ("Gene Autry", "Here Comes Santa Claus"), ("The Jackson 5", "I Saw Mommy Kissing Santa Claus"), ("Ella Fitzgerald", "Frosty The Snowman"), ("Nat King Cole", "Joy To The World"), ("Dean Martin", "Let It Snow! Let It Snow! Let It Snow!"), ("*NSYNC", "Merry Christmas, Happy Holidays"))

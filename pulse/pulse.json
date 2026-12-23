@@ -1,8 +1,9 @@
 {
  "v": 1,
- "week": "2026-12-22",
- "next": "2026-12-23",
+ "week": "2026-12-23",
+ "next": "2026-12-24",
  "sources": [
+  "Dan Dec 23 2026 (latest hot songs into every DJ): new lanes for Igbo, Urhobo, Habesha, East Africa, Sudan, Japan and KATSEYE from Deezer release dates (Sep-Dec 2026), IBIZA /api/hot per-country heat (KE, UG, TZ, JP) built Dec 23 00:17 UTC and OkayAfrica East African lists; Nigeria kworb Dec 21",
   "Billboard Hot 100 dated Dec 26 2026, read Dec 22 on Lizzy's Chrome: Mariah #1 (25th week at #1), Bobby Helms #2, Christmas fills the top 29; Stella Lefty Boston #30 is the top non-holiday song; debuts Olivia Rodrigo Miss This Christmas #77, Justice & The Weeknd My Only Vice #81, BigXthaPlug Give It All #99; re-entries Olivia Rodrigo Cigarette Smoke, Bruno Mars Dance With Me, Jason Aldean Anytime Soon, Shaboozey Cowgirl, Faouzia Unethical; Don Toliver falling after album week (VOGUE 15->51, CENTERSTAGE 45->89, $100,000,000 51->86)",
   "Spotify daily charts via kworb dated Dec 21, read Dec 22 on Lizzy's Chrome: Nigeria (EF Moon Me Gan Gan back to #1, Korin #2; 255 & Khaid Sobobo +79, Flavour Igwe +33, Kizz Daniel December +35, Jamie Black & Mavo OGBA II +24, Toye & OMAH LAY MOKOLE debut; Carpe Diem -12, Akpan Akpari -9, TWIN -12), US (Brenda Lee #1; SIENNA SPIRO The End Of The World +10, Noah Kahan Orbiter +12, Faouzia +24), Global (Wham! #1, Ashe #12, SIENNA SPIRO +7 to #14; Myke Towers Te Imagino debut, Arctic Monkeys Do I Wanna Know? +30, Finn Askew +33, sombr My Body Isn't Ready +14). South Africa Dec 20 via web (DJ Zinhle Nayvee's Prayer #1)",
   "tokchart TikTok worldwide Dec 22 2026 (Wham! +85%, Mariah, EF Moon Me Gan Gan +67% to #3, Grizzy Bub ULTI AGAD, GDEE Alice, Cochita Consentida, Prieto Gang Demasiado Fanfarron +62%, Ishqa (not on Deezer); skipped regional Indonesian: DJ fidel, Laila Ayu)",
@@ -3838,6 +3839,590 @@
     "a": "Siddhant Kaushal & Rito Riba",
     "t": "Dilruba Dilnasheen",
     "st": "cool"
+   }
+  ],
+  "igbo": [
+   {
+    "a": "Flavour",
+    "t": "Igwe",
+    "st": "new"
+   },
+   {
+    "a": "Flavour",
+    "t": "MMỤỌ",
+    "st": "new"
+   },
+   {
+    "a": "Ejyk Nwamba",
+    "t": "Ogene Culture Praise",
+    "st": "new"
+   },
+   {
+    "a": "Highstar Lavista",
+    "t": "IWA",
+    "st": "new"
+   },
+   {
+    "a": "Umu Obiligbo",
+    "t": "Sina Chukwu",
+    "st": "hot"
+   },
+   {
+    "a": "Umu Obiligbo",
+    "t": "Udoka",
+    "st": "hot"
+   },
+   {
+    "a": "Umu Obiligbo",
+    "t": "Trust",
+    "st": "hot"
+   },
+   {
+    "a": "Phyno",
+    "t": "Ndewo",
+    "st": "hot"
+   },
+   {
+    "a": "Phyno",
+    "t": "Ije Enu",
+    "st": "hot"
+   },
+   {
+    "a": "Kcee",
+    "t": "Festival",
+    "st": "hot"
+   },
+   {
+    "a": "Jeriq",
+    "t": "KONGASO",
+    "st": "hot"
+   },
+   {
+    "a": "The Cavemen",
+    "t": "Chinyere",
+    "st": "hot"
+   },
+   {
+    "a": "The Cavemen",
+    "t": "Waka",
+    "st": "hot"
+   },
+   {
+    "a": "Flavour",
+    "t": "Odogwu Commander",
+    "st": "hot"
+   },
+   {
+    "a": "Flavour",
+    "t": "Burst My Brain",
+    "st": "hot"
+   },
+   {
+    "a": "Aguero Banks",
+    "t": "Free Man",
+    "st": "hot"
+   },
+   {
+    "a": "Highstar Lavista",
+    "t": "Undertaking",
+    "st": "hot"
+   },
+   {
+    "a": "Ejyk Nwamba",
+    "t": "Asa Nwa",
+    "st": "hot"
+   },
+   {
+    "a": "Jeriq",
+    "t": "Flexing",
+    "st": "hot"
+   },
+   {
+    "a": "Kcee",
+    "t": "Celebration",
+    "st": "core"
+   },
+   {
+    "a": "Phyno",
+    "t": "Beautiful",
+    "st": "core"
+   },
+   {
+    "a": "The Cavemen",
+    "t": "Obi",
+    "st": "core"
+   },
+   {
+    "a": "Kcee",
+    "t": "Idi Bad",
+    "st": "core"
+   },
+   {
+    "a": "Umu Obiligbo",
+    "t": "Ife Nwoke",
+    "st": "core"
+   },
+   {
+    "a": "Aguero Banks",
+    "t": "Asawana",
+    "st": "core"
+   }
+  ],
+  "urhobo": [
+   {
+    "a": "Erigga",
+    "t": "Bad choices",
+    "st": "new"
+   },
+   {
+    "a": "Harrysong",
+    "t": "Idinlala",
+    "st": "new"
+   },
+   {
+    "a": "Victor AD",
+    "t": "OKO",
+    "st": "new"
+   },
+   {
+    "a": "Erigga",
+    "t": "Mgbidi",
+    "st": "core"
+   },
+   {
+    "a": "Victor AD",
+    "t": "Level",
+    "st": "core"
+   }
+  ],
+  "habesha": [
+   {
+    "a": "Esubalew Yetayew",
+    "t": "Tihut",
+    "st": "new"
+   },
+   {
+    "a": "Esubalew Yetayew",
+    "t": "Mogn Honkugn",
+    "st": "new"
+   },
+   {
+    "a": "Veronica Adane",
+    "t": "Bironica",
+    "st": "hot"
+   },
+   {
+    "a": "Veronica Adane",
+    "t": "Nepe Hara",
+    "st": "hot"
+   },
+   {
+    "a": "Veronica Adane",
+    "t": "Lemaleleh",
+    "st": "hot"
+   },
+   {
+    "a": "Veronica Adane",
+    "t": "Abay Mado",
+    "st": "hot"
+   },
+   {
+    "a": "Betty G",
+    "t": "Yeselam Sew Negn",
+    "st": "hot"
+   },
+   {
+    "a": "Esubalew Yetayew",
+    "t": "Yichatna Lijit",
+    "st": "hot"
+   },
+   {
+    "a": "Esubalew Yetayew",
+    "t": "Man Wedo",
+    "st": "hot"
+   },
+   {
+    "a": "Rahel Getu",
+    "t": "Yagere Sew",
+    "st": "core"
+   },
+   {
+    "a": "Rahel Getu",
+    "t": "Nana",
+    "st": "core"
+   },
+   {
+    "a": "Dawit Tsige",
+    "t": "Aman Yihun",
+    "st": "core"
+   },
+   {
+    "a": "Betty G",
+    "t": "Ene Negn Derash",
+    "st": "core"
+   },
+   {
+    "a": "Selamawit Yohannes",
+    "t": "nafkot",
+    "st": "core"
+   },
+   {
+    "a": "Esubalew Yetayew",
+    "t": "Zefen Mamokiya Aydelem",
+    "st": "core"
+   }
+  ],
+  "eastafrica": [
+   {
+    "a": "D Voice & Diamond Platnumz",
+    "t": "Wewe",
+    "st": "new"
+   },
+   {
+    "a": "Mbosso",
+    "t": "IZO",
+    "st": "new"
+   },
+   {
+    "a": "Alikiba",
+    "t": "Kagawa",
+    "st": "new"
+   },
+   {
+    "a": "Nyashinski & Njerae",
+    "t": "Satisfy",
+    "st": "new"
+   },
+   {
+    "a": "Ibraah",
+    "t": "Tumeachana II",
+    "st": "new"
+   },
+   {
+    "a": "Marioo",
+    "t": "Nampenda",
+    "st": "new"
+   },
+   {
+    "a": "Harmonize",
+    "t": "UA",
+    "st": "new"
+   },
+   {
+    "a": "Jux",
+    "t": "Usinywe",
+    "st": "new"
+   },
+   {
+    "a": "Rayvanny",
+    "t": "You",
+    "st": "new"
+   },
+   {
+    "a": "Bien",
+    "t": "I'll Be Okay",
+    "st": "hot"
+   },
+   {
+    "a": "Diamond Platnumz & Zuchu",
+    "t": "Mvua Ya Baraka",
+    "st": "hot"
+   },
+   {
+    "a": "Jux, Tiwa Savage & Shoday",
+    "t": "TENSION",
+    "st": "hot"
+   },
+   {
+    "a": "Ibraah",
+    "t": "Uhakika",
+    "st": "hot"
+   },
+   {
+    "a": "Diamond Platnumz, Xduppy & DJ Maphorisa",
+    "t": "Tse Monate",
+    "st": "hot"
+   },
+   {
+    "a": "Bien",
+    "t": "Kaumbete",
+    "st": "hot"
+   },
+   {
+    "a": "Marioo & Harmonize",
+    "t": "TUKUNYWE",
+    "st": "hot"
+   },
+   {
+    "a": "Harmonize",
+    "t": "Big Banker",
+    "st": "hot"
+   },
+   {
+    "a": "Mr Eazi",
+    "t": "Sugar Daddy",
+    "st": "hot"
+   },
+   {
+    "a": "TxC, Davido & Zlatan",
+    "t": "Nakupenda",
+    "st": "hot"
+   },
+   {
+    "a": "Zuchu",
+    "t": "Kucheza Unajua",
+    "st": "hot"
+   },
+   {
+    "a": "Alikiba",
+    "t": "Oleh Oleh",
+    "st": "hot"
+   },
+   {
+    "a": "Joshua Baraka",
+    "t": "Call On Me / Jowo",
+    "st": "hot"
+   },
+   {
+    "a": "Diamond Platnumz",
+    "t": "SHU!",
+    "st": "hot"
+   },
+   {
+    "a": "Bruce Melodie",
+    "t": "You",
+    "st": "hot"
+   },
+   {
+    "a": "Rayvanny",
+    "t": "Kana Sifa",
+    "st": "hot"
+   },
+   {
+    "a": "Mbosso",
+    "t": "Ozalima",
+    "st": "hot"
+   },
+   {
+    "a": "Diez Dola",
+    "t": "ONIVA",
+    "st": "hot"
+   },
+   {
+    "a": "Bien & Alikiba",
+    "t": "Finale",
+    "st": "core"
+   },
+   {
+    "a": "Element EleéeH",
+    "t": "AYAYAAH",
+    "st": "core"
+   },
+   {
+    "a": "Joshua Baraka",
+    "t": "Morocco",
+    "st": "core"
+   },
+   {
+    "a": "Bien",
+    "t": "Omoka",
+    "st": "core"
+   },
+   {
+    "a": "Alikiba & Harmonize",
+    "t": "Utanionea",
+    "st": "core"
+   },
+   {
+    "a": "Savara",
+    "t": "Sele",
+    "st": "core"
+   },
+   {
+    "a": "Sheebah",
+    "t": "Nsi Namba",
+    "st": "core"
+   },
+   {
+    "a": "Marioo",
+    "t": "Tangazo",
+    "st": "core"
+   },
+   {
+    "a": "Rema",
+    "t": "TANZANIA",
+    "st": "core"
+   },
+   {
+    "a": "Azawi",
+    "t": "Pretty Bad",
+    "st": "core"
+   }
+  ],
+  "sudan": [
+   {
+    "a": "Emmanuel Jal",
+    "t": "Mombasa",
+    "st": "new"
+   },
+   {
+    "a": "Emmanuel Jal",
+    "t": "Shawang",
+    "st": "hot"
+   },
+   {
+    "a": "Emmanuel Jal & DESIREE",
+    "t": "Macho",
+    "st": "hot"
+   },
+   {
+    "a": "Emmanuel Jal",
+    "t": "Ethukur",
+    "st": "hot"
+   },
+   {
+    "a": "Gawaher",
+    "t": "Shala",
+    "st": "core"
+   },
+   {
+    "a": "Emmanuel Jal",
+    "t": "Zonga",
+    "st": "core"
+   },
+   {
+    "a": "Emmanuel Jal",
+    "t": "Watcha",
+    "st": "core"
+   }
+  ],
+  "japan": [
+   {
+    "a": "EBiDAN",
+    "t": "Yes! 東京",
+    "st": "new"
+   },
+   {
+    "a": "MADEINBEN10",
+    "t": "Venus -RAPSTAR 2026-",
+    "st": "new"
+   },
+   {
+    "a": "Number_i",
+    "t": "A.T.W",
+    "st": "new"
+   },
+   {
+    "a": "BE:FIRST",
+    "t": "Dance on Christmas",
+    "st": "new"
+   },
+   {
+    "a": "Mrs. GREEN APPLE",
+    "t": "Brand New",
+    "st": "hot"
+   },
+   {
+    "a": "Mrs. GREEN APPLE",
+    "t": "lulu.",
+    "st": "hot"
+   },
+   {
+    "a": "HANA",
+    "t": "Blue Jeans",
+    "st": "hot"
+   },
+   {
+    "a": "HANA",
+    "t": "ROSE",
+    "st": "hot"
+   },
+   {
+    "a": "King Gnu",
+    "t": "AIZO",
+    "st": "hot"
+   },
+   {
+    "a": "back number",
+    "t": "HAPPY BIRTHDAY",
+    "st": "hot"
+   },
+   {
+    "a": "SEKAI NO OWARI",
+    "t": "silent",
+    "st": "hot"
+   },
+   {
+    "a": "Kvi Baba",
+    "t": "BPM",
+    "st": "hot"
+   },
+   {
+    "a": "ILLIT",
+    "t": "It's Me",
+    "st": "hot"
+   },
+   {
+    "a": "Fujii Kaze",
+    "t": "Seishun Sick",
+    "st": "hot"
+   },
+   {
+    "a": "Mrs. GREEN APPLE",
+    "t": "Soranji",
+    "st": "core"
+   },
+   {
+    "a": "Mrs. GREEN APPLE",
+    "t": "GOOD DAY",
+    "st": "core"
+   },
+   {
+    "a": "HANA",
+    "t": "Slidin",
+    "st": "core"
+   },
+   {
+    "a": "ONE OK ROCK",
+    "t": "Wherever you are",
+    "st": "core"
+   },
+   {
+    "a": "ILLIT",
+    "t": "Magnetic",
+    "st": "core"
+   }
+  ],
+  "katseye": [
+   {
+    "a": "KATSEYE",
+    "t": "Hootie Frutti",
+    "st": "hot"
+   },
+   {
+    "a": "KATSEYE",
+    "t": "That Way",
+    "st": "hot"
+   },
+   {
+    "a": "KATSEYE",
+    "t": "Unloveu",
+    "st": "hot"
+   },
+   {
+    "a": "KATSEYE",
+    "t": "Bel Air",
+    "st": "hot"
+   },
+   {
+    "a": "KATSEYE",
+    "t": "PINKY UP",
+    "st": "hot"
+   },
+   {
+    "a": "KATSEYE",
+    "t": "Animal",
+    "st": "hot"
    }
   ],
   "kids": [
