@@ -162,22 +162,22 @@ LANES = {
     + L("cool", ("Nabeel Shaukat Ali, Naveed Nashad & Osaf Fateh Ali Khan", "Ishqa"), ("Siddhant Kaushal & Rito Riba", "Dilruba Dilnasheen")),
   "igbo":
     L("new", ("Flavour", "Igwe"), ("Flavour", "MMỤỌ"), ("Ejyk Nwamba", "Ogene Culture Praise"))
-    + L("hot", ("Umu Obiligbo", "Sina Chukwu"), ("Umu Obiligbo", "Udoka"), ("Umu Obiligbo", "Trust"), ("Phyno", "Ndewo"), ("Phyno", "Ije Enu"), ("Kcee", "Festival"), ("Suono Sai & Jeriq", "KONGASO"), ("Flavour", "Odogwu Commander"), ("Flavour", "Burst My Brain"), ("TIPPEST & Aguero Banks", "Free Man"), ("Ejyk Nwamba", "Asa Nwa"), ("Jeriq", "Flexing"))
+    + L("hot", ("Umu Obiligbo", "Sina Chukwu"), ("Umu Obiligbo", "Udoka"), ("Umu Obiligbo", "Trust"), ("Phyno", "Ndewo"), ("Phyno", "Ije Enu"), ("Kcee", "Festival"), ("Suono Sai", "KONGASO"), ("Flavour", "Odogwu Commander"), ("Flavour", "Burst My Brain"), ("TIPPEST", "Free Man"), ("Ejyk Nwamba", "Asa Nwa"), ("Jeriq", "Flexing"))
     + L("core", ("Kcee", "Celebration"), ("Phyno", "Beautiful"), ("The Cavemen", "Obi"), ("Kcee", "Idi Bad"), ("Aguero Banks", "Asawana")),
   "urhobo":
     L("new", ("Harrysong", "Idinlala"), ("Victor AD", "OKO"))
-    + L("core", ("Highstarlavista & Erigga", "Mgbidi"), ("Victor AD", "Level")),
+    + L("core", ("Highstarlavista", "Mgbidi"), ("Victor AD", "Level")),
   "habesha":
     L("new", ("Esubalew Yetayew", "Tihut"), ("Esubalew Yetayew", "Mogn Honkugn"))
     + L("hot", ("Veronica Adane", "Bironica"), ("Veronica Adane", "Nepe Hara"), ("Veronica Adane", "Lemaleleh"), ("Veronica Adane", "Abay Mado"), ("Betty G", "Yeselam Sew Negn"), ("Esubalew Yetayew", "Yichatna Lijit"), ("Esubalew Yetayew", "Man Wedo"))
     + L("core", ("Rahel Getu", "Yagere Sew"), ("Rahel Getu", "Nana"), ("Dawit Tsige", "Aman Yihun"), ("Betty G", "Ene Negn Derash"), ("Selamawit Yohannes", "nafkot"), ("Esubalew Yetayew", "Zefen Mamokiya Aydelem")),
   "eastafrica":
-    L("new", ("D Voice & Diamond Platnumz", "Wewe"), ("Mbosso", "IZO"), ("Alikiba", "Kagawa"), ("Njerae & Nyashinski", "Satisfy"), ("Marioo", "Nampenda"), ("Harmonize", "UA"), ("Jux", "Usinywe"), ("Rayvanny", "You"))
-    + L("hot", ("Bien", "I'll Be Okay"), ("Zuchu & Diamond Platnumz", "Mvua Ya Baraka"), ("Jux, Tiwa Savage & Shoday", "TENSION"), ("Ibraah", "Uhakika"), ("Diamond Platnumz, Xduppy & DJ Maphorisa", "Tse Monate"), ("Bien", "Kaumbete"), ("Marioo & Harmonize", "TUKUNYWE"), ("Heavy-K & Harmonize", "Big Banker"), ("Mr Eazi", "Sugar Daddy"), ("TxC, Davido & Zlatan", "Nakupenda"), ("Zuchu", "Kucheza Unajua"), ("Alikiba", "Oleh Oleh"), ("Joshua Baraka", "Call On Me / Jowo"), ("Diamond Platnumz", "SHU!"), ("Rayvanny", "Kana Sifa"), ("Mbosso", "Ozalima"), ("Diez Dola", "ONIVA"))
+    L("new", ("D Voice & Diamond Platnumz", "Wewe"), ("Mbosso", "IZO"), ("Alikiba", "Kagawa"), ("Njerae", "Satisfy"), ("Marioo", "Nampenda"), ("Harmonize", "UA"), ("Jux", "Usinywe"), ("Rayvanny", "You"))
+    + L("hot", ("Bien", "I'll Be Okay"), ("Zuchu", "Mvua Ya Baraka"), ("Jux, Tiwa Savage & Shoday", "TENSION"), ("Ibraah", "Uhakika"), ("Diamond Platnumz, Xduppy & DJ Maphorisa", "Tse Monate"), ("Bien", "Kaumbete"), ("Marioo & Harmonize", "TUKUNYWE"), ("Heavy-K", "Big Banker"), ("Mr Eazi", "Sugar Daddy"), ("TxC, Davido & Zlatan", "Nakupenda"), ("Zuchu", "Kucheza Unajua"), ("Alikiba", "Oleh Oleh"), ("Joshua Baraka", "Call On Me / Jowo"), ("Diamond Platnumz", "SHU!"), ("Rayvanny", "Kana Sifa"), ("Mbosso", "Ozalima"), ("Diez Dola", "ONIVA"))
     + L("core", ("Bien & Alikiba", "Finale"), ("Element EleéeH", "AYAYAAH"), ("Joshua Baraka", "Morocco"), ("Bien", "Omoka"), ("Alikiba & Harmonize", "Utanionea"), ("Savara", "Sele"), ("Sheebah", "Nsi Namba"), ("Rema", "TANZANIA")),
   "sudan":
     L("new", ("Emmanuel Jal", "Mombasa"))
-    + L("hot", ("Jamie Jones & Emmanuel Jal", "Shawang"), ("DESIREE & Emmanuel Jal", "Macho"), ("Emmanuel Jal", "Ethukur"))
+    + L("hot", ("Jamie Jones", "Shawang"), ("DESIREE", "Macho"), ("Emmanuel Jal", "Ethukur"))
     + L("core", ("Emmanuel Jal", "Zonga")),
   "japan":
     L("new", ("EBiDAN", "Yes! 東京"), ("MADEINBEN10", "Venus -RAPSTAR 2026-"), ("Number_i", "A.T.W"), ("BE:FIRST", "Dance on Christmas"))
