@@ -73,6 +73,11 @@
  "lanes": {
   "afrobeats": [
    {
+    "a": "Victony & Rema",
+    "t": "SLICK (Afro Remix)",
+    "st": "new"
+   },
+   {
     "a": "Seyi Vibez & Burna Boy",
     "t": "Korin",
     "st": "new"
@@ -4093,6 +4098,12 @@
     "via": "country"
    },
    {
+    "a": "Victony & Rema",
+    "t": "SLICK (Afro Remix)",
+    "st": "new",
+    "via": "afrobeats"
+   },
+   {
     "a": "Seyi Vibez & Burna Boy",
     "t": "Korin",
     "st": "new",
@@ -4101,12 +4112,6 @@
    {
     "a": "Seyi Vibez & Burna Boy",
     "t": "Aza mi",
-    "st": "new",
-    "via": "afrobeats"
-   },
-   {
-    "a": "Obongjayar & Ayra Starr",
-    "t": "Something Good (From Children of Blood and Bone)",
     "st": "new",
     "via": "afrobeats"
    }
@@ -4197,14 +4202,14 @@
     "via": "tiktok"
    },
    {
-    "a": "Seyi Vibez & Burna Boy",
-    "t": "Aza mi",
+    "a": "Victony & Rema",
+    "t": "SLICK (Afro Remix)",
     "st": "new",
     "via": "afrobeats"
    },
    {
-    "a": "Obongjayar & Ayra Starr",
-    "t": "Something Good (From Children of Blood and Bone)",
+    "a": "Seyi Vibez & Burna Boy",
+    "t": "Aza mi",
     "st": "new",
     "via": "afrobeats"
    }
