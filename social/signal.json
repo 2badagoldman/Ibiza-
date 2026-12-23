@@ -1,36 +1,36 @@
 {
  "v": 1,
- "updated": "2026-12-23T06:58:47Z",
+ "updated": "2026-12-23T11:45:42Z",
  "sources": [
-  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 22 2026, via linked TikTok account)",
-  "Tokchart worldwide TikTok chart, Dec 22 2026 (videos/day + 7-day growth)",
-  "Billboard Hot 100 dated Dec 26 2026 (via Upcoming Sounds recap, Dec 21)",
-  "UK Official Singles Chart, Dec 18-24 2026 + Official Trending Chart, Dec 15 2026",
+  "TikTok Commercial Music Library trending chart, US, 7 days (Dec 23 2026, via linked TikTok account)",
+  "Tokchart worldwide TikTok chart, Dec 23 2026 (videos/day + 7-day growth)",
+  "Billboard Hot 100 dated Dec 26 2026",
+  "UK Official Singles Chart, Dec 18-24 2026 + Official Trending Chart, Dec 22 2026",
   "SocialPilot trending Instagram Reels audio, published Dec 14 2026",
-  "YouTube US weekly songs chart, week ending Dec 3 2026 (via PPC Land; no newer recap found Dec 22)",
+  "YouTube US + global weekly songs charts, week ending Dec 3 2026 (via PPC Land; no newer recap found Dec 23)",
   "TikTok Year on TikTok 2026 top songs (Dec 4 2026)",
-  "Spotify daily charts of Dec 19 2026 (via the IBIZA pulse research of Dec 21)",
-  "IBIZA pulse report + song list (inApp check), Dec 22 2026",
-  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 15 - Dec 21 2026"
+  "Spotify daily charts of Dec 21 and Dec 19 2026 (via the IBIZA pulse research of Dec 22)",
+  "IBIZA pulse report + song list (inApp check), Dec 23 2026",
+  "Metricool IBIZA brand 8616056: TikTok, Instagram, X, YouTube, Dec 16 - Dec 22 2026"
  ],
  "accounts": {
   "tiktok": {
-   "views": 866,
-   "views7": 64,
+   "views": 869,
+   "views7": 63,
    "followers": 6,
-   "via": "Metricool IBIZA brand (views = post sum; Dec 21 not in yet; TikTok slots since Dec 8 fail spam-risk)"
+   "via": "Metricool IBIZA brand (views = post sum; Dec 22 not in yet; TikTok slots since Dec 8 fail spam-risk)"
   },
   "instagram": {
    "views": 3795,
-   "views7": 588,
+   "views7": 548,
    "followers": 21,
    "via": "Metricool IBIZA brand"
   },
   "youtube": {
    "views": 2008,
-   "views7": 339,
+   "views7": 411,
    "followers": 6,
-   "via": "Metricool IBIZA brand (Dec 20-21 views not in yet)"
+   "via": "Metricool IBIZA brand (Dec 21-22 views not in yet)"
   },
   "x": {
    "views": 0,
@@ -533,7 +533,7 @@
   {
    "net": "tiktok",
    "title": "Last Christmas x All I Want For Christmas Is You on ONE beat",
-   "views": 118,
+   "views": 119,
    "likes": 2,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716470103881059597",
@@ -542,7 +542,7 @@
   {
    "net": "instagram",
    "title": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat",
-   "views": 114,
+   "views": 115,
    "likes": 4,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpVEbsta-X/",
@@ -668,7 +668,7 @@
   {
    "net": "tiktok",
    "title": "Watch Doja Cat turn into a GTA VI character",
-   "views": 50,
+   "views": 51,
    "likes": 1,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716475167353867534",
@@ -785,7 +785,7 @@
   {
    "net": "instagram",
    "title": "Tyla's Water on Chris Brown's Under The Influence",
-   "views": 33,
+   "views": 34,
    "likes": 2,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DgpeC0LhgUn/",
@@ -830,7 +830,7 @@
   {
    "net": "tiktok",
    "title": "Doechii's Nissan Altima on Dua Lipa's Houdini beat",
-   "views": 37,
+   "views": 38,
    "likes": 1,
    "shares": 0,
    "url": "https://www.tiktok.com/@ibizagta6/video/7716505439726210317",
@@ -1199,19 +1199,6 @@
  ],
  "songs": [
   {
-   "t": "Last Christmas",
-   "a": "Wham!",
-   "on": [
-    "tiktok",
-    "spotify",
-    "youtube",
-    "instagram"
-   ],
-   "note": "#1 TikTok worldwide Dec 22 (+85% w/w); #1 Spotify Global + UK (Dec 19); #3 Hot 100, #2 UK",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Last%20Christmas%20Wham!"
-  },
-  {
    "t": "All I Want for Christmas Is You",
    "a": "Mariah Carey",
    "on": [
@@ -1220,9 +1207,22 @@
     "spotify",
     "instagram"
    ],
-   "note": "#1 Hot 100 for a 25th week (Dec 26 chart, 39.9M US streams); #2 TikTok worldwide Dec 22 (+32K videos/day)",
+   "note": "#1 TikTok worldwide Dec 23 (+46K videos/day); #1 Hot 100 for a 25th week (Dec 26 chart)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey"
+  },
+  {
+   "t": "Last Christmas",
+   "a": "Wham!",
+   "on": [
+    "tiktok",
+    "spotify",
+    "youtube",
+    "instagram"
+   ],
+   "note": "#4 TikTok worldwide Dec 23 (+46K videos/day, +80% w/w); #1 Spotify Global (Dec 21); #3 Hot 100, #2 UK",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Last%20Christmas%20Wham!"
   },
   {
    "t": "Me Gan Gan",
@@ -1231,7 +1231,7 @@
     "tiktok",
     "spotify"
    ],
-   "note": "Up to #3 TikTok worldwide Dec 22 (was #6, +67% w/w); #1 Spotify Nigeria (Dec 19)",
+   "note": "#6 TikTok worldwide Dec 23 (+46K videos/day, +75% w/w); #1 Spotify Nigeria (Dec 21)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Me%20Gan%20Gan%20EF%20Moon"
   },
@@ -1241,7 +1241,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#4 TikTok worldwide Dec 22 (+40K videos/day, +29% w/w)",
+   "note": "#3 TikTok worldwide Dec 23 (+33% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=ULTI%20AGAD%20Grizzy%20Bub"
   },
@@ -1251,7 +1251,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#6 TikTok worldwide Dec 22 (+38K videos/day, +18% w/w)",
+   "note": "#8 TikTok worldwide Dec 23 (+48K videos/day, most in the top 10; +54% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Alice%20Gdee"
   },
@@ -1261,7 +1261,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#7 TikTok worldwide Dec 22 (+43K videos/day, most in the top 10; +48% w/w)",
+   "note": "#7 TikTok worldwide Dec 23 (+27K videos/day, +33% w/w)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Cochita%20Consentida%20Nico%20Salas"
   },
@@ -1284,7 +1284,7 @@
     "tiktok",
     "youtube"
    ],
-   "note": "#2 Hot 100 (Dec 26 chart); first time #1 on US Streaming Songs",
+   "note": "Back in the TikTok worldwide top 10 at #10 Dec 23 (+23K videos/day, +54% w/w); #2 Hot 100 (Dec 26 chart)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Jingle%20Bell%20Rock%20Bobby%20Helms"
   },
@@ -1297,7 +1297,7 @@
     "youtube",
     "tiktok"
    ],
-   "note": "#4 Hot 100; #1 Spotify US (Dec 19); ~2M Reels",
+   "note": "#4 Hot 100; #1 Spotify US (Dec 21); ~2M Reels",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Rockin'%20Around%20The%20Christmas%20Tree%20Brenda%20Lee"
   },
@@ -1364,7 +1364,7 @@
    "on": [
     "spotify"
    ],
-   "note": "#4 UK; #14 Spotify Global (Dec 19), top non-holiday hit in the UK",
+   "note": "#4 UK; up to #12 Spotify Global (Dec 21, was #14), top non-holiday hit in the UK",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Stop%20The%20Wedding!%20Ashe"
   },
@@ -1387,9 +1387,19 @@
    "on": [
     "spotify"
    ],
-   "note": "GTA VI score: #3 UK Official Trending Chart (Dec 15)",
+   "note": "GTA VI score: new on the Hot 100 at #81 (Dec 26 chart)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=My%20Only%20Vice%20Justice%20%26%20The%20Weeknd"
+  },
+  {
+   "t": "The End of the World",
+   "a": "Sienna Spiro",
+   "on": [
+    "spotify"
+   ],
+   "note": "#5 UK Official Trending Chart (Dec 22); up 7 to #14 Spotify Global (Dec 21)",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=The%20End%20of%20the%20World%20Sienna%20Spiro"
   },
   {
    "t": "Babydoll",
@@ -1402,6 +1412,16 @@
    "note": "#8 UK (was #6)",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Babydoll%20Jamie%20Miller"
+  },
+  {
+   "t": "Boston",
+   "a": "Stella Lefty",
+   "on": [
+    "spotify"
+   ],
+   "note": "#30 Hot 100, the top non-holiday song in the US (Dec 26 chart)",
+   "inApp": true,
+   "url": "https://www.tiktok.com/search?q=Boston%20Stella%20Lefty"
   },
   {
    "t": "Choosin' Texas",
@@ -1435,20 +1455,9 @@
     "tiktok",
     "spotify"
    ],
-   "note": "#7 YouTube US; #4 TikTok song of 2026",
+   "note": "#3 YouTube worldwide, #7 YouTube US (week to Dec 3); #4 TikTok song of 2026",
    "inApp": true,
    "url": "https://www.tiktok.com/search?q=Dai%20Dai%20Shakira%20%26%20Burna%20Boy"
-  },
-  {
-   "t": "Golden",
-   "a": "HUNTR/X (KPop Demon Hunters)",
-   "on": [
-    "youtube",
-    "spotify"
-   ],
-   "note": "#8 YouTube US",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Golden%20KPop%20Demon%20Hunters"
   },
   {
    "t": "Miss This Christmas",
@@ -1456,19 +1465,19 @@
    "on": [
     "spotify"
    ],
-   "note": "#1 UK Official Trending Chart (Dec 15); new festive release",
+   "note": "New on the Hot 100 at #77 (Dec 26 chart); #4 UK Official Trending Chart (Dec 22); listed for IBIZA but no playable match yet",
    "inApp": false,
    "url": "https://www.tiktok.com/search?q=Miss%20This%20Christmas%20Olivia%20Rodrigo"
   },
   {
-   "t": "Demasiado Fanfarrón",
-   "a": "Prieto Gang",
+   "t": "Jelita",
+   "a": "YaleeeRoel, Brayo OG & YauwMepha",
    "on": [
     "tiktok"
    ],
-   "note": "#8 TikTok worldwide Dec 22 (+62% w/w)",
-   "inApp": true,
-   "url": "https://www.tiktok.com/search?q=Demasiado%20Fanfarrón%20Prieto%20Gang"
+   "note": "New: #5 TikTok worldwide Dec 23 (+45K videos/day, +78% w/w)",
+   "inApp": false,
+   "url": "https://www.tiktok.com/search?q=Jelita%20YaleeeRoel"
   },
   {
    "t": "Ishqa (From \"Dar-E-Nijaat\")",
@@ -1476,7 +1485,7 @@
    "on": [
     "tiktok"
    ],
-   "note": "#10 TikTok worldwide Dec 22 (+21K videos/day, +72% w/w); listed for IBIZA but no playable match yet",
+   "note": "#9 TikTok worldwide Dec 23 (+10K videos/day, +40% w/w); listed for IBIZA but no playable match yet",
    "inApp": false,
    "url": "https://www.tiktok.com/search?q=Ishqa%20Dar-E-Nijaat"
   },
@@ -1546,8 +1555,8 @@
   },
   {
    "rank": 7,
-   "t": "Afternoon Jazz",
-   "a": "Ember",
+   "t": "Flutter",
+   "a": "かずち",
    "inApp": false
   },
   {
@@ -1558,20 +1567,20 @@
   },
   {
    "rank": 9,
-   "t": "Flutter",
-   "a": "かずち",
+   "t": "Dame Tu Querer",
+   "a": "Ramon Chicharron",
    "inApp": false
   },
   {
    "rank": 10,
-   "t": "All Yours - Instrumental",
-   "a": "Tyler Herwig",
+   "t": "Afternoon Jazz",
+   "a": "Ember",
    "inApp": false
   },
   {
    "rank": 11,
-   "t": "AKON'S BEAUTIFUL DAY",
-   "a": "Akon",
+   "t": "All Yours - Instrumental",
+   "a": "Tyler Herwig",
    "inApp": false
   },
   {
@@ -1582,20 +1591,20 @@
   },
   {
    "rank": 13,
-   "t": "Dame Tu Querer",
-   "a": "Ramon Chicharron",
+   "t": "AKON'S BEAUTIFUL DAY",
+   "a": "Akon",
    "inApp": false
   },
   {
    "rank": 15,
-   "t": "Jazz Blue",
-   "a": "Wallvas",
+   "t": "天気の良い日は街へ",
+   "a": "田中芳典",
    "inApp": false
   },
   {
    "rank": 16,
-   "t": "天気の良い日は街へ",
-   "a": "田中芳典",
+   "t": "Jazz Blue",
+   "a": "Wallvas",
    "inApp": false
   },
   {
@@ -1605,15 +1614,15 @@
    "inApp": false
   },
   {
-   "rank": 18,
-   "t": "Tokyo Midnight",
-   "a": "ChilliZone",
+   "rank": 19,
+   "t": "Tid Lee Red",
+   "a": "The Baker's Basement",
    "inApp": false
   },
   {
-   "rank": 21,
-   "t": "Tid Lee Red",
-   "a": "The Baker's Basement",
+   "rank": 22,
+   "t": "Tokyo Midnight",
+   "a": "ChilliZone",
    "inApp": false
   }
  ],
