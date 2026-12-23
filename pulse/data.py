@@ -161,24 +161,24 @@ LANES = {
     + L("core", ("Jasleen Royal & Arijit Singh", "Heeriye"), ("Gajendra Verma", "Mann Mera"), ("Kailash Kher", "Teri Deewani"))
     + L("cool", ("Nabeel Shaukat Ali, Naveed Nashad & Osaf Fateh Ali Khan", "Ishqa"), ("Siddhant Kaushal & Rito Riba", "Dilruba Dilnasheen")),
   "igbo":
-    L("new", ("Flavour", "Igwe"), ("Flavour", "MMỤỌ"), ("Ejyk Nwamba", "Ogene Culture Praise"), ("Highstar Lavista", "IWA"))
-    + L("hot", ("Umu Obiligbo", "Sina Chukwu"), ("Umu Obiligbo", "Udoka"), ("Umu Obiligbo", "Trust"), ("Phyno", "Ndewo"), ("Phyno", "Ije Enu"), ("Kcee", "Festival"), ("Jeriq", "KONGASO"), ("The Cavemen", "Chinyere"), ("The Cavemen", "Waka"), ("Flavour", "Odogwu Commander"), ("Flavour", "Burst My Brain"), ("Aguero Banks", "Free Man"), ("Highstar Lavista", "Undertaking"), ("Ejyk Nwamba", "Asa Nwa"), ("Jeriq", "Flexing"))
-    + L("core", ("Kcee", "Celebration"), ("Phyno", "Beautiful"), ("The Cavemen", "Obi"), ("Kcee", "Idi Bad"), ("Umu Obiligbo", "Ife Nwoke"), ("Aguero Banks", "Asawana")),
+    L("new", ("Flavour", "Igwe"), ("Flavour", "MMỤỌ"), ("Ejyk Nwamba", "Ogene Culture Praise"))
+    + L("hot", ("Umu Obiligbo", "Sina Chukwu"), ("Umu Obiligbo", "Udoka"), ("Umu Obiligbo", "Trust"), ("Phyno", "Ndewo"), ("Phyno", "Ije Enu"), ("Kcee", "Festival"), ("Suono Sai & Jeriq", "KONGASO"), ("Flavour", "Odogwu Commander"), ("Flavour", "Burst My Brain"), ("TIPPEST & Aguero Banks", "Free Man"), ("Ejyk Nwamba", "Asa Nwa"), ("Jeriq", "Flexing"))
+    + L("core", ("Kcee", "Celebration"), ("Phyno", "Beautiful"), ("The Cavemen", "Obi"), ("Kcee", "Idi Bad"), ("Aguero Banks", "Asawana")),
   "urhobo":
-    L("new", ("Erigga", "Bad choices"), ("Harrysong", "Idinlala"), ("Victor AD", "OKO"))
-    + L("core", ("Erigga", "Mgbidi"), ("Victor AD", "Level")),
+    L("new", ("Harrysong", "Idinlala"), ("Victor AD", "OKO"))
+    + L("core", ("Highstarlavista & Erigga", "Mgbidi"), ("Victor AD", "Level")),
   "habesha":
     L("new", ("Esubalew Yetayew", "Tihut"), ("Esubalew Yetayew", "Mogn Honkugn"))
     + L("hot", ("Veronica Adane", "Bironica"), ("Veronica Adane", "Nepe Hara"), ("Veronica Adane", "Lemaleleh"), ("Veronica Adane", "Abay Mado"), ("Betty G", "Yeselam Sew Negn"), ("Esubalew Yetayew", "Yichatna Lijit"), ("Esubalew Yetayew", "Man Wedo"))
     + L("core", ("Rahel Getu", "Yagere Sew"), ("Rahel Getu", "Nana"), ("Dawit Tsige", "Aman Yihun"), ("Betty G", "Ene Negn Derash"), ("Selamawit Yohannes", "nafkot"), ("Esubalew Yetayew", "Zefen Mamokiya Aydelem")),
   "eastafrica":
-    L("new", ("D Voice & Diamond Platnumz", "Wewe"), ("Mbosso", "IZO"), ("Alikiba", "Kagawa"), ("Nyashinski & Njerae", "Satisfy"), ("Ibraah", "Tumeachana II"), ("Marioo", "Nampenda"), ("Harmonize", "UA"), ("Jux", "Usinywe"), ("Rayvanny", "You"))
-    + L("hot", ("Bien", "I'll Be Okay"), ("Diamond Platnumz & Zuchu", "Mvua Ya Baraka"), ("Jux, Tiwa Savage & Shoday", "TENSION"), ("Ibraah", "Uhakika"), ("Diamond Platnumz, Xduppy & DJ Maphorisa", "Tse Monate"), ("Bien", "Kaumbete"), ("Marioo & Harmonize", "TUKUNYWE"), ("Harmonize", "Big Banker"), ("Mr Eazi", "Sugar Daddy"), ("TxC, Davido & Zlatan", "Nakupenda"), ("Zuchu", "Kucheza Unajua"), ("Alikiba", "Oleh Oleh"), ("Joshua Baraka", "Call On Me / Jowo"), ("Diamond Platnumz", "SHU!"), ("Bruce Melodie", "You"), ("Rayvanny", "Kana Sifa"), ("Mbosso", "Ozalima"), ("Diez Dola", "ONIVA"))
-    + L("core", ("Bien & Alikiba", "Finale"), ("Element EleéeH", "AYAYAAH"), ("Joshua Baraka", "Morocco"), ("Bien", "Omoka"), ("Alikiba & Harmonize", "Utanionea"), ("Savara", "Sele"), ("Sheebah", "Nsi Namba"), ("Marioo", "Tangazo"), ("Rema", "TANZANIA"), ("Azawi", "Pretty Bad")),
+    L("new", ("D Voice & Diamond Platnumz", "Wewe"), ("Mbosso", "IZO"), ("Alikiba", "Kagawa"), ("Njerae & Nyashinski", "Satisfy"), ("Marioo", "Nampenda"), ("Harmonize", "UA"), ("Jux", "Usinywe"), ("Rayvanny", "You"))
+    + L("hot", ("Bien", "I'll Be Okay"), ("Zuchu & Diamond Platnumz", "Mvua Ya Baraka"), ("Jux, Tiwa Savage & Shoday", "TENSION"), ("Ibraah", "Uhakika"), ("Diamond Platnumz, Xduppy & DJ Maphorisa", "Tse Monate"), ("Bien", "Kaumbete"), ("Marioo & Harmonize", "TUKUNYWE"), ("Heavy-K & Harmonize", "Big Banker"), ("Mr Eazi", "Sugar Daddy"), ("TxC, Davido & Zlatan", "Nakupenda"), ("Zuchu", "Kucheza Unajua"), ("Alikiba", "Oleh Oleh"), ("Joshua Baraka", "Call On Me / Jowo"), ("Diamond Platnumz", "SHU!"), ("Rayvanny", "Kana Sifa"), ("Mbosso", "Ozalima"), ("Diez Dola", "ONIVA"))
+    + L("core", ("Bien & Alikiba", "Finale"), ("Element EleéeH", "AYAYAAH"), ("Joshua Baraka", "Morocco"), ("Bien", "Omoka"), ("Alikiba & Harmonize", "Utanionea"), ("Savara", "Sele"), ("Sheebah", "Nsi Namba"), ("Rema", "TANZANIA")),
   "sudan":
     L("new", ("Emmanuel Jal", "Mombasa"))
-    + L("hot", ("Emmanuel Jal", "Shawang"), ("Emmanuel Jal & DESIREE", "Macho"), ("Emmanuel Jal", "Ethukur"))
-    + L("core", ("Gawaher", "Shala"), ("Emmanuel Jal", "Zonga"), ("Emmanuel Jal", "Watcha")),
+    + L("hot", ("Jamie Jones & Emmanuel Jal", "Shawang"), ("DESIREE & Emmanuel Jal", "Macho"), ("Emmanuel Jal", "Ethukur"))
+    + L("core", ("Emmanuel Jal", "Zonga")),
   "japan":
     L("new", ("EBiDAN", "Yes! 東京"), ("MADEINBEN10", "Venus -RAPSTAR 2026-"), ("Number_i", "A.T.W"), ("BE:FIRST", "Dance on Christmas"))
     + L("hot", ("Mrs. GREEN APPLE", "Brand New"), ("Mrs. GREEN APPLE", "lulu."), ("HANA", "Blue Jeans"), ("HANA", "ROSE"), ("King Gnu", "AIZO"), ("back number", "HAPPY BIRTHDAY"), ("SEKAI NO OWARI", "silent"), ("Kvi Baba", "BPM"), ("ILLIT", "It's Me"), ("Fujii Kaze", "Seishun Sick"))

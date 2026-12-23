@@ -3858,11 +3858,6 @@
     "st": "new"
    },
    {
-    "a": "Highstar Lavista",
-    "t": "IWA",
-    "st": "new"
-   },
-   {
     "a": "Umu Obiligbo",
     "t": "Sina Chukwu",
     "st": "hot"
@@ -3893,18 +3888,8 @@
     "st": "hot"
    },
    {
-    "a": "Jeriq",
+    "a": "Suono Sai & Jeriq",
     "t": "KONGASO",
-    "st": "hot"
-   },
-   {
-    "a": "The Cavemen",
-    "t": "Chinyere",
-    "st": "hot"
-   },
-   {
-    "a": "The Cavemen",
-    "t": "Waka",
     "st": "hot"
    },
    {
@@ -3918,13 +3903,8 @@
     "st": "hot"
    },
    {
-    "a": "Aguero Banks",
+    "a": "TIPPEST & Aguero Banks",
     "t": "Free Man",
-    "st": "hot"
-   },
-   {
-    "a": "Highstar Lavista",
-    "t": "Undertaking",
     "st": "hot"
    },
    {
@@ -3958,22 +3938,12 @@
     "st": "core"
    },
    {
-    "a": "Umu Obiligbo",
-    "t": "Ife Nwoke",
-    "st": "core"
-   },
-   {
     "a": "Aguero Banks",
     "t": "Asawana",
     "st": "core"
    }
   ],
   "urhobo": [
-   {
-    "a": "Erigga",
-    "t": "Bad choices",
-    "st": "new"
-   },
    {
     "a": "Harrysong",
     "t": "Idinlala",
@@ -3985,7 +3955,7 @@
     "st": "new"
    },
    {
-    "a": "Erigga",
+    "a": "Highstarlavista & Erigga",
     "t": "Mgbidi",
     "st": "core"
    },
@@ -4089,13 +4059,8 @@
     "st": "new"
    },
    {
-    "a": "Nyashinski & Njerae",
+    "a": "Njerae & Nyashinski",
     "t": "Satisfy",
-    "st": "new"
-   },
-   {
-    "a": "Ibraah",
-    "t": "Tumeachana II",
     "st": "new"
    },
    {
@@ -4124,7 +4089,7 @@
     "st": "hot"
    },
    {
-    "a": "Diamond Platnumz & Zuchu",
+    "a": "Zuchu & Diamond Platnumz",
     "t": "Mvua Ya Baraka",
     "st": "hot"
    },
@@ -4154,7 +4119,7 @@
     "st": "hot"
    },
    {
-    "a": "Harmonize",
+    "a": "Heavy-K & Harmonize",
     "t": "Big Banker",
     "st": "hot"
    },
@@ -4186,11 +4151,6 @@
    {
     "a": "Diamond Platnumz",
     "t": "SHU!",
-    "st": "hot"
-   },
-   {
-    "a": "Bruce Melodie",
-    "t": "You",
     "st": "hot"
    },
    {
@@ -4244,18 +4204,8 @@
     "st": "core"
    },
    {
-    "a": "Marioo",
-    "t": "Tangazo",
-    "st": "core"
-   },
-   {
     "a": "Rema",
     "t": "TANZANIA",
-    "st": "core"
-   },
-   {
-    "a": "Azawi",
-    "t": "Pretty Bad",
     "st": "core"
    }
   ],
@@ -4266,12 +4216,12 @@
     "st": "new"
    },
    {
-    "a": "Emmanuel Jal",
+    "a": "Jamie Jones & Emmanuel Jal",
     "t": "Shawang",
     "st": "hot"
    },
    {
-    "a": "Emmanuel Jal & DESIREE",
+    "a": "DESIREE & Emmanuel Jal",
     "t": "Macho",
     "st": "hot"
    },
@@ -4281,18 +4231,8 @@
     "st": "hot"
    },
    {
-    "a": "Gawaher",
-    "t": "Shala",
-    "st": "core"
-   },
-   {
     "a": "Emmanuel Jal",
     "t": "Zonga",
-    "st": "core"
-   },
-   {
-    "a": "Emmanuel Jal",
-    "t": "Watcha",
     "st": "core"
    }
   ],
