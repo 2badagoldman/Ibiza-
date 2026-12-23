@@ -2,6 +2,31 @@
  "v": 1,
  "items": [
   {
+   "slug": "slick-victony-rema",
+   "type": "video",
+   "artists": "Victony × Rema",
+   "title": "Slick (Afro Remix)",
+   "vocal": {
+    "artist": "Victony",
+    "song": "Slick"
+   },
+   "beat": {
+    "artist": "Rema",
+    "song": "Slick (Afro Remix)"
+   },
+   "caption": "Victony and Rema on the Slick Afro Remix, cut from their music videos. Whose verse wins?",
+   "media": "media/slick-victony-rema-v1.mp4",
+   "sha1": "424531f7bbc2cd7cd40c3c22eb5b0471cb70326c",
+   "bytes": 31235842,
+   "dur": 78.9,
+   "explicit": false,
+   "added": "2026-12-23",
+   "poster": "media/slick-victony-rema-v1.jpg",
+   "poster_sha1": "3e86fc89bd8ff02a378bae2163cb2b3f1ed1c9d2",
+   "hk": 2.0,
+   "bpm": 110
+  },
+  {
    "slug": "rema-x-wizkid-feel-alright",
    "type": "video",
    "official": true,
