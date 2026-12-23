@@ -1,32 +1,32 @@
 {
- "checked": "2026-12-22T18:58:40Z",
+ "checked": "2026-12-23T00:58:35Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 9,
-   "failed": 3,
+   "published": 6,
+   "failed": 2,
    "pending": 0,
    "drafts": 2,
    "nets": {
     "youtube": {
-     "published": 3,
+     "published": 2,
      "failed": 0,
      "pending": 0
     },
     "tiktok": {
      "published": 0,
-     "failed": 3,
+     "failed": 2,
      "pending": 0
     },
     "instagram": {
-     "published": 3,
+     "published": 2,
      "failed": 0,
      "pending": 0
     },
     "twitter": {
-     "published": 3,
+     "published": 2,
      "failed": 0,
      "pending": 0
     }
@@ -35,7 +35,7 @@
     {
      "why": "The post has high spamming risk.",
      "fix": "",
-     "n": 3,
+     "n": 2,
      "last": "2026-12-20T10:05:00"
     }
    ],
@@ -51,7 +51,7 @@
    "published": 0,
    "failed": 2,
    "pending": 15,
-   "drafts": 14,
+   "drafts": 7,
    "nets": {
     "twitter": {
      "published": 0,
@@ -136,13 +136,6 @@
    "net": "tiktok",
    "why": "The post has high spamming risk.",
    "text": "Central Cee × GloRilla in GTA VI 🎮 Which rapper belongs in GTA VI? 👇"
-  },
-  {
-   "at": "2026-12-19T13:05:00",
-   "brand": "IBIZA",
-   "net": "tiktok",
-   "why": "The post has high spamming risk.",
-   "text": "Round 2 because you asked 🔁 What if Doja Cat was in GTA VI? 🎮"
   }
  ],
  "next": [
