@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-23T12:58:33Z",
+ "updated": "2026-12-23T18:58:30Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 23 2026, via linked TikTok account)",
   "Tokchart worldwide TikTok chart, Dec 23 2026 (videos/day + 7-day growth)",
@@ -1633,7 +1633,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-23T12:58:33Z",
+  "updated": "2026-12-23T18:58:30Z",
   "daily": [
    [
     "2026-12-05",
@@ -2382,48 +2382,26 @@
   }
  },
  "autopost": {
-  "checked": "2026-12-23T12:58:33Z",
+  "checked": "2026-12-23T18:58:30Z",
   "brands": [
    {
     "id": "8616056",
     "name": "IBIZA",
     "ibiza": true,
-    "published": 3,
-    "failed": 1,
+    "published": 1,
+    "failed": 0,
     "pending": 0,
     "drafts": 2,
     "nets": {
-     "youtube": {
-      "published": 1,
-      "failed": 0,
-      "pending": 0
-     },
-     "tiktok": {
-      "published": 0,
-      "failed": 1,
-      "pending": 0
-     },
-     "instagram": {
-      "published": 1,
-      "failed": 0,
-      "pending": 0
-     },
      "twitter": {
       "published": 1,
       "failed": 0,
       "pending": 0
      }
     },
-    "reasons": [
-     {
-      "why": "The post has high spamming risk.",
-      "fix": "",
-      "n": 1,
-      "last": "2026-12-20T10:05:00"
-     }
-    ],
+    "reasons": [],
     "lastOk": "2026-12-20T13:00:00",
-    "lastFail": "2026-12-20T10:05:00",
+    "lastFail": null,
     "status": "ok",
     "blocking": null
    },
@@ -2433,13 +2411,13 @@
     "ibiza": false,
     "published": 0,
     "failed": 2,
-    "pending": 15,
-    "drafts": 7,
+    "pending": 14,
+    "drafts": 0,
     "nets": {
      "twitter": {
       "published": 0,
       "failed": 2,
-      "pending": 3
+      "pending": 2
      },
      "bluesky": {
       "published": 0,
@@ -2477,52 +2455,37 @@
       "why": "Unauthorized twitter connection",
       "fix": "",
       "n": 2,
-      "last": "2026-12-21T12:00:00"
+      "last": "2026-12-23T12:00:00"
      }
     ],
     "lastOk": null,
-    "lastFail": "2026-12-21T12:00:00",
+    "lastFail": "2026-12-23T12:00:00",
     "status": "fail",
     "blocking": {
      "why": "Unauthorized twitter connection",
      "fix": "",
      "n": 2,
-     "last": "2026-12-21T12:00:00"
+     "last": "2026-12-23T12:00:00"
     }
    }
   ],
   "failures": [
+   {
+    "at": "2026-12-23T12:00:00",
+    "brand": "Daniel Cognitive Ai",
+    "net": "twitter",
+    "why": "Unauthorized twitter connection",
+    "text": "Write a letter to who you'll be on Dec 31, 2027. It stays sealed unti…"
+   },
    {
     "at": "2026-12-21T12:00:00",
     "brand": "Daniel Cognitive Ai",
     "net": "twitter",
     "why": "Unauthorized twitter connection",
     "text": "Every year I write the same 3 resolutions. By January 17th, they're g…"
-   },
-   {
-    "at": "2026-12-20T12:00:00",
-    "brand": "Daniel Cognitive Ai",
-    "net": "twitter",
-    "why": "Unauthorized twitter connection",
-    "text": "Astra built me 5 New Year apps tonight, free: 5. Christmas gift list…"
-   },
-   {
-    "at": "2026-12-20T10:05:00",
-    "brand": "IBIZA",
-    "net": "tiktok",
-    "why": "The post has high spamming risk.",
-    "text": "This shouldn't work… but it does 😳 Wizkid's Go Low verse on repeat fo…"
    }
   ],
   "next": [
-   {
-    "at": "2026-12-23T12:00:00",
-    "brand": "Daniel Cognitive Ai",
-    "text": "Write a letter to who you'll be on Dec 31, 2027. It stays sealed unti…",
-    "nets": [
-     "twitter"
-    ]
-   },
    {
     "at": "2026-12-26T08:00:00",
     "brand": "Daniel Cognitive Ai",
@@ -2580,6 +2543,6 @@
     ]
    }
   ],
-  "pendingTotal": 15
+  "pendingTotal": 14
  }
 }
