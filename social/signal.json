@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-23T18:58:30Z",
+ "updated": "2026-12-24T00:58:33Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 23 2026, via linked TikTok account)",
   "Tokchart worldwide TikTok chart, Dec 23 2026 (videos/day + 7-day growth)",
@@ -1633,7 +1633,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-23T18:58:30Z",
+  "updated": "2026-12-24T00:58:33Z",
   "daily": [
    [
     "2026-12-05",
@@ -2382,27 +2382,21 @@
   }
  },
  "autopost": {
-  "checked": "2026-12-23T18:58:30Z",
+  "checked": "2026-12-24T00:58:33Z",
   "brands": [
    {
     "id": "8616056",
     "name": "IBIZA",
     "ibiza": true,
-    "published": 1,
+    "published": 0,
     "failed": 0,
     "pending": 0,
     "drafts": 2,
-    "nets": {
-     "twitter": {
-      "published": 1,
-      "failed": 0,
-      "pending": 0
-     }
-    },
+    "nets": {},
     "reasons": [],
-    "lastOk": "2026-12-20T13:00:00",
+    "lastOk": null,
     "lastFail": null,
-    "status": "ok",
+    "status": "idle",
     "blocking": null
    },
    {

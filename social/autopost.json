@@ -1,25 +1,19 @@
 {
- "checked": "2026-12-23T18:58:30Z",
+ "checked": "2026-12-24T00:58:33Z",
  "brands": [
   {
    "id": "8616056",
    "name": "IBIZA",
    "ibiza": true,
-   "published": 1,
+   "published": 0,
    "failed": 0,
    "pending": 0,
    "drafts": 2,
-   "nets": {
-    "twitter": {
-     "published": 1,
-     "failed": 0,
-     "pending": 0
-    }
-   },
+   "nets": {},
    "reasons": [],
-   "lastOk": "2026-12-20T13:00:00",
+   "lastOk": null,
    "lastFail": null,
-   "status": "ok",
+   "status": "idle",
    "blocking": null
   },
   {
