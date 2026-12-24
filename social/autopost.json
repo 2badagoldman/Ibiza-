@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T12:58:31Z",
+ "checked": "2026-12-24T18:58:40Z",
  "brands": [
   {
    "id": "8616056",
@@ -21,15 +21,10 @@
    "name": "Daniel Cognitive Ai",
    "ibiza": false,
    "published": 0,
-   "failed": 2,
+   "failed": 1,
    "pending": 14,
    "drafts": 0,
    "nets": {
-    "twitter": {
-     "published": 0,
-     "failed": 2,
-     "pending": 2
-    },
     "bluesky": {
      "published": 0,
      "failed": 0,
@@ -59,13 +54,18 @@
      "published": 0,
      "failed": 0,
      "pending": 2
+    },
+    "twitter": {
+     "published": 0,
+     "failed": 1,
+     "pending": 2
     }
    },
    "reasons": [
     {
      "why": "Unauthorized twitter connection",
      "fix": "",
-     "n": 2,
+     "n": 1,
      "last": "2026-12-23T12:00:00"
     }
    ],
@@ -75,7 +75,7 @@
    "blocking": {
     "why": "Unauthorized twitter connection",
     "fix": "",
-    "n": 2,
+    "n": 1,
     "last": "2026-12-23T12:00:00"
    }
   }
@@ -87,13 +87,6 @@
    "net": "twitter",
    "why": "Unauthorized twitter connection",
    "text": "Write a letter to who you'll be on Dec 31, 2027. It stays sealed unti…"
-  },
-  {
-   "at": "2026-12-21T12:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "twitter",
-   "why": "Unauthorized twitter connection",
-   "text": "Every year I write the same 3 resolutions. By January 17th, they're g…"
   }
  ],
  "next": [
