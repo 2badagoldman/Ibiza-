@@ -5,7 +5,7 @@
   "url": "https://www.facebook.com/1468989209635840"
  },
  "via": "Metricool · IBIZA brand",
- "updated": "2026-12-24T00:58:33Z",
+ "updated": "2026-12-24T06:58:42Z",
  "daily": [
   [
    "2026-12-05",
@@ -24,7 +24,7 @@
   [
    "2026-12-07",
    87,
-   248,
+   268,
    6,
    39
   ],
@@ -52,7 +52,7 @@
   [
    "2026-12-11",
    16,
-   5,
+   6,
    7,
    null
   ],
@@ -94,13 +94,13 @@
   [
    "2026-12-17",
    37,
-   20,
+   22,
    7,
    null
   ],
   [
    "2026-12-18",
-   15,
+   17,
    7,
    7,
    null
@@ -108,7 +108,7 @@
   [
    "2026-12-19",
    33,
-   6,
+   7,
    7,
    null
   ],
@@ -132,6 +132,13 @@
    null,
    9,
    null
+  ],
+  [
+   "2026-12-23",
+   25,
+   null,
+   9,
+   null
   ]
  ],
  "videos": [
@@ -142,7 +149,7 @@
    "title": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat 🐕",
    "url": "https://www.facebook.com/reel/2597040590764525/",
    "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F944429001_1048866558230402_8348651433551966241_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D105%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DGcm9LDEz8sQQ7kNvwFYp5Zx%26_nc_oc%3DAdqh3sGwKS_k6OCwz_6fkMvVKpAA0BLEz3jZGjNE6BSWMUeQAuJXoBJWWeZj3tWCZLM%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3D03gzYIEMhJjLir33sT0G0g%26_nc_tpa%3DQ5bMBQJUplthLuE1VojMmA0R5tv3F50NCLIuAe9MT-qMvRK6XPlZzsYQl4-U0f6UIVYBiuPWfCZ-jRTd%26oh%3D00_AQXQrtcz3BLgyUmk1hiRuRGbVHyxBDmPZIEYY_efoO9Kfw%26oe%3D6B2FF044",
-   "views": 75,
+   "views": 91,
    "reach": 0,
    "likes": 0,
    "actions": 1,
@@ -157,7 +164,7 @@
    "title": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat 🐕",
    "url": "https://www.facebook.com/reel/1923790115284862/",
    "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft51.71878-10%2F966320210_3013752908986364_3220078844457810931_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D108%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DRkBhHL30piIQ7kNvwFTPpw8%26_nc_oc%3DAdoapAF-0m-S4fiJfO42pMu0Am6CLWg5yfB3Zr6kyyrJkT6od5Om_pbhqXiNMp831M0%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DVB5bN7mlu3GyKbHot4y9OQ%26_nc_tpa%3DQ5bMBQKYWSKbwAkIUy5WmlCModg8-e3iyIdDm3edIQ9RgTT_GQCrhO79svvlkK51_LEnaww5seB5OBb9%26oh%3D00_AQVcrn2liDe0vBE29sA-yiBdnf3kgs1jgJwYbAU0ZTfcQg%26oe%3D6B314881",
-   "views": 17,
+   "views": 19,
    "reach": 0,
    "likes": 0,
    "actions": 0,
@@ -178,6 +185,21 @@
    "actions": 1,
    "eng": null,
    "avgWatch": 16.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
+   "id": "1546527737536130",
+   "at": "20261207125021",
+   "title": "Tyla's Water on Chris Brown's Under The Influence 💧",
+   "url": "https://www.facebook.com/reel/1546527737536130/",
+   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr6-1.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F949249417_2101332517236395_6176826430056519738_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D104%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DQEDWfd87H1wQ7kNvwEvk9BA%26_nc_oc%3DAdpY0HP3tQSgHDdNuMTbhlitW5-C7qUUhG-lNCt74iR9V0fzRXl_IJ55B5BFQecjiS0%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr6-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3D03gzYIEMhJjLir33sT0G0g%26_nc_tpa%3DQ5bMBQIe0sKg75XtcJKIZe2WxXu_vqiAxOsWwRtullfBYTyxD17qP8QOqu5wCgAFeSFS-awhIwmLUobo%26oh%3D00_AQX2s53hCj0qjexphg-CFnXigdjZKMtMlWnIw_loLIY8-w%26oe%3D6B2FDD7A",
+   "views": 15,
+   "reach": 0,
+   "likes": 0,
+   "actions": 1,
+   "eng": null,
+   "avgWatch": 1.0,
    "perDay": null
   },
   {
@@ -208,21 +230,6 @@
    "actions": 1,
    "eng": null,
    "avgWatch": 7.0,
-   "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "1546527737536130",
-   "at": "20261207125021",
-   "title": "Tyla's Water on Chris Brown's Under The Influence 💧",
-   "url": "https://www.facebook.com/reel/1546527737536130/",
-   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr6-1.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F949249417_2101332517236395_6176826430056519738_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D104%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DQEDWfd87H1wQ7kNvwEvk9BA%26_nc_oc%3DAdpY0HP3tQSgHDdNuMTbhlitW5-C7qUUhG-lNCt74iR9V0fzRXl_IJ55B5BFQecjiS0%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr6-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3D03gzYIEMhJjLir33sT0G0g%26_nc_tpa%3DQ5bMBQIe0sKg75XtcJKIZe2WxXu_vqiAxOsWwRtullfBYTyxD17qP8QOqu5wCgAFeSFS-awhIwmLUobo%26oh%3D00_AQX2s53hCj0qjexphg-CFnXigdjZKMtMlWnIw_loLIY8-w%26oe%3D6B2FDD7A",
-   "views": 13,
-   "reach": 0,
-   "likes": 0,
-   "actions": 1,
-   "eng": null,
-   "avgWatch": 1.0,
    "perDay": null
   },
   {
@@ -277,12 +284,12 @@
    "title": "Mariah × Feliz Navidad on ONE beat 🎄 the Christmas mashup your playlist is missing",
    "url": "https://www.facebook.com/reel/1100356076357943/",
    "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F944622594_1179278187959292_7961957916567277610_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D101%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DIXlhEf5d5x4Q7kNvwHzVex4%26_nc_oc%3DAdoSjdnROvMGByopRRQM6F_1-whlkfEV3hHTNVBcYnnx4pyD0Y2eIm7E5seMJLgEY2c%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3D3_vtzkKwb9NJ94qmvLggTg%26_nc_tpa%3DQ5bMBQKsFJoMDZBgLyR4gTyXQkIXOFKa4XFeG2qFBRovCU6DpQ73zCbRbZHMxSq5T2OKsd1VQWFUyOaw%26oh%3D00_AQVtTgQQcm23eETqnOQQ83YFoy5vUSctW2HQPeTLXh_YkA%26oe%3D6B2FD0E0",
-   "views": 8,
+   "views": 9,
    "reach": 0,
    "likes": 0,
    "actions": 1,
    "eng": null,
-   "avgWatch": 42.0,
+   "avgWatch": 38.0,
    "perDay": null
   },
   {
@@ -392,6 +399,21 @@
   },
   {
    "kind": "reel",
+   "id": "1589582883205218",
+   "at": "20261207122023",
+   "title": "21 Savage's redrum on Eminem's Till I Collapse 💀",
+   "url": "https://www.facebook.com/reel/1589582883205218/",
+   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr6-2.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F944569400_1130133739823069_2285240289513682290_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D111%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DXgqG-opmFtsQ7kNvwGhNzxq%26_nc_oc%3DAdqzSV16E6P0QSxv1a1kK56ayiS0kQaoYGYx3ISEIlSbcq7XkRctjsCojh9AqoCWQaE%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr6-2.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DMMxyRncS8_jWoqj1DVWD1A%26_nc_tpa%3DQ5bMBQKdSHpGAGskYjchbYC1iW8S3TRQk2dafss8xbYXxLJynYI8AEd9jVDgddkEtii2z3Nl8HeLj8r7%26oh%3D00_AQVrmOkdzP_t8qOfCVFnJrNQTK36RQ6UsKHMSQXK6wOIrQ%26oe%3D6B2BFF7B",
+   "views": 5,
+   "reach": 0,
+   "likes": 0,
+   "actions": 1,
+   "eng": null,
+   "avgWatch": 1.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
    "id": "3644208552426683",
    "at": "20261207091317",
    "title": "Doja Cat's Say So on J Hus's Militerian beat 🇬🇧 smoother than it should be",
@@ -487,21 +509,6 @@
    "title": "Rema's FUN on Master KG's Jerusalema 🔥",
    "url": "https://www.facebook.com/reel/29945730055031327/",
    "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F900029360_1517832940275351_2352625378513656559_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D109%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3Dp9k_SgvSX0gQ7kNvwEBq9NP%26_nc_oc%3DAdqRVFraxfSszXXg7Y3hqj8VEo6v8pRUTgh6yk-Nlw4d2aRPcR63B9HvkIBT6PtR4ps%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DMMxyRncS8_jWoqj1DVWD1A%26_nc_tpa%3DQ5bMBQJ9uwIEgddWJ0C6yLpHJjDwfT-8I2uiwc9MlIqHue3syUIpvoxJ9bdrx813cM4FneXJgjleycDz%26oh%3D00_AQXQPUcU5byGSvbleAiLs36fuhBrFronpkWW917RjkovlA%26oe%3D6B2C0C60",
-   "views": 4,
-   "reach": 0,
-   "likes": 0,
-   "actions": 1,
-   "eng": null,
-   "avgWatch": 1.0,
-   "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "1589582883205218",
-   "at": "20261207122023",
-   "title": "21 Savage's redrum on Eminem's Till I Collapse 💀",
-   "url": "https://www.facebook.com/reel/1589582883205218/",
-   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr6-2.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F944569400_1130133739823069_2285240289513682290_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D111%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DXgqG-opmFtsQ7kNvwGhNzxq%26_nc_oc%3DAdqzSV16E6P0QSxv1a1kK56ayiS0kQaoYGYx3ISEIlSbcq7XkRctjsCojh9AqoCWQaE%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr6-2.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DMMxyRncS8_jWoqj1DVWD1A%26_nc_tpa%3DQ5bMBQKdSHpGAGskYjchbYC1iW8S3TRQk2dafss8xbYXxLJynYI8AEd9jVDgddkEtii2z3Nl8HeLj8r7%26oh%3D00_AQVrmOkdzP_t8qOfCVFnJrNQTK36RQ6UsKHMSQXK6wOIrQ%26oe%3D6B2BFF7B",
    "views": 4,
    "reach": 0,
    "likes": 0,
@@ -617,6 +624,21 @@
   },
   {
    "kind": "reel",
+   "id": "1214378161019553",
+   "at": "20261219011057",
+   "title": "Play this one LOUD 🔊 GTA VI vs real life 🎮 can you tell which is which?",
+   "url": "https://www.facebook.com/reel/1214378161019553/",
+   "img": null,
+   "views": 2,
+   "reach": 0,
+   "likes": 0,
+   "actions": 0,
+   "eng": null,
+   "avgWatch": 0.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
    "id": "1484474663132589",
    "at": "20261218191208",
    "title": "Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say 🎤",
@@ -719,21 +741,6 @@
    "eng": null,
    "avgWatch": 10.0,
    "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "2107635516549913",
-   "at": "20261219161203",
-   "title": "Lil Wayne and 2Pac on Additup's Gangsta B*tch beat 🐐🐐",
-   "url": "https://www.facebook.com/reel/2107635516549913/",
-   "img": null,
-   "views": 1,
-   "reach": 0,
-   "likes": 0,
-   "actions": 0,
-   "eng": null,
-   "avgWatch": 0.0,
-   "perDay": null
   }
  ],
  "personal": {
@@ -741,14 +748,14 @@
   "note": "Personal profiles can't be connected (Facebook only shares Page data). Share profile videos to the Ibizadj page and they count here."
  },
  "totals": {
-  "days": 18,
+  "days": 19,
   "followers": 9,
   "gained": 11,
   "lost": 2,
-  "views": 373,
-  "views7": 166,
-  "reelViews": 316,
-  "reelViews7": 37,
+  "views": 400,
+  "views7": 183,
+  "reelViews": 340,
+  "reelViews7": 39,
   "interactions": 40,
   "content": 70
  }
