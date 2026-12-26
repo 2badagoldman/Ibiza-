@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T18:58:35Z",
+ "checked": "2026-12-26T00:58:27Z",
  "brands": [
   {
    "id": "8616056",
@@ -8,7 +8,7 @@
    "published": 0,
    "failed": 0,
    "pending": 0,
-   "drafts": 2,
+   "drafts": 1,
    "nets": {},
    "reasons": [],
    "lastOk": null,
