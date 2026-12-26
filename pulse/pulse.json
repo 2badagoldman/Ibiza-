@@ -1,8 +1,14 @@
 {
  "v": 1,
- "week": "2026-12-25",
- "next": "2026-12-26",
+ "week": "2026-12-26",
+ "next": "2026-12-27",
  "sources": [
+  "Spotify daily charts via kworb dated Dec 24 2026 (first update since Dec 22), read Dec 26 via web (Lizzy's Chrome not connected): Nigeria (EF Moon Me Gan Gan #1, Korin #2, INFERNO #4, B4 B4 +3 to #9; 255 Sobobo +12, Mavo Aura Salad +26, Davido KANTE +15, Already Falling +17, Fido Joy is Coming +28, DJ 2EFFECTS Party Time I +42; SLICK Afro Remix -29 but still #51), US (Christmas top 37; Choosin' Texas, the cure, VOGUE, The End Of The World, Stop The Wedding! lead the rest), Global (BbY WOW #55, The End Of The World #58; Pos +10, Postinho de Gasolina +19, Resenha Verao AgroPlay new), UK (Jamie Miller Babydoll #49, Rein Me In #77), South Africa (Nayvee's Prayer #1, Sorry Batswadi Baka +2 to #2), Mexico (Olimpo #1, ATRAVESAO #2, DMX #3; El Chapo de Sinaloa La Noche Perfecta +14, PAYDAY -23), Japan (EBiDAN Yes! Tokyo #3). Falls of 30-60 places on everyday songs are the Christmas Eve effect, so none were demoted for that",
+  "Spotify India via kworb, still dated Dec 22 2026 (Alfaaz #1, Aeroplane #2, Dilruba Dilnasheen #3, FA FA FA +3; Tu Mil Jaaye new #45): used to add charting songs only",
+  "Apple Music worldwide via kworb dated Dec 25 2026 (BESTie Love Options #37, BbY WOW #47, Flower In A Hurricane #48, Housewife #64 lead the non-holiday songs)",
+  "YouTube music videos trending worldwide via kworb Dec 26 2026 (Omar Courtz POR SI MANANA NO ESTOY #6, COMPA COLETO #10, Aquel Nap ZzZz #12, EL PADRINO #15, Rod Wave Heaven or Hell #31, Ken Carson deaf note #37, Tukunywe #97)",
+  "tokchart TikTok Dec 26 2026: worldwide (EF Moon Me Gan Gan +49%, Grizzy Bub ULTI AGAD, Rauw Alejandro Aquel Nap ZzZz +21% #9; skipped regional: DJ fidel, YaleeeRoel Jelita) and United States (La Bouche Be My Lover #2, Studio Killers Jenny #8, Avril Lavigne I'm with You +55% #9, King Von Twin Nem +42% #10)",
+  "Season change Dec 26 2026: Christmas songs set to cool in every lane. New Year party classics (ABBA, Black Eyed Peas, Katy Perry, Kool & The Gang, Pitbull) are an editorial seasonal pick, not a chart reading; take them out after Jan 1. New releases from Official Charts New Music Friday Dec 18. IBIZA /api/pulse?op=report Dec 26 21:50 UTC: crowd plays afrobeats 178, ibiza 51, india 30, china 28, hsm 22; no tune-outs or hooked songs",
   "Apple Music worldwide via kworb dated Dec 25 2026, read on Lizzy's Chrome (Mariah #1, Wham! #2, Bobby Helms #3; Katy Perry Cozy Little Christmas +14, Aretha Franklin Winter Wonderland +10, Daryl Hall & John Oates +51, Ava Max 1 Wish +41 to #87, Lukas Graham HERE +12, Luis Miguel Santa Claus Llego a la Ciudad and Celine Dion Happy Xmas new; BESTie Love Options -8, non-holiday songs down across the board for Christmas Day)",
   "tokchart TikTok Dec 25 2026: worldwide (Mariah #1, Wham!, Bieber Mistletoe, Jingle Bell Rock +68%, Santa Tell Me +68%, Grizzy Bub ULTI AGAD +76%, Bleachers; skipped regional: DJ fidel, YaleeeRoel Jelita) and United States (La Bouche Be My Lover #3, Avril Lavigne I'm With You #5, P.M. Dawn Set Adrift +87%, Studio Killers Jenny +47%); EF Moon, GDEE and Cochita Consentida out of the visible worldwide top 10",
   "Billboard Hot Christian Songs dated Dec 26 2026, read Dec 25 on Lizzy's Chrome (God I'm Just Grateful #1, Josiah Queen Demons #2; Bismark Music Who Is Your God 23->7, Phil Wickham & CeCe Winans Peace On Earth 22->10, Forrest Frank album cuts). Hot 100 dated Dec 26 re-read, unchanged. Afrobeats, R&B/Hip-Hop, Country and Gospel pages showed no rows; Latin and Dance not read (browser disconnected)",
@@ -101,31 +107,6 @@
     "st": "new"
    },
    {
-    "a": "Kizz Daniel",
-    "t": "December",
-    "st": "new"
-   },
-   {
-    "a": "Toyé & OMAH LAY",
-    "t": "MOKOLE",
-    "st": "new"
-   },
-   {
-    "a": "Lil Kesh",
-    "t": "All Over Me",
-    "st": "new"
-   },
-   {
-    "a": "DJ Dansco",
-    "t": "Party Till 2027",
-    "st": "new"
-   },
-   {
-    "a": "Headie One",
-    "t": "Make Money",
-    "st": "new"
-   },
-   {
     "a": "Simi",
     "t": "Together",
     "st": "new"
@@ -181,11 +162,6 @@
     "st": "hot"
    },
    {
-    "a": "ODUMODUBLVCK & Victony",
-    "t": "PITY THIS BOY",
-    "st": "hot"
-   },
-   {
     "a": "TxC, Davido & Zlatan",
     "t": "Nakupenda",
     "st": "hot"
@@ -193,11 +169,6 @@
    {
     "a": "BNXN",
     "t": "Online",
-    "st": "hot"
-   },
-   {
-    "a": "Rich The Kid & Rema",
-    "t": "When I Go",
     "st": "hot"
    },
    {
@@ -371,11 +342,6 @@
     "st": "hot"
    },
    {
-    "a": "DJ Goja, Jason Derulo & Melody",
-    "t": "Mi Chico",
-    "st": "hot"
-   },
-   {
     "a": "Dave & Tems",
     "t": "Raindance",
     "st": "hot"
@@ -456,16 +422,6 @@
     "st": "hot"
    },
    {
-    "a": "Zinoleesky & Qing Madi",
-    "t": "Sisi Eko",
-    "st": "hot"
-   },
-   {
-    "a": "Lil Kesh",
-    "t": "Ishe",
-    "st": "hot"
-   },
-   {
     "a": "Zlatan",
     "t": "Get Better",
     "st": "hot"
@@ -478,16 +434,6 @@
    {
     "a": "FOLA",
     "t": "it's over",
-    "st": "hot"
-   },
-   {
-    "a": "Asake",
-    "t": "I Believe",
-    "st": "hot"
-   },
-   {
-    "a": "Bella Shmurda",
-    "t": "Shonba",
     "st": "hot"
    },
    {
@@ -521,11 +467,6 @@
     "st": "hot"
    },
    {
-    "a": "Jamie Black & Mavo",
-    "t": "OGBA II",
-    "st": "hot"
-   },
-   {
     "a": "Obongjayar & Ayra Starr",
     "t": "Something Good (From Children of Blood and Bone)",
     "st": "hot"
@@ -541,28 +482,13 @@
     "st": "hot"
    },
    {
-    "a": "DJ Mali",
-    "t": "BALI",
-    "st": "hot"
-   },
-   {
     "a": "Mr P",
     "t": "No Case",
     "st": "hot"
    },
    {
-    "a": "Tml Vibez",
-    "t": "Diamond or Gold",
-    "st": "hot"
-   },
-   {
     "a": "Zaylevelten",
     "t": "Corna",
-    "st": "hot"
-   },
-   {
-    "a": "Seyi Vibez",
-    "t": "Karma",
     "st": "hot"
    },
    {
@@ -578,6 +504,81 @@
    {
     "a": "FOLA",
     "t": "caricature",
+    "st": "hot"
+   },
+   {
+    "a": "Kizz Daniel",
+    "t": "December",
+    "st": "hot"
+   },
+   {
+    "a": "Toyé & OMAH LAY",
+    "t": "MOKOLE",
+    "st": "hot"
+   },
+   {
+    "a": "Lil Kesh",
+    "t": "All Over Me",
+    "st": "hot"
+   },
+   {
+    "a": "Headie One",
+    "t": "Make Money",
+    "st": "hot"
+   },
+   {
+    "a": "Davido",
+    "t": "KANTE",
+    "st": "hot"
+   },
+   {
+    "a": "Mavo",
+    "t": "Aura Salad",
+    "st": "hot"
+   },
+   {
+    "a": "Famous Pluto",
+    "t": "Tap Am",
+    "st": "hot"
+   },
+   {
+    "a": "Davido",
+    "t": "Already Falling",
+    "st": "hot"
+   },
+   {
+    "a": "Mavo",
+    "t": "Find My Babe",
+    "st": "hot"
+   },
+   {
+    "a": "OMAH LAY",
+    "t": "WAIST",
+    "st": "hot"
+   },
+   {
+    "a": "Seyi Vibez",
+    "t": "PANSA",
+    "st": "hot"
+   },
+   {
+    "a": "Fido",
+    "t": "Joy is Coming",
+    "st": "hot"
+   },
+   {
+    "a": "CKay",
+    "t": "BODY (danz)",
+    "st": "hot"
+   },
+   {
+    "a": "DJ 2EFFECTS",
+    "t": "Party Time I",
+    "st": "hot"
+   },
+   {
+    "a": "Mr Eazi",
+    "t": "Comfort",
     "st": "hot"
    },
    {
@@ -701,11 +702,6 @@
     "st": "core"
    },
    {
-    "a": "Davido",
-    "t": "KANTE",
-    "st": "core"
-   },
-   {
     "a": "Wizkid",
     "t": "Turbulence",
     "st": "core"
@@ -746,16 +742,6 @@
     "st": "core"
    },
    {
-    "a": "Mavo",
-    "t": "Aura Salad",
-    "st": "core"
-   },
-   {
-    "a": "Famous Pluto",
-    "t": "Tap Am",
-    "st": "core"
-   },
-   {
     "a": "Fireboy DML",
     "t": "Bandana",
     "st": "core"
@@ -786,6 +772,106 @@
     "st": "core"
    },
    {
+    "a": "ODUMODUBLVCK & Victony",
+    "t": "PITY THIS BOY",
+    "st": "core"
+   },
+   {
+    "a": "Rich The Kid & Rema",
+    "t": "When I Go",
+    "st": "core"
+   },
+   {
+    "a": "Zinoleesky & Qing Madi",
+    "t": "Sisi Eko",
+    "st": "core"
+   },
+   {
+    "a": "Lil Kesh",
+    "t": "Ishe",
+    "st": "core"
+   },
+   {
+    "a": "Bella Shmurda",
+    "t": "Shonba",
+    "st": "core"
+   },
+   {
+    "a": "Asake",
+    "t": "I Believe",
+    "st": "core"
+   },
+   {
+    "a": "Jamie Black & Mavo",
+    "t": "OGBA II",
+    "st": "core"
+   },
+   {
+    "a": "DJ Mali",
+    "t": "BALI",
+    "st": "core"
+   },
+   {
+    "a": "Seyi Vibez",
+    "t": "Karma",
+    "st": "core"
+   },
+   {
+    "a": "Tml Vibez",
+    "t": "Diamond or Gold",
+    "st": "core"
+   },
+   {
+    "a": "DJ Goja, Jason Derulo & Melody",
+    "t": "Mi Chico",
+    "st": "core"
+   },
+   {
+    "a": "Shoday",
+    "t": "Paparazzi",
+    "st": "core"
+   },
+   {
+    "a": "Seyi Vibez",
+    "t": "EL JAJA",
+    "st": "core"
+   },
+   {
+    "a": "Davido",
+    "t": "With You",
+    "st": "core"
+   },
+   {
+    "a": "Mavo",
+    "t": "BB Lifestyle",
+    "st": "core"
+   },
+   {
+    "a": "FOLA",
+    "t": "2am in toronto",
+    "st": "core"
+   },
+   {
+    "a": "Adekunle Gold",
+    "t": "Party No Dey Stop",
+    "st": "core"
+   },
+   {
+    "a": "BNXN",
+    "t": "Shamaya",
+    "st": "core"
+   },
+   {
+    "a": "Burna Boy",
+    "t": "On the Low",
+    "st": "core"
+   },
+   {
+    "a": "DJ Dansco",
+    "t": "Party Till 2027",
+    "st": "cool"
+   },
+   {
     "a": "Zlatan, Shoday & Peruzzi",
     "t": "9-5",
     "st": "cool"
@@ -809,11 +895,6 @@
     "a": "Shoday",
     "t": "WHITE LAMBO",
     "st": "cool"
-   },
-   {
-    "a": "Shoday",
-    "t": "Paparazzi",
-    "st": "cool"
    }
   ],
   "yoruba": [
@@ -825,11 +906,6 @@
    {
     "a": "Seyi Vibez & Burna Boy",
     "t": "Korin",
-    "st": "new"
-   },
-   {
-    "a": "Lil Kesh",
-    "t": "All Over Me",
     "st": "new"
    },
    {
@@ -918,23 +994,8 @@
     "st": "hot"
    },
    {
-    "a": "Zinoleesky & Qing Madi",
-    "t": "Sisi Eko",
-    "st": "hot"
-   },
-   {
-    "a": "Lil Kesh",
-    "t": "Ishe",
-    "st": "hot"
-   },
-   {
     "a": "Zlatan",
     "t": "Get Better",
-    "st": "hot"
-   },
-   {
-    "a": "Bella Shmurda",
-    "t": "Shonba",
     "st": "hot"
    },
    {
@@ -943,13 +1004,23 @@
     "st": "hot"
    },
    {
-    "a": "Tml Vibez",
-    "t": "Diamond or Gold",
+    "a": "Lil Kesh",
+    "t": "All Over Me",
+    "st": "hot"
+   },
+   {
+    "a": "Peruzzi",
+    "t": "INFERNO",
     "st": "hot"
    },
    {
     "a": "Seyi Vibez",
-    "t": "Karma",
+    "t": "EL JAJA",
+    "st": "hot"
+   },
+   {
+    "a": "Abefe",
+    "t": "A LOT A LOT",
     "st": "hot"
    },
    {
@@ -1003,6 +1074,31 @@
     "st": "core"
    },
    {
+    "a": "Zinoleesky & Qing Madi",
+    "t": "Sisi Eko",
+    "st": "core"
+   },
+   {
+    "a": "Lil Kesh",
+    "t": "Ishe",
+    "st": "core"
+   },
+   {
+    "a": "Bella Shmurda",
+    "t": "Shonba",
+    "st": "core"
+   },
+   {
+    "a": "Seyi Vibez",
+    "t": "Karma",
+    "st": "core"
+   },
+   {
+    "a": "Tml Vibez",
+    "t": "Diamond or Gold",
+    "st": "core"
+   },
+   {
     "a": "Zlatan, Shoday & Peruzzi",
     "t": "9-5",
     "st": "cool"
@@ -1025,16 +1121,6 @@
   ],
   "amapiano": [
    {
-    "a": "Royal MusiQ",
-    "t": "Helaa",
-    "st": "new"
-   },
-   {
-    "a": "Soa Mattrix",
-    "t": "Mina Nawe",
-    "st": "new"
-   },
-   {
     "a": "Major League Djz",
     "t": "Zonke Bonke",
     "st": "new"
@@ -1047,11 +1133,6 @@
    {
     "a": "Catzico",
     "t": "Ndoni Yamanzi",
-    "st": "new"
-   },
-   {
-    "a": "Azraq IV",
-    "t": "Mathata",
     "st": "new"
    },
    {
@@ -1087,11 +1168,6 @@
    {
     "a": "Dlala Thukzin",
     "t": "Ungenzani",
-    "st": "hot"
-   },
-   {
-    "a": "Sam Deep",
-    "t": "Thandaza",
     "st": "hot"
    },
    {
@@ -1180,11 +1256,6 @@
     "st": "hot"
    },
    {
-    "a": "Triple X Da Ghost",
-    "t": "WAV. 2",
-    "st": "hot"
-   },
-   {
     "a": "Kaycherlow NLL",
     "t": "Chocolate Gaga",
     "st": "hot"
@@ -1192,11 +1263,6 @@
    {
     "a": "Calvin Fallo",
     "t": "Everybody Wanna Be In Love",
-    "st": "hot"
-   },
-   {
-    "a": "PLXYBOII_017",
-    "t": "SMONGI (Di Baddie)",
     "st": "hot"
    },
    {
@@ -1232,6 +1298,36 @@
    {
     "a": "Deep6",
     "t": "Ekhaya",
+    "st": "hot"
+   },
+   {
+    "a": "Royal MusiQ",
+    "t": "Helaa",
+    "st": "hot"
+   },
+   {
+    "a": "Soa Mattrix",
+    "t": "Mina Nawe",
+    "st": "hot"
+   },
+   {
+    "a": "Azraq IV",
+    "t": "Mathata",
+    "st": "hot"
+   },
+   {
+    "a": "MaWhoo",
+    "t": "Bengicela",
+    "st": "hot"
+   },
+   {
+    "a": "JAZZWRLD",
+    "t": "Tholukuthi (Clap Song)",
+    "st": "hot"
+   },
+   {
+    "a": "Sam Deep",
+    "t": "Izospana",
     "st": "hot"
    },
    {
@@ -1297,6 +1393,31 @@
    {
     "a": "De Mthuda",
     "t": "John Wick",
+    "st": "core"
+   },
+   {
+    "a": "Sam Deep",
+    "t": "Thandaza",
+    "st": "core"
+   },
+   {
+    "a": "Triple X Da Ghost",
+    "t": "WAV. 2",
+    "st": "core"
+   },
+   {
+    "a": "PLXYBOII_017",
+    "t": "SMONGI (Di Baddie)",
+    "st": "core"
+   },
+   {
+    "a": "Felo Le Tee",
+    "t": "Ithuba",
+    "st": "core"
+   },
+   {
+    "a": "CIZA",
+    "t": "Isaka II (6am)",
     "st": "core"
    }
   ],
@@ -1452,6 +1573,16 @@
     "st": "hot"
    },
    {
+    "a": "Rod Wave",
+    "t": "Heaven or Hell",
+    "st": "hot"
+   },
+   {
+    "a": "Ken Carson",
+    "t": "deaf note",
+    "st": "hot"
+   },
+   {
     "a": "Mac Miller & Ty Dolla $ign",
     "t": "Cinderella",
     "st": "core"
@@ -1594,6 +1725,11 @@
    {
     "a": "Macklemore & Ryan Lewis",
     "t": "Can't Hold Us",
+    "st": "core"
+   },
+   {
+    "a": "King Von",
+    "t": "Twin Nem",
     "st": "core"
    },
    {
@@ -2126,6 +2262,76 @@
     "st": "hot"
    },
    {
+    "a": "The Black Eyed Peas",
+    "t": "I Gotta Feeling",
+    "st": "hot"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "Firework",
+    "st": "hot"
+   },
+   {
+    "a": "Pitbull",
+    "t": "Time of Our Lives",
+    "st": "hot"
+   },
+   {
+    "a": "ABBA",
+    "t": "Happy New Year",
+    "st": "hot"
+   },
+   {
+    "a": "Miley Cyrus",
+    "t": "Party In The U.S.A.",
+    "st": "hot"
+   },
+   {
+    "a": "Bruno Mars",
+    "t": "24K Magic",
+    "st": "hot"
+   },
+   {
+    "a": "P!nk",
+    "t": "Raise Your Glass",
+    "st": "hot"
+   },
+   {
+    "a": "Taio Cruz",
+    "t": "Dynamite",
+    "st": "hot"
+   },
+   {
+    "a": "Prince",
+    "t": "1999",
+    "st": "hot"
+   },
+   {
+    "a": "Europe",
+    "t": "The Final Countdown",
+    "st": "hot"
+   },
+   {
+    "a": "Pitbull",
+    "t": "Give Me Everything",
+    "st": "hot"
+   },
+   {
+    "a": "Kingfishr",
+    "t": "The Sun Will Never Settle",
+    "st": "hot"
+   },
+   {
+    "a": "RAYE",
+    "t": "WHERE IS MY HUSBAND!",
+    "st": "hot"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "Nice To Each Other",
+    "st": "hot"
+   },
+   {
     "a": "ENHYPEN",
     "t": "I Want You",
     "st": "core"
@@ -2331,11 +2537,6 @@
     "st": "core"
    },
    {
-    "a": "Pitbull",
-    "t": "Give Me Everything",
-    "st": "core"
-   },
-   {
     "a": "Rihanna",
     "t": "Don't Stop The Music",
     "st": "core"
@@ -2458,6 +2659,26 @@
    {
     "a": "Guns N' Roses",
     "t": "Sweet Child O' Mine",
+    "st": "core"
+   },
+   {
+    "a": "sombr",
+    "t": "12 to 12",
+    "st": "core"
+   },
+   {
+    "a": "Fleetwood Mac",
+    "t": "Everywhere",
+    "st": "core"
+   },
+   {
+    "a": "Daryl Hall & John Oates",
+    "t": "Out of Touch",
+    "st": "core"
+   },
+   {
+    "a": "George Michael",
+    "t": "Cowboys and Angels",
     "st": "core"
    },
    {
@@ -2820,6 +3041,31 @@
     "st": "hot"
    },
    {
+    "a": "Felipe e Rodrigo",
+    "t": "Pós",
+    "st": "hot"
+   },
+   {
+    "a": "João Gustavo e Murilo",
+    "t": "Postinho de Gasolina",
+    "st": "hot"
+   },
+   {
+    "a": "Omar Courtz",
+    "t": "POR SI MAÑANA NO ESTOY",
+    "st": "hot"
+   },
+   {
+    "a": "Aitana",
+    "t": "SUPERESTRELLA",
+    "st": "hot"
+   },
+   {
+    "a": "DG e Batidão Stronda",
+    "t": "Resenha dos Amigos 4.0",
+    "st": "hot"
+   },
+   {
     "a": "Bad Bunny",
     "t": "NUEVAYoL",
     "st": "core"
@@ -2835,18 +3081,8 @@
     "st": "core"
    },
    {
-    "a": "Felipe e Rodrigo",
-    "t": "Pós",
-    "st": "core"
-   },
-   {
     "a": "Emmanuel Cortes",
     "t": "Amor",
-    "st": "core"
-   },
-   {
-    "a": "João Gustavo e Murilo",
-    "t": "Postinho de Gasolina",
     "st": "core"
    },
    {
@@ -2868,32 +3104,27 @@
     "a": "Thiago Navarro Music",
     "t": "Bonito, Bonito",
     "st": "core"
+   },
+   {
+    "a": "Hugo & Guilherme",
+    "t": "Flash (Minha Mente)",
+    "st": "core"
    }
   ],
   "reggaeton": [
    {
-    "a": "Feid & Álvaro Díaz",
-    "t": "Dualingo",
-    "st": "new"
-   },
-   {
-    "a": "Luar La L & Myke Towers",
-    "t": "No La Merece",
-    "st": "new"
-   },
-   {
-    "a": "Myke Towers",
-    "t": "Te Imagino",
-    "st": "new"
-   },
-   {
-    "a": "Anuel AA",
-    "t": "MARC ANTHONY",
-    "st": "new"
-   },
-   {
     "a": "Myke Towers",
     "t": "EL PADRINO",
+    "st": "new"
+   },
+   {
+    "a": "Omar Courtz",
+    "t": "POR SI MAÑANA NO ESTOY",
+    "st": "new"
+   },
+   {
+    "a": "ARIA VEGA",
+    "t": "COMPA COLETO",
     "st": "new"
    },
    {
@@ -2992,6 +3223,26 @@
     "st": "hot"
    },
    {
+    "a": "Feid & Álvaro Díaz",
+    "t": "Dualingo",
+    "st": "hot"
+   },
+   {
+    "a": "Luar La L & Myke Towers",
+    "t": "No La Merece",
+    "st": "hot"
+   },
+   {
+    "a": "Myke Towers",
+    "t": "Te Imagino",
+    "st": "hot"
+   },
+   {
+    "a": "Anuel AA",
+    "t": "MARC ANTHONY",
+    "st": "hot"
+   },
+   {
     "a": "Ozuna",
     "t": "Se Preparó",
     "st": "core"
@@ -3048,16 +3299,6 @@
    }
   ],
   "regional": [
-   {
-    "a": "Natanael Cano, Tito Double P, Victor Mendivil & Ovi",
-    "t": "DMX (OLIVIA LA FLAKA 2)",
-    "st": "new"
-   },
-   {
-    "a": "Edgar Barrera, Keityn, Grupo Frontera & Grupo Firme",
-    "t": "Pregúntale",
-    "st": "new"
-   },
    {
     "a": "Grupo Firme",
     "t": "Sinceramente, No",
@@ -3229,28 +3470,8 @@
     "st": "hot"
    },
    {
-    "a": "Calle 24",
-    "t": "ULTIMAMENTE",
-    "st": "hot"
-   },
-   {
     "a": "Peso Pluma",
     "t": "chiclona",
-    "st": "hot"
-   },
-   {
-    "a": "Omar Camacho",
-    "t": "Ohtani",
-    "st": "hot"
-   },
-   {
-    "a": "Alfredo Olivas",
-    "t": "¿Qué Dijimos?",
-    "st": "hot"
-   },
-   {
-    "a": "Wicked Outside",
-    "t": "PAYDAY",
     "st": "hot"
    },
    {
@@ -3259,18 +3480,68 @@
     "st": "hot"
    },
    {
-    "a": "Omar Camacho",
-    "t": "Dreamer Hats",
+    "a": "Natanael Cano, Tito Double P, Victor Mendivil & Ovi",
+    "t": "DMX (OLIVIA LA FLAKA 2)",
     "st": "hot"
    },
    {
-    "a": "Omar Camacho",
-    "t": "Parka",
+    "a": "Edgar Barrera, Keityn, Grupo Frontera & Grupo Firme",
+    "t": "Pregúntale",
     "st": "hot"
    },
    {
-    "a": "Chuyin",
-    "t": "PUES QUE LE HAGO ?",
+    "a": "Valentín Elizalde",
+    "t": "Volvere A Amar",
+    "st": "hot"
+   },
+   {
+    "a": "Fuerza Regida",
+    "t": "caperuza",
+    "st": "hot"
+   },
+   {
+    "a": "El Chapo De Sinaloa",
+    "t": "La Noche Perfecta",
+    "st": "hot"
+   },
+   {
+    "a": "Lenin Ramírez",
+    "t": "Polvo Rosita",
+    "st": "hot"
+   },
+   {
+    "a": "La Arrolladora Banda El Limón De Rene Camacho",
+    "t": "El Final De Nuestra Historia",
+    "st": "hot"
+   },
+   {
+    "a": "EON",
+    "t": "NI TAN SANTX",
+    "st": "hot"
+   },
+   {
+    "a": "Victor Mendivil",
+    "t": "Cansada",
+    "st": "hot"
+   },
+   {
+    "a": "Moy Bobadilla",
+    "t": "Corazón",
+    "st": "hot"
+   },
+   {
+    "a": "Clave Especial",
+    "t": "MAÑA",
+    "st": "hot"
+   },
+   {
+    "a": "Neton Vega",
+    "t": "INSTA FAMOSA",
+    "st": "hot"
+   },
+   {
+    "a": "Cardenales De Nuevo León",
+    "t": "Que Nadie Sepa",
     "st": "hot"
    },
    {
@@ -3326,6 +3597,76 @@
    {
     "a": "Fuerza Regida",
     "t": "TU SANCHO",
+    "st": "core"
+   },
+   {
+    "a": "Wicked Outside",
+    "t": "PAYDAY",
+    "st": "core"
+   },
+   {
+    "a": "Omar Camacho",
+    "t": "Ohtani",
+    "st": "core"
+   },
+   {
+    "a": "Omar Camacho",
+    "t": "Dreamer Hats",
+    "st": "core"
+   },
+   {
+    "a": "Omar Camacho",
+    "t": "Parka",
+    "st": "core"
+   },
+   {
+    "a": "Chuyin",
+    "t": "PUES QUE LE HAGO ?",
+    "st": "core"
+   },
+   {
+    "a": "Calle 24",
+    "t": "ULTIMAMENTE",
+    "st": "core"
+   },
+   {
+    "a": "Alfredo Olivas",
+    "t": "¿Qué Dijimos?",
+    "st": "core"
+   },
+   {
+    "a": "Calle 24",
+    "t": "Que Onda",
+    "st": "core"
+   },
+   {
+    "a": "Pancho Barraza",
+    "t": "Mi Enemigo El Amor",
+    "st": "core"
+   },
+   {
+    "a": "Eden Muñoz",
+    "t": "La Magia de Conectar",
+    "st": "core"
+   },
+   {
+    "a": "Bobby Pulido",
+    "t": "Desvelado",
+    "st": "core"
+   },
+   {
+    "a": "Cardenales De Nuevo León",
+    "t": "Belleza De Cantina",
+    "st": "core"
+   },
+   {
+    "a": "Banda MS de Sergio Lizárraga",
+    "t": "A Lo Mejor",
+    "st": "core"
+   },
+   {
+    "a": "Grupo Firme",
+    "t": "Amor De Antes",
     "st": "core"
    }
   ],
@@ -3481,6 +3822,21 @@
     "st": "hot"
    },
    {
+    "a": "Blond:ish",
+    "t": "Glory (New Life)",
+    "st": "hot"
+   },
+   {
+    "a": "Swimming Paul",
+    "t": "Sunrise",
+    "st": "hot"
+   },
+   {
+    "a": "Silva Bumpa",
+    "t": "Test Us",
+    "st": "hot"
+   },
+   {
     "a": "Daft Punk",
     "t": "One More Time",
     "st": "core"
@@ -3521,6 +3877,21 @@
     "st": "core"
    },
    {
+    "a": "Avicii",
+    "t": "Levels",
+    "st": "core"
+   },
+   {
+    "a": "David Guetta",
+    "t": "Titanium",
+    "st": "core"
+   },
+   {
+    "a": "Swedish House Mafia",
+    "t": "Don't You Worry Child",
+    "st": "core"
+   },
+   {
     "a": "Chris Grey, R3BEL & Kryd",
     "t": "Let The Light In",
     "st": "cool"
@@ -3528,659 +3899,659 @@
   ],
   "christmas": [
    {
+    "a": "ABBA",
+    "t": "Happy New Year",
+    "st": "core"
+   },
+   {
     "a": "Mariah Carey",
     "t": "All I Want for Christmas Is You",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Brenda Lee",
     "t": "Rockin' Around The Christmas Tree",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Bobby Helms",
     "t": "Jingle Bell Rock",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Wham!",
     "t": "Last Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Ariana Grande",
     "t": "Santa Tell Me",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Kelly Clarkson",
     "t": "Underneath the Tree",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Andy Williams",
     "t": "It's the Most Wonderful Time of the Year",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "The Ronettes",
     "t": "Sleigh Ride",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Sia",
     "t": "Snowman",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Nat King Cole",
     "t": "The Christmas Song",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "José Feliciano",
     "t": "Feliz Navidad",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "The Pogues",
     "t": "Fairytale of New York",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Taylor Swift",
     "t": "Christmas Tree Farm",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Mariah Carey",
     "t": "Christmas (Baby Please Come Home)",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Burl Ives",
     "t": "A Holly Jolly Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Britney Spears",
     "t": "My Only Wish (This Year)",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Leona Lewis",
     "t": "One More Sleep",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Pentatonix",
     "t": "Mary, Did You Know?",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Vince Guaraldi Trio",
     "t": "Linus And Lucy",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "*NSYNC",
     "t": "Merry Christmas, Happy Holidays",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Perry Como",
     "t": "(There's No Place Like) Home for the Holidays",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Trans-Siberian Orchestra",
     "t": "Christmas Eve / Sarajevo 12/24",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Dean Martin",
     "t": "Baby, It's Cold Outside",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Frank Sinatra",
     "t": "Santa Claus Is Coming To Town",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Andy Williams",
     "t": "Happy Holiday / The Holiday Season",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Dean Martin",
     "t": "Silver Bells",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Olivia Dean",
     "t": "The Christmas Song",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "John Legend",
     "t": "What Christmas Means to Me",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "The Jackson 5",
     "t": "I Saw Mommy Kissing Santa Claus",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Bing Crosby",
     "t": "Do You Hear What I Hear?",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Darlene Love",
     "t": "All Alone on Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "LISA",
     "t": "Christmas Came Early",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Lana Del Rey",
     "t": "Calico Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Bruce Springsteen",
     "t": "Santa Claus Is Comin' to Town",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Elton John & CMAT",
     "t": "Step Into Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Queen",
     "t": "Thank God It's Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Bing Crosby",
     "t": "White Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Frank Sinatra",
     "t": "Jingle Bells",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Bing Crosby & The Andrews Sisters",
     "t": "Mele Kalikimaka",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "The Beach Boys",
     "t": "Little Saint Nick",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "The Jackson 5",
     "t": "Santa Claus Is Coming To Town",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Gwen Stefani & Blake Shelton",
     "t": "You Make It Feel Like Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Ed Sheeran & Elton John",
     "t": "Merry Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Stevie Wonder",
     "t": "What Christmas Means To Me",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Laufey",
     "t": "Winter Wonderland",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Laufey",
     "t": "Santa Baby",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Jonas Brothers",
     "t": "Like It's Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Frank Sinatra",
     "t": "Have Yourself A Merry Little Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Vince Guaraldi Trio",
     "t": "Christmas Time Is Here",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Sabrina Carpenter",
     "t": "A Nonsense Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Chris Rea",
     "t": "Driving Home for Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Shakin' Stevens",
     "t": "Merry Christmas Everyone",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Bleachers",
     "t": "Merry Christmas, Please Don't Call",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Coldplay",
     "t": "Christmas Lights",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Chuck Berry",
     "t": "Run Rudolph Run",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Paul McCartney",
     "t": "Wonderful Christmastime",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Olivia Rodrigo",
     "t": "take me home (4 christmas)",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "John Lennon & Yoko Ono",
     "t": "Happy Xmas (War Is Over)",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Band Aid",
     "t": "Do They Know It's Christmas?",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Dean Martin",
     "t": "Let It Snow! Let It Snow! Let It Snow!",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Darlene Love",
     "t": "Christmas (Baby Please Come Home)",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Michael Bublé",
     "t": "It's Beginning to Look a Lot like Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Justin Bieber",
     "t": "Mistletoe",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Kelly Clarkson & Ariana Grande",
     "t": "Santa, Can't You Hear Me",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Michael Bublé",
     "t": "Holly Jolly Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Eartha Kitt",
     "t": "Santa Baby",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Eagles",
     "t": "Please Come Home for Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Perry Como & The Fontane Sisters",
     "t": "It's Beginning to Look a Lot Like Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Gene Autry",
     "t": "Here Comes Santa Claus",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Frank Sinatra",
     "t": "Let It Snow! Let It Snow! Let It Snow!",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Burl Ives",
     "t": "Rudolph The Red-Nosed Reindeer",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "John Williams",
     "t": "Carol of the Bells",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Elvis Presley",
     "t": "Blue Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Donny Hathaway",
     "t": "This Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Pentatonix",
     "t": "Hallelujah",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Nat King Cole",
     "t": "Deck The Hall",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Olivia Rodrigo",
     "t": "Miss This Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Nat King Cole",
     "t": "Joy To The World",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Gayla Peevey",
     "t": "I Want a Hippopotamus for Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Thurl Ravenscroft",
     "t": "You're A Mean One, Mr. Grinch",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Gene Autry",
     "t": "Rudolph the Red-Nosed Reindeer",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Idina Menzel & Michael Bublé",
     "t": "Baby It's Cold Outside",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Ella Fitzgerald",
     "t": "Frosty The Snowman",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Vince Guaraldi Trio",
     "t": "O Tannenbaum",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Kay Starr",
     "t": "The Man With The Bag",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Elvis Presley",
     "t": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Katy Perry",
     "t": "Cozy Little Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Sia",
     "t": "Candy Cane Lane",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Cher",
     "t": "DJ Play A Christmas Song",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Daryl Hall & John Oates",
     "t": "Jingle Bell Rock",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Carpenters",
     "t": "Merry Christmas Darling",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Stevie Wonder",
     "t": "Someday At Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Louis Armstrong",
     "t": "Cool Yule",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Run-D.M.C.",
     "t": "Christmas In Hollis",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Sabrina Carpenter",
     "t": "santa doesn't know you like i do",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Darlene Love",
     "t": "Winter Wonderland",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Judy Garland",
     "t": "Have Yourself A Merry Little Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Nat King Cole",
     "t": "Caroling, Caroling",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Bing Crosby",
     "t": "Winter Wonderland",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Bing Crosby",
     "t": "The Little Drummer Boy",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Bing Crosby",
     "t": "God Rest Ye Merry Gentlemen",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Bing Crosby",
     "t": "I'll Be Home For Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Bing Crosby",
     "t": "Twelve Days Of Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Trans-Siberian Orchestra",
     "t": "Christmas Canon",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Andy Williams",
     "t": "The First Noël",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Ella Fitzgerald",
     "t": "Sleigh Ride",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Darlene Love",
     "t": "A Marshmallow World",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Meghan Trainor",
     "t": "I'll Be Home",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Nat King Cole",
     "t": "Adeste Fideles",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Frank Sinatra",
     "t": "Mistletoe And Holly",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "The Ronettes",
     "t": "Frosty The Snowman",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Dan + Shay",
     "t": "Officially Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Doris Day",
     "t": "Here Comes Santa Claus",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Aretha Franklin",
     "t": "Winter Wonderland",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Mariah Carey",
     "t": "Oh Santa!",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Michael Bublé",
     "t": "Santa Claus Is Coming To Town",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Slade",
     "t": "Merry Xmas Everybody",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Whitney Houston",
     "t": "Do You Hear What I Hear?",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Ariana Grande",
     "t": "Last Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Ava Max",
     "t": "1 Wish",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Luis Miguel",
     "t": "Santa Claus Llegó A La Ciudad",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Céline Dion",
     "t": "Happy Xmas (War Is Over)",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Destiny's Child",
     "t": "8 Days of Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "The Waitresses",
     "t": "Christmas Wrapping",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Kelly Clarkson",
     "t": "Under The Mistletoe",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Gene Autry",
     "t": "Up On The House Top",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Boney M.",
     "t": "Mary's Boy Child / Oh My Lord",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Sia",
     "t": "Santa's Coming For Us",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "Michael Bublé",
     "t": "White Christmas",
-    "st": "hot"
+    "st": "cool"
    },
    {
     "a": "The Drifters",
     "t": "White Christmas",
-    "st": "core"
-   },
-   {
-    "a": "ABBA",
-    "t": "Happy New Year",
-    "st": "core"
+    "st": "cool"
    }
   ],
   "tiktok": [
@@ -4195,14 +4566,14 @@
     "st": "new"
    },
    {
-    "a": "Mariah Carey",
-    "t": "All I Want for Christmas Is You",
-    "st": "hot"
+    "a": "Avril Lavigne",
+    "t": "I'm with You",
+    "st": "new"
    },
    {
-    "a": "Wham!",
-    "t": "Last Christmas",
-    "st": "hot"
+    "a": "Rauw Alejandro",
+    "t": "Aquel Nap ZzZz",
+    "st": "new"
    },
    {
     "a": "Grizzy Bub",
@@ -4227,11 +4598,6 @@
    {
     "a": "Temper City",
     "t": "Self Aware",
-    "st": "hot"
-   },
-   {
-    "a": "Bobby Helms",
-    "t": "Jingle Bell Rock",
     "st": "hot"
    },
    {
@@ -4267,11 +4633,6 @@
    {
     "a": "Jamie Miller",
     "t": "Babydoll",
-    "st": "hot"
-   },
-   {
-    "a": "Brenda Lee",
-    "t": "Rockin' Around The Christmas Tree",
     "st": "hot"
    },
    {
@@ -4335,11 +4696,6 @@
     "st": "hot"
    },
    {
-    "a": "Justin Bieber",
-    "t": "Mistletoe",
-    "st": "hot"
-   },
-   {
     "a": "BESTie",
     "t": "Love Options",
     "st": "hot"
@@ -4355,23 +4711,13 @@
     "st": "hot"
    },
    {
-    "a": "Avril Lavigne",
-    "t": "I'm with You",
+    "a": "SIENNA SPIRO",
+    "t": "The End of the World",
     "st": "hot"
    },
    {
-    "a": "Ariana Grande",
-    "t": "Santa Tell Me",
-    "st": "hot"
-   },
-   {
-    "a": "Bleachers",
-    "t": "Merry Christmas, Please Don't Call",
-    "st": "hot"
-   },
-   {
-    "a": "Nat King Cole",
-    "t": "Deck The Hall",
+    "a": "Ashe",
+    "t": "Stop The Wedding!",
     "st": "hot"
    },
    {
@@ -4460,6 +4806,46 @@
     "st": "core"
    },
    {
+    "a": "Mariah Carey",
+    "t": "All I Want for Christmas Is You",
+    "st": "cool"
+   },
+   {
+    "a": "Wham!",
+    "t": "Last Christmas",
+    "st": "cool"
+   },
+   {
+    "a": "Bobby Helms",
+    "t": "Jingle Bell Rock",
+    "st": "cool"
+   },
+   {
+    "a": "Brenda Lee",
+    "t": "Rockin' Around The Christmas Tree",
+    "st": "cool"
+   },
+   {
+    "a": "Justin Bieber",
+    "t": "Mistletoe",
+    "st": "cool"
+   },
+   {
+    "a": "Ariana Grande",
+    "t": "Santa Tell Me",
+    "st": "cool"
+   },
+   {
+    "a": "Bleachers",
+    "t": "Merry Christmas, Please Don't Call",
+    "st": "cool"
+   },
+   {
+    "a": "Nat King Cole",
+    "t": "Deck The Hall",
+    "st": "cool"
+   },
+   {
     "a": "Henrique Raul",
     "t": "cinta si sokolil (Wetan Style)",
     "st": "cool"
@@ -4522,18 +4908,8 @@
     "st": "new"
    },
    {
-    "a": "Anne Wilson & Josh Turner",
-    "t": "The Manger",
-    "st": "hot"
-   },
-   {
     "a": "Josh Wilson",
     "t": "How Loved You Are",
-    "st": "hot"
-   },
-   {
-    "a": "Anne Wilson",
-    "t": "I Still Believe In Christmas",
     "st": "hot"
    },
    {
@@ -4687,16 +5063,6 @@
     "st": "hot"
    },
    {
-    "a": "Phil Wickham",
-    "t": "Peace On Earth",
-    "st": "hot"
-   },
-   {
-    "a": "Lauren Daigle",
-    "t": "Sleigh Ride",
-    "st": "hot"
-   },
-   {
     "a": "Jamie MacDonald",
     "t": "A Million Chances",
     "st": "hot"
@@ -4742,16 +5108,6 @@
     "st": "hot"
    },
    {
-    "a": "Red Rocks Worship",
-    "t": "O Holy Night",
-    "st": "hot"
-   },
-   {
-    "a": "Chris Tomlin",
-    "t": "The Manger To The Cross",
-    "st": "hot"
-   },
-   {
     "a": "MercyMe",
     "t": "Even If",
     "st": "core"
@@ -4775,6 +5131,36 @@
     "a": "CAIN",
     "t": "Living Water",
     "st": "core"
+   },
+   {
+    "a": "Anne Wilson & Josh Turner",
+    "t": "The Manger",
+    "st": "cool"
+   },
+   {
+    "a": "Anne Wilson",
+    "t": "I Still Believe In Christmas",
+    "st": "cool"
+   },
+   {
+    "a": "Phil Wickham",
+    "t": "Peace On Earth",
+    "st": "cool"
+   },
+   {
+    "a": "Lauren Daigle",
+    "t": "Sleigh Ride",
+    "st": "cool"
+   },
+   {
+    "a": "Red Rocks Worship",
+    "t": "O Holy Night",
+    "st": "cool"
+   },
+   {
+    "a": "Chris Tomlin",
+    "t": "The Manger To The Cross",
+    "st": "cool"
    }
   ],
   "kpop": [
@@ -4966,6 +5352,11 @@
     "st": "new"
    },
    {
+    "a": "Kool & The Gang",
+    "t": "Celebration",
+    "st": "hot"
+   },
+   {
     "a": "TLC",
     "t": "No Scrubs",
     "st": "core"
@@ -5069,6 +5460,26 @@
     "a": "Luther Vandross",
     "t": "Never Too Much",
     "st": "core"
+   },
+   {
+    "a": "Cherrelle",
+    "t": "Saturday Love",
+    "st": "core"
+   },
+   {
+    "a": "Kool & The Gang",
+    "t": "Get Down On It",
+    "st": "core"
+   },
+   {
+    "a": "Cheryl Lynn",
+    "t": "Got to Be Real",
+    "st": "core"
+   },
+   {
+    "a": "McFadden & Whitehead",
+    "t": "Ain't No Stoppin' Us Now",
+    "st": "core"
    }
   ],
   "bollywood": [
@@ -5083,8 +5494,8 @@
     "st": "new"
    },
    {
-    "a": "Shashwat Sachdev",
-    "t": "Vailiyaan de Sardaar",
+    "a": "Sachin-Jigar",
+    "t": "Tu Mil Jaaye",
     "st": "new"
    },
    {
@@ -5298,6 +5709,51 @@
     "st": "hot"
    },
    {
+    "a": "Shashwat Sachdev",
+    "t": "Vailiyaan de Sardaar",
+    "st": "hot"
+   },
+   {
+    "a": "Pritam",
+    "t": "Ye Tune Kya Kiya",
+    "st": "hot"
+   },
+   {
+    "a": "ARJN",
+    "t": "KALYANI",
+    "st": "hot"
+   },
+   {
+    "a": "Saurav Srisan",
+    "t": "Rathinamo",
+    "st": "hot"
+   },
+   {
+    "a": "Noor",
+    "t": "Aarzu",
+    "st": "hot"
+   },
+   {
+    "a": "Shreya Ghoshal",
+    "t": "Tu Thodi Der Aur Thehar Ja",
+    "st": "hot"
+   },
+   {
+    "a": "The Rish",
+    "t": "Barbaad",
+    "st": "hot"
+   },
+   {
+    "a": "Kamal Khan",
+    "t": "Ishq Sufiyana",
+    "st": "hot"
+   },
+   {
+    "a": "Akhil Sachdeva",
+    "t": "Humsafar",
+    "st": "hot"
+   },
+   {
     "a": "Jasleen Royal & Arijit Singh",
     "t": "Heeriye",
     "st": "core"
@@ -5328,13 +5784,58 @@
     "st": "core"
    },
    {
-    "a": "Pritam",
-    "t": "Ye Tune Kya Kiya",
+    "a": "Hassan Jahangir",
+    "t": "Hawa Hawa",
     "st": "core"
    },
    {
-    "a": "Hassan Jahangir",
-    "t": "Hawa Hawa",
+    "a": "Anuv Jain",
+    "t": "Jo Tum Mere Ho",
+    "st": "core"
+   },
+   {
+    "a": "Kushagra",
+    "t": "Finding Her",
+    "st": "core"
+   },
+   {
+    "a": "Palak Muchhal",
+    "t": "Chahun Main Ya Naa",
+    "st": "core"
+   },
+   {
+    "a": "Arijit Singh",
+    "t": "Zaalima",
+    "st": "core"
+   },
+   {
+    "a": "Atif Aslam",
+    "t": "Main Rang Sharbaton Ka",
+    "st": "core"
+   },
+   {
+    "a": "Atif Aslam",
+    "t": "Dil Diyan Gallan",
+    "st": "core"
+   },
+   {
+    "a": "Maanu",
+    "t": "Jhol",
+    "st": "core"
+   },
+   {
+    "a": "Alka Yagnik",
+    "t": "Agar Tum Saath Ho",
+    "st": "core"
+   },
+   {
+    "a": "Ved Sharma",
+    "t": "Malang",
+    "st": "core"
+   },
+   {
+    "a": "Sai Abhyankkar",
+    "t": "Alaakaa Loova",
     "st": "core"
    },
    {
@@ -5442,6 +5943,11 @@
    {
     "a": "Aguero Banks",
     "t": "Asawana",
+    "st": "core"
+   },
+   {
+    "a": "Kcee",
+    "t": "Na You Sabi",
     "st": "core"
    }
   ],
@@ -5775,41 +6281,6 @@
   ],
   "japan": [
    {
-    "a": "EBiDAN",
-    "t": "Yes! 東京",
-    "st": "new"
-   },
-   {
-    "a": "MADEINBEN10",
-    "t": "Venus -RAPSTAR 2026-",
-    "st": "new"
-   },
-   {
-    "a": "Number_i",
-    "t": "A.T.W",
-    "st": "new"
-   },
-   {
-    "a": "BE:FIRST",
-    "t": "Dance on Christmas",
-    "st": "new"
-   },
-   {
-    "a": "Yorushika",
-    "t": "unravel",
-    "st": "new"
-   },
-   {
-    "a": "LANA",
-    "t": "Like a Flower",
-    "st": "new"
-   },
-   {
-    "a": "Kenshi Yonezu",
-    "t": "春が灯り",
-    "st": "new"
-   },
-   {
     "a": "Mrs. GREEN APPLE",
     "t": "Brand New",
     "st": "hot"
@@ -5840,11 +6311,6 @@
     "st": "hot"
    },
    {
-    "a": "SEKAI NO OWARI",
-    "t": "silent",
-    "st": "hot"
-   },
-   {
     "a": "Kvi Baba",
     "t": "BPM",
     "st": "hot"
@@ -5867,11 +6333,6 @@
    {
     "a": "Ayumu Imazu",
     "t": "musubi",
-    "st": "hot"
-   },
-   {
-    "a": "back number",
-    "t": "Christmas Song",
     "st": "hot"
    },
    {
@@ -5915,18 +6376,78 @@
     "st": "hot"
    },
    {
-    "a": "BoA",
-    "t": "メリクリ",
+    "a": "EBiDAN",
+    "t": "Yes! 東京",
     "st": "hot"
    },
    {
-    "a": "桑田佳祐",
-    "t": "白い恋人達",
+    "a": "MADEINBEN10",
+    "t": "Venus -RAPSTAR 2026-",
     "st": "hot"
    },
    {
-    "a": "B'z",
-    "t": "いつかのメリークリスマス",
+    "a": "Number_i",
+    "t": "A.T.W",
+    "st": "hot"
+   },
+   {
+    "a": "Yorushika",
+    "t": "unravel",
+    "st": "hot"
+   },
+   {
+    "a": "LANA",
+    "t": "Like a Flower",
+    "st": "hot"
+   },
+   {
+    "a": "Kenshi Yonezu",
+    "t": "春が灯り",
+    "st": "hot"
+   },
+   {
+    "a": "back number",
+    "t": "Heroine",
+    "st": "hot"
+   },
+   {
+    "a": "back number",
+    "t": "花束",
+    "st": "hot"
+   },
+   {
+    "a": "back number",
+    "t": "ハッピーエンド",
+    "st": "hot"
+   },
+   {
+    "a": "Number_i",
+    "t": "BUGS LIFE",
+    "st": "hot"
+   },
+   {
+    "a": "Mrs. GREEN APPLE",
+    "t": "ダーリン",
+    "st": "hot"
+   },
+   {
+    "a": "M!LK",
+    "t": "ザッツ！超常",
+    "st": "hot"
+   },
+   {
+    "a": "BE:FIRST",
+    "t": "夢中",
+    "st": "hot"
+   },
+   {
+    "a": "AI",
+    "t": "ハピネス",
+    "st": "hot"
+   },
+   {
+    "a": "YAO",
+    "t": "ありふれた世界の果てに",
     "st": "hot"
    },
    {
@@ -5955,11 +6476,6 @@
     "st": "core"
    },
    {
-    "a": "back number",
-    "t": "Heroine",
-    "st": "core"
-   },
-   {
     "a": "Kenshi Yonezu",
     "t": "IRIS OUT",
     "st": "core"
@@ -5970,24 +6486,84 @@
     "st": "core"
    },
    {
-    "a": "Tatsuro Yamashita",
-    "t": "Christmas Eve",
-    "st": "core"
-   },
-   {
-    "a": "back number",
-    "t": "ハッピーエンド",
-    "st": "core"
-   },
-   {
     "a": "back number",
     "t": "水平線",
     "st": "core"
    },
    {
-    "a": "back number",
-    "t": "花束",
+    "a": "SEKAI NO OWARI",
+    "t": "silent",
     "st": "core"
+   },
+   {
+    "a": "Sukima Switch",
+    "t": "奏(かなで)",
+    "st": "core"
+   },
+   {
+    "a": "Aimyon",
+    "t": "マリーゴールド",
+    "st": "core"
+   },
+   {
+    "a": "Vaundy",
+    "t": "怪獣の花唄",
+    "st": "core"
+   },
+   {
+    "a": "Fujii Kaze",
+    "t": "きらり",
+    "st": "core"
+   },
+   {
+    "a": "Superfly",
+    "t": "愛をこめて花束を",
+    "st": "core"
+   },
+   {
+    "a": "Hikaru Utada",
+    "t": "花束を君に",
+    "st": "core"
+   },
+   {
+    "a": "back number",
+    "t": "恋",
+    "st": "core"
+   },
+   {
+    "a": "Aimyon",
+    "t": "君はロックを聴かない",
+    "st": "core"
+   },
+   {
+    "a": "BE:FIRST",
+    "t": "Dance on Christmas",
+    "st": "cool"
+   },
+   {
+    "a": "back number",
+    "t": "Christmas Song",
+    "st": "cool"
+   },
+   {
+    "a": "BoA",
+    "t": "メリクリ",
+    "st": "cool"
+   },
+   {
+    "a": "桑田佳祐",
+    "t": "白い恋人達",
+    "st": "cool"
+   },
+   {
+    "a": "B'z",
+    "t": "いつかのメリークリスマス",
+    "st": "cool"
+   },
+   {
+    "a": "Tatsuro Yamashita",
+    "t": "Christmas Eve",
+    "st": "cool"
    }
   ],
   "katseye": [
@@ -6025,14 +6601,24 @@
     "a": "KATSEYE",
     "t": "Gabriela",
     "st": "core"
+   },
+   {
+    "a": "KATSEYE",
+    "t": "Internet Girl",
+    "st": "core"
+   },
+   {
+    "a": "KATSEYE",
+    "t": "Gnarly",
+    "st": "core"
+   },
+   {
+    "a": "KATSEYE",
+    "t": "Touch",
+    "st": "core"
    }
   ],
   "kids": [
-   {
-    "a": "Andy Williams",
-    "t": "Happy Holiday / The Holiday Season",
-    "st": "hot"
-   },
    {
     "a": "Taylor Swift",
     "t": "I Knew It, I Knew You",
@@ -6054,134 +6640,104 @@
     "st": "hot"
    },
    {
-    "a": "Gene Autry",
-    "t": "Rudolph the Red-Nosed Reindeer",
+    "a": "Idina Menzel",
+    "t": "Let It Go",
     "st": "hot"
    },
    {
-    "a": "Bobby Helms",
-    "t": "Jingle Bell Rock",
+    "a": "Auli'i Cravalho",
+    "t": "How Far I'll Go",
     "st": "hot"
    },
    {
-    "a": "Brenda Lee",
-    "t": "Rockin' Around The Christmas Tree",
+    "a": "Shakira",
+    "t": "Try Everything",
     "st": "hot"
    },
    {
-    "a": "Burl Ives",
-    "t": "A Holly Jolly Christmas",
+    "a": "Justin Timberlake",
+    "t": "CAN'T STOP THE FEELING!",
     "st": "hot"
    },
    {
-    "a": "Gayla Peevey",
-    "t": "I Want a Hippopotamus for Christmas",
-    "st": "hot"
-   },
-   {
-    "a": "The Beach Boys",
-    "t": "Little Saint Nick",
-    "st": "hot"
-   },
-   {
-    "a": "Mariah Carey",
-    "t": "All I Want for Christmas Is You",
-    "st": "hot"
-   },
-   {
-    "a": "Sia",
-    "t": "Snowman",
-    "st": "hot"
-   },
-   {
-    "a": "Thurl Ravenscroft",
-    "t": "You're A Mean One, Mr. Grinch",
-    "st": "hot"
-   },
-   {
-    "a": "Vince Guaraldi Trio",
-    "t": "Linus And Lucy",
-    "st": "hot"
-   },
-   {
-    "a": "Burl Ives",
-    "t": "Rudolph The Red-Nosed Reindeer",
-    "st": "hot"
-   },
-   {
-    "a": "Vince Guaraldi Trio",
-    "t": "Christmas Time Is Here",
+    "a": "Pharrell Williams",
+    "t": "Happy",
     "st": "hot"
    },
    {
     "a": "Taylor Swift",
-    "t": "Christmas Tree Farm",
+    "t": "Shake It Off",
     "st": "hot"
    },
    {
-    "a": "Jonas Brothers",
-    "t": "Like It's Christmas",
+    "a": "Carolina Gaitán - La Gaita",
+    "t": "We Don't Talk About Bruno",
     "st": "hot"
    },
    {
-    "a": "The Jackson 5",
-    "t": "Santa Claus Is Coming To Town",
+    "a": "Baha Men",
+    "t": "Who Let The Dogs Out",
     "st": "hot"
    },
    {
-    "a": "Gene Autry",
-    "t": "Here Comes Santa Claus",
+    "a": "Katy Perry",
+    "t": "Firework",
     "st": "hot"
    },
    {
-    "a": "The Jackson 5",
-    "t": "I Saw Mommy Kissing Santa Claus",
+    "a": "Kool & The Gang",
+    "t": "Celebration",
     "st": "hot"
    },
    {
-    "a": "Ella Fitzgerald",
-    "t": "Frosty The Snowman",
+    "a": "BTS",
+    "t": "Dynamite",
     "st": "hot"
    },
    {
-    "a": "Nat King Cole",
-    "t": "Joy To The World",
+    "a": "HUNTR/X",
+    "t": "What It Sounds Like",
     "st": "hot"
    },
    {
-    "a": "Dean Martin",
-    "t": "Let It Snow! Let It Snow! Let It Snow!",
+    "a": "Dwayne Johnson",
+    "t": "You're Welcome",
     "st": "hot"
    },
    {
-    "a": "*NSYNC",
-    "t": "Merry Christmas, Happy Holidays",
+    "a": "Smash Mouth",
+    "t": "I'm A Believer",
     "st": "hot"
    },
    {
-    "a": "The Ronettes",
-    "t": "Sleigh Ride",
+    "a": "Randy Newman",
+    "t": "You've Got a Friend in Me",
     "st": "hot"
    },
    {
-    "a": "The Ronettes",
-    "t": "Frosty The Snowman",
+    "a": "Owl City",
+    "t": "Good Time",
     "st": "hot"
    },
    {
-    "a": "Paul McCartney",
-    "t": "Wonderful Christmastime",
+    "a": "Pinkfong",
+    "t": "Baby Shark",
     "st": "hot"
    },
    {
-    "a": "Elton John",
-    "t": "Step Into Christmas",
+    "a": "Stephanie Beatriz",
+    "t": "The Family Madrigal",
     "st": "hot"
    },
    {
-    "a": "Gene Autry",
-    "t": "Frosty the Snowman",
-    "st": "core"
+    "a": "Idina Menzel",
+    "t": "Into the Unknown",
+    "st": "hot"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "Roar",
+    "st": "hot"
    },
    {
     "a": "Carl Douglas",
@@ -6189,44 +6745,169 @@
     "st": "core"
    },
    {
-    "a": "Idina Menzel",
-    "t": "Let It Go",
+    "a": "Tones And I",
+    "t": "Fly Away",
     "st": "core"
    },
    {
-    "a": "Auli'i Cravalho",
-    "t": "How Far I'll Go",
+    "a": "Elton John",
+    "t": "Can You Feel The Love Tonight",
     "st": "core"
    },
    {
-    "a": "Shakira",
-    "t": "Try Everything",
+    "a": "Phil Collins",
+    "t": "You'll Be In My Heart",
     "st": "core"
    },
    {
-    "a": "Justin Timberlake",
-    "t": "CAN'T STOP THE FEELING!",
+    "a": "Anna Kendrick",
+    "t": "True Colors",
     "st": "core"
    },
    {
-    "a": "Pharrell Williams",
-    "t": "Happy",
+    "a": "Samuel E. Wright",
+    "t": "Under the Sea",
     "st": "core"
+   },
+   {
+    "a": "Tegan and Sara",
+    "t": "Everything Is AWESOME!!!",
+    "st": "core"
+   },
+   {
+    "a": "Andy Williams",
+    "t": "Happy Holiday / The Holiday Season",
+    "st": "cool"
+   },
+   {
+    "a": "Gene Autry",
+    "t": "Rudolph the Red-Nosed Reindeer",
+    "st": "cool"
+   },
+   {
+    "a": "Bobby Helms",
+    "t": "Jingle Bell Rock",
+    "st": "cool"
+   },
+   {
+    "a": "Brenda Lee",
+    "t": "Rockin' Around The Christmas Tree",
+    "st": "cool"
+   },
+   {
+    "a": "Burl Ives",
+    "t": "A Holly Jolly Christmas",
+    "st": "cool"
+   },
+   {
+    "a": "Gayla Peevey",
+    "t": "I Want a Hippopotamus for Christmas",
+    "st": "cool"
+   },
+   {
+    "a": "The Beach Boys",
+    "t": "Little Saint Nick",
+    "st": "cool"
+   },
+   {
+    "a": "Mariah Carey",
+    "t": "All I Want for Christmas Is You",
+    "st": "cool"
+   },
+   {
+    "a": "Sia",
+    "t": "Snowman",
+    "st": "cool"
+   },
+   {
+    "a": "Thurl Ravenscroft",
+    "t": "You're A Mean One, Mr. Grinch",
+    "st": "cool"
+   },
+   {
+    "a": "Vince Guaraldi Trio",
+    "t": "Linus And Lucy",
+    "st": "cool"
+   },
+   {
+    "a": "Burl Ives",
+    "t": "Rudolph The Red-Nosed Reindeer",
+    "st": "cool"
+   },
+   {
+    "a": "Vince Guaraldi Trio",
+    "t": "Christmas Time Is Here",
+    "st": "cool"
    },
    {
     "a": "Taylor Swift",
-    "t": "Shake It Off",
-    "st": "core"
+    "t": "Christmas Tree Farm",
+    "st": "cool"
    },
    {
-    "a": "Carolina Gaitán - La Gaita",
-    "t": "We Don't Talk About Bruno",
-    "st": "core"
+    "a": "Jonas Brothers",
+    "t": "Like It's Christmas",
+    "st": "cool"
    },
    {
-    "a": "Baha Men",
-    "t": "Who Let The Dogs Out",
-    "st": "core"
+    "a": "The Jackson 5",
+    "t": "Santa Claus Is Coming To Town",
+    "st": "cool"
+   },
+   {
+    "a": "Gene Autry",
+    "t": "Here Comes Santa Claus",
+    "st": "cool"
+   },
+   {
+    "a": "The Jackson 5",
+    "t": "I Saw Mommy Kissing Santa Claus",
+    "st": "cool"
+   },
+   {
+    "a": "Ella Fitzgerald",
+    "t": "Frosty The Snowman",
+    "st": "cool"
+   },
+   {
+    "a": "Nat King Cole",
+    "t": "Joy To The World",
+    "st": "cool"
+   },
+   {
+    "a": "Dean Martin",
+    "t": "Let It Snow! Let It Snow! Let It Snow!",
+    "st": "cool"
+   },
+   {
+    "a": "*NSYNC",
+    "t": "Merry Christmas, Happy Holidays",
+    "st": "cool"
+   },
+   {
+    "a": "The Ronettes",
+    "t": "Sleigh Ride",
+    "st": "cool"
+   },
+   {
+    "a": "The Ronettes",
+    "t": "Frosty The Snowman",
+    "st": "cool"
+   },
+   {
+    "a": "Paul McCartney",
+    "t": "Wonderful Christmastime",
+    "st": "cool"
+   },
+   {
+    "a": "Elton John",
+    "t": "Step Into Christmas",
+    "st": "cool"
+   },
+   {
+    "a": "Gene Autry",
+    "t": "Frosty the Snowman",
+    "st": "cool"
    }
   ],
   "all": [
@@ -6303,34 +6984,29 @@
     "via": "hiphop"
    },
    {
-    "a": "Mariah Carey",
-    "t": "All I Want for Christmas Is You",
-    "st": "hot",
-    "via": "christmas"
+    "a": "The Black Eyed Peas",
+    "t": "I Gotta Feeling",
+    "st": "hot"
    },
    {
-    "a": "Brenda Lee",
-    "t": "Rockin' Around The Christmas Tree",
-    "st": "hot",
-    "via": "christmas"
+    "a": "Katy Perry",
+    "t": "Firework",
+    "st": "hot"
    },
    {
-    "a": "Bobby Helms",
-    "t": "Jingle Bell Rock",
-    "st": "hot",
-    "via": "christmas"
+    "a": "Kool & The Gang",
+    "t": "Celebration",
+    "st": "hot"
    },
    {
-    "a": "Wham!",
-    "t": "Last Christmas",
-    "st": "hot",
-    "via": "christmas"
+    "a": "Pitbull",
+    "t": "Time of Our Lives",
+    "st": "hot"
    },
    {
-    "a": "Ariana Grande",
-    "t": "Santa Tell Me",
-    "st": "hot",
-    "via": "christmas"
+    "a": "ABBA",
+    "t": "Happy New Year",
+    "st": "hot"
    },
    {
     "a": "Ella Langley",
@@ -6437,15 +7113,15 @@
     "via": "tiktok"
    },
    {
-    "a": "Mariah Carey",
-    "t": "All I Want for Christmas Is You",
-    "st": "hot",
+    "a": "Avril Lavigne",
+    "t": "I'm with You",
+    "st": "new",
     "via": "tiktok"
    },
    {
-    "a": "Wham!",
-    "t": "Last Christmas",
-    "st": "hot",
+    "a": "Rauw Alejandro",
+    "t": "Aquel Nap ZzZz",
+    "st": "new",
     "via": "tiktok"
    },
    {
