@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T12:58:34Z",
+ "checked": "2026-12-26T18:58:37Z",
  "brands": [
   {
    "id": "8616056",
@@ -20,96 +20,123 @@
    "id": "7750692",
    "name": "Daniel Cognitive Ai",
    "ibiza": false,
-   "published": 0,
-   "failed": 1,
-   "pending": 14,
+   "published": 1,
+   "failed": 5,
+   "pending": 8,
    "drafts": 0,
    "nets": {
     "bluesky": {
      "published": 0,
-     "failed": 0,
-     "pending": 2
+     "failed": 1,
+     "pending": 1
     },
     "facebook": {
      "published": 0,
-     "failed": 0,
-     "pending": 2
+     "failed": 1,
+     "pending": 1
     },
     "instagram": {
      "published": 0,
-     "failed": 0,
-     "pending": 2
+     "failed": 1,
+     "pending": 1
     },
     "tiktok": {
      "published": 0,
-     "failed": 0,
-     "pending": 2
+     "failed": 1,
+     "pending": 1
     },
     "youtube": {
-     "published": 0,
+     "published": 1,
      "failed": 0,
-     "pending": 2
+     "pending": 1
     },
     "threads": {
      "published": 0,
-     "failed": 0,
-     "pending": 2
+     "failed": 1,
+     "pending": 1
     },
     "twitter": {
      "published": 0,
-     "failed": 1,
+     "failed": 0,
      "pending": 2
     }
    },
    "reasons": [
     {
-     "why": "Unauthorized twitter connection",
+     "why": "Account email not confirmed",
+     "fix": "Confirm the email on that social account",
+     "n": 1,
+     "last": "2026-12-26T08:00:00"
+    },
+    {
+     "why": "Facebook page not connected",
+     "fix": "Connect the Facebook page to this brand in Metricool",
+     "n": 1,
+     "last": "2026-12-26T08:00:00"
+    },
+    {
+     "why": "Account disconnected",
+     "fix": "Reconnect this network in Metricool > Brand settings > Connections",
+     "n": 1,
+     "last": "2026-12-26T08:00:00"
+    },
+    {
+     "why": "The post has high spamming risk.",
      "fix": "",
      "n": 1,
-     "last": "2026-12-23T12:00:00"
+     "last": "2026-12-26T08:00:00"
+    },
+    {
+     "why": "authentication failure",
+     "fix": "",
+     "n": 1,
+     "last": "2026-12-26T08:00:00"
     }
    ],
-   "lastOk": null,
-   "lastFail": "2026-12-23T12:00:00",
-   "status": "fail",
-   "blocking": {
-    "why": "Unauthorized twitter connection",
-    "fix": "",
-    "n": 1,
-    "last": "2026-12-23T12:00:00"
-   }
+   "lastOk": "2026-12-26T08:00:00",
+   "lastFail": "2026-12-26T08:00:00",
+   "status": "ok",
+   "blocking": null
   }
  ],
  "failures": [
   {
-   "at": "2026-12-23T12:00:00",
+   "at": "2026-12-26T08:00:00",
    "brand": "Daniel Cognitive Ai",
-   "net": "twitter",
-   "why": "Unauthorized twitter connection",
-   "text": "Write a letter to who you'll be on Dec 31, 2027. It stays sealed unti…"
+   "net": "bluesky",
+   "why": "Account email not confirmed",
+   "text": "Kim had $310 in holiday returns and the deadlines passed. 🎁 One sente…"
+  },
+  {
+   "at": "2026-12-26T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "facebook",
+   "why": "Facebook page not connected",
+   "text": "Kim had $310 in holiday returns. The deadlines passed. 🎁 Receipts in…"
+  },
+  {
+   "at": "2026-12-26T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "instagram",
+   "why": "Account disconnected",
+   "text": "Kim had $310 in holiday returns. The deadlines passed. 🎁 Receipts in…"
+  },
+  {
+   "at": "2026-12-26T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Kim had $310 in holiday returns. The deadlines passed. 🎁 Receipts in…"
+  },
+  {
+   "at": "2026-12-26T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "threads",
+   "why": "authentication failure",
+   "text": "Kim had $310 in holiday returns. The deadlines passed. 🎁 Receipts in…"
   }
  ],
  "next": [
-  {
-   "at": "2026-12-26T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Kim had $310 in holiday returns and the deadlines passed. 🎁 One sente…",
-   "nets": [
-    "bluesky"
-   ]
-  },
-  {
-   "at": "2026-12-26T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Kim had $310 in holiday returns. The deadlines passed. 🎁 Receipts in…",
-   "nets": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "youtube",
-    "threads"
-   ]
-  },
   {
    "at": "2026-12-27T12:00:00",
    "brand": "Daniel Cognitive Ai",
@@ -147,5 +174,5 @@
    ]
   }
  ],
- "pendingTotal": 14
+ "pendingTotal": 8
 }
