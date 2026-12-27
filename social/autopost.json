@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T12:58:27Z",
+ "checked": "2026-12-27T18:58:39Z",
  "brands": [
   {
    "id": "8616056",
@@ -21,8 +21,8 @@
    "name": "Daniel Cognitive Ai",
    "ibiza": false,
    "published": 1,
-   "failed": 5,
-   "pending": 8,
+   "failed": 6,
+   "pending": 7,
    "drafts": 0,
    "nets": {
     "bluesky": {
@@ -57,11 +57,17 @@
     },
     "twitter": {
      "published": 0,
-     "failed": 0,
-     "pending": 2
+     "failed": 1,
+     "pending": 1
     }
    },
    "reasons": [
+    {
+     "why": "Unauthorized twitter connection",
+     "fix": "",
+     "n": 1,
+     "last": "2026-12-27T12:00:00"
+    },
     {
      "why": "Account email not confirmed",
      "fix": "Confirm the email on that social account",
@@ -94,12 +100,24 @@
     }
    ],
    "lastOk": "2026-12-26T08:00:00",
-   "lastFail": "2026-12-26T08:00:00",
-   "status": "ok",
-   "blocking": null
+   "lastFail": "2026-12-27T12:00:00",
+   "status": "fail",
+   "blocking": {
+    "why": "Unauthorized twitter connection",
+    "fix": "",
+    "n": 1,
+    "last": "2026-12-27T12:00:00"
+   }
   }
  ],
  "failures": [
+  {
+   "at": "2026-12-27T12:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "twitter",
+   "why": "Unauthorized twitter connection",
+   "text": "Every January: \"I'll save more this year.\" This year the goal has a n…"
+  },
   {
    "at": "2026-12-26T08:00:00",
    "brand": "Daniel Cognitive Ai",
@@ -138,14 +156,6 @@
  ],
  "next": [
   {
-   "at": "2026-12-27T12:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Every January: \"I'll save more this year.\" This year the goal has a n…",
-   "nets": [
-    "twitter"
-   ]
-  },
-  {
    "at": "2026-12-29T12:00:00",
    "brand": "Daniel Cognitive Ai",
    "text": "2027: couch to half marathon. One sentence to Astra built a 12-month…",
@@ -174,5 +184,5 @@
    ]
   }
  ],
- "pendingTotal": 8
+ "pendingTotal": 7
 }
