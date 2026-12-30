@@ -3,6 +3,7 @@
  "week": "2026-12-29",
  "next": "2026-12-30",
  "sources": [
+  "Gap check Dec 30 2026 05:15 UTC (Dan asked what is trending and missing): kworb Spotify US/Global/Nigeria Dec 28, kworb YouTube US music trending Dec 29, risingtrends.co TikTok top 50 Dec 29, newengen TikTok trends, Apple Music New in Afrobeats Dec 27 via ghanasongs.com, Apple Music Detty December 2025 top songs via ghanaplug.com. Asake Spend Dat is handled by another thread",
   "Spotify daily charts via kworb dated Dec 28 2026, read Dec 29 via web (Lizzy's Chrome not connected): first near-normal charts after Christmas. US (Choosin' Texas #1, Stop The Wedding! +1 to #2, the cure #3, Housewife #4, Mr. Brightside +3 to #5; My Moon My Man +42, BIRDS OF A FEATHER +46, Rein Me In +31, Take Me Back +33; VOGUE -7 to #12, MSG -79), Global (Stop The Wedding! #1, The End Of The World #2, BbY WOW #3, the cure #4, Babydoll +2 to #5; SIETE +92, NEBLINA +40, Training Season +29), UK (Babydoll #1, Music All Over Her Body +2 to #5)",
   "Spotify via kworb dated Dec 27 2026: Nigeria (Me Gan Gan #1, Korin #2, If You Like #3; Sobobo +17 to #8, Aanu Ni +55, Find My Babe +46, Gaining +91; Karma -49, Beamer -33 moved down), South Africa (Nayvee's Prayer #1, Myeke +4 to #2; slow jams up), Mexico (Olimpo #1; SIETE +19 to #11, En Tu Mente +66), India (Alfaaz #1; Ranjha +66, Russian Bandana +37), South Korea (Love Options +1 to #1; The Stars Are Falling new); Japan dated Dec 26 (Yes! Tokyo #1)",
   "Apple Music worldwide via kworb dated Dec 28 2026 (Housewife +11 to #2, Flower In A Hurricane +8 to #3, Stop The Wedding +15 to #5, the cure #7, BbY WOW #8) and YouTube music videos trending worldwide via kworb Dec 29 (Just The Way You Are #1, NEBLINA new #2, Khe? new #5, Lagrimas De Alegria new #11, Se Fue La Pantera new #35)",
@@ -627,6 +628,61 @@
     "st": "hot"
    },
    {
+    "a": "Obongjayar",
+    "t": "Something Good",
+    "st": "hot"
+   },
+   {
+    "a": "Nandy",
+    "t": "Santorini",
+    "st": "hot"
+   },
+   {
+    "a": "AratheJay",
+    "t": "Favour",
+    "st": "hot"
+   },
+   {
+    "a": "Wendy Shay",
+    "t": "Temperature",
+    "st": "hot"
+   },
+   {
+    "a": "Zaylevelten",
+    "t": "Tease Me",
+    "st": "hot"
+   },
+   {
+    "a": "Kidd Carder",
+    "t": "Calculate",
+    "st": "hot"
+   },
+   {
+    "a": "WAVE$TAR",
+    "t": "Top Swag",
+    "st": "hot"
+   },
+   {
+    "a": "Kuami Eugene",
+    "t": "See Money",
+    "st": "hot"
+   },
+   {
+    "a": "Gyakie",
+    "t": "Speak",
+    "st": "hot"
+   },
+   {
+    "a": "JELEEL!",
+    "t": "GBOSA!",
+    "st": "hot"
+   },
+   {
+    "a": "Bankulli",
+    "t": "Shame on Dem",
+    "st": "hot"
+   },
+   {
     "a": "Olamide",
     "t": "Alujon",
     "st": "core"
@@ -1199,6 +1255,66 @@
    {
     "a": "Zinoleesky",
     "t": "Omo Ologo",
+    "st": "core"
+   },
+   {
+    "a": "Davido",
+    "t": "Galorizzy",
+    "st": "core"
+   },
+   {
+    "a": "Young Jonn",
+    "t": "Lalala",
+    "st": "core"
+   },
+   {
+    "a": "DJ Tunez",
+    "t": "EASY WITH ME",
+    "st": "core"
+   },
+   {
+    "a": "Young Jonn",
+    "t": "Go Shawty (It's Your Birthday)",
+    "st": "core"
+   },
+   {
+    "a": "Zaylevelten",
+    "t": "Wuse Tu",
+    "st": "core"
+   },
+   {
+    "a": "Burna Boy",
+    "t": "Dem Dey",
+    "st": "core"
+   },
+   {
+    "a": "Young Jonn",
+    "t": "Jiggy Bop",
+    "st": "core"
+   },
+   {
+    "a": "Shallipopi",
+    "t": "Like That (bomboclatt)",
+    "st": "core"
+   },
+   {
+    "a": "Straffitti",
+    "t": "TE WO",
+    "st": "core"
+   },
+   {
+    "a": "Seyi Vibez",
+    "t": "AMA",
+    "st": "core"
+   },
+   {
+    "a": "Ayra Starr",
+    "t": "Who's Dat Girl",
+    "st": "core"
+   },
+   {
+    "a": "Straffitti",
+    "t": "CANACETAMOL",
     "st": "core"
    },
    {
@@ -2074,6 +2190,11 @@
     "a": "Blaq Diamond",
     "t": "Ibhanoyi",
     "st": "core"
+   },
+   {
+    "a": "Al Xapo",
+    "t": "SNOKONOKO",
+    "st": "core"
    }
   ],
   "hiphop": [
@@ -2200,6 +2321,41 @@
    {
     "a": "Drake & Majid Jordan",
     "t": "Hold On, We're Going Home",
+    "st": "hot"
+   },
+   {
+    "a": "Kodak Black",
+    "t": "Picture Me",
+    "st": "hot"
+   },
+   {
+    "a": "YoungBoy Never Broke Again",
+    "t": "Exit",
+    "st": "hot"
+   },
+   {
+    "a": "Hurricane Wisdom",
+    "t": "NIL",
+    "st": "hot"
+   },
+   {
+    "a": "YTB Fatt",
+    "t": "Zai On Da OtherLine",
+    "st": "hot"
+   },
+   {
+    "a": "Fredo Bang",
+    "t": "Blame Fredo",
+    "st": "hot"
+   },
+   {
+    "a": "VonOff1700",
+    "t": "Rn",
+    "st": "hot"
+   },
+   {
+    "a": "Hotboii",
+    "t": "Scars",
     "st": "hot"
    },
    {
@@ -2488,6 +2644,21 @@
     "st": "core"
    },
    {
+    "a": "Rae Sremmurd",
+    "t": "Throw Sum Mo",
+    "st": "core"
+   },
+   {
+    "a": "YNW Melly",
+    "t": "Murder on My Mind",
+    "st": "core"
+   },
+   {
+    "a": "Young Thug",
+    "t": "Tell Her Nothing",
+    "st": "core"
+   },
+   {
     "a": "Jack Harlow & BNYX",
     "t": "MOTION",
     "st": "cool"
@@ -2622,6 +2793,21 @@
    {
     "a": "TLC",
     "t": "No Scrubs",
+    "st": "hot"
+   },
+   {
+    "a": "Miguel",
+    "t": "damned",
+    "st": "hot"
+   },
+   {
+    "a": "Rochelle Jordan",
+    "t": "Follow Me",
+    "st": "hot"
+   },
+   {
+    "a": "Doja Cat",
+    "t": "Streets",
     "st": "hot"
    },
    {
@@ -3307,6 +3493,16 @@
     "st": "hot"
    },
    {
+    "a": "Olivia Rodrigo",
+    "t": "purple",
+    "st": "hot"
+   },
+   {
+    "a": "Bella Kay",
+    "t": "wonder wander",
+    "st": "hot"
+   },
+   {
     "a": "ENHYPEN",
     "t": "I Want You",
     "st": "core"
@@ -3942,6 +4138,31 @@
     "st": "core"
    },
    {
+    "a": "Kings of Leon",
+    "t": "Wait for Me",
+    "st": "core"
+   },
+   {
+    "a": "The Marías",
+    "t": "Sienna",
+    "st": "core"
+   },
+   {
+    "a": "The Long Faces",
+    "t": "Jane!",
+    "st": "core"
+   },
+   {
+    "a": "Lou Bega",
+    "t": "Mambo No. 5 (A Little Bit of...)",
+    "st": "core"
+   },
+   {
+    "a": "TV Girl",
+    "t": "Louise",
+    "st": "core"
+   },
+   {
     "a": "JADE",
     "t": "Angel of My Dreams",
     "st": "cool"
@@ -4116,6 +4337,11 @@
    {
     "a": "Chris Stapleton",
     "t": "Tennessee Whiskey",
+    "st": "hot"
+   },
+   {
+    "a": "Jelly Roll",
+    "t": "Love Won",
     "st": "hot"
    },
    {
@@ -6791,6 +7017,71 @@
     "st": "hot"
    },
    {
+    "a": "Olivia Rodrigo",
+    "t": "purple",
+    "st": "hot"
+   },
+   {
+    "a": "Doja Cat",
+    "t": "Streets",
+    "st": "hot"
+   },
+   {
+    "a": "Wxoda",
+    "t": "Vibin",
+    "st": "hot"
+   },
+   {
+    "a": "Panchiko",
+    "t": "D>E>A>T>H>M>E>T>A>L",
+    "st": "hot"
+   },
+   {
+    "a": "Miguel",
+    "t": "damned",
+    "st": "hot"
+   },
+   {
+    "a": "Rochelle Jordan",
+    "t": "Follow Me",
+    "st": "hot"
+   },
+   {
+    "a": "Marvin Gaye",
+    "t": "Distant Lover",
+    "st": "hot"
+   },
+   {
+    "a": "Bella Kay",
+    "t": "wonder wander",
+    "st": "hot"
+   },
+   {
+    "a": "Rae Sremmurd",
+    "t": "Throw Sum Mo",
+    "st": "hot"
+   },
+   {
+    "a": "Lou Bega",
+    "t": "Mambo No. 5 (A Little Bit of...)",
+    "st": "hot"
+   },
+   {
+    "a": "Nova Charisma",
+    "t": "Stolen From Each Other",
+    "st": "hot"
+   },
+   {
+    "a": "earfzilla",
+    "t": "vintage vuitton",
+    "st": "hot"
+   },
+   {
+    "a": "Kiss the Scientist",
+    "t": "Just For Me",
+    "st": "hot"
+   },
+   {
     "a": "Carly Rae Jepsen",
     "t": "Run Away With Me",
     "st": "core"
@@ -7930,6 +8221,11 @@
     "a": "Atlantic Starr",
     "t": "Bring It Back Home Again",
     "st": "core"
+   },
+   {
+    "a": "Marvin Gaye",
+    "t": "Distant Lover",
+    "st": "core"
    }
   ],
   "bollywood": [
@@ -8901,6 +9197,11 @@
    }
   ],
   "eastafrica": [
+   {
+    "a": "Nandy",
+    "t": "Santorini",
+    "st": "new"
+   },
    {
     "a": "Marioo & Harmonize",
     "t": "TUKUNYWE",
