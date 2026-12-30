@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T12:58:37Z",
+ "checked": "2026-12-30T18:58:31Z",
  "brands": [
   {
    "id": "8616056",
@@ -20,40 +20,40 @@
    "id": "7750692",
    "name": "Daniel Cognitive Ai",
    "ibiza": false,
-   "published": 0,
-   "failed": 2,
-   "pending": 6,
+   "published": 1,
+   "failed": 7,
+   "pending": 0,
    "drafts": 0,
    "nets": {
     "facebook": {
      "published": 0,
-     "failed": 0,
-     "pending": 1
+     "failed": 1,
+     "pending": 0
     },
     "instagram": {
      "published": 0,
-     "failed": 0,
-     "pending": 1
+     "failed": 1,
+     "pending": 0
     },
     "tiktok": {
      "published": 0,
-     "failed": 0,
-     "pending": 1
+     "failed": 1,
+     "pending": 0
     },
     "youtube": {
-     "published": 0,
+     "published": 1,
      "failed": 0,
-     "pending": 1
+     "pending": 0
     },
     "threads": {
      "published": 0,
-     "failed": 0,
-     "pending": 1
+     "failed": 1,
+     "pending": 0
     },
     "bluesky": {
      "published": 0,
-     "failed": 0,
-     "pending": 1
+     "failed": 1,
+     "pending": 0
     },
     "twitter": {
      "published": 0,
@@ -63,24 +63,84 @@
    },
    "reasons": [
     {
+     "why": "Facebook page not connected",
+     "fix": "Connect the Facebook page to this brand in Metricool",
+     "n": 1,
+     "last": "2026-12-30T08:00:00"
+    },
+    {
+     "why": "Account disconnected",
+     "fix": "Reconnect this network in Metricool > Brand settings > Connections",
+     "n": 1,
+     "last": "2026-12-30T08:00:00"
+    },
+    {
+     "why": "The post has high spamming risk.",
+     "fix": "",
+     "n": 1,
+     "last": "2026-12-30T08:00:00"
+    },
+    {
+     "why": "authentication failure",
+     "fix": "",
+     "n": 1,
+     "last": "2026-12-30T08:00:00"
+    },
+    {
+     "why": "Account email not confirmed",
+     "fix": "Confirm the email on that social account",
+     "n": 1,
+     "last": "2026-12-30T08:00:00"
+    },
+    {
      "why": "Unauthorized twitter connection",
      "fix": "",
      "n": 2,
      "last": "2026-12-29T12:00:00"
     }
    ],
-   "lastOk": null,
-   "lastFail": "2026-12-29T12:00:00",
-   "status": "fail",
-   "blocking": {
-    "why": "Unauthorized twitter connection",
-    "fix": "",
-    "n": 2,
-    "last": "2026-12-29T12:00:00"
-   }
+   "lastOk": "2026-12-30T08:00:00",
+   "lastFail": "2026-12-30T08:00:00",
+   "status": "ok",
+   "blocking": null
   }
  ],
  "failures": [
+  {
+   "at": "2026-12-30T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "facebook",
+   "why": "Facebook page not connected",
+   "text": "Rachel's reset lasted 6 days. 🥗 Empty fridge. No plan for Tuesday. So…"
+  },
+  {
+   "at": "2026-12-30T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "instagram",
+   "why": "Account disconnected",
+   "text": "Rachel's reset lasted 6 days. 🥗 Empty fridge. No plan for Tuesday. So…"
+  },
+  {
+   "at": "2026-12-30T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "tiktok",
+   "why": "The post has high spamming risk.",
+   "text": "Rachel's reset lasted 6 days. 🥗 Empty fridge. No plan for Tuesday. So…"
+  },
+  {
+   "at": "2026-12-30T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "threads",
+   "why": "authentication failure",
+   "text": "Rachel's reset lasted 6 days. 🥗 Empty fridge. No plan for Tuesday. So…"
+  },
+  {
+   "at": "2026-12-30T08:00:00",
+   "brand": "Daniel Cognitive Ai",
+   "net": "bluesky",
+   "why": "Account email not confirmed",
+   "text": "Rachel's reset lasted 6 days. 🥗 One sentence to Daniel built a Januar…"
+  },
   {
    "at": "2026-12-29T12:00:00",
    "brand": "Daniel Cognitive Ai",
@@ -96,27 +156,6 @@
    "text": "Every January: \"I'll save more this year.\" This year the goal has a n…"
   }
  ],
- "next": [
-  {
-   "at": "2026-12-30T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Rachel's reset lasted 6 days. 🥗 Empty fridge. No plan for Tuesday. So…",
-   "nets": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "youtube",
-    "threads"
-   ]
-  },
-  {
-   "at": "2026-12-30T08:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "text": "Rachel's reset lasted 6 days. 🥗 One sentence to Daniel built a Januar…",
-   "nets": [
-    "bluesky"
-   ]
-  }
- ],
- "pendingTotal": 6
+ "next": [],
+ "pendingTotal": 0
 }
