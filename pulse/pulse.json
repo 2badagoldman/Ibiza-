@@ -3,6 +3,7 @@
  "week": "2026-12-29",
  "next": "2026-12-30",
  "sources": [
+  "Dan's request Dec 30 2026: Asake 'Spend Dat' / 'Mr $penda' (previewed live at Flytime Fest, not on official stores or his channel yet). Listed under its three circulating titles so it loads by itself once Deezer has it; keep only the real title after release.",
   "Gap check Dec 30 2026 05:15 UTC (Dan asked what is trending and missing): kworb Spotify US/Global/Nigeria Dec 28, kworb YouTube US music trending Dec 29, risingtrends.co TikTok top 50 Dec 29, newengen TikTok trends, Apple Music New in Afrobeats Dec 27 via ghanasongs.com, Apple Music Detty December 2025 top songs via ghanaplug.com. Asake Spend Dat is handled by another thread",
   "Spotify daily charts via kworb dated Dec 28 2026, read Dec 29 via web (Lizzy's Chrome not connected): first near-normal charts after Christmas. US (Choosin' Texas #1, Stop The Wedding! +1 to #2, the cure #3, Housewife #4, Mr. Brightside +3 to #5; My Moon My Man +42, BIRDS OF A FEATHER +46, Rein Me In +31, Take Me Back +33; VOGUE -7 to #12, MSG -79), Global (Stop The Wedding! #1, The End Of The World #2, BbY WOW #3, the cure #4, Babydoll +2 to #5; SIETE +92, NEBLINA +40, Training Season +29), UK (Babydoll #1, Music All Over Her Body +2 to #5)",
   "Spotify via kworb dated Dec 27 2026: Nigeria (Me Gan Gan #1, Korin #2, If You Like #3; Sobobo +17 to #8, Aanu Ni +55, Find My Babe +46, Gaining +91; Karma -49, Beamer -33 moved down), South Africa (Nayvee's Prayer #1, Myeke +4 to #2; slow jams up), Mexico (Olimpo #1; SIETE +19 to #11, En Tu Mente +66), India (Alfaaz #1; Ranjha +66, Russian Bandana +37), South Korea (Love Options +1 to #1; The Stars Are Falling new); Japan dated Dec 26 (Yes! Tokyo #1)",
@@ -1315,6 +1316,21 @@
    {
     "a": "Straffitti",
     "t": "CANACETAMOL",
+    "st": "core"
+   },
+   {
+    "a": "Asake",
+    "t": "Spend Dat",
+    "st": "core"
+   },
+   {
+    "a": "Asake",
+    "t": "Mr $penda",
+    "st": "core"
+   },
+   {
+    "a": "Asake",
+    "t": "$PENDA",
     "st": "core"
    },
    {
