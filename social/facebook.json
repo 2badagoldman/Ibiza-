@@ -5,7 +5,7 @@
   "url": "https://www.facebook.com/1468989209635840"
  },
  "via": "Metricool · IBIZA brand",
- "updated": "2026-12-31T06:58:44Z",
+ "updated": "2026-12-31T12:59:08Z",
  "daily": [
   [
    "2026-12-05",
@@ -24,7 +24,7 @@
   [
    "2026-12-07",
    87,
-   344,
+   345,
    6,
    39
   ],
@@ -45,7 +45,7 @@
   [
    "2026-12-10",
    14,
-   15,
+   16,
    7,
    null
   ],
@@ -66,7 +66,7 @@
   [
    "2026-12-13",
    6,
-   7,
+   8,
    7,
    null
   ],
@@ -94,7 +94,7 @@
   [
    "2026-12-17",
    37,
-   27,
+   28,
    7,
    null
   ],
@@ -108,7 +108,7 @@
   [
    "2026-12-19",
    33,
-   13,
+   14,
    7,
    null
   ],
@@ -213,7 +213,7 @@
    "title": "Play this one LOUD 🔊 50 Cent's In Da Club on Hanumankind's Big Dawgs beat 🐕 Classic or re…",
    "url": "https://www.facebook.com/reel/1923790115284862/",
    "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft51.71878-10%2F966320210_3013752908986364_3220078844457810931_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D108%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DTlev2yDN8bMQ7kNvwHXC4x3%26_nc_oc%3DAdqYRIZ9xWHXVue9bhXjUWOokUPVPUehBR76HGk3zqtdx3nCzN-G8V3OrXso-4n8ag4%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3Dek-zaVdR8-O1wHTbLyWlgg%26_nc_tpa%3DQ5bMBQKGNn2QCVIDWZr_kxlRsummEBP3QlkyFnj8gR0ofUVX8JuewnApB8wvvQQZZhzQ-ZX5_KdlWh2b%26oh%3D00_AQbO3JMNVLAEdB3spUmXHKi5C2irn4QiYWzoZl26PFsCWQ%26oe%3D6B3BD481",
-   "views": 24,
+   "views": 25,
    "reach": 0,
    "likes": 0,
    "actions": 0,
@@ -403,6 +403,21 @@
   },
   {
    "kind": "reel",
+   "id": "2236416320248092",
+   "at": "20261207135021",
+   "title": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, does this pass the vibe…",
+   "url": "https://www.facebook.com/reel/2236416320248092/",
+   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F943217822_2258367231779588_7552668260638681698_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D106%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3Du0iQabaT8nEQ7kNvwHIl9iZ%26_nc_oc%3DAdos-uBWFx1sEafPnxTk7b5zgpeNtv9saH8koG7O_jcotK7H54zE-rLatyoK8FpOVoo%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DHNvvoxzVxnbgnyIklMqUvg%26_nc_tpa%3DQ5bMBQIFrToQrKxaNJcGCnPCOlYr694wIGs52Zw6UCHKO3YOhRZciCYkB9qjvCDKBgj5dofBrLeHrYhZ%26oh%3D00_AQZdlRi-sK63LDA6ZI2ScAbn1ybkbnyd2laYPe0ZuivmJQ%26oe%3D6B3BD5E6",
+   "views": 8,
+   "reach": 0,
+   "likes": 0,
+   "actions": 1,
+   "eng": null,
+   "avgWatch": 1.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
    "id": "1125770840440849",
    "at": "20261207114022",
    "title": "Kendrick Lamar & SZA's luther on Million Dollar Baby 💎 Did this blend just beat the origi…",
@@ -429,21 +444,6 @@
    "actions": 0,
    "eng": null,
    "avgWatch": 8.0,
-   "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "2236416320248092",
-   "at": "20261207135021",
-   "title": "Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 Swifties, does this pass the vibe…",
-   "url": "https://www.facebook.com/reel/2236416320248092/",
-   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F943217822_2258367231779588_7552668260638681698_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D106%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3Du0iQabaT8nEQ7kNvwHIl9iZ%26_nc_oc%3DAdos-uBWFx1sEafPnxTk7b5zgpeNtv9saH8koG7O_jcotK7H54zE-rLatyoK8FpOVoo%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DHNvvoxzVxnbgnyIklMqUvg%26_nc_tpa%3DQ5bMBQIFrToQrKxaNJcGCnPCOlYr694wIGs52Zw6UCHKO3YOhRZciCYkB9qjvCDKBgj5dofBrLeHrYhZ%26oh%3D00_AQZdlRi-sK63LDA6ZI2ScAbn1ybkbnyd2laYPe0ZuivmJQ%26oe%3D6B3BD5E6",
-   "views": 7,
-   "reach": 0,
-   "likes": 0,
-   "actions": 1,
-   "eng": null,
-   "avgWatch": 1.0,
    "perDay": null
   },
   {
@@ -504,6 +504,21 @@
    "actions": 0,
    "eng": null,
    "avgWatch": 1.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
+   "id": "1673713574201337",
+   "at": "20261210161305",
+   "title": "Nobody was ready for this one 🔥 Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 S…",
+   "url": "https://www.facebook.com/reel/1673713574201337/",
+   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft51.71878-10%2F952349930_2218906632165754_147744900102551701_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D107%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3Dyp29Gv4U6q4Q7kNvwGwfOkq%26_nc_oc%3DAdo3L2uXf2YT12ckdrBMWt7ZP5dUyJxdQ93REfANv85xgjtYM4gJmhhZz4bNFLzF1WY%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DHNvvoxzVxnbgnyIklMqUvg%26_nc_tpa%3DQ5bMBQJIiKOjyI9gEDsv4PdrNjoQVrvJ3GOkWudapa1wldAIo-h49-CdD5vBVZVJkQVNzkMuw0TacrPc%26oh%3D00_AQZrXzw3qpVrO_N2XuJKTiq0MwiRov4KCril5pi2_4W0_g%26oe%3D6B3BC557",
+   "views": 5,
+   "reach": 0,
+   "likes": 0,
+   "actions": 0,
+   "eng": null,
+   "avgWatch": 0.0,
    "perDay": null
   },
   {
@@ -583,6 +598,21 @@
   },
   {
    "kind": "reel",
+   "id": "1214378161019553",
+   "at": "20261219011057",
+   "title": "Play this one LOUD 🔊 GTA VI vs real life 🎮 can you tell which is which? Top or bottom? 👇…",
+   "url": "https://www.facebook.com/reel/1214378161019553/",
+   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr6-1.xx.fbcdn.net%2Fv%2Ft51.71878-10%2F958231946_1220064903921632_6949883272291068058_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D105%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DVDmVXazvj8IQ7kNvwFtS7Np%26_nc_oc%3DAdpbP3a38oYKUU5hpCEJKfzzfSZ8ZJ-f3KWKzkz4svV_sctp725vGR814XYfTLgD0yI%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr6-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3Dek-zaVdR8-O1wHTbLyWlgg%26_nc_tpa%3DQ5bMBQJNTfMxLv9U20IJqi3aA2MWV_sPpnw9SwIM0-DhEkGtBGXjAWHjZdeh70jqeAbsUtgIyrBeoFTq%26oh%3D00_AQaCXweO6b82MdncuXU1tMBnUy6Y8WzyQQyItonYD4RPlQ%26oe%3D6B3BD37A",
+   "views": 4,
+   "reach": 0,
+   "likes": 0,
+   "actions": 0,
+   "eng": null,
+   "avgWatch": 1.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
    "id": "1484474663132589",
    "at": "20261218191208",
    "title": "Wait for the drop 👀 Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say 🎤 n…",
@@ -603,21 +633,6 @@
    "title": "Turn your sound ON 🎧 Sabrina Carpenter's Taste on Kenya Grace's Strangers 💋 Sabrina or Ke…",
    "url": "https://www.facebook.com/reel/1177164865033938/",
    "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr6-1.xx.fbcdn.net%2Fv%2Ft51.71878-10%2F951988375_1526768152648418_1751074432730287175_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D111%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DWyQFrTx9dVwQ7kNvwHoqfzS%26_nc_oc%3DAdoKCXV51Emd17cx2lyGavenUzQy3wMeUzlmsEWfrqsi3Fy8YGe8cSBoNkRf2wCrx6c%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr6-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DHNvvoxzVxnbgnyIklMqUvg%26_nc_tpa%3DQ5bMBQICP4UN_x2UziqFOIjztpLSrl59r5AJhMgK8HL3kR3c8qUpy_SBp43vqtXIWi88HcHTCM272L2g%26oh%3D00_AQYubEq_xjZ7Ht-_WnCa4-h7b3haQGYUBFqhexoGgR0oDw%26oe%3D6B3BC419",
-   "views": 4,
-   "reach": 0,
-   "likes": 0,
-   "actions": 0,
-   "eng": null,
-   "avgWatch": 0.0,
-   "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "1673713574201337",
-   "at": "20261210161305",
-   "title": "Nobody was ready for this one 🔥 Taylor Swift's Shake It Off on Djo's End of Beginning 🎸 S…",
-   "url": "https://www.facebook.com/reel/1673713574201337/",
-   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft51.71878-10%2F952349930_2218906632165754_147744900102551701_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D107%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3Dyp29Gv4U6q4Q7kNvwGwfOkq%26_nc_oc%3DAdo3L2uXf2YT12ckdrBMWt7ZP5dUyJxdQ93REfANv85xgjtYM4gJmhhZz4bNFLzF1WY%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DHNvvoxzVxnbgnyIklMqUvg%26_nc_tpa%3DQ5bMBQJIiKOjyI9gEDsv4PdrNjoQVrvJ3GOkWudapa1wldAIo-h49-CdD5vBVZVJkQVNzkMuw0TacrPc%26oh%3D00_AQZrXzw3qpVrO_N2XuJKTiq0MwiRov4KCril5pi2_4W0_g%26oe%3D6B3BC557",
    "views": 4,
    "reach": 0,
    "likes": 0,
@@ -654,21 +669,6 @@
    "actions": 1,
    "eng": null,
    "avgWatch": 41.0,
-   "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "1214378161019553",
-   "at": "20261219011057",
-   "title": "Play this one LOUD 🔊 GTA VI vs real life 🎮 can you tell which is which? Top or bottom? 👇…",
-   "url": "https://www.facebook.com/reel/1214378161019553/",
-   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr6-1.xx.fbcdn.net%2Fv%2Ft51.71878-10%2F958231946_1220064903921632_6949883272291068058_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D105%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DVDmVXazvj8IQ7kNvwFtS7Np%26_nc_oc%3DAdpbP3a38oYKUU5hpCEJKfzzfSZ8ZJ-f3KWKzkz4svV_sctp725vGR814XYfTLgD0yI%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr6-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3Dek-zaVdR8-O1wHTbLyWlgg%26_nc_tpa%3DQ5bMBQJNTfMxLv9U20IJqi3aA2MWV_sPpnw9SwIM0-DhEkGtBGXjAWHjZdeh70jqeAbsUtgIyrBeoFTq%26oh%3D00_AQaCXweO6b82MdncuXU1tMBnUy6Y8WzyQQyItonYD4RPlQ%26oe%3D6B3BD37A",
-   "views": 3,
-   "reach": 0,
-   "likes": 0,
-   "actions": 0,
-   "eng": null,
-   "avgWatch": 0.0,
    "perDay": null
   },
   {
@@ -748,6 +748,21 @@
   },
   {
    "kind": "reel",
+   "id": "1643354900922784",
+   "at": "20261213161204",
+   "title": "Round 2 because you asked 🔁 Shakira's Hips Don't Lie on Ayra Starr's Commas 💃 Shakira or…",
+   "url": "https://www.facebook.com/reel/1643354900922784/",
+   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr6-1.xx.fbcdn.net%2Fv%2Ft51.71878-10%2F950555929_1483319340588272_1860366932860853233_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D102%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3Dyri4TTg7DkEQ7kNvwFi53Gi%26_nc_oc%3DAdotoHm-diHr5DSaoBiOt6EmEl1jvWIY8pL96WpsyGvbu_FLzfi3zcnHA8sYvPapAVk%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr6-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DZgJ-rWMyxfvI9xFtyI8t_Q%26_nc_tpa%3DQ5bMBQK2sXFwSt5gt3vO5hcX4cjY_qDRqT-Decu7IAiARuamBzHh9I2dtJC16RtGtPUFcBWDh8mwlONA%26oh%3D00_AQaD5OEny8tmcw3Iqwl45zK_YqI55Q4U3uZV7tDPwcu11w%26oe%3D6B3C05E7",
+   "views": 2,
+   "reach": 0,
+   "likes": 0,
+   "actions": 0,
+   "eng": null,
+   "avgWatch": 1.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
    "id": "1464495478676368",
    "at": "20261212191159",
    "title": "Turn your sound ON 🎧 Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos o…",
@@ -775,21 +790,6 @@
    "eng": null,
    "avgWatch": 1.0,
    "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "1754732922777506",
-   "at": "20261211191200",
-   "title": "Wait for the drop 👀 Fireboy DML's Peru on Rema's Calm Down 🇳🇬 Fireboy or Rema, who made t…",
-   "url": "https://www.facebook.com/reel/1754732922777506/",
-   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr6-1.xx.fbcdn.net%2Fv%2Ft51.71878-10%2F945638562_2281309532440880_996792750445442831_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D103%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DW8O0sUQVfeEQ7kNvwHc5Dx6%26_nc_oc%3DAdppCySBk5NHD0d8flgr6poU7s_mBcjbEn74GKd6laTt-V2clVryeR1aUyKdGmegewM%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr6-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DHNvvoxzVxnbgnyIklMqUvg%26_nc_tpa%3DQ5bMBQL_Fzth08Ykv-q5csa2eoqkSEwxazmtgu-lmoM2H31LQh2JAoETbg41ykzW-9_YSLRx9SUMuUJ6%26oh%3D00_AQYkkZjGNIob3gt9XVNaYO7qHjN0WwWhw-aNOvsyzkwjxg%26oe%3D6B3BE08C",
-   "views": 2,
-   "reach": 0,
-   "likes": 0,
-   "actions": 0,
-   "eng": null,
-   "avgWatch": 0.0,
-   "perDay": null
   }
  ],
  "personal": {
@@ -803,7 +803,7 @@
   "lost": 2,
   "views": 522,
   "views7": 119,
-  "reelViews": 448,
+  "reelViews": 453,
   "reelViews7": 0,
   "interactions": 41,
   "content": 70
