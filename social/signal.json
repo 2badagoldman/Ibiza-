@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T18:58:31Z",
+ "updated": "2026-12-31T00:58:33Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Dec 30 2026, via linked TikTok account)",
   "Tokchart TikTok charts: worldwide Dec 30 and United States Dec 29 2026 (top 10 only; videos/day + 7-day growth)",
@@ -1665,7 +1665,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2026-12-30T18:58:31Z",
+  "updated": "2026-12-31T00:58:33Z",
   "daily": [
    [
     "2026-12-05",
@@ -2463,7 +2463,7 @@
   }
  },
  "autopost": {
-  "checked": "2026-12-30T18:58:31Z",
+  "checked": "2026-12-31T00:58:33Z",
   "brands": [
    {
     "id": "8616056",
@@ -2485,7 +2485,7 @@
     "name": "Daniel Cognitive Ai",
     "ibiza": false,
     "published": 1,
-    "failed": 7,
+    "failed": 6,
     "pending": 0,
     "drafts": 0,
     "nets": {
@@ -2521,7 +2521,7 @@
      },
      "twitter": {
       "published": 0,
-      "failed": 2,
+      "failed": 1,
       "pending": 0
      }
     },
@@ -2559,7 +2559,7 @@
      {
       "why": "Unauthorized twitter connection",
       "fix": "",
-      "n": 2,
+      "n": 1,
       "last": "2026-12-29T12:00:00"
      }
     ],
@@ -2611,13 +2611,6 @@
     "net": "twitter",
     "why": "Unauthorized twitter connection",
     "text": "2027: couch to half marathon. One sentence to Astra built a 12-month…"
-   },
-   {
-    "at": "2026-12-27T12:00:00",
-    "brand": "Daniel Cognitive Ai",
-    "net": "twitter",
-    "why": "Unauthorized twitter connection",
-    "text": "Every January: \"I'll save more this year.\" This year the goal has a n…"
    }
   ],
   "next": [],
