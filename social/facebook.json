@@ -5,7 +5,7 @@
   "url": "https://www.facebook.com/1468989209635840"
  },
  "via": "Metricool · IBIZA brand",
- "updated": "2027-01-01T00:58:35Z",
+ "updated": "2027-01-01T06:58:40Z",
  "daily": [
   [
    "2026-12-05",
@@ -24,7 +24,7 @@
   [
    "2026-12-07",
    87,
-   345,
+   352,
    6,
    39
   ],
@@ -66,7 +66,7 @@
   [
    "2026-12-13",
    6,
-   8,
+   9,
    7,
    null
   ],
@@ -101,7 +101,7 @@
   [
    "2026-12-18",
    17,
-   14,
+   15,
    7,
    null
   ],
@@ -156,7 +156,7 @@
   ],
   [
    "2026-12-26",
-   11,
+   13,
    null,
    10,
    null
@@ -188,6 +188,13 @@
    null,
    11,
    null
+  ],
+  [
+   "2026-12-31",
+   15,
+   null,
+   11,
+   null
   ]
  ],
  "videos": [
@@ -198,7 +205,7 @@
    "title": "50 Cent's In Da Club on Hanumankind's Big Dawgs beat 🐕 Classic or remix, which one hits h…",
    "url": "https://www.facebook.com/reel/2597040590764525/",
    "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F944429001_1048866558230402_8348651433551966241_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D105%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3Dnbp4EOTbEgMQ7kNvwHa1YhP%26_nc_oc%3DAdo5ubhtXN9-Y-XPWz_vUsq3FhJQG034BrtElgAnPZDWtskhFUKUzI8iv-FlJHAYm5w%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DHNvvoxzVxnbgnyIklMqUvg%26_nc_tpa%3DQ5bMBQK9FCz1_YnqFChVQnihTyGm8huEdL9iZm05A8CjJqD205u8Ohdah502Kwg3kvw17-wUwkSh2yO6%26oh%3D00_AQaJpl-YvijRCdwb-x_bJJbWVIraR6sgIkZPD04u8E2lSA%26oe%3D6B3BCDC4",
-   "views": 146,
+   "views": 151,
    "reach": 0,
    "likes": 0,
    "actions": 1,
@@ -478,6 +485,36 @@
   },
   {
    "kind": "reel",
+   "id": "1158288933724732",
+   "at": "20261207134022",
+   "title": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 Tell us in the comments. 🎧…",
+   "url": "https://www.facebook.com/reel/1158288933724732/",
+   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F899827436_1356406209887348_4215360356215716323_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D100%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3Dcr0MShnJGgwQ7kNvwFbPBNi%26_nc_oc%3DAdqFO1PBKUBDLajzXLxzSKPdSfEU4aBJ6UPsmz_XFv7_M9MRoDy1hazBOx0k0exIxl0%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DHNvvoxzVxnbgnyIklMqUvg%26_nc_tpa%3DQ5bMBQKBC58RR-ujK9TAdBWQsEDZnrJqjCrZfvaQRVYWlnS2x493O3-pQgw1Du23BD_CZU67DzGcwAvC%26oh%3D00_AQZ5BQAc6T9D98pUjwHbvcq_I-g8X1Z_8URMYjyJ-cx8dQ%26oe%3D6B3BC3C4",
+   "views": 6,
+   "reach": 0,
+   "likes": 0,
+   "actions": 1,
+   "eng": null,
+   "avgWatch": 1.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
+   "id": "1589582883205218",
+   "at": "20261207122023",
+   "title": "21 Savage's redrum on Eminem's Till I Collapse 💀 Gym playlist or car playlist? 👇 Tell us…",
+   "url": "https://www.facebook.com/reel/1589582883205218/",
+   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr6-2.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F944569400_1130133739823069_2285240289513682290_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D111%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DlE9i6rs2z2YQ7kNvwFhuuKF%26_nc_oc%3DAdoQXm5y1RmplSX0rx8iv2-7SI14_eX-xspoPPBNOQiPDzH6wcMEQfj_t-Ud8k_nWkI%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr6-2.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DHNvvoxzVxnbgnyIklMqUvg%26_nc_tpa%3DQ5bMBQLyH1KTsCcsFlGziZGSCFigg2pdoluUfcr0WEDiXF7OSt14Z0PcFOqDbQXwLCoiIBrSZyv-OJaV%26oh%3D00_AQbpeVT7sZtlK-vGl1SeghS4ayxSPjx9kifXmnbfYn8I3w%26oe%3D6B3BD17B",
+   "views": 6,
+   "reach": 0,
+   "likes": 0,
+   "actions": 1,
+   "eng": null,
+   "avgWatch": 2.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
    "id": "2415077055929447",
    "at": "20261220161158",
    "title": "This shouldn't work… but it does 😳 Wizkid's Go Low verse on repeat for 60 seconds 🔁 zero…",
@@ -489,6 +526,21 @@
    "actions": 0,
    "eng": null,
    "avgWatch": 2.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
+   "id": "1484474663132589",
+   "at": "20261218191208",
+   "title": "Wait for the drop 👀 Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say 🎤 n…",
+   "url": "https://www.facebook.com/reel/1484474663132589/",
+   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft51.71878-10%2F960687279_1937596193894030_1446845216598883989_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D105%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DpnWT2yIkCF0Q7kNvwG39uyN%26_nc_oc%3DAdr-ChJDzhU6vghY2VujFGojPiVysnPevDdivgb3gt_4QAA7XMIJ1_VIFaY7RzwKnl4%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3Dek-zaVdR8-O1wHTbLyWlgg%26_nc_tpa%3DQ5bMBQJ59ZS42bzAoAPLIrYU6iEa_34GMu7mBADywvKlFeWmIp5Tgns6nLRchP7FEAtOyDKH-wW8WHBX%26oh%3D00_AQaBqWX_SP9ed5TzWCwQC-_IWJbV8C_N1NzN-FY_u4idvQ%26oe%3D6B3BD4FE",
+   "views": 5,
+   "reach": 0,
+   "likes": 0,
+   "actions": 0,
+   "eng": null,
+   "avgWatch": 1.0,
    "perDay": null
   },
   {
@@ -523,41 +575,11 @@
   },
   {
    "kind": "reel",
-   "id": "1158288933724732",
-   "at": "20261207134022",
-   "title": "Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or Dua? 👇 Tell us in the comments. 🎧…",
-   "url": "https://www.facebook.com/reel/1158288933724732/",
-   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F899827436_1356406209887348_4215360356215716323_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D100%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3Dcr0MShnJGgwQ7kNvwFbPBNi%26_nc_oc%3DAdqFO1PBKUBDLajzXLxzSKPdSfEU4aBJ6UPsmz_XFv7_M9MRoDy1hazBOx0k0exIxl0%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DHNvvoxzVxnbgnyIklMqUvg%26_nc_tpa%3DQ5bMBQKBC58RR-ujK9TAdBWQsEDZnrJqjCrZfvaQRVYWlnS2x493O3-pQgw1Du23BD_CZU67DzGcwAvC%26oh%3D00_AQZ5BQAc6T9D98pUjwHbvcq_I-g8X1Z_8URMYjyJ-cx8dQ%26oe%3D6B3BC3C4",
-   "views": 5,
-   "reach": 0,
-   "likes": 0,
-   "actions": 1,
-   "eng": null,
-   "avgWatch": 0.0,
-   "perDay": null
-  },
-  {
-   "kind": "reel",
    "id": "29945730055031327",
    "at": "20261207131734",
    "title": "Rema's FUN on Master KG's Jerusalema 🔥 Afrobeats or Amapiano, who wins this one? 👇 Tell u…",
    "url": "https://www.facebook.com/reel/29945730055031327/",
    "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F900029360_1517832940275351_2352625378513656559_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D109%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DIpCjA5hu1pQQ7kNvwGtWiI6%26_nc_oc%3DAdphlaDdU-xPQu_gO399xGMjvjgMoswYx16iR00GYP3c-dlbpVlfny830RHH-En33p0%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DHNvvoxzVxnbgnyIklMqUvg%26_nc_tpa%3DQ5bMBQL1uXziV7qVljH4iw5INM9uF1_DN3Ov0SZWASOsnkgFucOjH8qH5rDgk8ETtxcP6I3j7dejaOC6%26oh%3D00_AQaJ-zbfqE7iU7T5hzkzUOX9YN43s-HUOQTo7G_fJ2LizA%26oe%3D6B3BDE60",
-   "views": 5,
-   "reach": 0,
-   "likes": 0,
-   "actions": 1,
-   "eng": null,
-   "avgWatch": 1.0,
-   "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "1589582883205218",
-   "at": "20261207122023",
-   "title": "21 Savage's redrum on Eminem's Till I Collapse 💀 Gym playlist or car playlist? 👇 Tell us…",
-   "url": "https://www.facebook.com/reel/1589582883205218/",
-   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr6-2.xx.fbcdn.net%2Fv%2Ft15.5256-10%2F944569400_1130133739823069_2285240289513682290_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D111%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DlE9i6rs2z2YQ7kNvwFhuuKF%26_nc_oc%3DAdoQXm5y1RmplSX0rx8iv2-7SI14_eX-xspoPPBNOQiPDzH6wcMEQfj_t-Ud8k_nWkI%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr6-2.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3DHNvvoxzVxnbgnyIklMqUvg%26_nc_tpa%3DQ5bMBQLyH1KTsCcsFlGziZGSCFigg2pdoluUfcr0WEDiXF7OSt14Z0PcFOqDbQXwLCoiIBrSZyv-OJaV%26oh%3D00_AQbpeVT7sZtlK-vGl1SeghS4ayxSPjx9kifXmnbfYn8I3w%26oe%3D6B3BD17B",
    "views": 5,
    "reach": 0,
    "likes": 0,
@@ -609,21 +631,6 @@
    "actions": 0,
    "eng": null,
    "avgWatch": 1.0,
-   "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "1484474663132589",
-   "at": "20261218191208",
-   "title": "Wait for the drop 👀 Doja Cat's Paint The Town Red on Teddy Swims' What More Can I Say 🎤 n…",
-   "url": "https://www.facebook.com/reel/1484474663132589/",
-   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr11-1.xx.fbcdn.net%2Fv%2Ft51.71878-10%2F960687279_1937596193894030_1446845216598883989_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D105%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DpnWT2yIkCF0Q7kNvwG39uyN%26_nc_oc%3DAdr-ChJDzhU6vghY2VujFGojPiVysnPevDdivgb3gt_4QAA7XMIJ1_VIFaY7RzwKnl4%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr11-1.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3Dek-zaVdR8-O1wHTbLyWlgg%26_nc_tpa%3DQ5bMBQJ59ZS42bzAoAPLIrYU6iEa_34GMu7mBADywvKlFeWmIp5Tgns6nLRchP7FEAtOyDKH-wW8WHBX%26oh%3D00_AQaBqWX_SP9ed5TzWCwQC-_IWJbV8C_N1NzN-FY_u4idvQ%26oe%3D6B3BD4FE",
-   "views": 4,
-   "reach": 0,
-   "likes": 0,
-   "actions": 0,
-   "eng": null,
-   "avgWatch": 0.0,
    "perDay": null
   },
   {
@@ -763,6 +770,21 @@
   },
   {
    "kind": "reel",
+   "id": "1494038566037550",
+   "at": "20261213011309",
+   "title": "Nobody was ready for this one 🔥 Kendrick Lamar's squabble up on Usher's Yeah! beat 🕺 Kend…",
+   "url": "https://www.facebook.com/reel/1494038566037550/",
+   "img": null,
+   "views": 2,
+   "reach": 0,
+   "likes": 0,
+   "actions": 0,
+   "eng": null,
+   "avgWatch": 0.0,
+   "perDay": null
+  },
+  {
+   "kind": "reel",
    "id": "1464495478676368",
    "at": "20261212191159",
    "title": "Turn your sound ON 🎧 Wizkid & Drake's Come Closer on Byron Messia's Talibans 🇳🇬🇯🇲 Lagos o…",
@@ -775,21 +797,6 @@
    "eng": null,
    "avgWatch": 0.0,
    "perDay": null
-  },
-  {
-   "kind": "reel",
-   "id": "1701783628223452",
-   "at": "20261212161204",
-   "title": "This shouldn't work… but it does 😳 Miley Cyrus's Flowers on Dua Lipa's Houdini 🌸 Miley or…",
-   "url": "https://www.facebook.com/reel/1701783628223452/",
-   "img": "https://app.metricool.com/shvsdljdfkblsdkvjsdlkflsdkjfjlsdkjflsd.jpg?tg=https%3A%2F%2Fscontent-lhr6-2.xx.fbcdn.net%2Fv%2Ft51.71878-10%2F950583010_922301710910711_4321338508367688088_n.jpg%3Fstp%3Ddst-jpg_p160x160_tt6%26_nc_cat%3D102%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D200999%26_nc_ohc%3DwQWZ5zG9NOMQ7kNvwF1zenB%26_nc_oc%3DAdrwsCX_NbfUCqOZV99mDuUkihjTy1_ABdAiT1XY9cMkX56L1RtcEfm3XEDuGKkvzjM%26_nc_zt%3D23%26_nc_ht%3Dscontent-lhr6-2.xx%26edm%3DADk9D8YEAAAA%26_nc_gid%3Dek-zaVdR8-O1wHTbLyWlgg%26_nc_tpa%3DQ5bMBQL5oouaK5YHP_6qooiSRKABNnzlIg2Ij5m-yNHOtOcw8TmrJPB5As63K4Kk9xv97LsmKrQMXxMU%26oh%3D00_AQZrL2AZKcpGtNKIZU12C3levvJXHrTIr608-I9lsV9urw%26oe%3D6B3BC5CD",
-   "views": 2,
-   "reach": 0,
-   "likes": 0,
-   "actions": 0,
-   "eng": null,
-   "avgWatch": 1.0,
-   "perDay": null
   }
  ],
  "personal": {
@@ -797,13 +804,13 @@
   "note": "Personal profiles can't be connected (Facebook only shares Page data). Share profile videos to the Ibizadj page and they count here."
  },
  "totals": {
-  "days": 26,
+  "days": 27,
   "followers": 11,
   "gained": 13,
   "lost": 2,
-  "views": 522,
-  "views7": 119,
-  "reelViews": 453,
+  "views": 539,
+  "views7": 96,
+  "reelViews": 462,
   "reelViews7": 0,
   "interactions": 41,
   "content": 70
