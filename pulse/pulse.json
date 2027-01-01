@@ -1,8 +1,11 @@
 {
  "v": 1,
- "week": "2026-12-31",
- "next": "2027-01-01",
+ "week": "2027-01-01",
+ "next": "2027-01-02",
  "sources": [
+  "Spotify daily charts dated Dec 31 2026 (kworb: US, Global, UK, Nigeria, South Africa, Mexico, India, Korea, Japan), read in full Jan 1 2027; New Year's Eve party songs treated as a one-day spike",
+  "YouTube trending US (kworb, Jan 1 2027), tokchart and risingtrends TikTok lists (Jan 1 2027), IBIZA fan report (Jan 1 2027)",
+  "Season clean-up Jan 1 2027: New Year songs cooled, party classics moved from hot to core",
   "Spotify daily charts via kworb dated Dec 30 2026, read in full Dec 31 on Lizzy's Chrome: US (Choosin' Texas #1, Stop The Wedding! +1 to #2, Mr. Brightside +2 to #3, Housewife #4, the cure #5; My Body Isn't Ready +14 to #18, The Color Violet +73, Worst Way +75, Missed Call +79, Me & U +84, It's Been Awhile +91, SIETE new #180; Heartbeat -61, Only Girl -61, Love Me -54), Global (Stop The Wedding! #1, BbY WOW #2, The End Of The World #3; SIETE +99 to #56, ako ang bagyo +55, BATE COXA +40, Dreams +44), UK (Babydoll #1; Midas +18, Rock the Casbah +30, The Color Violet +92, On 2nite +40, Not Over Yet new)",
   "Spotify via kworb dated Dec 30 2026: Nigeria (Me Gan Gan #1, If You Like +1 to #2, Korin #3, Glass in the Air +2 to #4, Sobobo #5; 99 +56, BALI +59, Ewo +48, Deliberate Work +40; PRAY -58, LISTEN TO MY VOICE -45, Get Better -42), South Africa (Nayvee's Prayer #1; Askies I'm Sorry +51, BELE +46, Nge video call +41), Mexico (Olimpo #1; SIETE +6 to #5, Los Suenos Se Trabajan +84, SE VOLVIERON LOCOS +62, SUIZA +62)",
   "Spotify via kworb dated Dec 30 2026: India (Alfaaz #1; Dil Diyan Gallan +42, Othaiyadi Pathayila +39, Chaleya +32), South Korea (Love Options #1, The Stars Are Falling +11 to #22, Tears Fall +48, Gee new), Japan (Yes! Tokyo #1, Brand New +5 to #6; silent -84)",
@@ -125,8 +128,8 @@
     "st": "hot"
    },
    {
-    "a": "BNXN",
-    "t": "If You Like",
+    "a": "Young Jonn",
+    "t": "Glass in the Air",
     "st": "hot"
    },
    {
@@ -135,8 +138,8 @@
     "st": "hot"
    },
    {
-    "a": "Young Jonn",
-    "t": "Glass in the Air",
+    "a": "BNXN",
+    "t": "If You Like",
     "st": "hot"
    },
    {
@@ -395,11 +398,6 @@
     "st": "hot"
    },
    {
-    "a": "DJ 2EFFECTS",
-    "t": "Party Takeover",
-    "st": "hot"
-   },
-   {
     "a": "FOLA",
     "t": "my type",
     "st": "hot"
@@ -540,11 +538,6 @@
     "st": "hot"
    },
    {
-    "a": "Highstarlavista",
-    "t": "KAMIKAZE",
-    "st": "hot"
-   },
-   {
     "a": "BisiManuel",
     "t": "Aanu Ni",
     "st": "hot"
@@ -562,11 +555,6 @@
    {
     "a": "BNXN",
     "t": "16",
-    "st": "hot"
-   },
-   {
-    "a": "30BG",
-    "t": "Oh Bebe",
     "st": "hot"
    },
    {
@@ -635,16 +623,6 @@
     "st": "hot"
    },
    {
-    "a": "ODUMODUBLVCK & Victony",
-    "t": "PITY THIS BOY",
-    "st": "hot"
-   },
-   {
-    "a": "Davido",
-    "t": "With You",
-    "st": "hot"
-   },
-   {
     "a": "Toyé & OMAH LAY",
     "t": "MOKOLE",
     "st": "hot"
@@ -687,6 +665,46 @@
    {
     "a": "Famous Pluto",
     "t": "Ewo",
+    "st": "hot"
+   },
+   {
+    "a": "Davido",
+    "t": "Already Falling",
+    "st": "hot"
+   },
+   {
+    "a": "CKay",
+    "t": "BODY (danz)",
+    "st": "hot"
+   },
+   {
+    "a": "Chidi Solomon",
+    "t": "Gaining",
+    "st": "hot"
+   },
+   {
+    "a": "Kidd Carder",
+    "t": "Gobe",
+    "st": "hot"
+   },
+   {
+    "a": "Ruger",
+    "t": "POE",
+    "st": "hot"
+   },
+   {
+    "a": "BNXN, Kizz Daniel & Seyi Vibez",
+    "t": "GWAGWALADA",
+    "st": "hot"
+   },
+   {
+    "a": "Young Jonn",
+    "t": "Aquafina",
+    "st": "hot"
+   },
+   {
+    "a": "Young Jonn",
+    "t": "Che Che",
     "st": "hot"
    },
    {
@@ -737,11 +755,6 @@
    {
     "a": "Seyi Vibez",
     "t": "Doha",
-    "st": "core"
-   },
-   {
-    "a": "BNXN, Kizz Daniel & Seyi Vibez",
-    "t": "GWAGWALADA",
     "st": "core"
    },
    {
@@ -912,11 +925,6 @@
    {
     "a": "Headie One",
     "t": "Make Money",
-    "st": "core"
-   },
-   {
-    "a": "Davido",
-    "t": "Already Falling",
     "st": "core"
    },
    {
@@ -1275,11 +1283,6 @@
     "st": "core"
    },
    {
-    "a": "CKay",
-    "t": "BODY (danz)",
-    "st": "core"
-   },
-   {
     "a": "Kidd Carder",
     "t": "Calculate",
     "st": "core"
@@ -1315,11 +1318,6 @@
     "st": "core"
    },
    {
-    "a": "Chidi Solomon",
-    "t": "Gaining",
-    "st": "core"
-   },
-   {
     "a": "Young Jonn",
     "t": "Xtra Cool",
     "st": "core"
@@ -1327,11 +1325,6 @@
    {
     "a": "Young Jonn",
     "t": "Bahamas",
-    "st": "core"
-   },
-   {
-    "a": "Ruger",
-    "t": "POE",
     "st": "core"
    },
    {
@@ -1415,21 +1408,6 @@
     "st": "core"
    },
    {
-    "a": "Kidd Carder",
-    "t": "Gobe",
-    "st": "core"
-   },
-   {
-    "a": "Young Jonn",
-    "t": "Che Che",
-    "st": "core"
-   },
-   {
-    "a": "Young Jonn",
-    "t": "Aquafina",
-    "st": "core"
-   },
-   {
     "a": "Sarz",
     "t": "Happiness",
     "st": "core"
@@ -1452,6 +1430,51 @@
    {
     "a": "Fido",
     "t": "Awolowo",
+    "st": "core"
+   },
+   {
+    "a": "DJ 2EFFECTS",
+    "t": "Party Takeover",
+    "st": "core"
+   },
+   {
+    "a": "30BG",
+    "t": "Oh Bebe",
+    "st": "core"
+   },
+   {
+    "a": "ODUMODUBLVCK & Victony",
+    "t": "PITY THIS BOY",
+    "st": "core"
+   },
+   {
+    "a": "Highstarlavista",
+    "t": "KAMIKAZE",
+    "st": "core"
+   },
+   {
+    "a": "Davido",
+    "t": "With You",
+    "st": "core"
+   },
+   {
+    "a": "Asake",
+    "t": "Joha",
+    "st": "core"
+   },
+   {
+    "a": "Asake",
+    "t": "Oba",
+    "st": "core"
+   },
+   {
+    "a": "NO11",
+    "t": "HOW FAR",
+    "st": "core"
+   },
+   {
+    "a": "Tkeyz",
+    "t": "Oluwatosin",
     "st": "core"
    },
    {
@@ -1499,6 +1522,16 @@
    {
     "a": "Seyi Vibez & Burna Boy",
     "t": "Korin",
+    "st": "hot"
+   },
+   {
+    "a": "BisiManuel",
+    "t": "Aanu Ni",
+    "st": "hot"
+   },
+   {
+    "a": "Peruzzi, Zlatan & Shoday",
+    "t": "TIGHT SETTINGS",
     "st": "hot"
    },
    {
@@ -1582,11 +1615,6 @@
     "st": "hot"
    },
    {
-    "a": "Peruzzi, Zlatan & Shoday",
-    "t": "TIGHT SETTINGS",
-    "st": "hot"
-   },
-   {
     "a": "Peruzzi",
     "t": "INFERNO",
     "st": "hot"
@@ -1609,11 +1637,6 @@
    {
     "a": "Abefe",
     "t": "Money",
-    "st": "hot"
-   },
-   {
-    "a": "BisiManuel",
-    "t": "Aanu Ni",
     "st": "hot"
    },
    {
@@ -1787,6 +1810,16 @@
     "st": "core"
    },
    {
+    "a": "Asake",
+    "t": "Joha",
+    "st": "core"
+   },
+   {
+    "a": "Tkeyz",
+    "t": "Oluwatosin",
+    "st": "core"
+   },
+   {
     "a": "Zinoleesky",
     "t": "Activate",
     "st": "cool"
@@ -1804,13 +1837,28 @@
     "st": "hot"
    },
    {
-    "a": "Mshinwemali",
-    "t": "Myeke",
+    "a": "Bello B",
+    "t": "BETHII BETHII",
     "st": "hot"
    },
    {
     "a": "DJ Maphorisa & Xduppy",
     "t": "Sorry Batswadi Baka",
+    "st": "hot"
+   },
+   {
+    "a": "CalebX",
+    "t": "The Chant (Deep Grove)",
+    "st": "hot"
+   },
+   {
+    "a": "DJ Zinhle",
+    "t": "Baba Yilwa",
+    "st": "hot"
+   },
+   {
+    "a": "Mshinwemali",
+    "t": "Myeke",
     "st": "hot"
    },
    {
@@ -1864,11 +1912,6 @@
     "st": "hot"
    },
    {
-    "a": "DJ Zinhle",
-    "t": "Baba Yilwa",
-    "st": "hot"
-   },
-   {
     "a": "Royal MusiQ",
     "t": "H's On The Table",
     "st": "hot"
@@ -1891,16 +1934,6 @@
    {
     "a": "Darque",
     "t": "uMoya 2.0 (Tycoon Remix)",
-    "st": "hot"
-   },
-   {
-    "a": "CalebX",
-    "t": "The Chant (Deep Grove)",
-    "st": "hot"
-   },
-   {
-    "a": "Bello B",
-    "t": "BETHII BETHII",
     "st": "hot"
    },
    {
@@ -2114,6 +2147,31 @@
     "st": "hot"
    },
    {
+    "a": "Zwigwena",
+    "t": "Xilungwini (Shake)",
+    "st": "hot"
+   },
+   {
+    "a": "Ba Bethe Gashoazen",
+    "t": "Skhethe",
+    "st": "hot"
+   },
+   {
+    "a": "Nkosazana Daughter",
+    "t": "Mogatsaka",
+    "st": "hot"
+   },
+   {
+    "a": "Xduppy",
+    "t": "Lwetse",
+    "st": "hot"
+   },
+   {
+    "a": "GoldMax",
+    "t": "eZimbali",
+    "st": "hot"
+   },
+   {
     "a": "Zee Nxumalo",
     "t": "Ngisakuthanda",
     "st": "core"
@@ -2141,11 +2199,6 @@
    {
     "a": "Zee Nxumalo",
     "t": "Mamma",
-    "st": "core"
-   },
-   {
-    "a": "Nkosazana Daughter",
-    "t": "Mogatsaka",
     "st": "core"
    },
    {
@@ -2224,18 +2277,8 @@
     "st": "core"
    },
    {
-    "a": "Xduppy",
-    "t": "Lwetse",
-    "st": "core"
-   },
-   {
     "a": "Oscar Mbo",
     "t": "Vuka",
-    "st": "core"
-   },
-   {
-    "a": "GoldMax",
-    "t": "eZimbali",
     "st": "core"
    },
    {
@@ -2351,11 +2394,6 @@
    {
     "a": "Dj Smallz",
     "t": "Ngyazama",
-    "st": "core"
-   },
-   {
-    "a": "Ba Bethe Gashoazen",
-    "t": "Skhethe",
     "st": "core"
    },
    {
@@ -2496,6 +2534,126 @@
    {
     "a": "Shandesh",
     "t": "Sefela sa Lekompo",
+    "st": "core"
+   },
+   {
+    "a": "CIZA",
+    "t": "Isaka (6am)",
+    "st": "core"
+   },
+   {
+    "a": "Focalistic",
+    "t": "2 Spin Jikeleza",
+    "st": "core"
+   },
+   {
+    "a": "LuuDaDeejay",
+    "t": "Bacardi via sgidongo",
+    "st": "core"
+   },
+   {
+    "a": "Shandesh",
+    "t": "Di Chopper",
+    "st": "core"
+   },
+   {
+    "a": "Benzoo",
+    "t": "Mopepe",
+    "st": "core"
+   },
+   {
+    "a": "Dj NTK",
+    "t": "A KA NHLALA",
+    "st": "core"
+   },
+   {
+    "a": "Myztro",
+    "t": "Tobetsa 3.0",
+    "st": "core"
+   },
+   {
+    "a": "DJ Maphorisa",
+    "t": "Archie Gwegwe",
+    "st": "core"
+   },
+   {
+    "a": "PLG Chanty",
+    "t": "Ke bona wena fela",
+    "st": "core"
+   },
+   {
+    "a": "JAZZWRLD",
+    "t": "uMA weNGANE",
+    "st": "core"
+   },
+   {
+    "a": "JAZZWRLD",
+    "t": "uMoya",
+    "st": "core"
+   },
+   {
+    "a": "Xduppy",
+    "t": "Bang'bonile",
+    "st": "core"
+   },
+   {
+    "a": "Kabza De Small",
+    "t": "Imithandazo",
+    "st": "core"
+   },
+   {
+    "a": "Kabza De Small",
+    "t": "Amazwe",
+    "st": "core"
+   },
+   {
+    "a": "Mulest Vankay",
+    "t": "Umdubulo",
+    "st": "core"
+   },
+   {
+    "a": "Wendy Moon",
+    "t": "Dipelo",
+    "st": "core"
+   },
+   {
+    "a": "Q-Mark",
+    "t": "Paris",
+    "st": "core"
+   },
+   {
+    "a": "Khadeair",
+    "t": "Magumba",
+    "st": "core"
+   },
+   {
+    "a": "W4DE",
+    "t": "Hamba Nam",
+    "st": "core"
+   },
+   {
+    "a": "Kelvin Momo",
+    "t": "Bo Gogo",
+    "st": "core"
+   },
+   {
+    "a": "Royal MusiQ",
+    "t": "Hours In Silence",
+    "st": "core"
+   },
+   {
+    "a": "Young Stunna",
+    "t": "UMSHINI",
+    "st": "core"
+   },
+   {
+    "a": "Toples shitaa",
+    "t": "Dzhena ka power",
+    "st": "core"
+   },
+   {
+    "a": "Pleasure Tsa Manyalo",
+    "t": "Feefe",
     "st": "core"
    }
   ],
@@ -2706,6 +2864,16 @@
     "st": "hot"
    },
    {
+    "a": "Kevin Gates",
+    "t": "Hairdresser in Atlanta",
+    "st": "hot"
+   },
+   {
+    "a": "Drake",
+    "t": "Passionfruit",
+    "st": "hot"
+   },
+   {
     "a": "Don Toliver",
     "t": "Are You In Love?",
     "st": "core"
@@ -2768,11 +2936,6 @@
    {
     "a": "Don Toliver",
     "t": "$100,000,000",
-    "st": "core"
-   },
-   {
-    "a": "Drake",
-    "t": "Passionfruit",
     "st": "core"
    },
    {
@@ -2981,6 +3144,16 @@
     "st": "core"
    },
    {
+    "a": "Outkast",
+    "t": "Hey Ya!",
+    "st": "core"
+   },
+   {
+    "a": "Post Malone",
+    "t": "White Iverson",
+    "st": "core"
+   },
+   {
     "a": "Jack Harlow & BNYX",
     "t": "MOTION",
     "st": "cool"
@@ -2992,6 +3165,11 @@
    }
   ],
   "rnb": [
+   {
+    "a": "Tory Lanez",
+    "t": "The Color Violet",
+    "st": "hot"
+   },
    {
     "a": "Tems",
     "t": "What You Need",
@@ -3120,11 +3298,6 @@
    {
     "a": "Cassie",
     "t": "Me & U",
-    "st": "hot"
-   },
-   {
-    "a": "Tory Lanez",
-    "t": "The Color Violet",
     "st": "hot"
    },
    {
@@ -3391,22 +3564,22 @@
     "a": "Bryson Tiller",
     "t": "Don't",
     "st": "core"
+   },
+   {
+    "a": "Beyoncé",
+    "t": "Crazy In Love",
+    "st": "core"
    }
   ],
   "pop": [
    {
-    "a": "Ashe",
-    "t": "Stop The Wedding!",
+    "a": "ADÉLA",
+    "t": "Nicole Kidman",
     "st": "hot"
    },
    {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
-    "st": "hot"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
+    "a": "Justin Bieber & Nicki Minaj",
+    "t": "Beauty And A Beat",
     "st": "hot"
    },
    {
@@ -3417,6 +3590,56 @@
    {
     "a": "Jamie Miller",
     "t": "Babydoll",
+    "st": "hot"
+   },
+   {
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "hot"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "Man I Need",
+    "st": "hot"
+   },
+   {
+    "a": "Harry Styles",
+    "t": "Coming Up Roses",
+    "st": "hot"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
+    "st": "hot"
+   },
+   {
+    "a": "Ariana Grande",
+    "t": "hate that i made you love me",
+    "st": "hot"
+   },
+   {
+    "a": "Bruno Mars",
+    "t": "Risk It All",
+    "st": "hot"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "The One That Got Away",
+    "st": "hot"
+   },
+   {
+    "a": "Slayyyter",
+    "t": "brand new chanel$",
+    "st": "hot"
+   },
+   {
+    "a": "Ashe",
+    "t": "Stop The Wedding!",
+    "st": "hot"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "the cure",
     "st": "hot"
    },
    {
@@ -3435,11 +3658,6 @@
     "st": "hot"
    },
    {
-    "a": "Olivia Dean",
-    "t": "Man I Need",
-    "st": "hot"
-   },
-   {
     "a": "Lady Gaga & Bruno Mars",
     "t": "Die With A Smile",
     "st": "hot"
@@ -3447,11 +3665,6 @@
    {
     "a": "sombr",
     "t": "back to friends",
-    "st": "hot"
-   },
-   {
-    "a": "Justin Bieber & Nicki Minaj",
-    "t": "Beauty And A Beat",
     "st": "hot"
    },
    {
@@ -3480,23 +3693,8 @@
     "st": "hot"
    },
    {
-    "a": "Bruno Mars",
-    "t": "Risk It All",
-    "st": "hot"
-   },
-   {
     "a": "Malcolm Todd",
     "t": "Earrings",
-    "st": "hot"
-   },
-   {
-    "a": "ADÉLA",
-    "t": "Nicole Kidman",
-    "st": "hot"
-   },
-   {
-    "a": "Ariana Grande",
-    "t": "hate that i made you love me",
     "st": "hot"
    },
    {
@@ -3522,11 +3720,6 @@
    {
     "a": "Steve Lacy",
     "t": "nothing",
-    "st": "hot"
-   },
-   {
-    "a": "Temper City",
-    "t": "Self Aware",
     "st": "hot"
    },
    {
@@ -3610,66 +3803,6 @@
     "st": "hot"
    },
    {
-    "a": "Slayyyter",
-    "t": "brand new chanel$",
-    "st": "hot"
-   },
-   {
-    "a": "The Black Eyed Peas",
-    "t": "I Gotta Feeling",
-    "st": "hot"
-   },
-   {
-    "a": "Katy Perry",
-    "t": "Firework",
-    "st": "hot"
-   },
-   {
-    "a": "Pitbull",
-    "t": "Time of Our Lives",
-    "st": "hot"
-   },
-   {
-    "a": "ABBA",
-    "t": "Happy New Year",
-    "st": "hot"
-   },
-   {
-    "a": "Miley Cyrus",
-    "t": "Party In The U.S.A.",
-    "st": "hot"
-   },
-   {
-    "a": "Bruno Mars",
-    "t": "24K Magic",
-    "st": "hot"
-   },
-   {
-    "a": "P!nk",
-    "t": "Raise Your Glass",
-    "st": "hot"
-   },
-   {
-    "a": "Taio Cruz",
-    "t": "Dynamite",
-    "st": "hot"
-   },
-   {
-    "a": "Prince",
-    "t": "1999",
-    "st": "hot"
-   },
-   {
-    "a": "Europe",
-    "t": "The Final Countdown",
-    "st": "hot"
-   },
-   {
-    "a": "Pitbull",
-    "t": "Give Me Everything",
-    "st": "hot"
-   },
-   {
     "a": "Kingfishr",
     "t": "The Sun Will Never Settle",
     "st": "hot"
@@ -3685,18 +3818,8 @@
     "st": "hot"
    },
    {
-    "a": "Katy Perry",
-    "t": "The One That Got Away",
-    "st": "hot"
-   },
-   {
     "a": "Ravyn Lenae",
     "t": "Love Me Not",
-    "st": "hot"
-   },
-   {
-    "a": "The Police",
-    "t": "Every Breath You Take",
     "st": "hot"
    },
    {
@@ -3725,11 +3848,6 @@
     "st": "hot"
    },
    {
-    "a": "P!nk & Nate Ruess",
-    "t": "Just Give Me a Reason",
-    "st": "hot"
-   },
-   {
     "a": "The Goo Goo Dolls",
     "t": "Iris",
     "st": "hot"
@@ -3737,16 +3855,6 @@
    {
     "a": "The Neighbourhood",
     "t": "Sweater Weather",
-    "st": "hot"
-   },
-   {
-    "a": "Harry Styles",
-    "t": "Sign of the Times",
-    "st": "hot"
-   },
-   {
-    "a": "Harry Styles",
-    "t": "Coming Up Roses",
     "st": "hot"
    },
    {
@@ -3782,11 +3890,6 @@
    {
     "a": "The Cranberries",
     "t": "Linger",
-    "st": "hot"
-   },
-   {
-    "a": "Carly Rae Jepsen",
-    "t": "Run Away With Me",
     "st": "hot"
    },
    {
@@ -3890,6 +3993,26 @@
     "st": "hot"
    },
    {
+    "a": "Tate McRae",
+    "t": "Sports car",
+    "st": "hot"
+   },
+   {
+    "a": "PinkPantheress & Zara Larsson",
+    "t": "Stateside",
+    "st": "hot"
+   },
+   {
+    "a": "Halsey",
+    "t": "Bad At Love",
+    "st": "hot"
+   },
+   {
+    "a": "sombr",
+    "t": "12 to 12",
+    "st": "hot"
+   },
+   {
     "a": "ENHYPEN",
     "t": "I Want You",
     "st": "core"
@@ -3902,11 +4025,6 @@
    {
     "a": "CODE KUNST & Jung Kook",
     "t": "Love is Blind",
-    "st": "core"
-   },
-   {
-    "a": "PinkPantheress & Zara Larsson",
-    "t": "Stateside",
     "st": "core"
    },
    {
@@ -4072,11 +4190,6 @@
    {
     "a": "Guns N' Roses",
     "t": "Sweet Child O' Mine",
-    "st": "core"
-   },
-   {
-    "a": "sombr",
-    "t": "12 to 12",
     "st": "core"
    },
    {
@@ -4282,11 +4395,6 @@
    {
     "a": "bôa",
     "t": "Duvet",
-    "st": "core"
-   },
-   {
-    "a": "Halsey",
-    "t": "Bad At Love",
     "st": "core"
    },
    {
@@ -4507,11 +4615,6 @@
    {
     "a": "Noah Kahan",
     "t": "Northern Attitude",
-    "st": "core"
-   },
-   {
-    "a": "Tate McRae",
-    "t": "Sports car",
     "st": "core"
    },
    {
@@ -4745,6 +4848,206 @@
     "st": "core"
    },
    {
+    "a": "The Black Eyed Peas",
+    "t": "I Gotta Feeling",
+    "st": "core"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "Firework",
+    "st": "core"
+   },
+   {
+    "a": "Pitbull",
+    "t": "Time of Our Lives",
+    "st": "core"
+   },
+   {
+    "a": "Miley Cyrus",
+    "t": "Party In The U.S.A.",
+    "st": "core"
+   },
+   {
+    "a": "Bruno Mars",
+    "t": "24K Magic",
+    "st": "core"
+   },
+   {
+    "a": "P!nk",
+    "t": "Raise Your Glass",
+    "st": "core"
+   },
+   {
+    "a": "Taio Cruz",
+    "t": "Dynamite",
+    "st": "core"
+   },
+   {
+    "a": "Prince",
+    "t": "1999",
+    "st": "core"
+   },
+   {
+    "a": "Europe",
+    "t": "The Final Countdown",
+    "st": "core"
+   },
+   {
+    "a": "Pitbull",
+    "t": "Give Me Everything",
+    "st": "core"
+   },
+   {
+    "a": "Temper City",
+    "t": "Self Aware",
+    "st": "core"
+   },
+   {
+    "a": "The Police",
+    "t": "Every Breath You Take",
+    "st": "core"
+   },
+   {
+    "a": "Harry Styles",
+    "t": "Sign of the Times",
+    "st": "core"
+   },
+   {
+    "a": "P!nk & Nate Ruess",
+    "t": "Just Give Me a Reason",
+    "st": "core"
+   },
+   {
+    "a": "Chappell Roan",
+    "t": "Casual",
+    "st": "core"
+   },
+   {
+    "a": "Hozier",
+    "t": "Too Sweet",
+    "st": "core"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Call Me Maybe",
+    "st": "core"
+   },
+   {
+    "a": "Queen",
+    "t": "Don't Stop Me Now",
+    "st": "core"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "Hot N Cold",
+    "st": "core"
+   },
+   {
+    "a": "Backstreet Boys",
+    "t": "I Want It That Way",
+    "st": "core"
+   },
+   {
+    "a": "Britney Spears",
+    "t": "Toxic",
+    "st": "core"
+   },
+   {
+    "a": "ABBA",
+    "t": "Dancing Queen",
+    "st": "core"
+   },
+   {
+    "a": "ABBA",
+    "t": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+    "st": "core"
+   },
+   {
+    "a": "Mark Ronson",
+    "t": "Uptown Funk",
+    "st": "core"
+   },
+   {
+    "a": "Lady Gaga",
+    "t": "Just Dance",
+    "st": "core"
+   },
+   {
+    "a": "Tracy Chapman",
+    "t": "Fast Car",
+    "st": "core"
+   },
+   {
+    "a": "Sophie Ellis-Bextor",
+    "t": "Murder On The Dancefloor",
+    "st": "core"
+   },
+   {
+    "a": "Natasha Bedingfield",
+    "t": "Unwritten",
+    "st": "core"
+   },
+   {
+    "a": "New Radicals",
+    "t": "You Get What You Give",
+    "st": "core"
+   },
+   {
+    "a": "Toploader",
+    "t": "Dancing in the Moonlight",
+    "st": "core"
+   },
+   {
+    "a": "Madonna",
+    "t": "Like a Prayer",
+    "st": "core"
+   },
+   {
+    "a": "Bruce Springsteen",
+    "t": "Dancing In the Dark",
+    "st": "core"
+   },
+   {
+    "a": "The Weeknd",
+    "t": "Save Your Tears",
+    "st": "core"
+   },
+   {
+    "a": "ROSÉ",
+    "t": "APT.",
+    "st": "core"
+   },
+   {
+    "a": "Maroon 5",
+    "t": "Memories",
+    "st": "core"
+   },
+   {
+    "a": "Avicii",
+    "t": "Wake Me Up",
+    "st": "core"
+   },
+   {
+    "a": "Pitbull",
+    "t": "Timber",
+    "st": "core"
+   },
+   {
+    "a": "Erasure",
+    "t": "A Little Respect",
+    "st": "core"
+   },
+   {
+    "a": "Bronski Beat",
+    "t": "Smalltown Boy",
+    "st": "core"
+   },
+   {
+    "a": "KATSEYE",
+    "t": "Gabriela",
+    "st": "core"
+   },
+   {
     "a": "JADE",
     "t": "Angel of My Dreams",
     "st": "cool"
@@ -4757,6 +5060,11 @@
    {
     "a": "Teddy Swims",
     "t": "What More Can I Say",
+    "st": "cool"
+   },
+   {
+    "a": "ABBA",
+    "t": "Happy New Year",
     "st": "cool"
    }
   ],
@@ -4977,6 +5285,16 @@
     "st": "hot"
    },
    {
+    "a": "Shaboozey",
+    "t": "A Bar Song (Tipsy)",
+    "st": "hot"
+   },
+   {
+    "a": "Chris Stapleton",
+    "t": "You Should Probably Leave",
+    "st": "hot"
+   },
+   {
     "a": "Post Malone & Morgan Wallen",
     "t": "I Had Some Help",
     "st": "core"
@@ -5077,18 +5395,13 @@
     "st": "core"
    },
    {
-    "a": "Shaboozey",
-    "t": "A Bar Song (Tipsy)",
-    "st": "core"
-   },
-   {
-    "a": "Chris Stapleton",
-    "t": "You Should Probably Leave",
-    "st": "core"
-   },
-   {
     "a": "Tyler Childers",
     "t": "Feathered Indians",
+    "st": "core"
+   },
+   {
+    "a": "Zach Top",
+    "t": "I Never Lie",
     "st": "core"
    },
    {
@@ -5104,6 +5417,11 @@
     "st": "hot"
    },
    {
+    "a": "Clave Especial",
+    "t": "SIETE",
+    "st": "hot"
+   },
+   {
     "a": "Anuel AA",
     "t": "Vuelve",
     "st": "hot"
@@ -5116,11 +5434,6 @@
    {
     "a": "Fuerza Regida",
     "t": "Suzuki",
-    "st": "hot"
-   },
-   {
-    "a": "Clave Especial",
-    "t": "SIETE",
     "st": "hot"
    },
    {
@@ -5276,11 +5589,6 @@
    {
     "a": "Dalvin La Melodia",
     "t": "Ya Me Enteré",
-    "st": "hot"
-   },
-   {
-    "a": "Tony Camargo",
-    "t": "El Año Viejo",
     "st": "hot"
    },
    {
@@ -5557,6 +5865,36 @@
     "a": "La Unión",
     "t": "Lobo-hombre en París",
     "st": "core"
+   },
+   {
+    "a": "Frankie Ruiz",
+    "t": "Tu Con El",
+    "st": "core"
+   },
+   {
+    "a": "Adolescent's Orquesta",
+    "t": "Virgen",
+    "st": "core"
+   },
+   {
+    "a": "La Santa Grifa",
+    "t": "Table Dance",
+    "st": "core"
+   },
+   {
+    "a": "Bad Bunny",
+    "t": "Tití Me Preguntó",
+    "st": "core"
+   },
+   {
+    "a": "Enrique Iglesias",
+    "t": "Bailando",
+    "st": "core"
+   },
+   {
+    "a": "Tony Camargo",
+    "t": "El Año Viejo",
+    "st": "cool"
    }
   ],
   "reggaeton": [
@@ -5809,6 +6147,11 @@
     "a": "Bad Bunny",
     "t": "KLOuFRENS",
     "st": "core"
+   },
+   {
+    "a": "Bad Bunny",
+    "t": "Tití Me Preguntó",
+    "st": "core"
    }
   ],
   "regional": [
@@ -5823,6 +6166,11 @@
     "st": "hot"
    },
    {
+    "a": "Clave Especial",
+    "t": "SIETE",
+    "st": "hot"
+   },
+   {
     "a": "Fuerza Regida",
     "t": "Suzuki",
     "st": "hot"
@@ -5830,11 +6178,6 @@
    {
     "a": "Fuerza Regida",
     "t": "Es De Tejas",
-    "st": "hot"
-   },
-   {
-    "a": "Clave Especial",
-    "t": "SIETE",
     "st": "hot"
    },
    {
@@ -5968,11 +6311,6 @@
     "st": "hot"
    },
    {
-    "a": "Moy Bobadilla",
-    "t": "Corazón",
-    "st": "hot"
-   },
-   {
     "a": "Clave Especial",
     "t": "MAÑA",
     "st": "hot"
@@ -6068,11 +6406,6 @@
     "st": "hot"
    },
    {
-    "a": "Junior H",
-    "t": "Y LLORO",
-    "st": "hot"
-   },
-   {
     "a": "Sandro Malandro",
     "t": "Dónde Andarás 2",
     "st": "hot"
@@ -6115,16 +6448,6 @@
    {
     "a": "Grupo Firme",
     "t": "Amor De Antes",
-    "st": "hot"
-   },
-   {
-    "a": "Calle 24",
-    "t": "Que Onda",
-    "st": "hot"
-   },
-   {
-    "a": "Herencia De Grandes",
-    "t": "Yo No Soy Asi",
     "st": "hot"
    },
    {
@@ -6253,6 +6576,51 @@
     "st": "hot"
    },
    {
+    "a": "Cardenales De Nuevo León",
+    "t": "Si Yo Fuera Él",
+    "st": "hot"
+   },
+   {
+    "a": "El Cartel De Nuevo Leon",
+    "t": "Pajarillo",
+    "st": "hot"
+   },
+   {
+    "a": "Grupo Cañaveral",
+    "t": "Tiene Espinas el Rosal",
+    "st": "hot"
+   },
+   {
+    "a": "Xavi",
+    "t": "No Capea",
+    "st": "hot"
+   },
+   {
+    "a": "Julión Álvarez y su Norteño Banda",
+    "t": "Regalo De Dios",
+    "st": "hot"
+   },
+   {
+    "a": "Los Yes Yes",
+    "t": "El Dueño De Tu Amor",
+    "st": "hot"
+   },
+   {
+    "a": "Valentín Elizalde",
+    "t": "Ebrio De Amor",
+    "st": "hot"
+   },
+   {
+    "a": "Chuyin",
+    "t": "PUES QUE LE HAGO ?",
+    "st": "hot"
+   },
+   {
+    "a": "Los Lara",
+    "t": "Enamorado de la Muerte",
+    "st": "hot"
+   },
+   {
     "a": "Grupo Frontera",
     "t": "un x100to",
     "st": "core"
@@ -6290,11 +6658,6 @@
    {
     "a": "Omar Camacho",
     "t": "Parka",
-    "st": "core"
-   },
-   {
-    "a": "Chuyin",
-    "t": "PUES QUE LE HAGO ?",
     "st": "core"
    },
    {
@@ -6398,28 +6761,13 @@
     "st": "core"
    },
    {
-    "a": "Los Yes Yes",
-    "t": "El Dueño De Tu Amor",
-    "st": "core"
-   },
-   {
     "a": "La Adictiva",
     "t": "Después de Ti, ¿Quién?",
     "st": "core"
    },
    {
-    "a": "Valentín Elizalde",
-    "t": "Ebrio De Amor",
-    "st": "core"
-   },
-   {
     "a": "Bobby Pulido",
     "t": "Se Murió De Amor",
-    "st": "core"
-   },
-   {
-    "a": "Grupo Cañaveral",
-    "t": "Tiene Espinas el Rosal",
     "st": "core"
    },
    {
@@ -6460,11 +6808,6 @@
    {
     "a": "Vicente Fernández",
     "t": "Sublime mujer",
-    "st": "core"
-   },
-   {
-    "a": "Tony Camargo",
-    "t": "El Año Viejo",
     "st": "core"
    },
    {
@@ -6550,11 +6893,6 @@
    {
     "a": "Prieto Gang",
     "t": "Demasiado Fanfarrón",
-    "st": "core"
-   },
-   {
-    "a": "Julión Álvarez y su Norteño Banda",
-    "t": "Regalo De Dios",
     "st": "core"
    },
    {
@@ -6738,11 +7076,6 @@
     "st": "core"
    },
    {
-    "a": "Cardenales De Nuevo León",
-    "t": "Si Yo Fuera Él",
-    "st": "core"
-   },
-   {
     "a": "Junior H",
     "t": "El Hijo Mayor",
     "st": "core"
@@ -6753,19 +7086,84 @@
     "st": "core"
    },
    {
-    "a": "El Cartel De Nuevo Leon",
-    "t": "Pajarillo",
-    "st": "core"
-   },
-   {
-    "a": "Xavi",
-    "t": "No Capea",
-    "st": "core"
-   },
-   {
     "a": "Chuy Lizárraga y Su Banda Tierra Sinaloense",
     "t": "Mi Buena Suerte",
     "st": "core"
+   },
+   {
+    "a": "Moy Bobadilla",
+    "t": "Corazón",
+    "st": "core"
+   },
+   {
+    "a": "Herencia De Grandes",
+    "t": "Yo No Soy Asi",
+    "st": "core"
+   },
+   {
+    "a": "Junior H",
+    "t": "Y LLORO",
+    "st": "core"
+   },
+   {
+    "a": "Calle 24",
+    "t": "Que Onda",
+    "st": "core"
+   },
+   {
+    "a": "Conjunto Primavera",
+    "t": "Una Vez Más",
+    "st": "core"
+   },
+   {
+    "a": "Banda Tierra Sagrada",
+    "t": "La Buena y la Mala",
+    "st": "core"
+   },
+   {
+    "a": "Tito Double P",
+    "t": "5-7",
+    "st": "core"
+   },
+   {
+    "a": "Tito Double P",
+    "t": "ME VALE V",
+    "st": "core"
+   },
+   {
+    "a": "Ariel Camacho",
+    "t": "Hablemos",
+    "st": "core"
+   },
+   {
+    "a": "LOS DOS DE TAMAULIPAS",
+    "t": "La Clika",
+    "st": "core"
+   },
+   {
+    "a": "Los Tigres Del Norte",
+    "t": "Ni Parientes Somos",
+    "st": "core"
+   },
+   {
+    "a": "Los Cadetes De Linares",
+    "t": "No Hay Novedad",
+    "st": "core"
+   },
+   {
+    "a": "Victor Mendivil",
+    "t": "Mia",
+    "st": "core"
+   },
+   {
+    "a": "Junior H",
+    "t": "DROGA LETAL",
+    "st": "core"
+   },
+   {
+    "a": "Tony Camargo",
+    "t": "El Año Viejo",
+    "st": "cool"
    }
   ],
   "house": [
@@ -7140,6 +7538,26 @@
     "st": "core"
    },
    {
+    "a": "Calvin Harris",
+    "t": "One Kiss",
+    "st": "core"
+   },
+   {
+    "a": "Kolter",
+    "t": "Trapped",
+    "st": "core"
+   },
+   {
+    "a": "Morgan Seatree",
+    "t": "Say My Name",
+    "st": "core"
+   },
+   {
+    "a": "David Guetta",
+    "t": "I'm Good (Blue)",
+    "st": "core"
+   },
+   {
     "a": "Chris Grey, R3BEL & Kryd",
     "t": "Let The Light In",
     "st": "cool"
@@ -7149,7 +7567,7 @@
    {
     "a": "ABBA",
     "t": "Happy New Year",
-    "st": "core"
+    "st": "cool"
    },
    {
     "a": "Mariah Carey",
@@ -7804,6 +8222,36 @@
   ],
   "tiktok": [
    {
+    "a": "Grizzy Bub",
+    "t": "ULTI AGAD",
+    "st": "hot"
+   },
+   {
+    "a": "Steve Lacy",
+    "t": "oh yeah?",
+    "st": "hot"
+   },
+   {
+    "a": "Harry Styles",
+    "t": "Coming Up Roses",
+    "st": "hot"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "The One That Got Away",
+    "st": "hot"
+   },
+   {
+    "a": "One Direction",
+    "t": "Night Changes",
+    "st": "hot"
+   },
+   {
+    "a": "Clave Especial",
+    "t": "SIETE",
+    "st": "hot"
+   },
+   {
     "a": "EF Moon",
     "t": "Me Gan Gan",
     "st": "hot"
@@ -7819,21 +8267,6 @@
     "st": "hot"
    },
    {
-    "a": "Steve Lacy",
-    "t": "oh yeah?",
-    "st": "hot"
-   },
-   {
-    "a": "Clave Especial",
-    "t": "SIETE",
-    "st": "hot"
-   },
-   {
-    "a": "Grizzy Bub",
-    "t": "ULTI AGAD",
-    "st": "hot"
-   },
-   {
     "a": "JT",
     "t": "DOD",
     "st": "hot"
@@ -7846,11 +8279,6 @@
    {
     "a": "Studio Killers",
     "t": "Jenny",
-    "st": "hot"
-   },
-   {
-    "a": "Temper City",
-    "t": "Self Aware",
     "st": "hot"
    },
    {
@@ -8099,11 +8527,6 @@
     "st": "hot"
    },
    {
-    "a": "Harry Styles",
-    "t": "Coming Up Roses",
-    "st": "hot"
-   },
-   {
     "a": "Emperor X",
     "t": "Erica Western Teleport",
     "st": "hot"
@@ -8326,6 +8749,21 @@
    {
     "a": "TV Girl",
     "t": "Louise",
+    "st": "core"
+   },
+   {
+    "a": "Prince",
+    "t": "Purple Rain",
+    "st": "core"
+   },
+   {
+    "a": "Young Thug",
+    "t": "Tell Her Nothing",
+    "st": "core"
+   },
+   {
+    "a": "Temper City",
+    "t": "Self Aware",
     "st": "core"
    },
    {
@@ -8756,6 +9194,21 @@
     "st": "core"
    },
    {
+    "a": "Minister GUC",
+    "t": "Good God",
+    "st": "core"
+   },
+   {
+    "a": "Sunmisola Agbebi",
+    "t": "Aileyipada",
+    "st": "core"
+   },
+   {
+    "a": "BBO",
+    "t": "Oro",
+    "st": "core"
+   },
+   {
     "a": "Anne Wilson & Josh Turner",
     "t": "The Manger",
     "st": "cool"
@@ -8788,19 +9241,9 @@
   ],
   "kpop": [
    {
-    "a": "MINHUI",
-    "t": "The Stars Are Falling",
-    "st": "new"
-   },
-   {
-    "a": "MINHUI",
-    "t": "Sound of a Rainy Dawn",
-    "st": "new"
-   },
-   {
-    "a": "MINHUI",
-    "t": "Tears Fall",
-    "st": "new"
+    "a": "ILLIT",
+    "t": "You're Under Arrest",
+    "st": "hot"
    },
    {
     "a": "BESTie",
@@ -8809,7 +9252,7 @@
    },
    {
     "a": "ILLIT",
-    "t": "You're Under Arrest",
+    "t": "Lucky Girl Syndrome",
     "st": "hot"
    },
    {
@@ -8995,6 +9438,26 @@
    {
     "a": "HANRORO",
     "t": "Let Me Love My Youth",
+    "st": "hot"
+   },
+   {
+    "a": "MINHUI",
+    "t": "The Stars Are Falling",
+    "st": "hot"
+   },
+   {
+    "a": "MINHUI",
+    "t": "Sound of a Rainy Dawn",
+    "st": "hot"
+   },
+   {
+    "a": "MINHUI",
+    "t": "Tears Fall",
+    "st": "hot"
+   },
+   {
+    "a": "WJSN",
+    "t": "As You Wish",
     "st": "hot"
    },
    {
@@ -9371,19 +9834,89 @@
     "a": "Sung Si Kyung",
     "t": "Every moment of you",
     "st": "core"
+   },
+   {
+    "a": "IVE",
+    "t": "BLACKHOLE",
+    "st": "core"
+   },
+   {
+    "a": "IVE",
+    "t": "REBEL HEART",
+    "st": "core"
+   },
+   {
+    "a": "Yerin Baek",
+    "t": "Antifreeze",
+    "st": "core"
+   },
+   {
+    "a": "DAY6",
+    "t": "Time of Our Life",
+    "st": "core"
+   },
+   {
+    "a": "Damons year",
+    "t": "yours",
+    "st": "core"
+   },
+   {
+    "a": "NewJeans",
+    "t": "Attention",
+    "st": "core"
+   },
+   {
+    "a": "G-DRAGON",
+    "t": "CROOKED",
+    "st": "core"
+   },
+   {
+    "a": "iKON",
+    "t": "LOVE SCENARIO",
+    "st": "core"
+   },
+   {
+    "a": "LUCY",
+    "t": "Flowering",
+    "st": "core"
+   },
+   {
+    "a": "NMIXX",
+    "t": "Birthday Wish",
+    "st": "core"
+   },
+   {
+    "a": "fromis_9",
+    "t": "White Memories",
+    "st": "core"
+   },
+   {
+    "a": "LEE MU JIN",
+    "t": "Coming Of Age Story",
+    "st": "core"
+   },
+   {
+    "a": "BIGBANG",
+    "t": "Sunset Glow",
+    "st": "core"
+   },
+   {
+    "a": "CORTIS",
+    "t": "MONEYMONEYMONEY",
+    "st": "core"
+   },
+   {
+    "a": "WONPIL",
+    "t": "A journey",
+    "st": "core"
+   },
+   {
+    "a": "AOA",
+    "t": "Miniskirt",
+    "st": "core"
    }
   ],
   "soul": [
-   {
-    "a": "Kool & The Gang",
-    "t": "Celebration",
-    "st": "hot"
-   },
-   {
-    "a": "Ella Fitzgerald",
-    "t": "What Are You Doing New Year's Eve?",
-    "st": "hot"
-   },
    {
     "a": "SAULT",
     "t": "Courage",
@@ -9583,6 +10116,26 @@
     "a": "Marvin Gaye",
     "t": "Distant Lover",
     "st": "core"
+   },
+   {
+    "a": "Kool & The Gang",
+    "t": "Celebration",
+    "st": "core"
+   },
+   {
+    "a": "Candi Staton",
+    "t": "Young Hearts Run Free",
+    "st": "core"
+   },
+   {
+    "a": "Billy Ocean",
+    "t": "Love Really Hurts Without You",
+    "st": "core"
+   },
+   {
+    "a": "Ella Fitzgerald",
+    "t": "What Are You Doing New Year's Eve?",
+    "st": "cool"
    }
   ],
   "bollywood": [
@@ -9597,13 +10150,23 @@
     "st": "hot"
    },
    {
-    "a": "Sai Abhyankkar",
-    "t": "Veezha Veera",
+    "a": "Rito Riba",
+    "t": "Dilruba Dilnasheen",
     "st": "hot"
    },
    {
-    "a": "Rito Riba",
-    "t": "Dilruba Dilnasheen",
+    "a": "Karan Aujla",
+    "t": "Ashke",
+    "st": "hot"
+   },
+   {
+    "a": "Sachin Gupta",
+    "t": "Tere Liye",
+    "st": "hot"
+   },
+   {
+    "a": "Sai Abhyankkar",
+    "t": "Veezha Veera",
     "st": "hot"
    },
    {
@@ -9697,11 +10260,6 @@
     "st": "hot"
    },
    {
-    "a": "Karan Aujla",
-    "t": "Ashke",
-    "st": "hot"
-   },
-   {
     "a": "Mithoon",
     "t": "Darkhaast",
     "st": "hot"
@@ -9787,16 +10345,6 @@
     "st": "hot"
    },
    {
-    "a": "Palak Muchhal",
-    "t": "Teri Meri Kahaani",
-    "st": "hot"
-   },
-   {
-    "a": "Faheem Abdullah",
-    "t": "Ehsaas",
-    "st": "hot"
-   },
-   {
     "a": "Paresh Pahuja",
     "t": "Dooron Dooron",
     "st": "hot"
@@ -9847,11 +10395,6 @@
     "st": "hot"
    },
    {
-    "a": "Sachin Gupta",
-    "t": "Tere Liye",
-    "st": "hot"
-   },
-   {
     "a": "Sachin-Jigar",
     "t": "Tu Mil Jaaye",
     "st": "hot"
@@ -9887,11 +10430,6 @@
     "st": "hot"
    },
    {
-    "a": "Zain Zohaib",
-    "t": "Ranjheya Ve",
-    "st": "hot"
-   },
-   {
     "a": "Anirudh Ravichander",
     "t": "Putaapu Gang",
     "st": "hot"
@@ -9917,11 +10455,6 @@
     "st": "hot"
    },
    {
-    "a": "Bintu Pabra",
-    "t": "Burst Mode",
-    "st": "hot"
-   },
-   {
     "a": "Sushin Shyam",
     "t": "Aeroplane",
     "st": "hot"
@@ -9932,18 +10465,8 @@
     "st": "hot"
    },
    {
-    "a": "Jubin Nautiyal",
-    "t": "Humnava Mere",
-    "st": "hot"
-   },
-   {
     "a": "Anuv Jain",
     "t": "Jo Tum Mere Ho",
-    "st": "hot"
-   },
-   {
-    "a": "Faheem Abdullah",
-    "t": "Ishq",
     "st": "hot"
    },
    {
@@ -10017,6 +10540,56 @@
     "st": "hot"
    },
    {
+    "a": "Jatin-Lalit",
+    "t": "Chand Sifarish",
+    "st": "hot"
+   },
+   {
+    "a": "Vishal-Shekhar",
+    "t": "Nashe Si Chadh Gayi",
+    "st": "hot"
+   },
+   {
+    "a": "Akhtar Chinnal",
+    "t": "Afghan Jalebi",
+    "st": "hot"
+   },
+   {
+    "a": "Shashwat Sachdev",
+    "t": "Naal Nachna",
+    "st": "hot"
+   },
+   {
+    "a": "Yo Yo Honey Singh",
+    "t": "Desi Kalakaar",
+    "st": "hot"
+   },
+   {
+    "a": "Sachin-Jigar",
+    "t": "Jeena Jeena",
+    "st": "hot"
+   },
+   {
+    "a": "Duryodhan Rana",
+    "t": "Filam",
+    "st": "hot"
+   },
+   {
+    "a": "Palak Muchhal",
+    "t": "Chahun Main Ya Naa",
+    "st": "hot"
+   },
+   {
+    "a": "Harrdy Sandhu",
+    "t": "Tuu",
+    "st": "hot"
+   },
+   {
+    "a": "Duryodhan Rana",
+    "t": "Paisa",
+    "st": "hot"
+   },
+   {
     "a": "Jasleen Royal & Arijit Singh",
     "t": "Heeriye",
     "st": "core"
@@ -10039,11 +10612,6 @@
    {
     "a": "Hassan Jahangir",
     "t": "Hawa Hawa",
-    "st": "core"
-   },
-   {
-    "a": "Palak Muchhal",
-    "t": "Chahun Main Ya Naa",
     "st": "core"
    },
    {
@@ -10077,11 +10645,6 @@
     "st": "core"
    },
    {
-    "a": "Vishal-Shekhar",
-    "t": "Nashe Si Chadh Gayi",
-    "st": "core"
-   },
-   {
     "a": "A.R. Rahman",
     "t": "Raanjhanaa",
     "st": "core"
@@ -10089,11 +10652,6 @@
    {
     "a": "Kishore Kumar",
     "t": "Pal Pal Dil Ke Paas",
-    "st": "core"
-   },
-   {
-    "a": "Akhtar Chinnal",
-    "t": "Afghan Jalebi",
     "st": "core"
    },
    {
@@ -10332,11 +10890,6 @@
     "st": "core"
    },
    {
-    "a": "Duryodhan Rana",
-    "t": "Filam",
-    "st": "core"
-   },
-   {
     "a": "Sharib-Toshi",
     "t": "Maahi",
     "st": "core"
@@ -10349,11 +10902,6 @@
    {
     "a": "Anu Malik",
     "t": "Kaho Na Kaho",
-    "st": "core"
-   },
-   {
-    "a": "Sachin-Jigar",
-    "t": "Jeena Jeena",
     "st": "core"
    },
    {
@@ -10427,11 +10975,6 @@
     "st": "core"
    },
    {
-    "a": "Shashwat Sachdev",
-    "t": "Naal Nachna",
-    "st": "core"
-   },
-   {
     "a": "Himesh Reshammiya",
     "t": "Tera Chehra",
     "st": "core"
@@ -10459,11 +11002,6 @@
    {
     "a": "Dhanda Nyoliwala",
     "t": "Not Guilty",
-    "st": "core"
-   },
-   {
-    "a": "Yo Yo Honey Singh",
-    "t": "Desi Kalakaar",
     "st": "core"
    },
    {
@@ -10512,11 +11050,6 @@
     "st": "core"
    },
    {
-    "a": "Jatin-Lalit",
-    "t": "Chand Sifarish",
-    "st": "core"
-   },
-   {
     "a": "Pritam",
     "t": "Labon Ko",
     "st": "core"
@@ -10557,7 +11090,7 @@
     "st": "core"
    },
    {
-    "a": "Amit Trivedi",
+    "a": "Arijit Singh",
     "t": "Aaj Se Teri",
     "st": "core"
    },
@@ -10644,6 +11177,121 @@
    {
     "a": "Krish Rao",
     "t": "Tough",
+    "st": "core"
+   },
+   {
+    "a": "Jubin Nautiyal",
+    "t": "Humnava Mere",
+    "st": "core"
+   },
+   {
+    "a": "Palak Muchhal",
+    "t": "Teri Meri Kahaani",
+    "st": "core"
+   },
+   {
+    "a": "Faheem Abdullah",
+    "t": "Ehsaas",
+    "st": "core"
+   },
+   {
+    "a": "Zain Zohaib",
+    "t": "Ranjheya Ve",
+    "st": "core"
+   },
+   {
+    "a": "Faheem Abdullah",
+    "t": "Ishq",
+    "st": "core"
+   },
+   {
+    "a": "Bintu Pabra",
+    "t": "Burst Mode",
+    "st": "core"
+   },
+   {
+    "a": "Ajay-Atul",
+    "t": "Chikni Chameli",
+    "st": "core"
+   },
+   {
+    "a": "Himesh Reshammiya",
+    "t": "Hookah Bar",
+    "st": "core"
+   },
+   {
+    "a": "Akon",
+    "t": "Chammak Challo",
+    "st": "core"
+   },
+   {
+    "a": "Sukhwinder Singh",
+    "t": "Haule Haule",
+    "st": "core"
+   },
+   {
+    "a": "Sachet Tandon",
+    "t": "Malang Sajna",
+    "st": "core"
+   },
+   {
+    "a": "Javed Ali",
+    "t": "Guzarish",
+    "st": "core"
+   },
+   {
+    "a": "Javed Ali",
+    "t": "Deewana Kar Raha Hai",
+    "st": "core"
+   },
+   {
+    "a": "Kamaal Khan",
+    "t": "O O Jaane Jaana",
+    "st": "core"
+   },
+   {
+    "a": "Atif Aslam",
+    "t": "Pehli Dafa",
+    "st": "core"
+   },
+   {
+    "a": "Yo Yo Honey Singh",
+    "t": "Brown Rang",
+    "st": "core"
+   },
+   {
+    "a": "Yo Yo Honey Singh",
+    "t": "Love Dose",
+    "st": "core"
+   },
+   {
+    "a": "Vishal-Shekhar",
+    "t": "Khuda Jaane",
+    "st": "core"
+   },
+   {
+    "a": "Amaal Mallik",
+    "t": "Soch Na Sake",
+    "st": "core"
+   },
+   {
+    "a": "Shankar-Ehsaan-Loy",
+    "t": "O Rangrez",
+    "st": "core"
+   },
+   {
+    "a": "Aditya Rikhari",
+    "t": "Samjho Na",
+    "st": "core"
+   },
+   {
+    "a": "Mohit Chauhan",
+    "t": "Rabba",
+    "st": "core"
+   },
+   {
+    "a": "Ami Mishra",
+    "t": "Hasi",
     "st": "core"
    },
    {
@@ -11359,6 +12007,11 @@
     "st": "hot"
    },
    {
+    "a": "King Gnu",
+    "t": "AIZO",
+    "st": "hot"
+   },
+   {
     "a": "Ayumu Imazu",
     "t": "musubi",
     "st": "hot"
@@ -11386,11 +12039,6 @@
    {
     "a": "HANA",
     "t": "ROSE",
-    "st": "hot"
-   },
-   {
-    "a": "King Gnu",
-    "t": "AIZO",
     "st": "hot"
    },
    {
@@ -11574,9 +12222,34 @@
     "st": "hot"
    },
    {
+    "a": "sakanaction",
+    "t": "Shin Takarajima",
+    "st": "hot"
+   },
+   {
+    "a": "ARASHI",
+    "t": "Love so sweet",
+    "st": "hot"
+   },
+   {
     "a": "Mrs. GREEN APPLE",
     "t": "GOOD DAY",
-    "st": "core"
+    "st": "hot"
+   },
+   {
+    "a": "SPITZ",
+    "t": "チェリー",
+    "st": "hot"
+   },
+   {
+    "a": "Superfly",
+    "t": "愛をこめて花束を",
+    "st": "hot"
+   },
+   {
+    "a": "My Hair is Bad",
+    "t": "また来年になっても",
+    "st": "hot"
    },
    {
     "a": "HANA",
@@ -11614,11 +12287,6 @@
     "st": "core"
    },
    {
-    "a": "Superfly",
-    "t": "愛をこめて花束を",
-    "st": "core"
-   },
-   {
     "a": "Hikaru Utada",
     "t": "花束を君に",
     "st": "core"
@@ -11641,11 +12309,6 @@
    {
     "a": "EXILE",
     "t": "Lovers Again",
-    "st": "core"
-   },
-   {
-    "a": "SPITZ",
-    "t": "チェリー",
     "st": "core"
    },
    {
@@ -11741,11 +12404,6 @@
    {
     "a": "sakanaction",
     "t": "Kaiju",
-    "st": "core"
-   },
-   {
-    "a": "sakanaction",
-    "t": "Shin Takarajima",
     "st": "core"
    },
    {
@@ -11866,11 +12524,6 @@
    {
     "a": "ARASHI",
     "t": "Five",
-    "st": "core"
-   },
-   {
-    "a": "ARASHI",
-    "t": "Love so sweet",
     "st": "core"
    },
    {
@@ -12020,12 +12673,92 @@
    },
    {
     "a": "MONGOL800",
-    "t": "小さな恋のうた",
+    "t": "Chiisana Koi no Uta",
     "st": "core"
    },
    {
     "a": "DISH//",
     "t": "猫",
+    "st": "core"
+   },
+   {
+    "a": "Number_i",
+    "t": "DIGITAL GIRL",
+    "st": "core"
+   },
+   {
+    "a": "Number_i",
+    "t": "3XL",
+    "st": "core"
+   },
+   {
+    "a": "CUTIE STREET",
+    "t": "かわいいだけじゃだめですか？",
+    "st": "core"
+   },
+   {
+    "a": "M!LK",
+    "t": "You!Joy!Parade!",
+    "st": "core"
+   },
+   {
+    "a": "AI",
+    "t": "Story",
+    "st": "core"
+   },
+   {
+    "a": "ayaka",
+    "t": "三日月",
+    "st": "core"
+   },
+   {
+    "a": "Takaya Kawasaki",
+    "t": "魔法の絨毯",
+    "st": "core"
+   },
+   {
+    "a": "DREAMS COME TRUE",
+    "t": "大阪LOVER",
+    "st": "core"
+   },
+   {
+    "a": "ARASHI",
+    "t": "Happiness",
+    "st": "core"
+   },
+   {
+    "a": "HANA",
+    "t": "NON STOP",
+    "st": "core"
+   },
+   {
+    "a": "YOASOBI",
+    "t": "アイドル",
+    "st": "core"
+   },
+   {
+    "a": "King Gnu",
+    "t": "SPECIALZ",
+    "st": "core"
+   },
+   {
+    "a": "Saucy Dog",
+    "t": "いつか",
+    "st": "core"
+   },
+   {
+    "a": "SOUTHERN ALL STARS",
+    "t": "TSUNAMI",
+    "st": "core"
+   },
+   {
+    "a": "Gen Hoshino",
+    "t": "恋",
+    "st": "core"
+   },
+   {
+    "a": "Remioromen",
+    "t": "3月9日",
     "st": "core"
    },
    {
@@ -12470,20 +13203,14 @@
   ],
   "all": [
    {
-    "a": "Ashe",
-    "t": "Stop The Wedding!",
+    "a": "ADÉLA",
+    "t": "Nicole Kidman",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
+    "a": "Justin Bieber & Nicki Minaj",
+    "t": "Beauty And A Beat",
     "st": "hot",
     "via": "pop"
    },
@@ -12500,20 +13227,44 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo",
-    "t": "stupid song",
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Justice, Tame Impala & SZA",
-    "t": "Flower In A Hurricane",
+    "a": "Olivia Dean",
+    "t": "Man I Need",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "The Killers",
-    "t": "Mr. Brightside",
+    "a": "Harry Styles",
+    "t": "Coming Up Roses",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Ariana Grande",
+    "t": "hate that i made you love me",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Bruno Mars",
+    "t": "Risk It All",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "The One That Got Away",
     "st": "hot",
     "via": "pop"
    },
@@ -12542,29 +13293,22 @@
     "via": "hiphop"
    },
    {
-    "a": "The Black Eyed Peas",
-    "t": "I Gotta Feeling",
-    "st": "hot"
+    "a": "Drake",
+    "t": "Headlines",
+    "st": "hot",
+    "via": "hiphop"
    },
    {
-    "a": "Katy Perry",
-    "t": "Firework",
-    "st": "hot"
+    "a": "Tory Lanez",
+    "t": "The Color Violet",
+    "st": "hot",
+    "via": "rnb"
    },
    {
-    "a": "Kool & The Gang",
-    "t": "Celebration",
-    "st": "hot"
-   },
-   {
-    "a": "Pitbull",
-    "t": "Time of Our Lives",
-    "st": "hot"
-   },
-   {
-    "a": "ABBA",
-    "t": "Happy New Year",
-    "st": "hot"
+    "a": "Tems",
+    "t": "What You Need",
+    "st": "hot",
+    "via": "rnb"
    },
    {
     "a": "Ella Langley",
@@ -12585,8 +13329,8 @@
     "via": "afrobeats"
    },
    {
-    "a": "BNXN",
-    "t": "If You Like",
+    "a": "Young Jonn",
+    "t": "Glass in the Air",
     "st": "hot",
     "via": "afrobeats"
    },
@@ -12599,20 +13343,14 @@
   ],
   "ibiza": [
    {
-    "a": "Ashe",
-    "t": "Stop The Wedding!",
+    "a": "ADÉLA",
+    "t": "Nicole Kidman",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
+    "a": "Justin Bieber & Nicki Minaj",
+    "t": "Beauty And A Beat",
     "st": "hot",
     "via": "pop"
    },
@@ -12629,8 +13367,14 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo",
-    "t": "stupid song",
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Olivia Dean",
+    "t": "Man I Need",
     "st": "hot",
     "via": "pop"
    },
@@ -12659,20 +13403,8 @@
     "via": "house"
    },
    {
-    "a": "EF Moon",
-    "t": "Me Gan Gan",
-    "st": "hot",
-    "via": "tiktok"
-   },
-   {
-    "a": "GDEE",
-    "t": "Alice",
-    "st": "hot",
-    "via": "tiktok"
-   },
-   {
-    "a": "Finn Askew",
-    "t": "Music All Over Her Body",
+    "a": "Grizzy Bub",
+    "t": "ULTI AGAD",
     "st": "hot",
     "via": "tiktok"
    },
@@ -12683,8 +13415,26 @@
     "via": "tiktok"
    },
    {
-    "a": "BNXN",
-    "t": "If You Like",
+    "a": "Harry Styles",
+    "t": "Coming Up Roses",
+    "st": "hot",
+    "via": "tiktok"
+   },
+   {
+    "a": "Katy Perry",
+    "t": "The One That Got Away",
+    "st": "hot",
+    "via": "tiktok"
+   },
+   {
+    "a": "EF Moon",
+    "t": "Me Gan Gan",
+    "st": "hot",
+    "via": "afrobeats"
+   },
+   {
+    "a": "Young Jonn",
+    "t": "Glass in the Air",
     "st": "hot",
     "via": "afrobeats"
    },
@@ -12697,20 +13447,14 @@
   ],
   "y2026": [
    {
-    "a": "Ashe",
-    "t": "Stop The Wedding!",
+    "a": "ADÉLA",
+    "t": "Nicole Kidman",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
+    "a": "Justin Bieber & Nicki Minaj",
+    "t": "Beauty And A Beat",
     "st": "hot",
     "via": "pop"
    },
@@ -12727,20 +13471,8 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo",
-    "t": "stupid song",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Justice, Tame Impala & SZA",
-    "t": "Flower In A Hurricane",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "The Killers",
-    "t": "Mr. Brightside",
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
     "st": "hot",
     "via": "pop"
    },
@@ -12751,8 +13483,26 @@
     "via": "pop"
    },
    {
-    "a": "Lady Gaga & Bruno Mars",
-    "t": "Die With A Smile",
+    "a": "Harry Styles",
+    "t": "Coming Up Roses",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Ariana Grande",
+    "t": "hate that i made you love me",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Bruno Mars",
+    "t": "Risk It All",
     "st": "hot",
     "via": "pop"
    },
@@ -12811,28 +13561,22 @@
     "via": "latin"
    },
    {
-    "a": "Anuel AA",
-    "t": "Vuelve",
+    "a": "Clave Especial",
+    "t": "SIETE",
     "st": "hot",
     "via": "latin"
    }
   ],
   "usa": [
    {
-    "a": "Ashe",
-    "t": "Stop The Wedding!",
+    "a": "ADÉLA",
+    "t": "Nicole Kidman",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Sienna Spiro",
-    "t": "The End of the World",
-    "st": "hot",
-    "via": "pop"
-   },
-   {
-    "a": "Olivia Rodrigo",
-    "t": "the cure",
+    "a": "Justin Bieber & Nicki Minaj",
+    "t": "Beauty And A Beat",
     "st": "hot",
     "via": "pop"
    },
@@ -12849,20 +13593,26 @@
     "via": "pop"
    },
    {
-    "a": "Olivia Rodrigo",
-    "t": "stupid song",
+    "a": "Sienna Spiro",
+    "t": "The End of the World",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "Justice, Tame Impala & SZA",
-    "t": "Flower In A Hurricane",
+    "a": "Olivia Dean",
+    "t": "Man I Need",
     "st": "hot",
     "via": "pop"
    },
    {
-    "a": "The Killers",
-    "t": "Mr. Brightside",
+    "a": "Harry Styles",
+    "t": "Coming Up Roses",
+    "st": "hot",
+    "via": "pop"
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "t": "Run Away With Me",
     "st": "hot",
     "via": "pop"
    },
@@ -12933,20 +13683,14 @@
     "via": "country"
    },
    {
+    "a": "Tory Lanez",
+    "t": "The Color Violet",
+    "st": "hot",
+    "via": "rnb"
+   },
+   {
     "a": "Tems",
     "t": "What You Need",
-    "st": "hot",
-    "via": "rnb"
-   },
-   {
-    "a": "Olivia Dean",
-    "t": "Man I Need",
-    "st": "hot",
-    "via": "rnb"
-   },
-   {
-    "a": "Kehlani",
-    "t": "Folded",
     "st": "hot",
     "via": "rnb"
    }
