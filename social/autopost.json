@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T00:58:24Z",
+ "checked": "2027-01-02T06:58:37Z",
  "brands": [
   {
    "id": "8616056",
@@ -21,7 +21,7 @@
    "name": "Daniel Cognitive Ai",
    "ibiza": false,
    "published": 1,
-   "failed": 6,
+   "failed": 5,
    "pending": 0,
    "drafts": 0,
    "nets": {
@@ -51,11 +51,6 @@
      "pending": 0
     },
     "bluesky": {
-     "published": 0,
-     "failed": 1,
-     "pending": 0
-    },
-    "twitter": {
      "published": 0,
      "failed": 1,
      "pending": 0
@@ -91,12 +86,6 @@
      "fix": "Confirm the email on that social account",
      "n": 1,
      "last": "2026-12-30T08:00:00"
-    },
-    {
-     "why": "Unauthorized twitter connection",
-     "fix": "",
-     "n": 1,
-     "last": "2026-12-29T12:00:00"
     }
    ],
    "lastOk": "2026-12-30T08:00:00",
@@ -140,13 +129,6 @@
    "net": "bluesky",
    "why": "Account email not confirmed",
    "text": "Rachel's reset lasted 6 days. 🥗 One sentence to Daniel built a Januar…"
-  },
-  {
-   "at": "2026-12-29T12:00:00",
-   "brand": "Daniel Cognitive Ai",
-   "net": "twitter",
-   "why": "Unauthorized twitter connection",
-   "text": "2027: couch to half marathon. One sentence to Astra built a 12-month…"
   }
  ],
  "next": [],
