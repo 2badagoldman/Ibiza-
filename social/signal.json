@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-01T18:58:28Z",
+ "updated": "2027-01-02T00:58:24Z",
  "sources": [
   "TikTok Commercial Music Library trending chart, US, 7 days (Jan 1 2027, via linked TikTok account)",
   "Tokchart TikTok charts: worldwide Jan 1 2027, United States Dec 31 2026 (top 10 only; videos/day + 7-day growth; holiday songs and regional one-offs left out)",
@@ -1663,7 +1663,7 @@
    "url": "https://www.facebook.com/1468989209635840"
   },
   "via": "Metricool · IBIZA brand",
-  "updated": "2027-01-01T18:58:28Z",
+  "updated": "2027-01-02T00:58:24Z",
   "daily": [
    [
     "2026-12-05",
@@ -2475,7 +2475,7 @@
   }
  },
  "autopost": {
-  "checked": "2027-01-01T18:58:28Z",
+  "checked": "2027-01-02T00:58:24Z",
   "brands": [
    {
     "id": "8616056",
@@ -2497,7 +2497,7 @@
     "name": "Daniel Cognitive Ai",
     "ibiza": false,
     "published": 1,
-    "failed": 5,
+    "failed": 6,
     "pending": 0,
     "drafts": 0,
     "nets": {
@@ -2527,6 +2527,11 @@
       "pending": 0
      },
      "bluesky": {
+      "published": 0,
+      "failed": 1,
+      "pending": 0
+     },
+     "twitter": {
       "published": 0,
       "failed": 1,
       "pending": 0
@@ -2562,6 +2567,12 @@
       "fix": "Confirm the email on that social account",
       "n": 1,
       "last": "2026-12-30T08:00:00"
+     },
+     {
+      "why": "Unauthorized twitter connection",
+      "fix": "",
+      "n": 1,
+      "last": "2026-12-29T12:00:00"
      }
     ],
     "lastOk": "2026-12-30T08:00:00",
@@ -2605,6 +2616,13 @@
     "net": "bluesky",
     "why": "Account email not confirmed",
     "text": "Rachel's reset lasted 6 days. 🥗 One sentence to Daniel built a Januar…"
+   },
+   {
+    "at": "2026-12-29T12:00:00",
+    "brand": "Daniel Cognitive Ai",
+    "net": "twitter",
+    "why": "Unauthorized twitter connection",
+    "text": "2027: couch to half marathon. One sentence to Astra built a 12-month…"
    }
   ],
   "next": [],
